@@ -4,19 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261107173000 -0500" stop="20261107180000 -0500" channel="Placid">
-    <title lang="en">BOCCHI THE ROCK!</title>
-    <sub-title lang="en">Jumping Girl(s)</sub-title>
-    <desc lang="en">While Bocchi struggles to write the lyrics to the band's first song, Nijika arranges a special band outing.</desc>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261107180000 -0500" stop="20261107183000 -0500" channel="Placid">
-    <title lang="en">Aria the Animation</title>
-    <sub-title lang="en">With That Transparent Young Girl...</sub-title>
-    <desc lang="en">While training in a particularly tough stretch of water, Akari and Aika meet girl from Orange Planet who seems to be having no trouble at all. Her name is Alice, and she's famous for being one of the youngest yet most talented Undines in Neo Venezia. There's just one problem... she never seems to smile. What could she learn from a day spent with the unlikely pair of Akari and Akatsuki?</desc>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <new />
-  </programme>
   <programme start="20261107183000 -0500" stop="20261107190000 -0500" channel="Placid">
     <title lang="en">Keep Your Hands Off Eizouken!</title>
     <sub-title lang="en">The Greatest World!</sub-title>
@@ -672,7 +659,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261212120000 +0000" stop="20261212221545 +0000" channel="Placid">
+  <programme start="20261212120000 +0000" stop="20261212231542 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
