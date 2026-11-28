@@ -422,13 +422,101 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261128120000 +0000" stop="20261129000000 +0000" channel="Placid">
+  <programme start="20261128120000 +0000" stop="20261128220000 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261129000000 +0000" stop="20261129120000 +0000" channel="Placid">
+  <programme start="20261128170000 -0500" stop="20261128173000 -0500" channel="Placid">
+    <title lang="en">Girls' Last Tour</title>
+    <sub-title lang="en">Encounter / City / Streetlights</sub-title>
+    <desc lang="en">Yuuri and Chito meet another person after he almost accidentally kills them. Will they help him with his request?</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261128173000 -0500" stop="20261128180000 -0500" channel="Placid">
+    <title lang="en">BOCCHI THE ROCK!</title>
+    <sub-title lang="en">After Dark</sub-title>
+    <desc lang="en">When Bocchi struggles with the decision of whether or not to perform at her school's culture festival, Kikuri arrives to offer inspiration.</desc>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261128180000 -0500" stop="20261128183000 -0500" channel="Placid">
+    <title lang="en">Aria the Animation</title>
+    <sub-title lang="en">To That Island Which Shouldn't Exist...</sub-title>
+    <desc lang="en">When Akari was little, she was certain that Neverland was a real place. As she grew up, she understood that it was fantasy... But now, she's received a mysterious, hand-written invitation to visit Neverland for herself! What awaits her as she follows her map toward a quiet, deserted island?</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128183000 -0500" stop="20261128190000 -0500" channel="Placid">
+    <title lang="en">Ranma ½</title>
+    <sub-title lang="en">Here's Ranma</sub-title>
+    <desc lang="en">Tendo Dojo master Soun eagerly awaits the arrival of his old friend Genma Saotome and Genma's son Ranma. Instead, a teen girl and a giant panda show up.</desc>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128190000 -0500" stop="20261128193000 -0500" channel="Placid">
+    <title lang="en">JUJUTSU KAISEN</title>
+    <sub-title lang="en">Premature Death</sub-title>
+    <desc lang="en">August 2007. Gojo starts to handle missions on his own, causing Geto to, as well. One day a certain individual appears before Geto. What's the conclusion that led to Gojo becoming the strongest jujutsu sorcerer, and Geto becoming the most evil curse user?</desc>
+    <episode-num system="xmltv_ns">0.28.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128193000 -0500" stop="20261128200000 -0500" channel="Placid">
+    <title lang="en">Zom 100: Bucket List of the Dead</title>
+    <sub-title lang="en">Hero of the Dead</sub-title>
+    <desc lang="en">Remembering his childhood dream, Akira goes into the aquarium to grab a certain item, only to run into a group of survivors running for their lives.</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128200000 -0500" stop="20261128203000 -0500" channel="Placid">
+    <title lang="en">Bleach</title>
+    <sub-title lang="en">The Shinigami whom Ganju Met</sub-title>
+    <desc lang="en">While 11th Division Lieutenant Yachiru Kusajishi reminisces about her history with her captain, Kenpachi Zaraki, Ganju Shiba and 4th Division 7th Seat Hanatarō Yamada reach Rukia Kuchiki's cell in Senzaikyū.</desc>
+    <episode-num system="xmltv_ns">0.39.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128203000 -0500" stop="20261128210000 -0500" channel="Placid">
+    <title lang="en">Soul Eater</title>
+    <sub-title lang="en">Drying Happiness! Whose Tears Sparkle in the Moonlight?</sub-title>
+    <desc lang="en">Crona’s basking in the love offered so freely by the other students at DWMA. But when Medusa appears and orders Crona to do her bidding, the chill of old fear might overpower the warmth of new friendship.</desc>
+    <episode-num system="xmltv_ns">0.30.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128210000 -0500" stop="20261128213000 -0500" channel="Placid">
+    <title lang="en">Eureka Seven</title>
+    <sub-title lang="en">Opposite View</sub-title>
+    <desc lang="en">The Gekkostate group hide inside a mine in order to repair the Gekko. Renton's frustration about Eureka's health forces him to say things he never meant to say. And as he enters a strange building in one of the tunnels of the mine, he once again experiences the nightmares from the Corallian.</desc>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128213000 -0500" stop="20261128220000 -0500" channel="Placid">
+    <title lang="en">IGPX: Immortal Grand Prix</title>
+    <sub-title lang="en">Come Together</sub-title>
+    <desc lang="en">The second pilot River is restless thinking about Team Satomi's match with the champions of Velshtein and his present position in the team. "I will drive the forward machine. Nothing will stop me!" Meantime, Satomi has gone to see someone for some crucial parts for her mechs. But this turns to be a stubborn old man and gives Satomi a hard time. Late at night in the mechanic room, River climbs on the forward machine... What are his intentions? Could Team Satomi get new machine parts on time?</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128220000 -0500" stop="20261128223000 -0500" channel="Placid">
+    <title lang="en">The Big O</title>
+    <sub-title lang="en">Bring Back My Ghost</sub-title>
+    <desc lang="en">A military police vehicle crashes after seeing an apparition while crossing a certain bridge and it is apparently only the latest in a string of such accidents involving high ups in the military police.  Roger is retained to work for a billionaire named Melissa Frazier who wants Roger to find her son Bonny.  Bonny worked for the military police and was killed during a riot on the haunted bridge a year earlier, after which time the ghost sightings began.  His body fell into the water and disappeared.  Roger is tipped that Bonny may have been killed because he was going to reveal corruption in the MPs.   He goes to track down one of the few remaining conspirators, a Colonel Gaust, but he has been taken to the bridge by Bonny Frazier and pushed into the water.  Both Big O and Dastun attempt to attack the apparition, but their attacks appear to go through it, while it's missiles assault Big O from all directions.  In a last ditch attempt, Roger tracks the origin of the missiles and shoots</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128223000 -0500" stop="20261128230000 -0500" channel="Placid">
+    <title lang="en">Samurai Champloo</title>
+    <sub-title lang="en">Elegy of Entrapment (2)</sub-title>
+    <desc lang="en">Mugen's has his own deadly run-in with the same blind beauty that sent Jin plummeting towards a gruesome end. Who is this seductive assassin, and why is she targeting the Champloo crew?</desc>
+    <episode-num system="xmltv_ns">0.20.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261128230000 -0500" stop="20261128233000 -0500" channel="Placid">
+    <title lang="en">The Boondocks</title>
+    <sub-title lang="en">The Story of Lando Freeman</sub-title>
+    <desc lang="en">There's a new handyman in the neighborhood undercutting Uncle Ruckus... which is all good for Granddad and his garden until the man claims to be his long lost son, Lando. Will Granddad take responsibility and be a father to his child? Not without a talk show paternity test.</desc>
+    <episode-num system="xmltv_ns">2.9.</episode-num>
+  </programme>
+  <programme start="20261129043000 +0000" stop="20261129120000 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
@@ -590,7 +678,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261212120000 +0000" stop="20261212151545 +0000" channel="Placid">
+  <programme start="20261212120000 +0000" stop="20261212161546 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
