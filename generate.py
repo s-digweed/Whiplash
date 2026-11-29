@@ -408,6 +408,9 @@ FIXED_DESC = {
         "Lights low, voltage high.",
 }
 
+# Eel shows that keep S/E and a description but never show an episode name (sub-title)
+NO_SUBTITLE = {"The State (1994)"}
+
 # Eel Channel segment renames that the title-only RENAMES table can't express.
 #  - "Music Videos" airs twice under one feed title: a ~1 PM afternoon block and a
 #    ~11:25-11:30 PM late-night block (2x/week). Split them by local start hour.
@@ -2319,8 +2322,11 @@ def build_eel(tv, root, cache):
                 season = season or 1                     # the 2001 original (Tyson/Dragoon), TMDB per season
                 sub, _syn = BEYBLADE[(season, ep)]
                 ep_end, pinned = None, True
-            elif title == "Starcade":                     # show-level only: no sub-title, no S/E
-                sub, season, ep, ep_end, _syn, pinned = None, None, None, None, FIXED_DESC["Starcade"], True
+            elif title == "Starcade":                     # fixed desc, no sub-title; S/E kept (TMDB: one season, 134 eps)
+                sub, ep_end, _syn, pinned = None, None, FIXED_DESC["Starcade"], True
+                _m = re.search(r"(\d{1,3})\s*$", raw_title)   # "Eps116" = absolute 116, not S01 E16
+                ep = int(_m.group(1)) if _m else ep
+                season = 1 if ep else None
             elif title == "Storm Hawks" and ep:
                 _abs = ep if season in (None, 1) else 26 * (season - 1) + ep   # feed sends absolute "47"
                 if 1 <= _abs <= len(STORM_HAWKS):
@@ -2431,6 +2437,8 @@ def build_eel(tv, root, cache):
             title = norm_parts(title)
             if sub and not re.fullmatch(r"Part \d+(?: / Part \d+)*", sub):   # "Part 1 / Part 2" is final
                 sub = norm_parts(sub).lstrip(": ") or None   # bare "Part 2" sub stays "Part 2"
+            if title in NO_SUBTITLE:                      # S/E + desc only, never an episode name
+                sub = None
             np = ET.Element("programme", {k: prog.get(k) for k in prog.keys()})
             np.set("channel", local_id)
             ET.SubElement(np, "title", {"lang": "en"}).text = title
