@@ -4,12 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261107200000 -0500" stop="20261107203000 -0500" channel="Placid">
-    <title lang="en">Bleach</title>
-    <sub-title lang="en">The Immortal Man</sub-title>
-    <desc lang="en">After learning to access the power of Zangetsu in addition to his own, Ichigo Kurosaki concludes his battle with 11th Division Captain Kenpachi Zaraki.</desc>
-    <episode-num system="xmltv_ns">0.38.</episode-num>
-  </programme>
   <programme start="20261107203000 -0500" stop="20261107210000 -0500" channel="Placid">
     <title lang="en">Soul Eater</title>
     <sub-title lang="en">Medusa's Revival! A Spider and Snake's Fateful Reunion?</sub-title>
@@ -645,7 +639,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213003739 +0000" channel="Placid">
+  <programme start="20261213000000 +0000" stop="20261213011544 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
