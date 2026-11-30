@@ -11739,7 +11739,6 @@ The crew continues their search among the tree-lined snow covered roads of West 
   </programme>
   <programme start="20261201234500 -0500" stop="20261202001000 -0500" channel="eel-channel">
     <title lang="en">The Adam and Joe Show</title>
-    <sub-title lang="en">Se7en and Party Tips</sub-title>
     <desc lang="en">Adam Buxton and Joe Cornish take us on another joumey into their world of DIY TV. Their collection of cuddly toys recreate Seven, and Louise (Adam's alter ego) offers some useful party tips.</desc>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
@@ -12284,7 +12283,7 @@ Guest appearance: Lance Henriksen as Mobius Quint</desc>
   <programme start="20261130110000 -0500" stop="20261130112500 -0500" channel="fizz">
     <title lang="en">Radio Free Roscoe</title>
     <sub-title lang="en">All or Nothing</sub-title>
-    <desc lang="en">The gang is reeling from secrets, betrayal, love and hurt feelings. Nobody but Question Mark wants to be at Radio Free Roscoe anymore. Like a lone wolf, Question Mark continues on his own trying to keep things together and hoping that everything will go back to way it was before it all fell apart. Travis is trying to keep things together with Audrey and Lily is just trying to figure out how she feels about everything and everyone. As RFR falls apart on the air, Principal Waller and Kim Carlisle come up with a plan that will take down Radio Free Roscoe once and for all and Robbie must make one of the biggest decisions of his life.</desc>
+    <desc lang="en">The gang is reeling from secrets, betrayal, love and hurt feelings. Nobody but Question Mark wants to be at Radio Free Roscoe anymore. Like a lone wolf, Question Mark continues on his own trying to keep things together and hoping that everything will go back to way it was before it all fell apart. As RFR falls apart on the air, Principal Waller and Kim Carlisle come up with a plan that will take down Radio Free Roscoe once and for all.</desc>
     <episode-num system="onscreen">S01 E26</episode-num>
     <episode-num system="xmltv_ns">0.25.</episode-num>
   </programme>
@@ -12674,7 +12673,7 @@ Stay up, it's worth it.</desc>
   <programme start="20261201110000 -0500" stop="20261201112500 -0500" channel="fizz">
     <title lang="en">Radio Free Roscoe</title>
     <sub-title lang="en">You Choose, You Lose</sub-title>
-    <desc lang="en">Friendships hang in the balance at Henry Roscoe High. Lily is torn between sheltering her strong friendships with Ray and Travis, and opting for romance. Travis reins in his affections for Lily when she pulls back from their near kiss, leaving Ray free to pursue Lily with an invitation to a ""special dinner"". Although the date turns from tragedy to triumph, Lily fears that a kiss could sour her friendship with Ray. Lily makes it clear that romance will not be in the air for either Travis or Ray, but the two suitors secretly throw down the gauntlet in pursuit of Lily's affections. And speaking of kissingâ€¦ a rumor about Kim Carlisle snuggling up to a ninth grader races through the halls of H.R. High and reaches the ears of Principal Waller who squelches Kim's radio show with some super dull ""approved copy"". Kim's unhappiness strikes a chord in Robbie who persuades Waller to put the Carlisle ""You and Hello"" back in Cougar Radio.</desc>
+    <desc lang="en">Lily accepts Ray's invitation to dinner but decides that romance won't be in the cards. Meanwhile, a rumour about Kim and a ninth grader threatens to destroy her run of Cougar Radio.</desc>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
@@ -13065,8 +13064,8 @@ Stay up, it's worth it.</desc>
   </programme>
   <programme start="20261202110000 -0500" stop="20261202112500 -0500" channel="fizz">
     <title lang="en">Radio Free Roscoe</title>
-    <sub-title lang="en">A Class, A Semester, A Lifetime</sub-title>
-    <desc lang="en">Lily's friendship with Audrey seems to be on the upswing. Although they reunite and find common ground once again, Audrey's snobby attitude and elite posse, whose pastimes include ridiculing others, does not mesh well with Lily's kindhearted sensibilities. Lily suffers twinges of sadness when she opts for integrity and breaks off her friendship with Audrey but discovers a silver lining and new camaraderie in the hilarious and engaging Parker. Ray and Travis haggle over the gentleman's rules of romance that they are trying to establish in their pursuit of Lily, though each is only using ""the list"" to gain footing on the ever slippery slope to Lily's heart. Both Travis and Ray appeal to Robbie who is surreptitiously leads them to see that their sparring over Lily may in fact be the beginning to a beautiful friendship.</desc>
+    <sub-title lang="en">A Class, a Grade, a Lifetime</sub-title>
+    <desc lang="en">After burying the hatchet with Audrey, Lily reconsiders their friendship, while Ray and Travis dispute over the gentlemen's rules of pursuit.</desc>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.</episode-num>
   </programme>
@@ -13343,7 +13342,7 @@ School Clubs – Ned tries to stop Missy's Popular Club. Ned feels it is taking 
   <programme start="20261130030500 -0500" stop="20261130033000 -0500" channel="toon-diggity">
     <title lang="en">The Sifl &amp; Olly Show</title>
     <sub-title lang="en">We're Sifl &amp; Olly</sub-title>
-    <desc lang="en">We're Sifl &amp; Olly / Interview: Grout, Rex Morgan Night Golfer / Calls: Bears Attack, Mexican Jumping Bean Bag, IRS / Rock Fact: What Strange Ritual Do The Beastie Boys Perform To Stay In Shape? / Song: "Weird Day" / Precious Roy's Insta-Jerky / News: Olly Won't Do The News / Calls: Waffles In The VCR, Im So Short, In Florida..., Needs A Scarehooker / Chester: Pegasis / Rock Fact: What Hidden Talent Does Celene Dion Hide From Her Fans? / Bad Plants / Song:"Fake Blood"</desc>
+    <desc lang="en">Intro: We're Sifl and Olly / Interview: Grout and Rex Morgan / Calls: Bear and Cabin, Mexican Jumping Bean Bag, Bear and IRS / Rock Fact: What strange ritual do the Beastie Boys perform to stay in shape? / Song: "Weird Day" / Chat: Turpentine and Gasoline / Precious Roy: Insta-Jerky / News: Teleprompter / Calls: Waffles in the VCR, Short, Seagulls, Scare-hookers / Chester: Pegasus / Rock Fact: What hidden talent does Celine Dion hide from her fans? / Chat: Copies of Movies / Interview: Plants / Almost the End: "Fake Blood"</desc>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
@@ -13377,7 +13376,7 @@ School Clubs – Ned tries to stop Missy's Popular Club. Ned feels it is taking 
   </programme>
   <programme start="20261130051000 -0500" stop="20261130053500 -0500" channel="toon-diggity">
     <title lang="en">The Ping Pong Club</title>
-    <sub-title lang="en">The Six School Boys/An Evil Plot</sub-title>
+    <sub-title lang="en">The Six School Boys / An Evil Plot</sub-title>
     <desc lang="en">This episode introduces the members of the Ping Pong Club. The teacher in charge of the girls ping pong club tries to take over the boys training room.</desc>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
@@ -13679,7 +13678,7 @@ Homework can wait.</desc>
   <programme start="20261201025500 -0500" stop="20261201032000 -0500" channel="toon-diggity">
     <title lang="en">The Sifl &amp; Olly Show</title>
     <sub-title lang="en">Blacklisted Nursery Rhymes</sub-title>
-    <desc lang="en">Blacklisted Nursery Rhymes / Calls: Problem in the Bathroom, Cheater, Landlord (Waterslide) / Rock Fact: What Human Oddity Will Forever Link Bjork &amp; Will Smith? / Song: "Country Boy Song" / Precious Roy's Night Vision Goggles / News: Olly Won't Do The News / Calls: D&amp;D Wizard Has Herpes, Wart Gems, Take Me Back To Mary's House / Chester: Pet Peeve / Rock Fact: What Is Queen Latifa's Real name? / Interview: Giganticus the Elephant / Song: "Lullaby Song"</desc>
+    <desc lang="en">Intro: Night Hours / Interview: Blacklisted Nursery Rhymes / Calls: Problem in the Bathroom, Test Cheater, Landlord (Waterslide) / Rock Fact: What human oddity will forever link Björk and Will Smith? / Song: "Country Boy" / Chat: M-80 / Precious Roy: Nite Vision Goggles / News: Teleprompter / Calls: Dungeon Master, Wart Gems, Mary's House / Chester: Pet Peeves / Rock Fact: What is Queen Latifah's real name? / Chat: Gifts for Robots / Interview: Giganticus the Elephant (Olly) / Almost The End: "Lullaby"</desc>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
@@ -13948,7 +13947,7 @@ Homework can wait.</desc>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
   <programme start="20261201234000 -0500" stop="20261202000500 -0500" channel="toon-diggity">
-    <title lang="en">MTV's Downtown</title>
+    <title lang="en">Downtown (1999)</title>
     <sub-title lang="en">Train Pain</sub-title>
     <desc lang="en">Chaka and Mecca challenge Fruity and Matt to a battle-of-the-sexes subway race. Meanwhile, Alex and Jen's competitive board game play results in a big blowup.</desc>
     <episode-num system="onscreen">S01 E02</episode-num>
@@ -14011,7 +14010,7 @@ Homework can wait.</desc>
   <programme start="20261202024500 -0500" stop="20261202031000 -0500" channel="toon-diggity">
     <title lang="en">The Sifl &amp; Olly Show</title>
     <sub-title lang="en">Sifl's Robot</sub-title>
-    <desc lang="en">Sifl's Robot / Chester's sign, Chester clucks / Rock Fact: What Did The Band U2 Use For Power Instead of Electricty To Create Their Albums? / Interview: Battery / Robot sings "I Know What Boys Like" (Originaly by The Waitresses) / Chester's Too Sexy / Interviews Woody Wilson, Boy in the Plastic Bubble / Rock Fact: Which Singer Could Destroy The World The Easiest If He or She Was A Giant Turtle? / Precious Roy's Squirrel Zapper / Olly Does News For The Animals / Song: "Performance Art"</desc>
+    <desc lang="en">Intro: Sifl's Robot / Calls: Landlord (Giraffes), Sifl, Loser Elvis / Rock Fact: What did U2 use for power instead of electricity to create their albums? / Chat: Robots Are Better / Interview: Winona Ryder (Battery) / Chester: Letters (Sign, Chicken) / Song: "I Know What Boys Like" / Intro: Cereal Eater / Interview: Woody Wilson / Rock Fact: Which singer could destroy the world easiest if he or she was a giant turtle? / Chat: Side-show Freaks / Precious Roy: Squirrel Zapper / News: Rabbit News / Almost The End: "Performance Art"</desc>
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
@@ -14045,7 +14044,7 @@ Homework can wait.</desc>
   </programme>
   <programme start="20261202045000 -0500" stop="20261202051500 -0500" channel="toon-diggity">
     <title lang="en">The Ping Pong Club</title>
-    <sub-title lang="en">The Half-Baked Men/The Worms</sub-title>
+    <sub-title lang="en">The Half-Baked Men / The Worms</sub-title>
     <desc lang="en">The teacher of the girls ping pong club (Mr. Tachikawa) tricks the teacher of the boys club (Mr. Shibazaki) into giving the training room to the girls. The boys are not happy with this and fight back to reclaim the training room with some devious tricks of their own.</desc>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
