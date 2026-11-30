@@ -1438,7 +1438,7 @@ TNBA = {  # The New Batman Adventures (1997), IMDb: 13 + 11 eps, keyed on (seaso
     (1, 6): ('Double Talk', 'Arnold Wesker, The Ventriloquist, is released from Arkham Asylum, deemed a healthy man – only to discover that his alternate personality Scarface may still be struggling to return.'),
     (1, 7): ("Joker's Millions", 'A destitute Joker unaccountably inherits a fortune from a hated rival, only to find out the hard way why.'),
     (1, 8): ('Growing Pains', 'Robin tries to help a mysterious lost little girl against the equally unknown man pursuing her.'),
-    (1, 9): ('Mean Seasons', 'Batman and Batgirl oppose Calender Girl, a mysterious woman who is attacking various youth oriented media events.'),
+    (1, 9): ('Mean Seasons', 'Batman and Batgirl oppose Calendar Girl, a mysterious woman who is attacking various youth oriented media events.'),
     (1, 10): ('The Demon Within', 'Klarion the Witch Boy takes control of Etrigan the Demon and the Dynamic Duo must stop his destructive mischief.'),
     (1, 11): ('Over the Edge', 'Batman and his allies apparently have their secret identities exposed and are now hunted by the police.'),
     (1, 12): ('Torch Song', 'A rock singer is stalked by an obsessive pyrotechnician turned supervillain, Firefly.'),
@@ -2313,9 +2313,9 @@ def build_eel(tv, root, cache):
             if title == "Batman: The Animated Series" and season == 2 and ep and ep >= 20:
                 # Fizz's library files The New Batman Adventures under BTAS S2 from EP20 on
                 # (anchor: feed S2 EP37 = TNBA S02 E05 "Old Wounds"); TNBA = 13 + 11 eps
-                n = ep - 19
+                tnba_n = ep - 19                         # own name: "n" is build_eel's programme counter
                 title = "The New Batman Adventures"
-                season, ep = (1, n) if n <= 13 else (2, n - 13)
+                season, ep = (1, tnba_n) if tnba_n <= 13 else (2, tnba_n - 13)
             _jm = re.match(r"^(Dragon Ball(?: Z)?)\s+(\d{1,3})\s*[-+&/]\s*(\d{1,3})$", raw_title.strip(), re.I)
             if _jm:                              # joint slot "Dragon Ball Z 140-141" (absolute numbers)
                 title, sub, season = _jm.group(1).title().replace("Z", "Z"), None, 1
