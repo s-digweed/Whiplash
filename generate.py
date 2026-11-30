@@ -1429,6 +1429,33 @@ BEYBLADE = {  # Beyblade (2001) TMDB: S1 = Beyblade, S2 = V-Force, S3 = G-Revolu
     (3, 52): ('Beybattle for the Ages', "The match continues, and Brooklyn's dark powers may be too much for Tyson. But, with his old teammates behind him and with the power of Dragoon, Tyson will fight to the very end! And after this climatic battle, it WILL be the end..."),
 }
 
+TNBA = {  # The New Batman Adventures (1997), IMDb: 13 + 11 eps, keyed on (season, episode)
+    (1, 1): ('Holiday Knights', 'The heroes and villains of Gotham City have various adventures during the Christmas holiday season.'),
+    (1, 2): ('Sins of the Father', 'A young street kid finds himself hunted by Two-Face and the boy insists that he help Batman stop the villain.'),
+    (1, 3): ('Cold Comfort', 'Batman and Batgirl hunt Mr. Freeze who is on a destructively nihilistic campaign.'),
+    (1, 4): ('Never Fear', 'The Scarecrow threatens to unleash a powerful new toxin on Gotham City that removes all fear, leaving its victims unafraid of deadly danger. Complications arise when Batman is exposed to the gas.'),
+    (1, 5): ('You Scratch My Back', "Catwoman entices the estranged Nightwing to cooperate with her against a gangster over Batman's wishes."),
+    (1, 6): ('Double Talk', 'Arnold Wesker, The Ventriloquist, is released from Arkham Asylum, deemed a healthy man – only to discover that his alternate personality Scarface may still be struggling to return.'),
+    (1, 7): ("Joker's Millions", 'A destitute Joker unaccountably inherits a fortune from a hated rival, only to find out the hard way why.'),
+    (1, 8): ('Growing Pains', 'Robin tries to help a mysterious lost little girl against the equally unknown man pursuing her.'),
+    (1, 9): ('Mean Seasons', 'Batman and Batgirl oppose Calender Girl, a mysterious woman who is attacking various youth oriented media events.'),
+    (1, 10): ('The Demon Within', 'Klarion the Witch Boy takes control of Etrigan the Demon and the Dynamic Duo must stop his destructive mischief.'),
+    (1, 11): ('Over the Edge', 'Batman and his allies apparently have their secret identities exposed and are now hunted by the police.'),
+    (1, 12): ('Torch Song', 'A rock singer is stalked by an obsessive pyrotechnician turned supervillain, Firefly.'),
+    (1, 13): ('Love Is a Croc', 'Seeing a kindred spirit, Baby-Doll springs Croc from custody to be her lover and partner in crime.'),
+    (2, 1): ('The Ultimate Thrill', 'Batman contends with Roxy Rocket, a stuntwoman-turned-criminal who gets a real thrill out of taking dangerous risks.'),
+    (2, 2): ('Critters', 'A ruined agricultural breeder of dangerously oversized livestock plots his revenge on Gotham City.'),
+    (2, 3): ('Cult of the Cat', 'Catwoman is pursued by a fanatical cat themed cult.'),
+    (2, 4): ('Animal Act', "The animals from Nightwing's old circus are now inexplicably committing crimes."),
+    (2, 5): ('Old Wounds', 'Dick Grayson reveals to his successor the secret of the strained relationships with his mentor and Barbara Gordon.'),
+    (2, 6): ('Legends of the Dark Knight', 'Several children give their widely varying opinions of who they think Batman is.'),
+    (2, 7): ("Girls' Night Out", 'When Livewire escapes in Gotham City, Supergirl and Batgirl team up to find her, but the supervillainess has joined with Harley Quinn and Poison Ivy herself.'),
+    (2, 8): ('Chemistry', 'Bruce Wayne falls for and marries the perfect woman who has a dark secret.'),
+    (2, 9): ('Judgment Day', 'Batman investigates the sudden appearance of "The Judge," a faceless vigilante who battles Gotham City\'s supervillains with lethal force.'),
+    (2, 10): ('Beware the Creeper', 'The Joker throws a reporter into a vat of chemicals and turns him into the manically wacky superhero, The Creeper.'),
+    (2, 11): ('Mad Love', "Harley Quinn tries to impress her love while the origin of her career as The Joker's sidekick is revealed."),
+}
+
 GUNSMITH_CATS = [  # index = episode - 1: (name, synopsis)
     ("The Neutral Zone",
      "Gun experts Rally Vincent and Minnie May Hopkins, who run a Chicago gun shop, are pushed by "
@@ -2283,6 +2310,12 @@ def build_eel(tv, root, cache):
             title = _rename(_decap(title))                                    # BLOCK CAPS -> Title Case
             if season is not None and season in SEASON_REMAP.get(title, {}):
                 season = SEASON_REMAP[title][season]                          # T225 Tenchi Universe -> S01 E25
+            if title == "Batman: The Animated Series" and season == 2 and ep and ep >= 20:
+                # Fizz's library files The New Batman Adventures under BTAS S2 from EP20 on
+                # (anchor: feed S2 EP37 = TNBA S02 E05 "Old Wounds"); TNBA = 13 + 11 eps
+                n = ep - 19
+                title = "The New Batman Adventures"
+                season, ep = (1, n) if n <= 13 else (2, n - 13)
             _jm = re.match(r"^(Dragon Ball(?: Z)?)\s+(\d{1,3})\s*[-+&/]\s*(\d{1,3})$", raw_title.strip(), re.I)
             if _jm:                              # joint slot "Dragon Ball Z 140-141" (absolute numbers)
                 title, sub, season = _jm.group(1).title().replace("Z", "Z"), None, 1
@@ -2321,6 +2354,10 @@ def build_eel(tv, root, cache):
             elif title == "Beyblade" and ep and (season or 1, ep) in BEYBLADE:
                 season = season or 1                     # the 2001 original (Tyson/Dragoon), TMDB per season
                 sub, _syn = BEYBLADE[(season, ep)]
+                ep_end, pinned = None, True
+            elif title == "The New Batman Adventures" and ep and (season or 1, ep) in TNBA:
+                season = season or 1                     # IMDb names + synopses (see the BTAS S2 remap above)
+                sub, _syn = TNBA[(season, ep)]
                 ep_end, pinned = None, True
             elif title == "Starcade":                     # fixed desc, no sub-title; S/E kept (TMDB: one season, 134 eps)
                 sub, ep_end, _syn, pinned = None, None, FIXED_DESC["Starcade"], True
