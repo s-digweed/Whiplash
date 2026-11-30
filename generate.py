@@ -2805,7 +2805,6 @@ def build_eel(tv, root, cache):
             ET.SubElement(np, "title", {"lang": "en"}).text = title
             if sub: ET.SubElement(np, "sub-title", {"lang": "en"}).text = sub
             if desc:
-                desc = re.sub(r"(?<=\S) - (?=\S)", " – ", desc)     # house rule: en dash in descriptions
                 for _bad, _good in DESC_TYPOS.items():              # source typos, fixed on the way out
                     desc = desc.replace(_bad, _good)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
@@ -3784,8 +3783,33 @@ def build_all(wl_root, eel_root, cache):
     return tv
 
 
+_WL_COPIED = {loc for loc, _ in WL_CHANNEL_MAP.values()}   # whiplash.cc channels: their text is kept as-is
+
+_RANGE_END = (r"(?:\d(?:\s?[AaPp]\.?[Mm]\.?)?|\b[A-Z]"
+              r"|\b(?:Mon|Tues?|Wed(?:nes)?|Thu(?:rs)?|Fri|Sat(?:ur)?|Sun)(?:day)?"
+              r"|\b(?:Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*)")
+
+def _em_dash(text):
+    """House rule for descriptions: a spaced " - " or " – " becomes a spaced em dash " — ".
+    A range ("A to B") keeps a plain spaced hyphen: times and numbers ("6:00 a.m. - 9:30 a.m.",
+    "1998 - 2001"), single letters ("A - B"), days ("Monday - Friday") and months ("June - August")."""
+    def _swap(m):
+        left, right = text[:m.start()], text[m.end():]
+        if re.search(_RANGE_END + r"\.?$", left) and re.match(_RANGE_END + r"(?![a-z])|\d", right):
+            return " - "                               # a range: plain hyphen (an en dash becomes one too)
+        if re.search(r"\bSaga$", left) and re.match(r"(?:[A-Z][\w'’.]*\s+){1,4}Saga\b", right):
+            return " - "                               # saga span: "Saiyan Saga - Namek Saga"
+        return " — "
+    return re.sub(r"\s+[-–]\s+", _swap, text)
+
 def _scrub(root):
-    """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss)."""
+    """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss),
+    and set em dashes in descriptions on every channel except the ones copied from whiplash.cc."""
+    for prog in root.iter("programme"):
+        if prog.get("channel") in _WL_COPIED:
+            continue
+        for d in prog.findall("desc"):
+            if d.text: d.text = _em_dash(d.text)
     for el in root.iter():
         if el.text and "\ufffd" in el.text: el.text = el.text.replace("\ufffd", "")
         if el.tail and "\ufffd" in el.tail: el.tail = el.tail.replace("\ufffd", "")
