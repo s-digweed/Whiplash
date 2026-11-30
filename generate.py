@@ -175,6 +175,16 @@ _LATE_NIGHT_MIX_DESC = ("Your hand-picked midnight refill of Walt Disney Cartoon
                         "rest of the world sleeps.")
 _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden age."
 FIXED_DESC = {
+    "World Shut Your Mouth": ("Dom Joly takes the format that made him famous with Trigger Happy TV and goes "
+                              "global! In his hilarious new series, Dom embarks on an adventure that takes him to "
+                              "the Taj Mahal, the Great Wall of China, the Pyramids, the Grand Canyon, "
+                              "Newfoundland... no one is safe."),
+    "The Clash: Live in Tokyo (1982)": ("In late January and early February of 1982 the Clash played eight "
+                              "shows in Japan. The band was embarking on a month-long tour of the Far East that, as "
+                              "fate would have it, would be the last tour with their classic lineup. When it was over, "
+                              "drummer Topper Headon was kicked out because of his disruptive drug habit, and the band "
+                              "would never be the same. In this video we roll back the clock to see and hear the Clash "
+                              "in the twilight of their heyday."),
     # our own write-ups (same text on CN Classic + Jpuffle5 in DyrecTV boom_enrich.py)
     "Tom and Jerry": "Tom the cat and Jerry the mouse are frenemies whose small squabbles spiral into "
                      "traps, crashes and all-out cartoon mayhem. Sometimes they team up against a common "
@@ -406,6 +416,31 @@ FIXED_DESC = {
         "one into the next, strobing through the dark like a jukebox nobody can unplug."
         "\n\n"
         "Lights low, voltage high.",
+}
+
+# The feed's "Digimon NxMM": season N is a whole series -> its own title, numbered S01 (TMDB as source)
+DIGIMON_SERIES = {
+    1: "Digimon Adventure",            2: "Digimon Adventure 02",     3: "Digimon Tamers",
+    4: "Digimon Frontier",             5: "Digimon Data Squad",       6: "Digimon Fusion",   # Fusion: S01 + S02
+    7: "Digimon Universe: App Monsters", 8: "Digimon Adventure (2020)", 9: "Digimon Ghost Game",
+    10: "Digimon Beatbreak",
+}
+SPLIT_BY_TMDB_SEASONS = {"Digimon Fusion"}     # feed numbers it straight through; TMDB has 2 seasons
+
+# TMDB search hints where a plain title search would hit the wrong series: title -> (query, first-air year)
+TMDB_QUERY = {}
+
+# Shows TMDB files as seasons of another series: display title -> (lookup title, lookup season)
+LOOKUP_AS = {
+    "Digimon Adventure":    ("Digimon: Digital Monsters", 1),     # TMDB 31654, season 1
+    "Digimon Adventure 02": ("Digimon: Digital Monsters", 2),     # TMDB 31654, season 2
+}
+
+# Single Eel episodes whose lookups come back empty: (title, season, episode) -> (name, synopsis)
+EPISODE_PINS = {
+    ("Digimon Adventure 02", 1, 3): ("A New Digitude",        # Digimon Adventure 02 ep 3, Digimon Wiki synopsis
+        "When an army of Tyrannomon controlled by the Digimon Emperor overwhelm the group, T.K. and Kari "
+        "hurry to track down some nearby Digi-Eggs, in the hope of finding additional strength."),
 }
 
 # Eel shows that keep S/E and a description but never show an episode name (sub-title)
@@ -1707,7 +1742,8 @@ TMDB_LANG       = "en-US"
 DESC_CACHE_FILE = "desc_cache.json"
 
 # Force a TMDB show id when search picks the wrong one: {"Show Name": 1234}
-SHOW_TMDB_OVERRIDES = {"DuckTales (1987)": 720}   # TMDB id 720 = the 1987 series, not the 2017 reboot
+SHOW_TMDB_OVERRIDES = {"DuckTales (1987)": 720,   # TMDB id 720 = the 1987 series, not the 2017 reboot
+                       "Digimon: Digital Monsters": 31654}   # Adventure (S1) + Adventure 02 (S2)
 
 _QYEAR = re.compile(r'\s*\(((?:19|20)\d\d)\)\s*$')
 _tmdb_session = requests.Session()
@@ -1759,6 +1795,8 @@ def _resolve_show_id(show, cache):
     query = show[:ym.start()].strip() if ym else show
     params = {"query": query}
     if ym: params["first_air_date_year"] = ym.group(1)
+    if show in TMDB_QUERY:
+        params = {"query": TMDB_QUERY[show][0], "first_air_date_year": TMDB_QUERY[show][1]}
     data = _tmdb_get("/search/tv", **params)
     sid = data["results"][0]["id"] if (data and data.get("results")) else None
     cache["shows"][key] = sid
@@ -1858,6 +1896,16 @@ def _tmdb_seasons(sid, cache):
     seasons.sort()
     cache["tmdb_seasons"][key] = seasons
     return seasons
+
+def _split_by_tmdb_seasons(show, absN, cache):
+    """Absolute episode -> (season, episode) using TMDB's season sizes; (1, absN) if unknown."""
+    sid = _resolve_show_id(show, cache) if TMDB_KEY else None
+    rem = absN
+    for snum, cnt in (_tmdb_seasons(sid, cache) if sid else []):
+        if rem <= cnt:
+            return snum, rem
+        rem -= cnt
+    return 1, absN
 
 def _absolute_meta(show, absN, cache):
     """Treat absN as an ABSOLUTE episode number and resolve via the show's episode list."""
@@ -2039,6 +2087,8 @@ def episode_meta(show, season, ep, cache):
     """(overview, name): first non-empty of each across sources. Cached; never raises."""
     if season is None:
         return None, None
+    if show in LOOKUP_AS and season == 1:                       # "Digimon Adventure 02" S01 E03 -> 31654 S02 E03
+        show, season = LOOKUP_AS[show]
     ov = nm = ""
     def take(res):
         nonlocal ov, nm
@@ -2316,6 +2366,10 @@ def build_eel(tv, root, cache):
                 tnba_n = ep - 19                         # own name: "n" is build_eel's programme counter
                 title = "The New Batman Adventures"
                 season, ep = (1, tnba_n) if tnba_n <= 13 else (2, tnba_n - 13)
+            if title == "Digimon" and season in DIGIMON_SERIES:        # "Digimon 2x03" -> Adventure 02 S01 E03
+                title, season = DIGIMON_SERIES[season], 1
+                if title in SPLIT_BY_TMDB_SEASONS and ep:
+                    season, ep = _split_by_tmdb_seasons(title, ep, cache)
             _jm = re.match(r"^(Dragon Ball(?: Z)?)\s+(\d{1,3})\s*[-+&/]\s*(\d{1,3})$", raw_title.strip(), re.I)
             if _jm:                              # joint slot "Dragon Ball Z 140-141" (absolute numbers)
                 title, sub, season = _jm.group(1).title().replace("Z", "Z"), None, 1
@@ -2358,6 +2412,17 @@ def build_eel(tv, root, cache):
             elif title == "The New Batman Adventures" and ep and (season or 1, ep) in TNBA:
                 season = season or 1                     # IMDb names + synopses (see the BTAS S2 remap above)
                 sub, _syn = TNBA[(season, ep)]
+                ep_end, pinned = None, True
+            elif raw_title.lower().startswith("the clash - live in tokyo"):
+                title = "The Clash: Live in Tokyo (1982)"          # TMDB title; feed puts "Live in Tokyo" in the sub-title
+                sub, season, ep, ep_end, pinned = None, None, None, None, True
+                _syn = FIXED_DESC["The Clash: Live in Tokyo (1982)"]
+            elif title == "World Shut Your Mouth":           # no episode names or synopses anywhere: show blurb, S/E kept
+                sub, ep_end, pinned = None, None, True
+                season = season or 1
+                _syn = FIXED_DESC["World Shut Your Mouth"]
+            elif (title, season, ep) in EPISODE_PINS:        # single episodes the lookups come back empty for
+                sub, _syn = EPISODE_PINS[(title, season, ep)]
                 ep_end, pinned = None, True
             elif title == "Starcade":                     # fixed desc, no sub-title; S/E kept (TMDB: one season, 134 eps)
                 sub, ep_end, _syn, pinned = None, None, FIXED_DESC["Starcade"], True
@@ -2481,6 +2546,7 @@ def build_eel(tv, root, cache):
             ET.SubElement(np, "title", {"lang": "en"}).text = title
             if sub: ET.SubElement(np, "sub-title", {"lang": "en"}).text = sub
             if desc:
+                desc = re.sub(r"(?<=\S) - (?=\S)", " – ", desc)     # house rule: en dash in descriptions
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
             if season is not None:
