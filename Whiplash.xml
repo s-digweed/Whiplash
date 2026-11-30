@@ -11739,7 +11739,7 @@ The crew continues their search among the tree-lined snow covered roads of West 
   </programme>
   <programme start="20261201234500 -0500" stop="20261202001000 -0500" channel="eel-channel">
     <title lang="en">The Adam and Joe Show</title>
-    <desc lang="en">Adam Buxton and Joe Cornish take us on another joumey into their world of DIY TV. Their collection of cuddly toys recreate Seven, and Louise (Adam's alter ego) offers some useful party tips.</desc>
+    <desc lang="en">Adam Buxton and Joe Cornish take us on another journey into their world of DIY TV. Their collection of cuddly toys recreate Seven, and Louise (Adam's alter ego) offers some useful party tips.</desc>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
@@ -13260,7 +13260,8 @@ School Clubs – Ned tries to stop Missy's Popular Club. Ned feels it is taking 
     <episode-num system="xmltv_ns">2.10.</episode-num>
   </programme>
   <programme start="20261202224000 -0500" stop="20261202230500 -0500" channel="fizz">
-    <title lang="en">Ed, Edd n Eddy's Boo Haw Haw</title>
+    <title lang="en">Ed, Edd n Eddy's Boo Haw Haw (2005)</title>
+    <desc lang="en">The Eds trick-or-treat on Halloween.</desc>
   </programme>
   <programme start="20261129230500 -0500" stop="20261129233000 -0500" channel="toon-diggity">
     <title lang="en">Serial Experiments Lain</title>
