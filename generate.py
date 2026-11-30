@@ -144,6 +144,7 @@ RENAMES = {
     "Charlie Brown and Snoopy Show": "The Charlie Brown and Snoopy Show",
     "Ping Pong Club": "The Ping Pong Club",
     "MTV's Downtown": "Downtown (1999)",
+    "Ed, Edd n Eddy's Boo Haw Haw": "Ed, Edd n Eddy's Boo Haw Haw (2005)",   # Halloween special; desc in FIXED_DESC
     "Super Milk Chan USA": "The Super Milk-Chan Show",   # TMDB/Netflix name
     "Lupin The Third Part II": "Lupin the Third Part II",
     "Gay Pur-ee": "Gay Purr-ee",                          # real title (feed misspells it; TMDB match)
@@ -175,7 +176,13 @@ _LATE_NIGHT_MIX_DESC = ("Your hand-picked midnight refill of Walt Disney Cartoon
                         "Zagreb Film, with pop and rock music videos fizzing away while the "
                         "rest of the world sleeps.")
 _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden age."
+# Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
+DESC_TYPOS = {
+    "joumey": "journey",          # The Adam and Joe Show S01 E02 (TMDB)
+}
+
 FIXED_DESC = {
+    "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
     "World Shut Your Mouth": ("Dom Joly takes the format that made him famous with Trigger Happy TV and goes "
                               "global! In his hilarious new series, Dom embarks on an adventure that takes him to "
                               "the Taj Mahal, the Great Wall of China, the Pyramids, the Grand Canyon, "
@@ -2799,6 +2806,8 @@ def build_eel(tv, root, cache):
             if sub: ET.SubElement(np, "sub-title", {"lang": "en"}).text = sub
             if desc:
                 desc = re.sub(r"(?<=\S) - (?=\S)", " – ", desc)     # house rule: en dash in descriptions
+                for _bad, _good in DESC_TYPOS.items():              # source typos, fixed on the way out
+                    desc = desc.replace(_bad, _good)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
             if season is not None:
