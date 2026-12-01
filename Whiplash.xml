@@ -12415,17 +12415,17 @@ Guest appearance: Lance Henriksen as Mobius Quint</desc>
   </programme>
   <programme start="20261130192000 -0500" stop="20261130194500 -0500" channel="fizz">
     <title lang="en">The New Batman Adventures</title>
+    <sub-title lang="en">The Demon Within</sub-title>
+    <desc lang="en">Klarion the Witch Boy takes control of Etrigan the Demon and the Dynamic Duo must stop his destructive mischief.</desc>
+    <episode-num system="onscreen">S01 E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261130194500 -0500" stop="20261130201000 -0500" channel="fizz">
+    <title lang="en">The New Batman Adventures</title>
     <sub-title lang="en">Legends of the Dark Knight</sub-title>
     <desc lang="en">Several children give their widely varying opinions of who they think Batman is.</desc>
     <episode-num system="onscreen">S02 E06</episode-num>
     <episode-num system="xmltv_ns">1.5.</episode-num>
-  </programme>
-  <programme start="20261130194500 -0500" stop="20261130201000 -0500" channel="fizz">
-    <title lang="en">The New Batman Adventures</title>
-    <sub-title lang="en">Girls' Night Out</sub-title>
-    <desc lang="en">When Livewire escapes in Gotham City, Supergirl and Batgirl team up to find her, but the supervillainess has joined with Harley Quinn and Poison Ivy herself.</desc>
-    <episode-num system="onscreen">S02 E07</episode-num>
-    <episode-num system="xmltv_ns">1.6.</episode-num>
   </programme>
   <programme start="20261130201000 -0500" stop="20261130203500 -0500" channel="fizz">
     <title lang="en">Goosebumps</title>
@@ -12807,17 +12807,17 @@ Lunch: Ned tries to stop "One Bite" who's taking is lunch and eating it in "one 
   </programme>
   <programme start="20261201192000 -0500" stop="20261201194500 -0500" channel="fizz">
     <title lang="en">The New Batman Adventures</title>
-    <sub-title lang="en">Chemistry</sub-title>
-    <desc lang="en">Bruce Wayne falls for and marries the perfect woman who has a dark secret.</desc>
-    <episode-num system="onscreen">S02 E08</episode-num>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
+    <sub-title lang="en">Girls' Night Out</sub-title>
+    <desc lang="en">When Livewire escapes in Gotham City, Supergirl and Batgirl team up to find her, but the supervillainess has joined with Harley Quinn and Poison Ivy herself.</desc>
+    <episode-num system="onscreen">S02 E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
   </programme>
   <programme start="20261201194500 -0500" stop="20261201201000 -0500" channel="fizz">
     <title lang="en">The New Batman Adventures</title>
-    <sub-title lang="en">Judgment Day</sub-title>
-    <desc lang="en">Batman investigates the sudden appearance of "The Judge," a faceless vigilante who battles Gotham City's supervillains with lethal force.</desc>
-    <episode-num system="onscreen">S02 E09</episode-num>
-    <episode-num system="xmltv_ns">1.8.</episode-num>
+    <sub-title lang="en">Mad Love</sub-title>
+    <desc lang="en">Harley Quinn tries to impress her love while the origin of her career as The Joker's sidekick is revealed.</desc>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
   </programme>
   <programme start="20261201201000 -0500" stop="20261201203500 -0500" channel="fizz">
     <title lang="en">Goosebumps</title>
@@ -13199,17 +13199,17 @@ School Clubs — Ned tries to stop Missy's Popular Club. Ned feels it is taking 
   </programme>
   <programme start="20261202192000 -0500" stop="20261202194500 -0500" channel="fizz">
     <title lang="en">The New Batman Adventures</title>
+    <sub-title lang="en">Chemistry</sub-title>
+    <desc lang="en">Bruce Wayne falls for and marries the perfect woman who has a dark secret.</desc>
+    <episode-num system="onscreen">S02 E08</episode-num>
+    <episode-num system="xmltv_ns">1.7.</episode-num>
+  </programme>
+  <programme start="20261202194500 -0500" stop="20261202201000 -0500" channel="fizz">
+    <title lang="en">The New Batman Adventures</title>
     <sub-title lang="en">Beware the Creeper</sub-title>
     <desc lang="en">The Joker throws a reporter into a vat of chemicals and turns him into the manically wacky superhero, The Creeper.</desc>
     <episode-num system="onscreen">S02 E10</episode-num>
     <episode-num system="xmltv_ns">1.9.</episode-num>
-  </programme>
-  <programme start="20261202194500 -0500" stop="20261202201000 -0500" channel="fizz">
-    <title lang="en">The New Batman Adventures</title>
-    <sub-title lang="en">Mad Love</sub-title>
-    <desc lang="en">Harley Quinn tries to impress her love while the origin of her career as The Joker's sidekick is revealed.</desc>
-    <episode-num system="onscreen">S02 E11</episode-num>
-    <episode-num system="xmltv_ns">1.10.</episode-num>
   </programme>
   <programme start="20261202201000 -0500" stop="20261202203500 -0500" channel="fizz">
     <title lang="en">Goosebumps</title>
