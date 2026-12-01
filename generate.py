@@ -1553,6 +1553,17 @@ TNBA = {  # The New Batman Adventures (1997), IMDb: 13 + 11 eps, keyed on (seaso
     (2, 11): ('Mad Love', "Harley Quinn tries to impress her love while the origin of her career as The Joker's sidekick is revealed."),
 }
 
+# TNBA in production order (how Fizz's library numbers it; DCAU Wiki "Prod. Order"),
+# mapped to IMDb's airing (season, episode)
+TNBA_PRODUCTION = [
+    "Sins of the Father", "Holiday Knights", "Cold Comfort", "Double Talk", "You Scratch My Back",
+    "Never Fear", "Joker's Millions", "Growing Pains", "Love Is a Croc", "Torch Song",
+    "The Ultimate Thrill", "Over the Edge", "Mean Seasons", "Critters", "Cult of the Cat",
+    "Animal Act", "Old Wounds", "The Demon Within", "Legends of the Dark Knight", "Girls' Night Out",
+    "Mad Love", "Chemistry", "Beware the Creeper", "Judgment Day",
+]
+TNBA_BY_NAME = {name: key for key, (name, _d) in TNBA.items()}
+
 # The Sifl & Olly Show: S1 (20) + S2 (20) TheTVDB aired order, S3 TMDB Lost Episodes (27), S4 IMDb (14); feed '101' = S01 E01.
 # Segments joined with " / ". No text -> SIFL_OLLY_SHOW.
 SIFL_OLLY = {
@@ -2602,12 +2613,13 @@ def build_eel(tv, root, cache):
             title = _rename(_decap(title))                                    # BLOCK CAPS -> Title Case
             if season is not None and season in SEASON_REMAP.get(title, {}):
                 season = SEASON_REMAP[title][season]                          # T225 Tenchi Universe -> S01 E25
-            if title == "Batman: The Animated Series" and season == 2 and ep and ep >= 20:
-                # Fizz's library files The New Batman Adventures under BTAS S2 from EP20 on
-                # (anchor: feed S2 EP37 = TNBA S02 E05 "Old Wounds"); TNBA = 13 + 11 eps
-                tnba_n = ep - 19                         # own name: "n" is build_eel's programme counter
+            if title == "Batman: The Animated Series" and season == 2 and ep and 21 <= ep <= 20 + len(TNBA_PRODUCTION):
+                # Fizz's library files The New Batman Adventures under BTAS S2 after its 20 episodes,
+                # in production order (feed S2 EP37 = "Old Wounds", EP38 = "The Demon Within");
+                # shown with IMDb's airing S/E (Demon Within = S01 E10)
+                tnba_n = ep - 20                         # own name: "n" is build_eel's programme counter
                 title = "The New Batman Adventures"
-                season, ep = (1, tnba_n) if tnba_n <= 13 else (2, tnba_n - 13)
+                season, ep = TNBA_BY_NAME[TNBA_PRODUCTION[tnba_n - 1]]
             if title == "Digimon" and season in DIGIMON_SERIES:        # "Digimon 2x03" -> Adventure 02 S01 E03
                 title, season = DIGIMON_SERIES[season], 1
                 if title in SPLIT_BY_TMDB_SEASONS and ep:
