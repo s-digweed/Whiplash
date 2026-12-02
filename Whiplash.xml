@@ -1209,8 +1209,8 @@ Don't adjust your set; that hum is on purpose.</desc>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
   <programme start="20261204121500 -0500" stop="20261204133500 -0500" channel="eel-channel">
-    <title lang="en">Black Flag</title>
-    <sub-title lang="en">Live at The Stone (1984)</sub-title>
+    <title lang="en">Black Flag: Live at The Stone (1984)</title>
+    <desc lang="en">Hardcore punk pioneers Black Flag tear through a blistering set at The Stone in San Francisco, California, captured live in 1984 with Henry Rollins on vocals.</desc>
   </programme>
   <programme start="20261204133500 -0500" stop="20261204150000 -0500" channel="eel-channel">
     <title lang="en">The Break Room</title>
@@ -3559,6 +3559,7 @@ Homework can wait.</desc>
   </programme>
   <programme start="20261204210000 -0500" stop="20261204220500 -0500" channel="toon-diggity">
     <title lang="en">The Tale of the Fox (1937)</title>
+    <desc lang="en">Ladislas and Irène Starevich's stop-motion fable, based on the medieval tales of Reynard the Fox. When the cunning Renard's endless tricks on his fellow animals bring a flood of complaints, King Noble the Lion summons him to court, but the fox has a few more schemes up his sleeve.</desc>
   </programme>
   <programme start="20261204220500 -0500" stop="20261204223000 -0500" channel="toon-diggity">
     <title lang="en">Mission Hill</title>
