@@ -3544,6 +3544,19 @@ def _iso_to_xmltv(s):
     dt = dt.astimezone(timezone.utc) if dt.tzinfo else dt
     return dt.strftime("%Y%m%d%H%M%S") + " +0000"
 
+def _trim_cut(text):
+    """40 Media's feed cuts long descriptions mid-word ("...como un cazador, y...").
+    Keep everything up to the last full sentence; with no full sentence, end on the
+    last whole word with an ellipsis. Spanish text stays as it is (it's a Spanish channel)."""
+    t = text.rstrip()
+    if not t.endswith(("...", "\u2026")):
+        return text
+    body = t.rstrip(".\u2026").rstrip()
+    m = list(re.finditer(r'[.!?][\"\u201d\u2019)]?(?=\s)', body))
+    if m:
+        return body[:m[-1].end()].strip()
+    return re.sub(r"\s+\S*$", "", body).rstrip(" ,;:") + "\u2026"
+
 def build_40media(now=None):
     """Scrape the 11 40 Media Group JSON guides into one XMLTV tree. Returns the
     tree, or None to leave the committed 40media.xml untouched (already built today,
@@ -3583,6 +3596,8 @@ def build_40media(now=None):
             ET.SubElement(p, "title", {"lang": "es"}).text = (pr.get("title") or "").strip() or name
             for src, tag in (("subtitle", "sub-title"), ("desc", "desc"), ("category", "category")):
                 val = (pr.get(src) or "").strip()
+                if src == "desc":
+                    val = _trim_cut(val)
                 if val:
                     ET.SubElement(p, tag, {"lang": "es"}).text = val
             icon = (pr.get("icon") or "").strip()
