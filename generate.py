@@ -183,6 +183,13 @@ DESC_TYPOS = {
 
 FIXED_DESC = {
     "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
+    "Black Flag: Live at The Stone (1984)": ("Hardcore punk pioneers Black Flag tear through a blistering set "
+                              "at The Stone in San Francisco, California, captured live in 1984 with Henry Rollins "
+                              "on vocals."),
+    "The Tale of the Fox (1937)": ("Ladislas and Irène Starevich's stop-motion fable, based on the medieval tales "
+                              "of Reynard the Fox. When the cunning Renard's endless tricks on his fellow animals bring "
+                              "a flood of complaints, King Noble the Lion summons him to court, but the fox has a few "
+                              "more schemes up his sleeve."),
     "World Shut Your Mouth": ("Dom Joly takes the format that made him famous with Trigger Happy TV and goes "
                               "global! In his hilarious new series, Dom embarks on an adventure that takes him to "
                               "the Taj Mahal, the Great Wall of China, the Pyramids, the Grand Canyon, "
@@ -2671,6 +2678,10 @@ def build_eel(tv, root, cache):
                 title = "The Clash: Live in Tokyo (1982)"          # TMDB title; feed puts "Live in Tokyo" in the sub-title
                 sub, season, ep, ep_end, pinned = None, None, None, None, True
                 _syn = FIXED_DESC["The Clash: Live in Tokyo (1982)"]
+            elif raw_title.lower().startswith("black flag") and "stone" in raw_title.lower():
+                title = "Black Flag: Live at The Stone (1984)"     # feed splits it into title + "Live at The Stone (1984)"
+                sub, season, ep, ep_end, pinned = None, None, None, None, True
+                _syn = FIXED_DESC["Black Flag: Live at The Stone (1984)"]
             elif title == "World Shut Your Mouth":           # no episode names or synopses anywhere: show blurb, S/E kept
                 sub, ep_end, pinned = None, None, True
                 season = season or 1
