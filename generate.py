@@ -3196,13 +3196,29 @@ def _omdb_get(**params):
     except Exception:
         return None
 
+def _cut(plot):
+    """IMDb short plots that run long are cut mid-word with '...' ("took on the brut...")."""
+    return plot.rstrip().endswith(("...", "\u2026"))
+
+def _omdb_full(plot, imdb_id):
+    """A cut short plot -> IMDb's full plot (one extra call). Still cut, or no budget -> ""
+    so the TMDB/TVmaze/TVDB fallback writes the description instead."""
+    if not plot or not _cut(plot):
+        return plot
+    if imdb_id:
+        j = _omdb_get(i=imdb_id, plot="full") or {}
+        full = (j.get("Plot") or "").strip()
+        if full and full != "N/A" and not _cut(full):
+            return full
+    return ""
+
 def _omdb_plot(title, cache, kind="series"):
     """IMDb short plot for a show (kind='series') or film (kind='movie') via OMDb.
     Returns the plot, "" if OMDb has none, or None if not looked up this run."""
     store = cache.setdefault("omdb_syn", {})
     key = f"{kind}|{title}"
     ent = store.get(key)
-    if ent and time.time() - ent.get("t", 0) < OMDB_TTL_DAYS * 86400:
+    if ent and time.time() - ent.get("t", 0) < OMDB_TTL_DAYS * 86400 and not _cut(ent.get("p", "")):
         return ent.get("p", "")
     lookup = SYN_ALIAS.get(title, title)
     ym = re.search(r"\((19|20)\d\d\)", lookup)
@@ -3223,6 +3239,7 @@ def _omdb_plot(title, cache, kind="series"):
     plot = (j.get("Plot") or "").strip()
     if plot in ("N/A", ""):
         plot = ""
+    plot = _omdb_full(plot, j.get("imdbID", ""))
     store[key] = {"t": time.time(), "p": plot, "id": j.get("imdbID", "")}
     if plot: _omdb_stats["hits"] += 1
     return plot
@@ -3232,7 +3249,7 @@ def _omdb_episode(show, season, ep, cache):
     store = cache.setdefault("omdb_syn", {})
     key = f"ep|{show}|{season}|{ep}"
     ent = store.get(key)
-    if ent and time.time() - ent.get("t", 0) < OMDB_TTL_DAYS * 86400:
+    if ent and time.time() - ent.get("t", 0) < OMDB_TTL_DAYS * 86400 and not _cut(ent.get("p", "")):
         return ent.get("p", ""), ent.get("n", "")
     lookup = EEL_SHOW_LOOKUP.get(show) or SYN_ALIAS.get(show, show)
     if re.search(r"\((19|20)\d\d\)", lookup):
@@ -3247,6 +3264,7 @@ def _omdb_episode(show, season, ep, cache):
     name = (j.get("Title") or "").strip() if j.get("Response") == "True" else ""
     if plot == "N/A": plot = ""
     if name == "N/A": name = ""
+    plot = _omdb_full(plot, j.get("imdbID", ""))
     store[key] = {"t": time.time(), "p": plot, "n": name}
     if plot: _omdb_stats["hits"] += 1
     return plot, name
