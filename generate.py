@@ -513,7 +513,18 @@ EPISODE_PINS = {
 }
 
 # Eel shows that keep S/E and a description but never show an episode name (sub-title)
-NO_SUBTITLE = {"The State (1994)", "The Adam and Joe Show"}
+# Sketch shows whose descriptions list sketches with "—" / "•" between them: join with " / "
+SKETCH_SPLIT = {"The Kids in the Hall"}
+
+def _sketch_split(desc):
+    """'Sketches: — A: x. — B: y.' -> 'A: x. / B: y.'  ('A • B — C' keeps the dash inside a sketch name)."""
+    d = re.sub(r"^.*?\n\s*\n(?=Sketches:)", "", desc, flags=re.S)      # drop a bare name list before "Sketches:"
+    d = re.sub(r"^Sketches:\s*(?:[—–-]\s*)?", "", d.strip())
+    if "•" in d:
+        return re.sub(r"\s*•\s*", " / ", d)
+    return re.sub(r"\s+[—–]\s+", " / ", d)
+
+NO_SUBTITLE = {"The State (1994)", "The Adam and Joe Show", "The Kids in the Hall"}
 
 # Eel Channel segment renames that the title-only RENAMES table can't express.
 #  - "Music Videos" airs twice under one feed title: a ~1 PM afternoon block and a
@@ -2830,6 +2841,8 @@ def build_eel(tv, root, cache):
             if desc:
                 for _bad, _good in DESC_TYPOS.items():              # source typos, fixed on the way out
                     desc = desc.replace(_bad, _good)
+                if title in SKETCH_SPLIT:
+                    desc = _sketch_split(desc)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
             if season is not None:
