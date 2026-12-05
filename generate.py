@@ -518,11 +518,12 @@ SKETCH_SPLIT = {"The Kids in the Hall"}
 
 def _sketch_split(desc):
     """'Sketches: — A: x. — B: y.' -> 'A: x. / B: y.'  ('A • B — C' keeps the dash inside a sketch name)."""
-    d = re.sub(r"^.*?\n\s*\n(?=Sketches:)", "", desc, flags=re.S)      # drop a bare name list before "Sketches:"
-    d = re.sub(r"^Sketches:\s*(?:[—–-]\s*)?", "", d.strip())
+    # runs before the em-dash pass, so the feed's separators are still plain " - " here
+    d = re.sub(r"^.*?\n\s*\n(?=(?:Sketches|Skits):)", "", desc, flags=re.S)   # drop a bare name list first
+    d = re.sub(r"^(?:Sketches|Skits):\s*(?:[—–-]\s*)?", "", d.strip())
     if "•" in d:
         return re.sub(r"\s*•\s*", " / ", d)
-    return re.sub(r"\s+[—–]\s+", " / ", d)
+    return re.sub(r"\s+[—–-]\s+", " / ", d)
 
 NO_SUBTITLE = {"The State (1994)", "The Adam and Joe Show", "The Kids in the Hall"}
 
@@ -3064,6 +3065,10 @@ RB_DAYS       = 30                      # rolling window (Fall weekly grid, US E
 # One-off airings on specific (Eastern) dates, laid over the weekly grid. Rows are
 # [start_min, stop_min, title, desc, sub-title(optional)]; any grid show they overlap
 # is trimmed or dropped. Times are minutes from local midnight of that date.
+JOHNNY_BRAVO_XMAS = ("On Christmas Eve, Johnny realizes he forgot to mail his and Momma's wish lists "
+    "to Santa. To make sure he gets all the \"free stuff\" he's been looking forward to, Johnny heads to "
+    "the North Pole himself, has the holiday adventure of a lifetime and learns the true meaning of "
+    "Christmas.")
 RB_SPECIALS = {
     # Mon Nov 2, from 7 PM: Looney Tunes Cartoons mini marathon, then X-Men (2000)
     "2026-11-02": [
@@ -3130,6 +3135,67 @@ RB_SPECIALS = {
          "the outrageous Dr. Frank-N-Furter."],
         [730, 855, "The Polar Express (2004)",
          "On Christmas Eve, a young boy boards a mysterious train bound for the North Pole."],
+    ],    # Saturday Midnight Movies (Sat night 12 AM = Sunday 00:00), full runtimes
+    "2026-12-06": [[0, 126, "Batman Returns (1992)",
+        "While Batman deals with a deformed man calling himself the Penguin wreaking havoc across "
+        "Gotham with the help of a cruel businessman, a female employee of the latter becomes the "
+        "Catwoman with her own vendetta."]],
+    "2026-12-13": [[0, 106, "Gremlins (1984)",
+        "After receiving an exotic small animal as a Christmas gift, a young man inadvertently "
+        "breaks three important rules concerning his new pet, which unleashes a horde of "
+        "malevolently mischievous creatures on a small town."]],
+    # Christmas specials, from 7:15 PM. Specials REPLACE grid time (nothing is pushed back):
+    # the grid show they overlap is trimmed and resumes when the last special ends
+    "2026-12-09": [
+        [1155, 1210, "Rudolph the Red-Nosed Reindeer (1964)",
+         "A young reindeer, Rudolph, lives at the North Pole. His father is one of Santa's reindeer "
+         "and it is expected that Rudolph will eventually be one too. However, he has a feature "
+         "which is a setback and causes him to be ostracized: his red nose."],
+        [1210, 1235, "Frosty the Snowman (1969)",
+         "A living snowman and a little girl struggle to elude a greedy magician who is after the "
+         "snowman's magic hat."],
+        [1235, 1295, "The Year Without a Santa Claus (1974)",
+         "When a weary and discouraged Santa Claus considers skipping his Christmas Eve run one "
+         "year, Mrs. Claus and his elves set out to change his mind."],
+    ],
+    "2026-12-10": [
+        [1155, 1277, "Home Alone 2: Lost in New York (1992)",
+         "Kevin is separated from his family again when he accidentally boards a flight to New "
+         "York City during a Christmas trip to Miami. However, he crosses paths with the same "
+         "burglars, who now plan to rob a toy store on Christmas Eve."],
+        [1277, 1302, "Foster's Home for Imaginary Friends: A Lost Claus (2005)",
+         "When various imaginary Santa Clauses are brought to Foster's, Mac begins to lose faith "
+         "in Santa's existence. It's up to Bloo and the others to help restore Mac's belief in "
+         "him. Meanwhile, Bloo learns that Mr. Herriman is only giving one present to everyone "
+         "and, in typical Bloo fashion, tries to make him hand out more presents."],
+        [1302, 1323, "Johnny Bravo: A Johnny Bravo Christmas (2001)", JOHNNY_BRAVO_XMAS],
+    ],
+    "2026-12-11": [
+        [1155, 1170, "Tom and Jerry: The Night Before Christmas (1941)",
+         "It's snowy and cold outside, and warm inside where Jerry squeezes past a mousetrap to "
+         "cavort under a present-laden Christmas tree. Mistaking the sleeping Tom for a plush toy, "
+         "Jerry wakes him and a mad chase ensues."],
+        [1170, 1200, "Johnny Bravo: A Johnny Bravo Christmas (2001)", JOHNNY_BRAVO_XMAS],
+        [1200, 1215, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)",
+         "Dee Dee uses the lab computer to send her wish list to Santa Claus, but Dexter mocks her "
+         "because he doesn't believe in Santa."],
+        [1215, 1260, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)",
+         "Princess tries to steal Christmas from the children of the world, and the Powerpuff "
+         "Girls come to the rescue."],
+        [1260, 1290, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)",
+         "After discovering he's getting clothes for Christmas, Eddy tries to weasel his way into "
+         "the holidays of the other children to ensure he gets good presents. Meanwhile, the "
+         "Kanker sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd "
+         "try to teach Eddy the true spirit of Christmas."],
+        [1290, 1320, "Sheep in the Big City: Home for the Baa-lidays (2000)",
+         "Sheep returns to the farm for the holidays."],
+        [1320, 1350, "Courage the Cowardly Dog: The Snowman Cometh (2000)",
+         "Courage, Muriel and Eustace take an Arctic vacation. Under the threat of global warming, "
+         "an evil snowman tries to save himself by stealing the human \"anti-melting\" gene from "
+         "them."],
+        [1350, 1371, "Ed, Edd n Eddy: Fa, La, La, La, Ed / Look Before You Ed (2000 / 2008)",
+         "Ed becomes convinced that Santa Claus is watching him and refuses to do anything "
+         "naughty. / Jimmy and Double D start a safety club."],
     ],
 }
 
