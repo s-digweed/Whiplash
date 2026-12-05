@@ -401,9 +401,7 @@ Don't adjust your set; that hum is on purpose.</desc>
   </programme>
   <programme start="20261205065000 -0500" stop="20261205071500 -0500" channel="eel-channel">
     <title lang="en">The Kids in the Hall</title>
-    <desc lang="en">Hookers: Drum Up Business, How To, Just One Guy, Hookers: Rap Music, Por-eef, Jug Head, The Hit
-
-Skits: — Whores: drumming up business — Meet Your New Male Slave: Buddy gets a new male slave — Someone Doesn't Like You: man discusses a guy who doesn't like a friend — Whores: rap music — Poreef: Money-Momentum guys sell new product in a grocery store — The Tattoo: man reveals his deep hidden secret — The Hit: man hires hit man to kill himself</desc>
+    <desc lang="en">Whores: drumming up business / Meet Your New Male Slave: Buddy gets a new male slave / Someone Doesn't Like You: man discusses a guy who doesn't like a friend / Whores: rap music / Poreef: Money-Momentum guys sell new product in a grocery store / The Tattoo: man reveals his deep hidden secret / The Hit: man hires hit man to kill himself</desc>
     <episode-num system="onscreen">S05 E03</episode-num>
     <episode-num system="xmltv_ns">4.2.</episode-num>
   </programme>
@@ -751,7 +749,7 @@ Don't adjust your set; that hum is on purpose.</desc>
   </programme>
   <programme start="20261206071500 -0500" stop="20261206074000 -0500" channel="eel-channel">
     <title lang="en">The Kids in the Hall</title>
-    <desc lang="en">Signs Of Loneliness: What's happening in the lonely city. — Networking: Gerald and Gerald network at a business party. — Lopez #1: Man calls out for Lopez outside of a house. — Fat Hitch-hiker: Man gives a "fat" guy a lift. — Lopez #2: Lopez continued. — No Regrets: Man criticizes donut shop customers. — The Lamp: Man who has to call the wife of a man who was killed by a lamp. — Lopez #3: Lopez continued. — Indian Woman: Boy who has decided to become an Indian woman. — Lopez #4: Credits.</desc>
+    <desc lang="en">Signs Of Loneliness: What's happening in the lonely city. / Networking: Gerald and Gerald network at a business party. / Lopez #1: Man calls out for Lopez outside of a house. / Fat Hitch-hiker: Man gives a "fat" guy a lift. / Lopez #2: Lopez continued. / No Regrets: Man criticizes donut shop customers. / The Lamp: Man who has to call the wife of a man who was killed by a lamp. / Lopez #3: Lopez continued. / Indian Woman: Boy who has decided to become an Indian woman. / Lopez #4: Credits.</desc>
     <episode-num system="onscreen">S01 E13</episode-num>
     <episode-num system="xmltv_ns">0.12.</episode-num>
   </programme>
