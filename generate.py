@@ -3069,6 +3069,12 @@ JOHNNY_BRAVO_XMAS = ("On Christmas Eve, Johnny realizes he forgot to mail his an
     "to Santa. To make sure he gets all the \"free stuff\" he's been looking forward to, Johnny heads to "
     "the North Pole himself, has the holiday adventure of a lifetime and learns the true meaning of "
     "Christmas.")
+JINGLE_JANGLE = ("After discovering he's getting clothes for Christmas, Eddy tries to weasel his way "
+    "into the holidays of the other children to ensure he gets good presents. Meanwhile, the Kanker "
+    "sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd try to teach Eddy "
+    "the true spirit of Christmas.")
+POWERPUFF_XMAS = ("Princess tries to steal Christmas from the children of the world, and the Powerpuff "
+    "Girls come to the rescue.")
 RB_SPECIALS = {
     # Mon Nov 2, from 7 PM: Looney Tunes Cartoons mini marathon, then X-Men (2000)
     "2026-11-02": [
@@ -3140,10 +3146,6 @@ RB_SPECIALS = {
         "While Batman deals with a deformed man calling himself the Penguin wreaking havoc across "
         "Gotham with the help of a cruel businessman, a female employee of the latter becomes the "
         "Catwoman with her own vendetta."]],
-    "2026-12-13": [[0, 106, "Gremlins (1984)",
-        "After receiving an exotic small animal as a Christmas gift, a young man inadvertently "
-        "breaks three important rules concerning his new pet, which unleashes a horde of "
-        "malevolently mischievous creatures on a small town."]],
     # Christmas specials, from 7:15 PM. Specials REPLACE grid time (nothing is pushed back):
     # the grid show they overlap is trimmed and resumes when the last special ends
     "2026-12-09": [
@@ -3179,9 +3181,7 @@ RB_SPECIALS = {
         [1200, 1215, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)",
          "Dee Dee uses the lab computer to send her wish list to Santa Claus, but Dexter mocks her "
          "because he doesn't believe in Santa."],
-        [1215, 1260, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)",
-         "Princess tries to steal Christmas from the children of the world, and the Powerpuff "
-         "Girls come to the rescue."],
+        [1215, 1260, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
         [1260, 1290, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)",
          "After discovering he's getting clothes for Christmas, Eddy tries to weasel his way into "
          "the holidays of the other children to ensure he gets good presents. Meanwhile, the "
@@ -3196,6 +3196,64 @@ RB_SPECIALS = {
         [1350, 1371, "Ed, Edd n Eddy: Fa, La, La, La, Ed / Look Before You Ed (2000 / 2008)",
          "Ed becomes convinced that Santa Claus is watching him and refuses to do anything "
          "naughty. / Jimmy and Double D start a safety club."],
+    ],
+    "2026-12-13": [
+        [0, 106, "Gremlins (1984)",
+         "After receiving an exotic small animal as a Christmas gift, a young man inadvertently "
+         "breaks three important rules concerning his new pet, which unleashes a horde of "
+         "malevolently mischievous creatures on a small town."],
+        [1140, 1186, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+        [1186, 1200, "Courage the Cowardly Dog: The Nutcracker (2002)",
+         "Courage, Muriel, and Eustace get locked inside a junkyard at night. Courage finds a "
+         "nutcracker toy and uses it to fight off two ballet-dancing rats trying to cook and eat "
+         "Muriel and Eustace."],
+        [1200, 1225, "The New Scooby-Doo Mysteries: The Nutcracker Scoob (1984)",
+         "Everyone is excited for the school Christmas pageant until a ghost starts haunting the "
+         "rehearsals."],
+        [1225, 1323, "Yogi's First Christmas (1980)",
+         "Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas "
+         "activities while interfering with two villains' efforts to ruin the holiday."],
+        [1323, 1345, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)", JINGLE_JANGLE],
+        [1345, 1368, "Camp Lazlo: Kamp Kringle (2007)",
+         "Santa vacations at Camp Kidney after his workshop is destroyed, but soon decides not to "
+         "return home or resume toy making."],
+    ],
+    "2026-12-14": [
+        [1155, 1180, "Rugrats: Passover (1995)",
+         "Boris, Tommy's grandfather, tells the kids the story of Passover when they become locked "
+         "in the attic during a Seder."],
+        [1180, 1205, "Rugrats: A Rugrats Kwanzaa (2001)",
+         "When Aunt T. visits the Carmichaels to celebrate Kwanzaa, she tells Susie the holiday is "
+         "a time to honor the legacy of our great people."],
+        [1205, 1230, "SpongeBob SquarePants: It's a SpongeBob Christmas! (2012)",
+         "Plankton, Mr. Krabs' nemesis, vows to get his Christmas wish, the Krusty Krab's secret "
+         "Krabby Patty formula, by turning everyone in Bikini Bottom bad with the help of his "
+         "special jerktonium-laced fruitcake."],
+        [1230, 1260, "The Fairly OddParents: Christmas Every Day! (2001)",
+         "Everyone loves Christmas. Who wouldn't want to celebrate it every day? Apparently the "
+         "whole world, that's who."],
+        [1260, 1285, "Danny Phantom: The Fright Before Christmas (2005)",
+         "When Danny destroys the only copy of a ghostly Christmas story, the book's author turns "
+         "him into the main character of a new Yuletide tale, making Danny hate Christmas even more."],
+    ],
+    "2026-12-15": [
+        [1155, 1200, "Grandma Got Run Over by a Reindeer (2000)",
+         "A young boy sets out to find his missing grandmother and prove that Santa Claus is real."],
+        [1200, 1230, "A Charlie Brown Christmas (1965)",
+         "Depressed at the commercialism he sees around him, Charlie Brown tries to find a deeper "
+         "meaning to Christmas."],
+        [1230, 1260, "How the Grinch Stole Christmas! (1966)",
+         "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville."],
+        [1260, 1282, "Animaniacs: Very Special Opening / A Christmas Plotz / Little Drummer Warners (1993)",
+         "The Warners do their version of Charles Dickens' A Christmas Carol. / The Warners act out "
+         "the nativity story to the tunes of \"Silent Night\", \"We Three Kings\", \"O Little Town "
+         "of Bethlehem\", \"Away in a Manger\" and \"The Little Drummer Boy\"."],
+    ],
+    "2026-12-16": [
+        [1155, 1180, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)", JINGLE_JANGLE],
+        [1180, 1285, "How the Grinch Stole Christmas (2000)",
+         "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin "
+         "Christmas for all of the citizens of the town."],
     ],
 }
 
