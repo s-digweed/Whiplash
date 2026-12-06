@@ -37,6 +37,36 @@ WL_CHANNEL_MAP = {
     "C6.1.151.ersatztv.org": ("whiplashbiwi",    "BIWI"),
     "zenith":                ("whiplashzenith",  "ZÉN!TH"),
 }
+# Dec 2026: whiplash.cc's schedule.xml dropped the ErsatzTV ids for plain names.
+# Feed id -> our source key above, plus a display-name fallback for future renames.
+WL_SRC_ALIASES = {
+    "whiplash": "C1.1.146.ersatztv.org", "whiplash2": "C2.1.147.ersatztv.org",
+    "whiplashcinema": "C3.1.148.ersatztv.org", "atlas": "C7.151.ersatztv.org",
+    "windowtv": "C3.147.ersatztv.org", "biwi": "C6.1.151.ersatztv.org",
+}
+WL_NAME_HINTS = [  # (words in the feed's display-name, our source key), most specific first
+    ("whiplash ii", "C2.1.147.ersatztv.org"), ("whiplash 2", "C2.1.147.ersatztv.org"),
+    ("cinema", "C3.1.148.ersatztv.org"), ("atlas", "C7.151.ersatztv.org"),
+    ("window", "C3.147.ersatztv.org"), ("biwi", "C6.1.151.ersatztv.org"),
+    ("zen", "zenith"), ("z\u00e9n", "zenith"), ("whiplash", "C1.1.146.ersatztv.org"),
+]
+
+def _wl_resolve(root):
+    """feed channel id -> our source key, whatever ids the feed uses this week."""
+    out = {k: k for k in WL_CHANNEL_MAP}
+    out.update(WL_SRC_ALIASES)
+    for c in root.findall("channel"):
+        cid = c.get("id")
+        if cid in out:
+            continue
+        name = (c.findtext("display-name") or "").lower()
+        for hint, key in WL_NAME_HINTS:
+            if hint in name:
+                out[cid] = key
+                print(f"  WHIPLASH: new feed id {cid!r} ({name}) matched by name -> {WL_CHANNEL_MAP[key][0]}")
+                break
+    return out
+
 WL_LOGOS = {
     "whiplash":        "https://whiplash.cc/assets/img/channels/whiplash.png",
     "whiplash2":       "https://whiplash.cc/assets/img/channels/whiplash2.png",
@@ -2525,10 +2555,11 @@ def _merge_fillers(local_id, progs):
     return out
 
 def copy_whiplash(tv, root):
+    resolve = _wl_resolve(root)
     for src_id, (local_id, _) in WL_CHANNEL_MAP.items():
         progs = []
         for prog in root.findall("programme"):
-            if prog.get("channel") != src_id: continue
+            if resolve.get(prog.get("channel")) != src_id: continue
             np = ET.fromstring(ET.tostring(prog)); np.set("channel", local_id)
             _strip_local_images(np); _space_onscreen(np); _add_fixed_desc(np)
             progs.append(np)
