@@ -32035,10 +32035,20 @@
 "p": "",
 "t": 1796098542.5036402
 },
+"movie|A Charlie Brown Christmas (1965)": {
+"id": "tt0059026",
+"p": "Depressed at the commercialism he sees around him, Charlie Brown tries to find a deeper meaning to Christmas.",
+"t": 1796519021.7780235
+},
 "movie|An American Tail (1986)": {
 "id": "tt0090633",
 "p": "While emigrating to the United States, a young Russian mouse gets separated from his family and must locate them while trying to survive in a new country.",
 "t": 1793621353.0614767
+},
+"movie|Animaniacs: Very Special Opening / A Christmas Plotz / Little Drummer Warners (1993)": {
+"id": "",
+"p": "",
+"t": 1796519021.9792178
 },
 "movie|Batman Returns (1992)": {
 "id": "tt0103776",
@@ -32050,10 +32060,25 @@
 "p": "A prince cursed to spend his days as a hideous monster sets out to regain his humanity by earning a young woman's love.",
 "t": 1793621352.9767482
 },
+"movie|Camp Lazlo: Kamp Kringle (2007)": {
+"id": "",
+"p": "",
+"t": 1796519020.9088798
+},
+"movie|Courage the Cowardly Dog: The Nutcracker (2002)": {
+"id": "",
+"p": "",
+"t": 1796519020.5276308
+},
 "movie|Courage the Cowardly Dog: The Snowman Cometh (2000)": {
 "id": "",
 "p": "",
 "t": 1796513883.7151864
+},
+"movie|Danny Phantom: The Fright Before Christmas (2005)": {
+"id": "",
+"p": "",
+"t": 1796519021.6407433
 },
 "movie|Dexter's Laboratory: Dexter vs. Santa's Claws (1998)": {
 "id": "",
@@ -32075,6 +32100,11 @@
 "p": "A living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat.",
 "t": 1796513882.4178095
 },
+"movie|Grandma Got Run Over by a Reindeer (2000)": {
+"id": "tt0267536",
+"p": "A youth embarks on a journey to find his missing grandmother and prove that Santa Claus is real.",
+"t": 1796519021.7184658
+},
 "movie|Gremlins (1984)": {
 "id": "tt0087363",
 "p": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
@@ -32084,6 +32114,16 @@
 "id": "tt0104431",
 "p": "Kevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve.",
 "t": 1796513882.5699377
+},
+"movie|How the Grinch Stole Christmas (2000)": {
+"id": "tt0170016",
+"p": "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town.",
+"t": 1796519022.049921
+},
+"movie|How the Grinch Stole Christmas! (1966)": {
+"id": "tt0060345",
+"p": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+"t": 1796519021.8478403
 },
 "movie|Johnny Bravo: A Johnny Bravo Christmas (2001)": {
 "id": "",
@@ -32105,10 +32145,35 @@
 "p": "",
 "t": 1796513882.34251
 },
+"movie|Rugrats: A Rugrats Kwanzaa (2001)": {
+"id": "tt0308823",
+"p": "",
+"t": 1796519021.244105
+},
+"movie|Rugrats: Passover (1995)": {
+"id": "",
+"p": "",
+"t": 1796519021.0341258
+},
 "movie|Sheep in the Big City: Home for the Baa-lidays (2000)": {
 "id": "",
 "p": "",
 "t": 1796513883.5511332
+},
+"movie|SpongeBob SquarePants: It's a SpongeBob Christmas! (2012)": {
+"id": "",
+"p": "",
+"t": 1796519021.3783743
+},
+"movie|The Fairly OddParents: Christmas Every Day! (2001)": {
+"id": "",
+"p": "",
+"t": 1796519021.511066
+},
+"movie|The New Scooby-Doo Mysteries: The Nutcracker Scoob (1984)": {
+"id": "",
+"p": "",
+"t": 1796519020.67139
 },
 "movie|The Nightmare Before Christmas (1993)": {
 "id": "tt0107688",
@@ -32164,6 +32229,11 @@
 "id": "tt0120903",
 "p": "In a world where mutants (evolved super-powered humans) exist and are discriminated against, two groups form for an inevitable clash: the supremacist Brotherhood, and the pacifist X-Men.",
 "t": 1793621351.7927833
+},
+"movie|Yogi's First Christmas (1980)": {
+"id": "tt0199161",
+"p": "Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas activities while interfering with two villains' efforts to ruin the holiday.",
+"t": 1796519020.7662218
 },
 "series|100 Deeds for Eddie McDowd": {
 "id": "tt0218744",

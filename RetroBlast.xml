@@ -2156,43 +2156,35 @@
     <title lang="en">Ed, Edd n Eddy</title>
     <desc lang="en">The off-the-wall, day-to-day life of three friends who have exactly the same name.</desc>
   </programme>
-  <programme start="20261213235000 +0000" stop="20261214001500 +0000" channel="RetroBlast">
+  <programme start="20261213235000 +0000" stop="20261214000000 +0000" channel="RetroBlast">
     <title lang="en">Batman Beyond</title>
     <desc lang="en">Fuelled by remorse and vengeance, a high schooler named Terry McGinnis revives the mantle of Batman and fights crime in a futuristic Gotham under the supervision of an elderly Bruce Wayne.</desc>
   </programme>
-  <programme start="20261214001500 +0000" stop="20261214004000 +0000" channel="RetroBlast">
-    <title lang="en">Jackie Chan Adventures</title>
-    <desc lang="en">Jackie Chan teams up with his 11-year-old niece, Jade, traveling the globe to locate a dozen magical talismans before the sinister Dark Hand does. Helping Jackie and Jade is Uncle, a cantankerous but wise antiquities expert.</desc>
+  <programme start="20261214000000 +0000" stop="20261214004600 +0000" channel="RetroBlast">
+    <title lang="en">The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)</title>
+    <desc lang="en">Princess tries to steal Christmas from the children of the world, and the Powerpuff Girls are to the rescue.</desc>
   </programme>
-  <programme start="20261214004000 +0000" stop="20261214010500 +0000" channel="RetroBlast">
-    <title lang="en">Teen Titans</title>
-    <desc lang="en">A team of five teenaged superheroes save the world from many villains around their city while experiencing things normal teens face.</desc>
+  <programme start="20261214004600 +0000" stop="20261214010000 +0000" channel="RetroBlast">
+    <title lang="en">Courage the Cowardly Dog: The Nutcracker (2002)</title>
+    <desc lang="en">Courage, Muriel, and Eustace get locked inside a junkyard at night. Courage finds a nutcracker toy and uses it to fight off two ballet-dancing rats trying to cook and eat Muriel and Eustace.</desc>
   </programme>
-  <programme start="20261214010500 +0000" stop="20261214013000 +0000" channel="RetroBlast">
-    <title lang="en">Yu-Gi-Oh! GX</title>
-    <desc lang="en">A semi-spinoff of the popular Yu-Gi-Oh anime series, focusing on a boy named Jaden and his misadventures as a student at an esteemed Duel Monsters academy.</desc>
+  <programme start="20261214010000 +0000" stop="20261214012500 +0000" channel="RetroBlast">
+    <title lang="en">The New Scooby-Doo Mysteries: The Nutcracker Scoob (1984)</title>
+    <desc lang="en">Everyone is excited for the school Christmas pageant until a ghost starts haunting the rehearsals.</desc>
   </programme>
-  <programme start="20261214013000 +0000" stop="20261214015500 +0000" channel="RetroBlast">
-    <title lang="en">Immortal Grand Prix</title>
-    <desc lang="en">In the year 2035, Team Suzaku and Team Sledge Mamma are preparing to meet in the final round of the 12th Immortal Grand Prix (IGPX). Takeshi leads Team Suzaku, which is made-up of a group of young amateur pilots who must make the most of their limited funds and weaponry in order to prepare for the competition designed for professionals.</desc>
+  <programme start="20261214012500 +0000" stop="20261214030300 +0000" channel="RetroBlast">
+    <title lang="en">Yogi's First Christmas (1980)</title>
+    <desc lang="en">Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas activities while interfering with two villains' efforts to ruin the holiday.</desc>
   </programme>
-  <programme start="20261214015500 +0000" stop="20261214022000 +0000" channel="RetroBlast">
-    <title lang="en">Zatch Bell!</title>
-    <desc lang="en">Kiyo Takamine meets a momoto (demons from another world) boy zatch bell and set out to compete in the momoto games held every 1000 years to become their king.</desc>
+  <programme start="20261214030300 +0000" stop="20261214032500 +0000" channel="RetroBlast">
+    <title lang="en">Ed, Edd n Eddy's Jingle Jingle Jangle (2004)</title>
+    <desc lang="en">After discovering he's getting clothes for Christmas, Eddy tries to weasel his way into the holidays of the other children to ensure he gets good presents. Meanwhile, the Kanker sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd try to teach Eddy the true spirit of Christmas.</desc>
   </programme>
-  <programme start="20261214022000 +0000" stop="20261214024500 +0000" channel="RetroBlast">
-    <title lang="en">Dragon Ball Z</title>
-    <desc lang="en">With the help of the powerful Dragonballs, a team of fighters led by the saiyan warrior Goku defend the planet earth from extraterrestrial enemies.</desc>
+  <programme start="20261214032500 +0000" stop="20261214034800 +0000" channel="RetroBlast">
+    <title lang="en">Camp Lazlo: Kamp Kringle (2007)</title>
+    <desc lang="en">Santa vacations at Camp Kidney after his workshop is destroyed, but soon decides not to return home or resume toy making.</desc>
   </programme>
-  <programme start="20261214024500 +0000" stop="20261214031000 +0000" channel="RetroBlast">
-    <title lang="en">One Piece</title>
-    <desc lang="en">A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.</desc>
-  </programme>
-  <programme start="20261214031000 +0000" stop="20261214033500 +0000" channel="RetroBlast">
-    <title lang="en">Naruto</title>
-    <desc lang="en">Naruto Uzumaki, a mischievous adolescent ninja, struggles as he searches for recognition and dreams of becoming the Hokage, the village's leader and strongest ninja.</desc>
-  </programme>
-  <programme start="20261214033500 +0000" stop="20261214040000 +0000" channel="RetroBlast">
+  <programme start="20261214034800 +0000" stop="20261214040000 +0000" channel="RetroBlast">
     <title lang="en">Justice League</title>
     <desc lang="en">Seven of the most formidable heroes form arguably the most powerful team ever.</desc>
   </programme>
@@ -2397,26 +2389,26 @@
     <desc lang="en">Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.</desc>
   </programme>
   <programme start="20261215001500 +0000" stop="20261215004000 +0000" channel="RetroBlast">
-    <title lang="en">Foster's Home for Imaginary Friends</title>
-    <desc lang="en">A boy and his beloved imaginary friend are able to stay together at an orphanage of sorts for imaginary friends that children have outgrown to be adopted by new children.</desc>
+    <title lang="en">Rugrats: Passover (1995)</title>
+    <desc lang="en">Boris, Tommy's grandfather, tells the kids the story of Passover when they become locked in the attic during a Seder.</desc>
   </programme>
   <programme start="20261215004000 +0000" stop="20261215010500 +0000" channel="RetroBlast">
-    <title lang="en">Codename: Kids Next Door</title>
-    <desc lang="en">The adventures of a group of ten-year-old friends who fight for the right to do everything that adults restrict from them.</desc>
+    <title lang="en">Rugrats: A Rugrats Kwanzaa (2001)</title>
+    <desc lang="en">When Aunt T. visits the Carmichaels to celebrate Kwanzaa, she tells Susie the holiday is a time to honor the legacy of our great people.</desc>
   </programme>
   <programme start="20261215010500 +0000" stop="20261215013000 +0000" channel="RetroBlast">
-    <title lang="en">The Grim Adventures of Billy &amp; Mandy</title>
-    <desc lang="en">The ill-tempered Grim Reaper gets into a wager that forces him to become the life-long companions of two scheming youngsters after he loses.</desc>
+    <title lang="en">SpongeBob SquarePants: It's a SpongeBob Christmas! (2012)</title>
+    <desc lang="en">Plankton, Mr. Krabs' nemesis, vows to get his Christmas wish, the Krusty Krab's secret Krabby Patty formula, by turning everyone in Bikini Bottom bad with the help of his special jerktonium-laced fruitcake.</desc>
   </programme>
-  <programme start="20261215013000 +0000" stop="20261215015500 +0000" channel="RetroBlast">
-    <title lang="en">Pokémon the Series: Advanced</title>
-    <desc lang="en">Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.</desc>
+  <programme start="20261215013000 +0000" stop="20261215020000 +0000" channel="RetroBlast">
+    <title lang="en">The Fairly OddParents: Christmas Every Day! (2001)</title>
+    <desc lang="en">Everyone loves Christmas. Who wouldn't want to celebrate it every day? Apparently the whole world, that's who.</desc>
   </programme>
-  <programme start="20261215015500 +0000" stop="20261215022000 +0000" channel="RetroBlast">
-    <title lang="en">Courage the Cowardly Dog</title>
-    <desc lang="en">The offbeat adventures of Courage, a cowardly dog who must overcome his own fears to heroically defend his unknowing farmer owners from all kinds of dangers, paranormal events and menaces that appear around their land.</desc>
+  <programme start="20261215020000 +0000" stop="20261215022500 +0000" channel="RetroBlast">
+    <title lang="en">Danny Phantom: The Fright Before Christmas (2005)</title>
+    <desc lang="en">When Danny destroys the only copy of a ghostly Christmas story, the book's author turns him into the main character of a new Yuletide tale, making Danny hate Christmas even more.</desc>
   </programme>
-  <programme start="20261215022000 +0000" stop="20261215024500 +0000" channel="RetroBlast">
+  <programme start="20261215022500 +0000" stop="20261215024500 +0000" channel="RetroBlast">
     <title lang="en">Yu-Gi-Oh! Duel Monsters</title>
     <desc lang="en">Yu-Gi-Oh! follows the adventures of high school student Yugi, who has a magical secret that comes to life when he plays his favorite card game: 'Duel Monsters.</desc>
   </programme>
@@ -2640,27 +2632,23 @@
     <title lang="en">Naruto: Shippuden</title>
     <desc lang="en">Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.</desc>
   </programme>
-  <programme start="20261216001500 +0000" stop="20261216004000 +0000" channel="RetroBlast">
-    <title lang="en">Class of 3000</title>
-    <desc lang="en">Animated series about an Atlanta performing arts school grad who ditches a successful music career to become a music teacher.</desc>
+  <programme start="20261216001500 +0000" stop="20261216010000 +0000" channel="RetroBlast">
+    <title lang="en">Grandma Got Run Over by a Reindeer (2000)</title>
+    <desc lang="en">A youth embarks on a journey to find his missing grandmother and prove that Santa Claus is real.</desc>
   </programme>
-  <programme start="20261216004000 +0000" stop="20261216010500 +0000" channel="RetroBlast">
-    <title lang="en">Codename: Kids Next Door</title>
-    <desc lang="en">The adventures of a group of ten-year-old friends who fight for the right to do everything that adults restrict from them.</desc>
+  <programme start="20261216010000 +0000" stop="20261216013000 +0000" channel="RetroBlast">
+    <title lang="en">A Charlie Brown Christmas (1965)</title>
+    <desc lang="en">Depressed at the commercialism he sees around him, Charlie Brown tries to find a deeper meaning to Christmas.</desc>
   </programme>
-  <programme start="20261216010500 +0000" stop="20261216013000 +0000" channel="RetroBlast">
-    <title lang="en">The Grim Adventures of Billy &amp; Mandy</title>
-    <desc lang="en">The ill-tempered Grim Reaper gets into a wager that forces him to become the life-long companions of two scheming youngsters after he loses.</desc>
+  <programme start="20261216013000 +0000" stop="20261216020000 +0000" channel="RetroBlast">
+    <title lang="en">How the Grinch Stole Christmas! (1966)</title>
+    <desc lang="en">A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.</desc>
   </programme>
-  <programme start="20261216013000 +0000" stop="20261216015500 +0000" channel="RetroBlast">
-    <title lang="en">Hi Hi Puffy AmiYumi</title>
-    <desc lang="en">Hi Hi Puffy AmiYumi follows two famous Japanese rock stars reacting to event their lives, their fans, and the adventures they go on.</desc>
+  <programme start="20261216020000 +0000" stop="20261216022200 +0000" channel="RetroBlast">
+    <title lang="en">Animaniacs: Very Special Opening / A Christmas Plotz / Little Drummer Warners (1993)</title>
+    <desc lang="en">The Warners do their version of Charles Dickens' A Christmas Carol. / The Warners act out the nativity story to the tunes of "Silent Night", "We Three Kings", "O Little Town of Bethlehem", "Away in a Manger" and "The Little Drummer Boy".</desc>
   </programme>
-  <programme start="20261216015500 +0000" stop="20261216022000 +0000" channel="RetroBlast">
-    <title lang="en">Ed, Edd n Eddy</title>
-    <desc lang="en">The off-the-wall, day-to-day life of three friends who have exactly the same name.</desc>
-  </programme>
-  <programme start="20261216022000 +0000" stop="20261216024500 +0000" channel="RetroBlast">
+  <programme start="20261216022200 +0000" stop="20261216024500 +0000" channel="RetroBlast">
     <title lang="en">Yu-Gi-Oh! Duel Monsters</title>
     <desc lang="en">Yu-Gi-Oh! follows the adventures of high school student Yugi, who has a magical secret that comes to life when he plays his favorite card game: 'Duel Monsters.</desc>
   </programme>
@@ -2885,26 +2873,14 @@
     <desc lang="en">Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.</desc>
   </programme>
   <programme start="20261217001500 +0000" stop="20261217004000 +0000" channel="RetroBlast">
-    <title lang="en">Foster's Home for Imaginary Friends</title>
-    <desc lang="en">A boy and his beloved imaginary friend are able to stay together at an orphanage of sorts for imaginary friends that children have outgrown to be adopted by new children.</desc>
+    <title lang="en">Ed, Edd n Eddy's Jingle Jingle Jangle (2004)</title>
+    <desc lang="en">After discovering he's getting clothes for Christmas, Eddy tries to weasel his way into the holidays of the other children to ensure he gets good presents. Meanwhile, the Kanker sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd try to teach Eddy the true spirit of Christmas.</desc>
   </programme>
-  <programme start="20261217004000 +0000" stop="20261217010500 +0000" channel="RetroBlast">
-    <title lang="en">Codename: Kids Next Door</title>
-    <desc lang="en">The adventures of a group of ten-year-old friends who fight for the right to do everything that adults restrict from them.</desc>
+  <programme start="20261217004000 +0000" stop="20261217022500 +0000" channel="RetroBlast">
+    <title lang="en">How the Grinch Stole Christmas (2000)</title>
+    <desc lang="en">On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town.</desc>
   </programme>
-  <programme start="20261217010500 +0000" stop="20261217013000 +0000" channel="RetroBlast">
-    <title lang="en">The Grim Adventures of Billy &amp; Mandy</title>
-    <desc lang="en">The ill-tempered Grim Reaper gets into a wager that forces him to become the life-long companions of two scheming youngsters after he loses.</desc>
-  </programme>
-  <programme start="20261217013000 +0000" stop="20261217015500 +0000" channel="RetroBlast">
-    <title lang="en">Pokémon the Series: Advanced</title>
-    <desc lang="en">Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.</desc>
-  </programme>
-  <programme start="20261217015500 +0000" stop="20261217022000 +0000" channel="RetroBlast">
-    <title lang="en">Courage the Cowardly Dog</title>
-    <desc lang="en">The offbeat adventures of Courage, a cowardly dog who must overcome his own fears to heroically defend his unknowing farmer owners from all kinds of dangers, paranormal events and menaces that appear around their land.</desc>
-  </programme>
-  <programme start="20261217022000 +0000" stop="20261217024500 +0000" channel="RetroBlast">
+  <programme start="20261217022500 +0000" stop="20261217024500 +0000" channel="RetroBlast">
     <title lang="en">Yu-Gi-Oh! Duel Monsters</title>
     <desc lang="en">Yu-Gi-Oh! follows the adventures of high school student Yugi, who has a magical secret that comes to life when he plays his favorite card game: 'Duel Monsters.</desc>
   </programme>
