@@ -2515,7 +2515,7 @@ WL_FILLER_MERGE = {
                          "desc":  "We'll be back at 6AM.",
                          "block_h": None},
     "whiplashcinema":   {"match": ("programming has been suspended", "channel off-air"),   # Dec 2026 wording
-                         "title": None,                     # keep feed title
+                         "title": "CHANNEL OFF-AIR",
                          "desc":  "Programming on Whiplash Cinema is currently suspended."
                                   "\n\n"
                                   "We hope to return in a hopefully much improved state soon.",
