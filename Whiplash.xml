@@ -7162,7 +7162,7 @@ Games include: Wall Bangers; Door Jammed; Circle Jerkers; Boulder Dash</desc>
   <programme start="20261207223000 -0500" stop="20261207225000 -0500" channel="eel-channel">
     <title lang="en">The Tom Green Show (1999)</title>
     <sub-title lang="en">Last Will and Testament / Tom Wopat</sub-title>
-    <desc lang="en">Guest Tom Wopat; mall security; Tom interrupts a soccer game; dead pigeon.</desc>
+    <desc lang="en">Guest: Tom Wopat; Mall security; Tom interrupts a soccer game; Dead pigeon.</desc>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
@@ -7388,7 +7388,7 @@ Lights low, voltage high.</desc>
   <programme start="20261208105500 -0500" stop="20261208111500 -0500" channel="eel-channel">
     <title lang="en">In Living Color</title>
     <sub-title lang="en">Ike Strikes Back</sub-title>
-    <desc lang="en">Sketches include Ike Strikes Back / Wanda / Sammy / Seinfeld — Ace And Main Man / Russell Simmons Def Strawberry Jam.</desc>
+    <desc lang="en">Sketches include Ike Strikes Back / Wanda / Sammy / Seinfeld - Ace and Main Man / Russell Simmons Def Strawberry Jam.</desc>
     <episode-num system="onscreen">S05 E01</episode-num>
     <episode-num system="xmltv_ns">4.0.</episode-num>
   </programme>
@@ -7400,7 +7400,10 @@ Lights low, voltage high.</desc>
     <episode-num system="xmltv_ns">0.22.</episode-num>
   </programme>
   <programme start="20261208114000 -0500" stop="20261208120500 -0500" channel="eel-channel">
-    <title lang="en">Kenny vs. Spenny Pilot</title>
+    <title lang="en">Kenny vs. Spenny</title>
+    <sub-title lang="en">Who Can Gain the Most Weight?</sub-title>
+    <desc lang="en">Kenny swaps Spenny's protein powder for weight-loss powder, causing Spenny to lose weight. Kenny also crushes up laxatives and mixes them into the weight-loss milkshake powder.</desc>
+    <episode-num system="onscreen">S01 E00</episode-num>
   </programme>
   <programme start="20261208120500 -0500" stop="20261208131000 -0500" channel="eel-channel">
     <title lang="en">Dead Kennedys: Live at Wust Radio Music Hall (1985)</title>
