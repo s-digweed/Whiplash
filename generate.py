@@ -2514,7 +2514,7 @@ WL_FILLER_MERGE = {
                          "title": "Programmes start at 6AM",       # British channel: British spelling
                          "desc":  "We'll be back at 6AM.",
                          "block_h": None},
-    "whiplashcinema":   {"match": "programming has been suspended",
+    "whiplashcinema":   {"match": ("programming has been suspended", "channel off-air"),   # Dec 2026 wording
                          "title": None,                     # keep feed title
                          "desc":  "Programming on Whiplash Cinema is currently suspended."
                                   "\n\n"
@@ -2522,14 +2522,20 @@ WL_FILLER_MERGE = {
                          "block_h": 12},
 }
 
-def _wl_t(s):  return datetime.strptime(s[:14], "%Y%m%d%H%M%S")
+def _wl_t(s):
+    """feed time -> naive UTC (the feed now carries local offsets like -0500, not just +0000)"""
+    s = s.strip()
+    if len(s) > 14 and s[14:].strip():
+        return datetime.strptime(s[:20].replace("  ", " "), "%Y%m%d%H%M%S %z").astimezone(timezone.utc).replace(tzinfo=None)
+    return datetime.strptime(s[:14], "%Y%m%d%H%M%S")
 def _wl_s(dt): return dt.strftime("%Y%m%d%H%M%S") + " +0000"
 
 def _merge_fillers(local_id, progs):
     cfg = WL_FILLER_MERGE.get(local_id)
     if not cfg:
         return progs
-    is_fill = lambda p: cfg["match"] in (p.findtext("title") or "").lower()
+    keys = cfg["match"] if isinstance(cfg["match"], tuple) else (cfg["match"],)
+    is_fill = lambda p: any(k in (p.findtext("title") or "").lower() for k in keys)
     out, i = [], 0
     while i < len(progs):
         if not is_fill(progs[i]):
@@ -3100,6 +3106,10 @@ JOHNNY_BRAVO_XMAS = ("On Christmas Eve, Johnny realizes he forgot to mail his an
     "to Santa. To make sure he gets all the \"free stuff\" he's been looking forward to, Johnny heads to "
     "the North Pole himself, has the holiday adventure of a lifetime and learns the true meaning of "
     "Christmas.")
+ADULT_XMAS = ("For the insomniacs, the night owls and anyone hiding from their in-laws: Santa's "
+    "naughty list gets its own time slot. Futurama, Robot Chicken, Family Guy, Aqua Teen and the rest "
+    "of the after-hours crew unwrap their twisted Christmas episodes, served after bedtime."
+    "\n\nLights low, eggnog spiked.")
 JINGLE_JANGLE = ("After discovering he's getting clothes for Christmas, Eddy tries to weasel his way "
     "into the holidays of the other children to ensure he gets good presents. Meanwhile, the Kanker "
     "sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd try to teach Eddy "
@@ -3173,10 +3183,56 @@ RB_SPECIALS = {
         [730, 855, "The Polar Express (2004)",
          "On Christmas Eve, a young boy boards a mysterious train bound for the North Pole."],
     ],    # Saturday Midnight Movies (Sat night 12 AM = Sunday 00:00), full runtimes
-    "2026-12-06": [[0, 126, "Batman Returns (1992)",
-        "While Batman deals with a deformed man calling himself the Penguin wreaking havoc across "
-        "Gotham with the help of a cruel businessman, a female employee of the latter becomes the "
-        "Catwoman with her own vendetta."]],
+    "2026-12-06": [
+        [0, 126, "Batman Returns (1992)",
+         "While Batman deals with a deformed man calling himself the Penguin wreaking havoc across "
+         "Gotham with the help of a cruel businessman, a female employee of the latter becomes the "
+         "Catwoman with her own vendetta."],
+        # Holiday Rush (Sundays from 6:50 PM): first special stretched back to the block start
+        [1130, 1180, "Batman: The Animated Series: Christmas with the Joker (1992)",
+         "On Christmas Eve, the Joker hijacks Gotham's airwaves for a twisted holiday special, "
+         "forcing Batman and Robin to race to rescue his hostages before midnight."],
+        [1180, 1205, "X-Men: The Animated Series: Have Yourself a Morlock Little X-Mas (1995)",
+         "Storm and a grouchy, humbug Wolverine go last-minute shopping in Manhattan, only to be "
+         "caught in a life-or-death crisis involving Leech, the littlest Morlock."],
+        [1205, 1230, "Pokémon: Holiday Hi-Jynx (1998)",
+         "Ash, Brock and Misty try to get a Jynx back to its trainer in the North Pole. Meanwhile, "
+         "Team Rocket try to capture the Jynx and steal all of the Christmas presents."],
+        [1230, 1325, "Tokyo Godfathers (2003)",
+         "On Christmas Eve, three homeless people living on the streets of Tokyo discover a "
+         "newborn baby among the trash and set out to find its parents."],
+        [1325, 1350, "Digimon Adventure 02: A Very Digi Christmas (2000)",
+         "As Christmas approaches, the DigiDestined take on a festive mood. Ken goes so far as to "
+         "throw a party, the first time he's been truly happy in a long time. The younger group "
+         "brings the Digimon partners of the original DigiDestined into the real world. However, "
+         "their holiday cheer ends when control spires and rampaging Digimon appear worldwide."],
+        [1350, 1380, "Hamtaro: Merry Christmas! (2000)",
+         "It's Christmastime! Boss and Snoozer want to get a gift from Santa. The Ham-Hams decide "
+         "to help and everyone gets gifts from the hamster-Santa. Meanwhile, Laura wants a "
+         "dollhouse for her gift."],
+    ],
+    "2026-12-07": [
+        [1155, 1260, "The Polar Express (2004)",
+         "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the "
+         "Polar Express, while learning about friendship, bravery, and the spirit of Christmas."],
+        [1260, 1305, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+        [1305, 1316, "Ed, Edd n Eddy: Fa, La, La, La, Ed (2000)",
+         "Ed becomes convinced that Santa Claus is watching him and refuses to do anything naughty."],
+    ],
+    "2026-12-08": [
+        [1155, 1200, "The Grim Adventures of Billy & Mandy: Billy and Mandy Save Christmas (2005)",
+         "Santa has been turned into a vampire, and only Billy and Mandy can turn him back and save "
+         "Christmas."],
+        [1200, 1225, "Class of 3000 Christmas Special (2007)",
+         "Li'l D tries to get off Santa's naughty list just in time for Christmas."],
+        [1225, 1236, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)",
+         "Dee Dee uses the lab computer to send her wish list to Santa Claus, but Dexter mocks her "
+         "because he doesn't believe in Santa."],
+        [1236, 1358, "Home Alone 2: Lost in New York (1992)",
+         "Kevin is separated from his family again when he accidentally boards a flight to New "
+         "York City during a Christmas trip to Miami. However, he crosses paths with the same "
+         "burglars, who now plan to rob a toy store on Christmas Eve."],
+    ],
     # Christmas specials, from 7:15 PM. Specials REPLACE grid time (nothing is pushed back):
     # the grid show they overlap is trimmed and resumes when the last special ends
     "2026-12-09": [
@@ -3187,7 +3243,7 @@ RB_SPECIALS = {
         [1210, 1235, "Frosty the Snowman (1969)",
          "A living snowman and a little girl struggle to elude a greedy magician who is after the "
          "snowman's magic hat."],
-        [1235, 1295, "The Year Without a Santa Claus (1974)",
+        [1235, 1305, "The Year Without a Santa Claus (1974)",
          "When a weary and discouraged Santa Claus considers skipping his Christmas Eve run one "
          "year, Mrs. Claus and his elves set out to change his mind."],
     ],
@@ -3224,7 +3280,7 @@ RB_SPECIALS = {
          "Courage, Muriel and Eustace take an Arctic vacation. Under the threat of global warming, "
          "an evil snowman tries to save himself by stealing the human \"anti-melting\" gene from "
          "them."],
-        [1350, 1371, "Ed, Edd n Eddy: Fa, La, La, La, Ed / Look Before You Ed (2000 / 2008)",
+        [1350, 1380, "Ed, Edd n Eddy: Fa, La, La, La, Ed / Look Before You Ed (2000 / 2008)",
          "Ed becomes convinced that Santa Claus is watching him and refuses to do anything "
          "naughty. / Jimmy and Double D start a safety club."],
     ],
@@ -3233,7 +3289,7 @@ RB_SPECIALS = {
          "After receiving an exotic small animal as a Christmas gift, a young man inadvertently "
          "breaks three important rules concerning his new pet, which unleashes a horde of "
          "malevolently mischievous creatures on a small town."],
-        [1140, 1186, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+        [1130, 1186, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
         [1186, 1200, "Courage the Cowardly Dog: The Nutcracker (2002)",
          "Courage, Muriel, and Eustace get locked inside a junkyard at night. Courage finds a "
          "nutcracker toy and uses it to fight off two ballet-dancing rats trying to cook and eat "
@@ -3245,7 +3301,7 @@ RB_SPECIALS = {
          "Yogi, Boo Boo and Cindy are awakened from hibernation and join their friends' Christmas "
          "activities while interfering with two villains' efforts to ruin the holiday."],
         [1323, 1345, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)", JINGLE_JANGLE],
-        [1345, 1368, "Camp Lazlo: Kamp Kringle (2007)",
+        [1345, 1380, "Camp Lazlo: Kamp Kringle (2007)",
          "Santa vacations at Camp Kidney after his workshop is destroyed, but soon decides not to "
          "return home or resume toy making."],
     ],
@@ -3263,7 +3319,7 @@ RB_SPECIALS = {
         [1230, 1260, "The Fairly OddParents: Christmas Every Day! (2001)",
          "Everyone loves Christmas. Who wouldn't want to celebrate it every day? Apparently the "
          "whole world, that's who."],
-        [1260, 1285, "Danny Phantom: The Fright Before Christmas (2005)",
+        [1260, 1305, "Danny Phantom: The Fright Before Christmas (2005)",
          "When Danny destroys the only copy of a ghostly Christmas story, the book's author turns "
          "him into the main character of a new Yuletide tale, making Danny hate Christmas even more."],
     ],
@@ -3275,18 +3331,34 @@ RB_SPECIALS = {
          "meaning to Christmas."],
         [1230, 1260, "How the Grinch Stole Christmas! (1966)",
          "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville."],
-        [1260, 1282, "Animaniacs: Very Special Opening / A Christmas Plotz / Little Drummer Warners (1993)",
+        [1260, 1305, "Animaniacs: Very Special Opening / A Christmas Plotz / Little Drummer Warners (1993)",
          "The Warners do their version of Charles Dickens' A Christmas Carol. / The Warners act out "
          "the nativity story to the tunes of \"Silent Night\", \"We Three Kings\", \"O Little Town "
          "of Bethlehem\", \"Away in a Manger\" and \"The Little Drummer Boy\"."],
     ],
     "2026-12-16": [
         [1155, 1180, "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)", JINGLE_JANGLE],
-        [1180, 1285, "How the Grinch Stole Christmas (2000)",
+        [1180, 1305, "How the Grinch Stole Christmas (2000)",
          "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin "
          "Christmas for all of the citizens of the town."],
     ],
 }
+
+# December 2026 sheet: "Christmas Adult Specials" replace the grid at 11 PM (Mon-Thu 25 min,
+# Fri to midnight) and at 2:05 AM Tue-Fri. Added per date so January falls back to the grid.
+def _rb_adult_xmas(first, last):
+    d = first
+    while d <= last:
+        key, wd = d.isoformat(), d.weekday()
+        add = []
+        if wd <= 3: add.append([1380, 1405, "Christmas Adult Specials", ADULT_XMAS])
+        if wd == 4: add.append([1380, 1440, "Christmas Adult Specials", ADULT_XMAS])
+        if 1 <= wd <= 4: add.append([125, 150, "Christmas Adult Specials", ADULT_XMAS])
+        if add:
+            RB_SPECIALS[key] = sorted(RB_SPECIALS.get(key, []) + add, key=lambda r: r[0])
+        d += timedelta(days=1)
+
+_rb_adult_xmas(datetime(2026, 12, 7).date(), datetime(2026, 12, 16).date())
 
 def fetch_ccn_live():
     """Read CCN's weekly lineup from the site's custom script. Returns the same
