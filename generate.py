@@ -209,6 +209,7 @@ _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden ag
 # Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
 DESC_TYPOS = {
     "joumey": "journey",          # The Adam and Joe Show S01 E02 (TMDB)
+    "Seinfeld - Ace And Main Man": "Seinfeld - Ace and Main Man",   # In Living Color S05 E01
 }
 
 FIXED_DESC = {
@@ -1709,11 +1710,11 @@ TOM_GREEN = {
     (1, 2): ("Phil's Balls", "Tom challenges MTV's moral standards executive, invades an art gallery and tries to revive some sick pets."),
     (1, 3): ("Mustard Inspector", "Tom sees co-host Glenn Humplik's skin, examines the contents of a briefcase and goes on a date."),
     (1, 4): ("Sickly Man Magazine", "Tom tries to break a world record, becomes a magazine \"cover boy\" and solicits some tips from an actor."),
-    (1, 5): ("Last Will and Testament / Tom Wopat", "Guest Tom Wopat; mall security; Tom interrupts a soccer game; dead pigeon."),
+    (1, 5): ("Last Will and Testament / Tom Wopat", "Guest: Tom Wopat; Mall security; Tom interrupts a soccer game; Dead pigeon."),
     (1, 6): ("Spring Break Special", "On the MTV cruise to Cancun."),
-    (1, 7): ("Glenn and Phil via Satellite", "Tom falls in love; interview with a stinky microphone; grocery shopping with a cow; Glenn via satellite."),
+    (1, 7): ("Glenn and Phil via Satellite", "Tom falls in love; Interview with a stinky microphone; Grocery shopping with a cow; Glenn via satellite."),
     (1, 8): ("Glenn's Red Carpet Treatment", "Glenn gets the red-carpet treatment; Tom makes an adult movie; Tom gets drunk; Glenn via satellite."),
-    (1, 9): ("Parent Statues", "Tom's parents threaten to sue after he gives them two statues; Tom swims in porridge; guest Janeane Garofalo."),
+    (1, 9): ("Parent Statues", "Tom's parents threaten to sue after he gives them two statues; Tom swims in porridge; Guest: Janeane Garofalo."),
     (1, 10): ("Swimming Across Lake Washington", None),
     (2, 1): ("Bum Leg / Driving the Audience Home", "Tom drives a scooter through a grocery store; Glenn's home movies."),
     (2, 2): ("Jr. Reporter", "Tom helps Seattle policemen make arrests; Tom interviews his parents."),
@@ -2776,6 +2777,12 @@ def build_eel(tv, root, cache):
             elif (title, season, ep) in EPISODE_PINS:        # single episodes the lookups come back empty for
                 sub, _syn = EPISODE_PINS[(title, season, ep)]
                 ep_end, pinned = None, True
+            elif re.match(r"^kenny vs\.? spenny:? pilot$", raw_title.strip(), re.I):
+                title, sub = "Kenny vs. Spenny", "Who Can Gain the Most Weight?"
+                season, ep, ep_end, pinned = 1, 0, None, True
+                _syn = ("Kenny swaps Spenny's protein powder for weight-loss powder, causing Spenny to lose "
+                        "weight. Kenny also crushes up laxatives and mixes them into the weight-loss "
+                        "milkshake powder.")
             elif _TOM_GREEN_RE.match(title.strip()):
                 title = "The Tom Green Show (1999)"      # Moviefone S1-S3; show synopsis where it has no text
                 if ep and (season or 1, ep) in TOM_GREEN:
@@ -2936,7 +2943,8 @@ def build_eel(tv, root, cache):
                         f"+E{e:02d}" if s_ == joint_se[0][0] else f"+S{s_:02d} E{e:02d}"
                         for s_, e in joint_se[1:])
                 ET.SubElement(np, "episode-num", {"system": "onscreen"}).text = onscr
-                ET.SubElement(np, "episode-num", {"system": "xmltv_ns"}).text = f"{season-1}.{ep-1}."
+                if ep >= 1:                            # E00 (a pilot): xmltv_ns has no episode 0
+                    ET.SubElement(np, "episode-num", {"system": "xmltv_ns"}).text = f"{season-1}.{ep-1}."
             tv.append(np); n += 1
         if n: print(f"  {local_id}: {n} programmes (normalized)")
     if TMDB_KEY: print(f"  descriptions attached: {got_desc} | episode names added: {got_sub}")
@@ -4245,7 +4253,8 @@ _RANGE_END = (r"(?:\d(?:\s?[AaPp]\.?[Mm]\.?)?|\b[A-Z]"
 def _em_dash(text):
     """House rule for descriptions: a spaced " - " or " – " becomes a spaced em dash " — ".
     A range ("A to B") keeps a plain spaced hyphen: times and numbers ("6:00 a.m. - 9:30 a.m.",
-    "1998 - 2001"), single letters ("A - B"), days ("Monday - Friday") and months ("June - August")."""
+    "1998 - 2001"), single letters ("A - B"), days ("Monday - Friday") and months ("June - August").
+    Sketch lists ("Sketches include ...", In Living Color) are left alone: the hyphen is in a sketch name."""
     def _swap(m):
         left, right = text[:m.start()], text[m.end():]
         if re.search(_RANGE_END + r"\.?$", left) and re.match(_RANGE_END + r"(?![a-z])|\d", right):
@@ -4253,6 +4262,8 @@ def _em_dash(text):
         if re.search(r"\bSaga$", left) and re.match(r"(?:[A-Z][\w'’.]*\s+){1,4}Saga\b", right):
             return " - "                               # saga span: "Saiyan Saga - Namek Saga"
         return " — "
+    if re.match(r"\s*(?:sketches|segments|skits)\b", text, re.I):
+        return text                                    # sketch lists: " - " belongs to a sketch's name
     return re.sub(r"\s+[-–]\s+", _swap, text)
 
 def _scrub(root):
