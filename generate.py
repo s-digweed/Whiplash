@@ -3116,6 +3116,29 @@ JINGLE_JANGLE = ("After discovering he's getting clothes for Christmas, Eddy tri
     "the true spirit of Christmas.")
 POWERPUFF_XMAS = ("Princess tries to steal Christmas from the children of the world, and the Powerpuff "
     "Girls come to the rescue.")
+BILLY_MANDY_XMAS = ("Santa has been turned into a vampire, and only Billy and Mandy can turn him back "
+    "and save Christmas.")
+FOSTERS_XMAS = ("When various imaginary Santa Clauses are brought to Foster's, Mac begins to lose faith "
+    "in Santa's existence. It's up to Bloo and the others to help restore Mac's belief in him. "
+    "Meanwhile, Bloo learns that Mr. Herriman is only giving one present to everyone and, in typical "
+    "Bloo fashion, tries to make him hand out more presents.")
+GRANDMA_XMAS = "A young boy sets out to find his missing grandmother and prove that Santa Claus is real."
+FALALA_ED = "Ed becomes convinced that Santa Claus is watching him and refuses to do anything naughty."
+POKEMON_XMAS = ("Ash, Brock and Misty try to get a Jynx back to its trainer at the North Pole. Meanwhile, "
+    "Team Rocket try to capture the Jynx and steal all of the Christmas presents.")
+BATMAN_XMAS = ("On Christmas Eve, the Joker hijacks Gotham's airwaves for a twisted holiday special, "
+    "forcing Batman and Robin to race to rescue his hostages before midnight.")
+NUTCRACKER_SCOOB = ("Everyone is excited for the school Christmas pageant until a ghost starts haunting the "
+    "rehearsals.")
+TJ_XMAS = ("It's snowy and cold outside, and warm inside where Jerry squeezes past a mousetrap to cavort "
+    "under a present-laden Christmas tree. Mistaking the sleeping Tom for a plush toy, Jerry wakes him "
+    "and a mad chase ensues.")
+DEXTER_XMAS = ("Dee Dee uses the lab computer to send her wish list to Santa Claus, but Dexter mocks her "
+    "because he doesn't believe in Santa.")
+XMAS_STREAM = ("Two days, no breaks, all Christmas. RetroBlast runs a nonstop holiday marathon from "
+    "Christmas Eve through Christmas Day, packed with cartoon classics, holiday specials and the movies "
+    "that make the season."
+    "\n\nPull up a blanket. We'll take it from here.")
 RB_SPECIALS = {
     # Mon Nov 2, from 7 PM: Looney Tunes Cartoons mini marathon, then X-Men (2000)
     "2026-11-02": [
@@ -3196,7 +3219,7 @@ RB_SPECIALS = {
          "Storm and a grouchy, humbug Wolverine go last-minute shopping in Manhattan, only to be "
          "caught in a life-or-death crisis involving Leech, the littlest Morlock."],
         [1205, 1230, "Pokémon: Holiday Hi-Jynx (1998)",
-         "Ash, Brock and Misty try to get a Jynx back to its trainer in the North Pole. Meanwhile, "
+         "Ash, Brock and Misty try to get a Jynx back to its trainer at the North Pole. Meanwhile, "
          "Team Rocket try to capture the Jynx and steal all of the Christmas presents."],
         [1230, 1325, "Tokyo Godfathers (2003)",
          "On Christmas Eve, three homeless people living on the streets of Tokyo discover a "
@@ -3342,23 +3365,111 @@ RB_SPECIALS = {
          "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin "
          "Christmas for all of the citizens of the town."],
     ],
+    "2026-12-17": [
+        [1155, 1180, "The Town Santa Forgot (1993)",
+         "Dick Van Dyke narrates the story of Jeremy Creek, a spoiled boy who has more toys than "
+         "anyone in his neighborhood but always wants more. When his parents tell him he has too "
+         "many, he writes Santa the longest Christmas list St. Nick has ever received. Santa decides "
+         "no child could want that much and takes \"Jeremy Creek\" for a place, and on Christmas Eve "
+         "he delivers every toy to an impoverished swamp town of that name that had never been on "
+         "his route. Jeremy doesn't get a single thing he asked for, but he gets something far "
+         "better when he learns that giving beats receiving."],
+        [1180, 1230, "The Christmas Dinosaur (2004)",
+         "Dinosaur-obsessed Jason Barnes can't wait for Christmas, so he sneaks open a present "
+         "early, hoping for the robotic dinosaur toy he's been dreaming of. Instead, he finds a "
+         "petrified dinosaur egg. It hatches, and the baby dinosaur starts growing at an alarming "
+         "rate. Now Jason has to keep it hidden from his parents and find it a bigger home, all "
+         "while racing to reunite it with its family before Christmas."],
+        [1230, 1305, "The Grim Adventures of Billy & Mandy: Billy and Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
+    ],
+    # Fridays Christmas: starts 6:50 PM, so Naruto/Shippuden does not air (this Friday only)
+    "2026-12-18": [
+        [1130, 1155, "Codename: Kids Next Door: Operation N.A.U.G.H.T.Y. (2005)",
+         "When the Kids Next Door discover a plan to ruin Christmas, they must team up with Elfa "
+         "Strike to save the day."],
+        [1155, 1180, "Foster's Home for Imaginary Friends: A Lost Claus (2005)", FOSTERS_XMAS],
+        [1180, 1205, "Hi Hi Puffy AmiYumi",
+         "Japanese rock stars Ami and Yumi deal with fame, their fans and the wild adventures that "
+         "come with life on the road."],
+        [1205, 1255, "Olive, the Other Reindeer (1999)",
+         "When an injured reindeer threatens to ground Santa's Christmas flight, a young, "
+         "Christmas-loving dog named Olive becomes convinced she has what it takes to join the team "
+         "and save Christmas."],
+        [1255, 1305, "Grandma Got Run Over by a Reindeer (2000)", GRANDMA_XMAS],
+        [1305, 1330, "Ed, Edd n Eddy: Fa, La, La, La, Ed / Look Before You Ed (2000 / 2008)",
+         FALALA_ED + " / Jimmy and Double D start a safety club."],
+        [1330, 1380, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+    ],
+    "2026-12-20": [
+        [1130, 1180, "Pokémon: Holiday Hi-Jynx (1998)", POKEMON_XMAS],
+        [1180, 1205, "Batman: The Animated Series: Christmas with the Joker (1992)", BATMAN_XMAS],
+        [1205, 1325, "The Star Wars Holiday Special (1978)",
+         "Han Solo and Chewbacca dodge the Empire to get Chewie home to Kashyyyk, where his family "
+         "is waiting to celebrate Life Day, the Wookiees' most important holiday."],
+        [1325, 1380, "The Grim Adventures of Billy & Mandy: Billy and Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
+    ],
+    # TODO(Taqi): check Dec 21 visually later (Tom and Jerry short stretched to 9:45)
+    "2026-12-21": [
+        [1155, 1245, "Casper's Haunted Christmas (2000)",
+         "Ordered by Kibosh, king of the ghosts, to scare at least one person before Christmas Day, "
+         "Casper would rather celebrate the holiday with the Jollimore family, so the Ghostly Trio "
+         "call in his look-alike cousin Spooky to do the scaring for him."],
+        [1245, 1270, "The New Scooby-Doo Mysteries: The Nutcracker Scoob (1984)", NUTCRACKER_SCOOB],
+        [1270, 1281, "Ed, Edd n Eddy: Fa, La, La, La, Ed (2000)", FALALA_ED],
+        [1281, 1305, "Tom and Jerry: The Night Before Christmas (1941)", TJ_XMAS],
+    ],
+    "2026-12-22": [
+        [1155, 1245, "Mobile Suit Gundam Wing: Endless Waltz (1998)",
+         "A year after the war, the Gundam pilots send their mobile suits into the sun, believing "
+         "peace has finally come. But when Relena is kidnapped and a secret army rises behind "
+         "Mariemaia, the young heir of Treize Khushrenada, the pilots must suit up for one last "
+         "battle."],
+        [1245, 1305, "The Powerpuff Girls: 'Twas the Fight Before Christmas (2003)", POWERPUFF_XMAS],
+    ],
+    "2026-12-23": [
+        [1155, 1252, "Elf (2003)",
+         "Raised by Papa Elf at the North Pole, Buddy comes to realize he doesn't fit in with the "
+         "other elves. Determined to find where he belongs, he heads to New York City in search of "
+         "his birth father. With help from Jovie, a department store elf, Buddy sets out to teach "
+         "his dad and the whole city the true meaning of Christmas, and to prove that Santa really "
+         "exists."],
+        [1252, 1294, "Elf: Buddy's Musical Christmas (2014)",
+         "Raised at the North Pole, Buddy heads to New York City in search of the human father he "
+         "never knew, spreading Christmas joy and inspiring everyone he meets along the way. This "
+         "stop-motion musical features the voices of Jim Parsons and Mark Hamill."],
+        [1294, 1305, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)", DEXTER_XMAS],
+        [1380, 1405, "Seinfeld: The Strike (1997)",
+         "Kramer heads back to work after a 12-year bagel strike, Frank Costanza revives Festivus, "
+         "the holiday he invented, and Elaine tries to get back the nearly full free-sub card she "
+         "handed a man along with a fake phone number."],
+    ],
+    # Holiday Rush: 48 Hours of Christmas (sheet: "48 Hour Christmas Stream"): placeholder (start time unconfirmed), Christmas Eve + Day, 12h blocks
+    "2026-12-24": [[0, 720, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM],
+                   [720, 1440, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM]],
+    "2026-12-25": [[0, 720, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM],
+                   [720, 1440, "Holiday Rush: 48 Hours of Christmas", XMAS_STREAM]],
 }
 
 # December 2026 sheet: "Christmas Adult Specials" replace the grid at 11 PM (Mon-Thu 25 min,
 # Fri to midnight) and at 2:05 AM Tue-Fri. Added per date so January falls back to the grid.
-def _rb_adult_xmas(first, last):
+def _rb_adult_xmas(first, last, skip=(), skip_late=()):
     d = first
     while d <= last:
         key, wd = d.isoformat(), d.weekday()
+        if key in skip:
+            d += timedelta(days=1); continue
         add = []
-        if wd <= 3: add.append([1380, 1405, "Christmas Adult Specials", ADULT_XMAS])
-        if wd == 4: add.append([1380, 1440, "Christmas Adult Specials", ADULT_XMAS])
+        if key not in skip_late:
+            if wd <= 3: add.append([1380, 1405, "Christmas Adult Specials", ADULT_XMAS])
+            if wd == 4: add.append([1380, 1440, "Christmas Adult Specials", ADULT_XMAS])
         if 1 <= wd <= 4: add.append([125, 150, "Christmas Adult Specials", ADULT_XMAS])
         if add:
             RB_SPECIALS[key] = sorted(RB_SPECIALS.get(key, []) + add, key=lambda r: r[0])
         d += timedelta(days=1)
 
-_rb_adult_xmas(datetime(2026, 12, 7).date(), datetime(2026, 12, 16).date())
+_rb_adult_xmas(datetime(2026, 12, 7).date(), datetime(2026, 12, 31).date(),
+               skip={"2026-12-24", "2026-12-25"},   # 48 Hour Christmas Stream
+               skip_late={"2026-12-23"})            # Seinfeld: The Strike at 11 PM
 
 def fetch_ccn_live():
     """Read CCN's weekly lineup from the site's custom script. Returns the same
