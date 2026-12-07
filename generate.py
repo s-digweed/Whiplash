@@ -1702,6 +1702,44 @@ SIFL_OLLY = {
 }
 SIFL_OLLY_SHOW = "Sock puppets Sifl and Olly parody popular songs."
 
+# The Tom Green Show (MTV, 1999-2000), Moviefone episode guide S1-S3. Comma-joined segment
+# names -> " / ". No episode text (or an episode not listed) -> TOM_GREEN_SHOW.
+TOM_GREEN = {
+    (1, 1): ("The First Episode / Slut Mobile", "Host Tom Green buys condoms with ease, brings loose women home to meet the folks and visits with a cow."),
+    (1, 2): ("Phil's Balls", "Tom challenges MTV's moral standards executive, invades an art gallery and tries to revive some sick pets."),
+    (1, 3): ("Mustard Inspector", "Tom sees co-host Glenn Humplik's skin, examines the contents of a briefcase and goes on a date."),
+    (1, 4): ("Sickly Man Magazine", "Tom tries to break a world record, becomes a magazine \"cover boy\" and solicits some tips from an actor."),
+    (1, 5): ("Last Will and Testament / Tom Wopat", "Guest Tom Wopat; mall security; Tom interrupts a soccer game; dead pigeon."),
+    (1, 6): ("Spring Break Special", "On the MTV cruise to Cancun."),
+    (1, 7): ("Glenn and Phil via Satellite", "Tom falls in love; interview with a stinky microphone; grocery shopping with a cow; Glenn via satellite."),
+    (1, 8): ("Glenn's Red Carpet Treatment", "Glenn gets the red-carpet treatment; Tom makes an adult movie; Tom gets drunk; Glenn via satellite."),
+    (1, 9): ("Parent Statues", "Tom's parents threaten to sue after he gives them two statues; Tom swims in porridge; guest Janeane Garofalo."),
+    (1, 10): ("Swimming Across Lake Washington", None),
+    (2, 1): ("Bum Leg / Driving the Audience Home", "Tom drives a scooter through a grocery store; Glenn's home movies."),
+    (2, 2): ("Jr. Reporter", "Tom helps Seattle policemen make arrests; Tom interviews his parents."),
+    (2, 3): ("The Extra Clips Show", "Screening leftover footage from the show's cutting room floor."),
+    (2, 4): ("The Bahamas Special", None),
+    (2, 5): ("Musical Special", None),
+    (2, 6): ("Phil Is a Freak", None),
+    (2, 7): ("Los Angeles / Burning of Canadian Flag", None),
+    (2, 8): ("Fitness Show", None),
+    (2, 9): ("The Las Vegas Special", "An avid skateboarder, Tom brings his unique humor to Las Vegas to hang out with Sports & Musical Festival athletes."),
+    (2, 10): ("The UFO-Roswell Special", None),
+    (2, 11): ("Best of Special", "The best of the program."),
+    (3, 1): ("Date with Phil's Girlfriend", None),
+    (3, 2): ("Bookshelf Across Golden Gate Bridge", None),
+    (3, 3): ("Slaughter of Cardboard Audience", None),
+    (3, 4): ("Monica Lewinsky Special", "Tom Green and former White House intern Monica Lewinsky pull various pranks in Ottawa."),
+    (3, 5): ("Tom Soup", None),
+    (3, 6): ("History Show", None),
+    (3, 7): ("Old Clip Shows", None),
+    (3, 8): ("The Cancer Special", None),
+}
+TOM_GREEN_SHOW = ("Presented like a talk show, this series is anything but. Host Tom Green, playing "
+    "himself, pulls pranks on ordinary folks, films them and replays the footage with narration. His "
+    "friends Glenn Humplik and Phil Giroux co-host.")
+_TOM_GREEN_RE = re.compile(r"^(?:the\s+)?tom\s+green\s+show(?:\s*\((?:19|20)\d\d\))?$", re.I)
+
 # The Ping Pong Club (1995), TMDB; two segments per episode. No episode text -> show synopsis.
 PING_PONG_CLUB = {
     (1, 1): ('The Six School Boys / An Evil Plot', 'This episode introduces the members of the Ping Pong Club. The teacher in charge of the girls ping pong club tries to take over the boys training room.'),
@@ -2738,6 +2776,14 @@ def build_eel(tv, root, cache):
             elif (title, season, ep) in EPISODE_PINS:        # single episodes the lookups come back empty for
                 sub, _syn = EPISODE_PINS[(title, season, ep)]
                 ep_end, pinned = None, True
+            elif _TOM_GREEN_RE.match(title.strip()):
+                title = "The Tom Green Show (1999)"      # Moviefone S1-S3; show synopsis where it has no text
+                if ep and (season or 1, ep) in TOM_GREEN:
+                    season = season or 1
+                    sub, _syn = TOM_GREEN[(season, ep)]
+                    ep_end = None
+                _syn = _syn if (ep and (season or 1, ep) in TOM_GREEN and _syn) else TOM_GREEN_SHOW
+                pinned = True
             elif title == "The Sifl & Olly Show" and ep and (season or 1, ep) in SIFL_OLLY:
                 season = season or 1                     # TheTVDB S1-S2, TMDB S3, IMDb S4
                 sub, _syn = SIFL_OLLY[(season, ep)]
