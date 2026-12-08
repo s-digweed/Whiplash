@@ -210,10 +210,20 @@ _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden ag
 DESC_TYPOS = {
     "joumey": "journey",          # The Adam and Joe Show S01 E02 (TMDB)
     "Seinfeld - Ace And Main Man": "Seinfeld - Ace and Main Man",   # In Living Color S05 E01
+    "Vera De Milo": "Vera DeMilo",                                  # In Living Color (feed spells it both ways)
+    "What If Barbra Streisand was Black?": "What If Barbra Streisand Was Black?",   # In Living Color S04 E24
 }
 
 FIXED_DESC = {
     "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
+    "The Sex Pistols at Winterland (1978)": ("The Sex Pistols' last show of the original era, filmed on January "
+                              "14, 1978, before a sold-out crowd at San Francisco's Winterland Ballroom at the end of "
+                              "their only U.S. tour. Johnny Rotten closes the chaotic night with the infamous sign-off: "
+                              "\"Ever get the feeling you've been cheated?\""),
+    "It's Spring Training, Charlie Brown (1992)": ("Charlie Brown kicks off spring training while there's still "
+                              "snow on the ground. The local hardware store agrees to sponsor the struggling team "
+                              "with new uniforms, but only if they win their first game, and Frieda's little "
+                              "brother Leland may be the key to victory."),
     "Black Flag: Live at The Stone (1984)": ("Hardcore punk pioneers Black Flag tear through a blistering set "
                               "at The Stone in San Francisco, California, captured live in 1984 with Henry Rollins "
                               "on vocals."),
@@ -387,7 +397,14 @@ FIXED_DESC = {
         "An after-school reel of theatrical shorts: Tom and Jerry, Looney Tunes, Tex Avery, Walter Lantz "
         "Cartunes and Fleischer classics, cut with international gems from NFB/ONF Canada and Zagreb Film."
         "\n\n"
-        "Homework can wait.",
+        "Homework can wait.",                 # Dec 2026: off the grid (replaced by Evening Shuffle); kept in case it returns
+    "Streetlight Shorts":                     # feed: "Evening Shuffle", Toon Diggity 6:30-7:30 PM ET (Dec 7 2026 grid)
+        "Last call before the night crew clocks in."
+        "\n\n"
+        "An hour of classic cartoon shorts pulled at random: studio greats, forgotten treasures and a few "
+        "strays that wandered in from faraway places."
+        "\n\n"
+        "No requests.",
     # ── one-off specials ──
     "Bad Religion: Live at the Palladium (2006)":
         "Live at the Palladium is a live concert DVD by the punk band Bad Religion, released in "
@@ -541,20 +558,103 @@ AD02_SYNOPSES = {
 EPISODE_PINS = {
     ("Digimon Adventure 02", 1, 2): ("The Digiteam Complete", AD02_SYNOPSES[2]),   # TMDB name, IMDb synopsis
     ("Digimon Adventure 02", 1, 3): ("A New Digitude", AD02_SYNOPSES[3]),          # TMDB came back empty
+    # Nightmare Ned: TMDB has no episode text (our write-ups from IMDb/TV Guide plots)
+    ("Nightmare Ned", 1, 3): ("Robot Ned", "Ned and his dad build a robot kit, but Dad refuses to read the "
+        "instructions. That night, Ned dreams the robot is introduced as his new brother, and while it charms "
+        "the rest of the family, Ned discovers its real plan and must destroy it before it destroys him."),
+    ("Nightmare Ned", 1, 5): ("Monster Ned", "When Ned tells his class that if he could be anyone, he'd be "
+        "Gorpulon, a Godzilla-like monster, everyone laughs, and he's sent to the corner. In his dream he becomes "
+        "the monster, terrorizing his classmates and battling a giant Abraham Lincoln, William Shakespeare and even "
+        "Florence Henderson."),
+    ("Nightmare Ned", 1, 6): ("Ants", "Ned's dad tries to get him excited about an old ant farm. Bored, Ned "
+        "dozes off and dreams that he and his dad shrink down inside the colony, where Dad falls for the ant "
+        "queen and Ned has to save them both from the ants' obsession with conformity."),
 }
 
 # Eel shows that keep S/E and a description but never show an episode name (sub-title)
-# Sketch shows whose descriptions list sketches with "—" / "•" between them: join with " / "
-SKETCH_SPLIT = {"The Kids in the Hall"}
+# SEGMENT STANDARD for sketch shows: segments joined with " / "; a sentence keeps its period,
+# a bare name doesn't; one period closes the list.
+#   "Intro.Sketches include:   A   Cops In Egypt"  ->  "Intro: A / Cops in Egypt."
+#   "Sketches: — A: x — B: y."                      ->  "A: x. / B: y."
+# In Living Color has its own form (_ilc_split): "Sketches include: A / B / Close featuring X."
+# The feed separates segments with "•", line breaks / runs of spaces, or a spaced dash.
+SKETCH_SPLIT = {"The Kids in the Hall", "The Ben Stiller Show"}
+
+def _segment_case(item):
+    """Bare sketch names get title-case small words ('Cops In Ancient Egypt' -> 'Cops in Ancient Egypt')."""
+    if re.search(r"[.!?:;]", item[:-1]):
+        return item                                    # a sentence, not a name: leave it alone
+    w = item.split(" ")
+    return " ".join(x.lower() if 0 < i < len(w) - 1 and x.lower() in _SMALL and x[:1].isupper()
+                    and x[1:].islower() else x for i, x in enumerate(w))
 
 def _sketch_split(desc):
-    """'Sketches: — A: x. — B: y.' -> 'A: x. / B: y.'  ('A • B — C' keeps the dash inside a sketch name)."""
-    # runs before the em-dash pass, so the feed's separators are still plain " - " here
+    """Apply the segment standard (above). Runs before the em-dash pass, so separators are still " - "."""
     d = re.sub(r"^.*?\n\s*\n(?=(?:Sketches|Skits):)", "", desc, flags=re.S)   # drop a bare name list first
-    d = re.sub(r"^(?:Sketches|Skits):\s*(?:[—–-]\s*)?", "", d.strip())
-    if "•" in d:
-        return re.sub(r"\s*•\s*", " / ", d)
-    return re.sub(r"\s+[—–-]\s+", " / ", d)
+    m = re.search(r"(?i)\b(?:sketches|segments|skits)(?:\s+include)?\s*:", d)
+    intro, body = (d[:m.start()].strip(), d[m.end():]) if m else ("", d)
+    body = re.sub(r"^\s*[—–-]\s+", "", body.strip())
+    if "•" in body:
+        parts = re.split(r"\s*•\s*", body)
+    elif re.search(r"\n|\s{3,}", body):
+        parts = re.split(r"\s*\n\s*|\s{3,}", body)
+    else:
+        parts = re.split(r"\s+[—–-]\s+", body)
+    parts = [_segment_case(p.strip()) for p in parts if p.strip()]
+    # sentences keep a period; bare names don't; one period closes the whole list
+    _end = r"[.!?…]['\"”’)]*$"
+    parts = [p if re.search(_end, p) or not re.search(r"[:;]|\.\s", p) else p + "." for p in parts]
+    parts = [p.rstrip(".") if i < len(parts) - 1 and not re.search(r"[:;]|\.\s", p) and not p.endswith("..")
+             and not re.search(r"\b[A-Z][a-z]?\.$", p) else p for i, p in enumerate(parts)]
+    if parts and not re.search(_end, parts[-1]):
+        parts[-1] += "."
+    if intro and parts:                                # "Intro: First. / Second."
+        return re.sub(r"[.:;,\s]+$", "", intro) + ": " + " / ".join(parts)
+    return " / ".join(([intro] if intro else []) + parts)
+
+def _ilc_split(desc):
+    """In Living Color: 'Sketches include: "A" (cut from DVD) "B" "C" in "D" Close featuring X performing "S"'
+    -> 'Sketches include: A / B / "C" in "D" / Close featuring X performing "S."'
+    Drops (repeat from ...) / (cut from DVD) notes; keeps other notes such as guest stars."""
+    m = re.match(r"(?is)\s*sketches\s+include\s*:?\s*(.*)$", desc)
+    if not m:
+        return desc
+    body = re.sub(r"\s*\((?:[^()]*?(?:repeat|cut from|dvd)[^()]*)\)", "", m.group(1), flags=re.I).strip()
+    if " / " in body:
+        items = [x.strip() for x in body.split(" / ")]
+    elif '"' in body:
+        items, cur = [], ""
+        for tok in re.split(r'("[^"]*")', body):
+            if not tok.strip():
+                continue
+            if tok.startswith('"'):
+                if cur and re.search(r"\b[a-z]+$", cur):       # ... in "X" / performing "Song"
+                    cur += " " + tok
+                else:
+                    if cur: items.append(cur)
+                    cur = tok
+            else:
+                g = tok.strip()
+                pm = re.match(r"(\([^()]*\))\s*(.*)$", g)     # a note "(with guest star ...)" stays with its sketch
+                if pm and cur:
+                    cur += " " + pm.group(1); g = pm.group(2).strip()
+                    if not g:
+                        continue
+                if g[:1].islower() or g[:1] in "(,;:":          # continues the current sketch
+                    cur = (cur + " " + g).replace(" ,", ",") if cur else g
+                else:                                         # "Close featuring ..." starts a new one
+                    if cur: items.append(cur)
+                    cur = g
+        if cur: items.append(cur)
+    else:
+        return desc
+    items = [re.sub(r'^"([^"]*)"(\s*\([^()]*\))?$', r"\1\2", x.strip()).rstrip(".") for x in items if x.strip()]
+    out = "Sketches include: " + " / ".join(items)
+    if re.search(r'"$', out) and not re.search(r'[.!?…]"$', out):
+        out = out[:-1] + '."'                                # American style: period inside the quote
+    elif not re.search(r'[.!?…]["”’)]*$', out):
+        out += "."
+    return out
 
 NO_SUBTITLE = {"The State (1994)", "The Adam and Joe Show", "The Kids in the Hall"}
 
@@ -600,6 +700,8 @@ def _eel_segment_rename(title, start, channel=None):
         return "Breakfast Shorts"
     if channel == "toon-diggity" and title == "Late Morning Shuffle":
         return "Technicolor Toybox"
+    if channel == "toon-diggity" and title == "Evening Shuffle":     # Dec 2026: 6:30-7:30 PM (old Afternoon Shuffle slot)
+        return "Streetlight Shorts"
     # Nov 26 2026 eToons grid: studio segments (blurbs in FIXED_DESC).
     if channel == "toon-diggity" and title == "Terry Toons":
         return "Terrytoons"
@@ -1710,14 +1812,14 @@ TOM_GREEN = {
     (1, 2): ("Phil's Balls", "Tom challenges MTV's moral standards executive, invades an art gallery and tries to revive some sick pets."),
     (1, 3): ("Mustard Inspector", "Tom sees co-host Glenn Humplik's skin, examines the contents of a briefcase and goes on a date."),
     (1, 4): ("Sickly Man Magazine", "Tom tries to break a world record, becomes a magazine \"cover boy\" and solicits some tips from an actor."),
-    (1, 5): ("Last Will and Testament / Tom Wopat", "Guest: Tom Wopat; Mall security; Tom interrupts a soccer game; Dead pigeon."),
+    (1, 5): ("Last Will and Testament / Tom Wopat", "Guest: Tom Wopat / Mall security / Tom interrupts a soccer game / Dead pigeon."),
     (1, 6): ("Spring Break Special", "On the MTV cruise to Cancun."),
-    (1, 7): ("Glenn and Phil via Satellite", "Tom falls in love; Interview with a stinky microphone; Grocery shopping with a cow; Glenn via satellite."),
-    (1, 8): ("Glenn's Red Carpet Treatment", "Glenn gets the red-carpet treatment; Tom makes an adult movie; Tom gets drunk; Glenn via satellite."),
-    (1, 9): ("Parent Statues", "Tom's parents threaten to sue after he gives them two statues; Tom swims in porridge; Guest: Janeane Garofalo."),
+    (1, 7): ("Glenn and Phil via Satellite", "Tom falls in love / Interview with a stinky microphone / Grocery shopping with a cow / Glenn via satellite."),
+    (1, 8): ("Glenn's Red Carpet Treatment", "Glenn gets the red-carpet treatment / Tom makes an adult movie / Tom gets drunk / Glenn via satellite."),
+    (1, 9): ("Parent Statues", "Tom's parents threaten to sue after he gives them two statues / Tom swims in porridge / Guest: Janeane Garofalo."),
     (1, 10): ("Swimming Across Lake Washington", None),
-    (2, 1): ("Bum Leg / Driving the Audience Home", "Tom drives a scooter through a grocery store; Glenn's home movies."),
-    (2, 2): ("Jr. Reporter", "Tom helps Seattle policemen make arrests; Tom interviews his parents."),
+    (2, 1): ("Bum Leg / Driving the Audience Home", "Tom drives a scooter through a grocery store / Glenn's home movies."),
+    (2, 2): ("Jr. Reporter", "Tom helps Seattle policemen make arrests / Tom interviews his parents."),
     (2, 3): ("The Extra Clips Show", "Screening leftover footage from the show's cutting room floor."),
     (2, 4): ("The Bahamas Special", None),
     (2, 5): ("Musical Special", None),
@@ -1845,6 +1947,7 @@ GUNSMITH_CATS = [  # index = episode - 1: (name, synopsis)
 # Per-episode sub-titles the feed doesn't carry: (show, season, episode) -> sub-title
 EPISODE_SUBS = {
     ("Homeless in Denton", 2, 5): "Fry St. Fair '06",
+    ("In Living Color", 4, 24): "What If Barbra Streisand Was Black?",   # feed: "What if Barbara Streisand was Black?"
 }
 
 # Eel shows the feed sends with no episode number: fetch a SHOW-level synopsis
@@ -2777,6 +2880,10 @@ def build_eel(tv, root, cache):
             elif (title, season, ep) in EPISODE_PINS:        # single episodes the lookups come back empty for
                 sub, _syn = EPISODE_PINS[(title, season, ep)]
                 ep_end, pinned = None, True
+            elif re.match(r"^billy (?:&|and) mandy save christmas(?: \(2005\))?$", raw_title.strip(), re.I):
+                title, sub = "The Grim Adventures of Billy & Mandy", "Billy & Mandy Save Christmas"
+                season, ep, ep_end, pinned = 4, 14, None, True
+                _syn = BILLY_MANDY_XMAS
             elif re.match(r"^kenny vs\.? spenny:? pilot$", raw_title.strip(), re.I):
                 title, sub = "Kenny vs. Spenny", "Who Can Gain the Most Weight?"
                 season, ep, ep_end, pinned = 1, 0, None, True
@@ -2934,6 +3041,8 @@ def build_eel(tv, root, cache):
                     desc = desc.replace(_bad, _good)
                 if title in SKETCH_SPLIT:
                     desc = _sketch_split(desc)
+                elif title == "In Living Color":
+                    desc = _ilc_split(desc)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
             if season is not None:
@@ -3297,9 +3406,7 @@ RB_SPECIALS = {
          "Ed becomes convinced that Santa Claus is watching him and refuses to do anything naughty."],
     ],
     "2026-12-08": [
-        [1155, 1200, "The Grim Adventures of Billy & Mandy: Billy and Mandy Save Christmas (2005)",
-         "Santa has been turned into a vampire, and only Billy and Mandy can turn him back and save "
-         "Christmas."],
+        [1155, 1200, "The Grim Adventures of Billy & Mandy: Billy & Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
         [1200, 1225, "Class of 3000 Christmas Special (2007)",
          "Li'l D tries to get off Santa's naughty list just in time for Christmas."],
         [1225, 1236, "Dexter's Laboratory: Dexter vs. Santa's Claws (1998)",
@@ -3434,7 +3541,7 @@ RB_SPECIALS = {
          "petrified dinosaur egg. It hatches, and the baby dinosaur starts growing at an alarming "
          "rate. Now Jason has to keep it hidden from his parents and find it a bigger home, all "
          "while racing to reunite it with its family before Christmas."],
-        [1230, 1305, "The Grim Adventures of Billy & Mandy: Billy and Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
+        [1230, 1305, "The Grim Adventures of Billy & Mandy: Billy & Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
     ],
     # Fridays Christmas: starts 6:50 PM, so Naruto/Shippuden does not air (this Friday only)
     "2026-12-18": [
@@ -3460,7 +3567,7 @@ RB_SPECIALS = {
         [1205, 1325, "The Star Wars Holiday Special (1978)",
          "Han Solo and Chewbacca dodge the Empire to get Chewie home to Kashyyyk, where his family "
          "is waiting to celebrate Life Day, the Wookiees' most important holiday."],
-        [1325, 1380, "The Grim Adventures of Billy & Mandy: Billy and Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
+        [1325, 1380, "The Grim Adventures of Billy & Mandy: Billy & Mandy Save Christmas (2005)", BILLY_MANDY_XMAS],
     ],
     # TODO(Taqi): check Dec 21 visually later (Tom and Jerry short stretched to 9:45)
     "2026-12-21": [
