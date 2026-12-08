@@ -194,7 +194,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
     <new />
   </programme>
   <programme start="20261128183000 -0500" stop="20261128190000 -0500" channel="Placid">
-    <title lang="en">Ranma ½</title>
+    <title lang="en">Ranma1/2</title>
     <sub-title lang="en">Here's Ranma</sub-title>
     <desc lang="en">Tendo Dojo master Soun eagerly awaits the arrival of his old friend Genma Saotome and Genma's son Ranma. Instead, a teen girl and a giant panda show up.</desc>
     <episode-num system="xmltv_ns">0.0.</episode-num>
@@ -538,7 +538,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261222000000 +0000" stop="20261222031554 +0000" channel="Placid">
+  <programme start="20261222000000 +0000" stop="20261222041549 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
