@@ -210,12 +210,16 @@ _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden ag
 DESC_TYPOS = {
     "joumey": "journey",          # The Adam and Joe Show S01 E02 (TMDB)
     "Seinfeld - Ace And Main Man": "Seinfeld - Ace and Main Man",   # In Living Color S05 E01
+    "to to an antique": "to an antique",                           # Dragon Ball S01 E30 (IMDb)
     "Vera De Milo": "Vera DeMilo",                                  # In Living Color (feed spells it both ways)
     "What If Barbra Streisand was Black?": "What If Barbra Streisand Was Black?",   # In Living Color S04 E24
 }
 
 FIXED_DESC = {
     "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
+    "Robot Carnival (1987)": ("An anthology of robot-themed animated shorts from some of Japan's top animators of "
+                              "the 1980s, including Katsuhiro Otomo, Koji Morimoto and Takashi Nakamura, each one a "
+                              "different take, from slapstick and romance to epic battles."),
     "The Sex Pistols at Winterland (1978)": ("The Sex Pistols' last show of the original era, filmed on January "
                               "14, 1978, before a sold-out crowd at San Francisco's Winterland Ballroom at the end of "
                               "their only U.S. tour. Johnny Rotten closes the chaotic night with the infamous sign-off: "
@@ -558,17 +562,6 @@ AD02_SYNOPSES = {
 EPISODE_PINS = {
     ("Digimon Adventure 02", 1, 2): ("The Digiteam Complete", AD02_SYNOPSES[2]),   # TMDB name, IMDb synopsis
     ("Digimon Adventure 02", 1, 3): ("A New Digitude", AD02_SYNOPSES[3]),          # TMDB came back empty
-    # Nightmare Ned: TMDB has no episode text (our write-ups from IMDb/TV Guide plots)
-    ("Nightmare Ned", 1, 3): ("Robot Ned", "Ned and his dad build a robot kit, but Dad refuses to read the "
-        "instructions. That night, Ned dreams the robot is introduced as his new brother, and while it charms "
-        "the rest of the family, Ned discovers its real plan and must destroy it before it destroys him."),
-    ("Nightmare Ned", 1, 5): ("Monster Ned", "When Ned tells his class that if he could be anyone, he'd be "
-        "Gorpulon, a Godzilla-like monster, everyone laughs, and he's sent to the corner. In his dream he becomes "
-        "the monster, terrorizing his classmates and battling a giant Abraham Lincoln, William Shakespeare and even "
-        "Florence Henderson."),
-    ("Nightmare Ned", 1, 6): ("Ants", "Ned's dad tries to get him excited about an old ant farm. Bored, Ned "
-        "dozes off and dreams that he and his dad shrink down inside the colony, where Dad falls for the ant "
-        "queen and Ned has to save them both from the ants' obsession with conformity."),
 }
 
 # Eel shows that keep S/E and a description but never show an episode name (sub-title)
@@ -1934,6 +1927,530 @@ RADIO_FREE_ROSCOE = {
     52: ('The Last Dance', 'Everyone begins to plan their summer schedules, leaving the fate of their radio station uncertain.'),
 }
 
+# Teen Titans (2003) on Fizz: IMDb episode list S1-S5 (Taqi, Dec 2026), typos tidied; the Lost
+# Episode (2005 web short) is S00 E00. TMDB's top hit for "Teen Titans" is Teen Titans Go!, so the
+# show is also pinned to TMDB id 604 in SHOW_TMDB_OVERRIDES.
+TEEN_TITANS = {
+    (0, 0): ("The Lost Episode", "The Titans try to take down Punk Rocket as he creates chaos with his electric guitar."),
+    (1, 1): ("Final Exam", "Slade hires the newest graduates of the H.I.V.E. to take on the Teen Titans."),
+    (1, 2): ("Sisters", "Starfire's sister, Blackfire, comes to Earth. Weird alien robots start attacking Starfire, and it is up to the Teen Titans to protect one of their own, but things are not always what they appear to be."),
+    (1, 3): ("Divide and Conquer", "Cinderblock breaks Plasmus out of jail and a fight divides some members of the team."),
+    (1, 4): ("Forces of Nature", "Slade finds a pair of super powered brothers, and convinces them to use their powers for their own amusement, no matter the cost to others. The Titans show up and show them what really matters."),
+    (1, 5): ("The Sum of His Parts", "Cyborg is frustrated when his limited battery charge allows a villain to escape. The mysterious robot, Fixit, might have the solution - if Cyborg is willing to pay the price."),
+    (1, 6): ("Nevermore", "After an encounter with Dr. Light, Raven starts acting strangely. Cyborg and Beast Boy go into Raven's room and find themselves encountering several different versions of Raven."),
+    (1, 7): ("Switched", "After an encounter with the Puppet King, Raven and Starfire switch bodies. Now they have to work together to rescue the boys."),
+    (1, 8): ("Deep Six", "The Titans go after Trident, an undersea criminal, with the assistance of Aqualad."),
+    (1, 9): ("Masks", "Robin is obsessed with finding Slade. Then a new criminal shows up: Red X. Red X goes on missions stealing equipment for Slade. The Titans try to stop Red X, but he seems to be one step ahead of the Titans."),
+    (1, 10): ("Mad Mod", "Mad Mod captures the Titans and tries to brainwash them. The Titans are trapped in a weird virtual world. Can they find their way to the real world without being brainwashed?"),
+    (1, 11): ("Apprentice: Part 1", "The Titans try to prevent Slade from detonating a bomb while Robin's hatred for Slade comes to a boiling point."),
+    (1, 12): ("Apprentice: Part 2", "Faced with a grave threat against his friends, Robin is forced to be Slade's protégé while the team investigates their leader's unknown reasons."),
+    (1, 13): ("Car Trouble", "Cyborg is in a chase around the city when various villains get their hands on his newly-built \"T-Car.\""),
+    (2, 1): ("How Long Is Forever?", "Starfire is accidentally sucked into a wormhole that sends her 20 years into the future."),
+    (2, 2): ("Every Dog Has His Day", "While taking the form of a dog, Beast Boy is mistaken for the lost dog of a lone alien."),
+    (2, 3): ("Terra", "The Titans meet and befriend an insecure girl named Terra who has tremendous power."),
+    (2, 4): ("Only Human", "Cyborg believes that his robotic limbs have their limit in strength. He gets a chance to prove it when it falls to him to rescue the rest of the Titans from an enemy robot."),
+    (2, 5): ("Fear Itself", "After the Titans watch a horror movie, Raven refuses to admit that she's scared. Suddenly, weird things start happening in Titans Tower."),
+    (2, 6): ("Date with Destiny", "Killer Moth has amassed a large force of insects. He'll destroy the city with them unless Robin takes his daughter to her dance."),
+    (2, 7): ("Transformation", "Starfire's growing up and going through changes. She tries to disguise her appearance fearing her friends won't approve of her; when that fails, she tries to run away, but the Titans come after their friend."),
+    (2, 8): ("Titan Rising", "Terra returns claiming to have more control over her powers. Slade unleashes giant drill worms to sink Titans Tower."),
+    (2, 9): ("Winner Take All", "Robin, Beast Boy, and Cyborg compete in a \"Contest of Champions\" against other super powered males. The Grand Master promises the winner will receive a prize."),
+    (2, 10): ("Betrayal", "Terra takes Beast Boy on a date just as Slade launches an attack on the Titans. Terra's loyalties are revealed."),
+    (2, 11): ("Fractured", "Larry, Robin's double, from a different dimension arrives and causes havoc."),
+    (2, 12): ("Aftershock: Part 1", "Slade and Terra attack the city. The Titans try to stop them, but Terra knows their strengths and weaknesses."),
+    (2, 13): ("Aftershock: Part 2", "While Terra begins to subconsciously reconsider her betrayal of the Titans and her alliance with Slade, the disillusioned team regroups to counter attack."),
+    (3, 1): ("Deception", "When the Titans find out Brother Blood has an academy for young super villains, Cyborg goes undercover to find out more about the operation."),
+    (3, 2): ("X", "Someone has stolen the Red X suit and is planning on powering it up. Can Robin stop his own creation?"),
+    (3, 3): ("Betrothed", "Starfire heads back to her home planet for her marriage. The Titans follow her."),
+    (3, 4): ("Crash", "When Cyborg becomes infected by a computer virus, the Titans turn to Gizmo for assistance."),
+    (3, 5): ("Haunted", "The Titans set out to stop Slade, who has mysteriously returned. The main problem: Robin is the only one who can see him."),
+    (3, 6): ("Spellbound", "Raven becomes obsessed with helping to free an ancient magician trapped in a spell book."),
+    (3, 7): ("Revolution", "Mad Mod has taken Robin's youth for his own and has hypnotized the whole country into thinking that the American Revolution never happened."),
+    (3, 8): ("Wavelength", "Aqualad asks the Titans for help when Brother Blood creates a new underwater fortress using Cyborg's technology. Cyborg takes it personally."),
+    (3, 9): ("The Beast Within", "Beast Boy takes flack about not being tough enough. Exposure to some chemicals sparks a change in him, but maybe not for the better."),
+    (3, 10): ("Can I Keep Him?", "Beast Boy has been secretly keeping one of Killer Moth's insects as a pet and asks Starfire to help hide him from the others. But Starfire becomes too attached."),
+    (3, 11): ("Bunny Raven or How to Make a Titanimal Disappear", "Raven and the Titans are sucked into Mumbo's hat, where they play by his rules."),
+    (3, 12): ("Titans East: Part 1", "Aqualad, Bumblebee, Speedy, and Mas y Menos make up Titans East. They ask Cyborg for assistance in taking down Brother Blood."),
+    (3, 13): ("Titans East: Part 2", "Cyborg calls the Titans for help when Brother Blood turns Titans East against him."),
+    (4, 1): ("Don't Touch That Dial", "When Control Freak transports himself into the television, the Titans must follow him through 500 channels of danger."),
+    (4, 2): ("The Quest", "After failing to beat a skilled martial artist criminal, Robin goes on a quest to find the \"True Master\" to improve his skills."),
+    (4, 3): ("Birthmark", "The Titans try to figure out why Raven despises her birthday while Slade mysteriously returns from the dead."),
+    (4, 4): ("Cyborg the Barbarian", "Cyborg gets transported into the past. With no way to recharge his cybernetic parts, he must learn to adapt to his new situation."),
+    (4, 5): ("Employee of the Month", "Beast Boy wants a moped, but can't afford one. So he gets a job at a fast food restaurant and stumbles on to an alien plot."),
+    (4, 6): ("Troq", "The Titans team up with an alien hero to fight a mechanical menace, but fail to notice his prejudice towards Starfire."),
+    (4, 7): ("The Prophecy", "Slade returns and forces Raven to admit her role in the coming apocalypse to her friends."),
+    (4, 8): ("Stranded", "The Titans go to a space station and get attacked by a monster. Their ship gets damaged and the Titans find themselves separated and stranded on a planet."),
+    (4, 9): ("Overdrive", "The Titans battle a thief who can duplicate himself. Cyborg upgrades his system with a faster processor."),
+    (4, 10): ("Mother Mae-Eye", "The Titans come under the spell of Mother Mae-Eye, who only wants to take care of them... forever."),
+    (4, 11): ("The End: Part 1", "The end of the world has come. The Titans try to keep Raven from opening the portal to release Trigon."),
+    (4, 12): ("The End: Part 2", "Slade teams up with Robin to find Raven while the rest of the Titans distract Trigon."),
+    (4, 13): ("The End: Part 3", "Cyborg, Starfire, and Beast Boy fight Trigon to give Robin time to locate Raven. Robin finds an unexpected ally in his quest. Even when they find Raven, she's been changed. Will she have the power to stop Trigon?"),
+    (5, 1): ("Homecoming: Part 1", "The Titans receive a distress call from Beast Boy's former team, the Doom Patrol."),
+    (5, 2): ("Homecoming: Part 2", "Beast Boy joins the Doom Patrol in trying to stop the Brain's quantum generator."),
+    (5, 3): ("Trust", "Madam Rouge tries to gain Hotspot's trust in order to snag his Titans communicator."),
+    (5, 4): ("For Real", "Control Freak attempts to get revenge on the Titans. Unfortunately the Titans are out of town and left Titans East in charge."),
+    (5, 5): ("Snowblind", "The Titans get a distress call from Russia. They encounter Red Star, a super powered outcast and a creature that thrives on radiation."),
+    (5, 6): ("Kole", "While pursuing Dr. Light, the Titans stumble across a prehistoric jungle in the middle of the arctic. They make friends with a young girl named Kole and her friend Gnarrk."),
+    (5, 7): ("Hide and Seek", "Raven is forced to babysit three super-powered infants while she takes them to a safe place from the Brotherhood of Evil. Unfortunately, Monsieur Mallah is in pursuit."),
+    (5, 8): ("Lightspeed", "To impress the Brotherhood of Evil, the H.I.V.E. Five attempt to deal with their new opponent, Kid Flash."),
+    (5, 9): ("Revved Up", "A thief manages to steal Robin's personal briefcase. He challenges the Titans to a race. Whoever wins the race gets to keep the briefcase."),
+    (5, 10): ("Go", "Gordanian slavers transport Starfire toward their home world. She escapes and causes havoc on Earth, and Robin and other young heroes arrive to stop her. The origin of the Titans."),
+    (5, 11): ("Calling All Titans", "By using the Titans communicator, the Brotherhood of Evil tracks down all of the Titans around the world."),
+    (5, 12): ("Titans Together", "The Brain and his army have managed to capture or neutralize many Titans and their honorary members. Beast Boy leads the few remaining honorary members in a desperate attempt to free the captives and stop The Brain once and for all."),
+    (5, 13): ("Things Change", "Terra is back but she doesn't seem to remember anything. Beast Boy becomes obsessed with helping her."),
+}
+
+# Totally Spies! on Fizz: IMDb episode list S1-S7 (Taqi, Dec 2026; IMDb = air order, which the feed's
+# numbers follow; TMDB's names run one behind and its S2 E10+ texts are wrong). Tidied: quotes, WOOHP,
+# typos, ': Part N'. "--" and spaced " - " are handled later by _tidy_text / _em_dash.
+TOTALLY_SPIES = {
+    (1, 1): ("A Thing for Musicians",
+        "The spies go undercover as the opening band on overnight pop-sensation Ricky Mathis' world tour in order to investigate what's making his fans act so strange. They eventually discover that Ricky's fans are being hypnotized by his music -- music that Sebastian (a bitter, ex-guitar playing record exec) has engineered in order to create an army of lyric-following zombies."),
+    (1, 2): ("The New Jerry",
+        "The girls arrive at WOOHP to find that Jerry has retired. In his place is Mac Smit -- a handsome, charismatic, intelligent, cool, thirty-something who Sam develops a bit of a crush on. When strange things start to happen (the credit card Mac gave them turns evil, the car he lent them explodes) the girls deduce that someone is after Mac."),
+    (1, 3): ("The Get Away",
+        "Experiencing burn out and fatigue from their incessant spy missions, the girls are pleasantly surprised when Jerry sends them on vacation to Hawaii. Unfortunately, when the girls arrive at their vacation destination, they immediately become embroiled in a mystery involving the disappearance of volcano researchers on the island."),
+    (1, 4): ("Stuck in the Middle Ages with You",
+        "The spies chase a villain back into the past to stop him from using modern technology to change history."),
+    (1, 5): ("Child's Play",
+        "An evil toy maker dispatches his mind controlling toys to adults of the world to turn them into children."),
+    (1, 6): ("The Eraser",
+        "The girls head off to Bora Bora to investigate the strange \"blob creatures\" that have emerged from the ocean and literally sucked the memory out of the heads of the world's top ten scientists."),
+    (1, 7): ("The Fugitives",
+        "The spies show up at WOOHP for what they assume will be another standard mission, but are shocked when they are shown surveillance footage of themselves robbing a bank! WOOHP agents take the girls into custody and incarcerate them in a state-of-the-art holding cell."),
+    (1, 8): ("Abductions",
+        "The spies are on the trail of a villain who is abducting the greatest minds of the world. The spies make the connection that the people being abducted are experts in the same subjects that their tests at school are based on."),
+    (1, 9): ("Model Citizens",
+        "The spies are sent on a mission to investigate a rash of model abductions. Clues lead the girls to a sinister international modeling agency run by an evil woman who has created a frightening, high-tech device that extracts the \"perfect features\" from its subjects -- exchanging them with unattractive features from her less-than-perfect models."),
+    (1, 10): ("Spy Gladiators",
+        "The spies enter a \"Survivor\" type game show to investigate missing contestants. They quickly find out that the show's \"simulated\" combat is anything but simulated."),
+    (1, 11): ("Silicon Valley Girls",
+        "A computer geek turns his mega-computer against those who have wronged him. It's up to the spies to stop the computer before it carries out plans for mass destruction."),
+    (1, 12): ("Queen for a Day",
+        "The girls travel to the African Nation of Lyrobia to investigate a strange kidnapping attempt against that country's Queen Tassara -- a kidnapping attempt with an anti-gravity ray!"),
+    (1, 13): ("Shrinking",
+        "In the world mysteriously began disappearing monuments and works of art - they are reduced in size, and sometimes even with people. Spies need to find out who is doing it."),
+    (1, 14): ("Aliens",
+        "Spies try to find out who is engaged in kidnapping. And suddenly they find the captured alien spacecraft, and a new friend helps them to rescue Sam, Clover and captured aliens."),
+    (1, 15): ("Wild Style",
+        "The world began to disappear cruise liners. Spies need to find out who is behind this. With the help of a strange tunnel, they arrived on the island, where the girls attacked the strange beasts."),
+    (1, 16): ("Black Widows",
+        "Spies sent to the support team search mission \"Bees.\" At one competition they notice command \"Black Widow,\" which stands with the same number as the \"Bees.\""),
+    (1, 17): ("Spies vs. Spies",
+        "Jerry no longer requires the services of spies as to work out the last spy who disappeared seven years ago. But soon the girls discover that the old spies are up to something."),
+    (1, 18): ("Evil Boyfriend",
+        "Sam is in love and holds the object of love all the time. But he only uses her love to learn invisibility formula, then to arrange the kidnapping of the president. While Sam communicates with her boyfriend her friends bored by her and their friendship is held by a thread."),
+    (1, 19): ("Game Girls",
+        "All across the globe, a strange blue flash makes top athletes disappear in broad daylight. The spies discover that the athletes are downloaded into a sinister computer game as highly realistic characters."),
+    (1, 20): ("A Spy Is Born: Part 1",
+        "The producer is engaged in theft of stars. He wants to take them in his film on a desert island, which placed traps at every turn. Alex pretends to be an actress and tries to free prisoners actors."),
+    (1, 21): ("Passion Patties",
+        "A sinister cookie manufacturer creates a highly addictive cookie which makes all who eat it severely overweight."),
+    (1, 22): ("Soul Collector",
+        "In one of the American schools is something strange. Students of this institution invariably became winners of a variety of events, and then suddenly for unknown reasons, they demonstrate exactly the opposite results. The girls will be reincarnated as a history teacher, trainer and chef, to infiltrate the school and find out the causes of what is happening."),
+    (1, 23): ("Malled",
+        "Stores are beginning to be attacked strange people who hate buyers. Spy travel to a mysterious island to find out who is behind this."),
+    (1, 24): ("Do You Believe in Magic?",
+        "With the auction stolen valuable antiques. Spies will know who is behind this. But in the course of the mission, they are faced with a kind of magician, who sought to return belonging to himself."),
+    (1, 25): ("Ice Man Cometh",
+        "The world comes the ice age, and people are freezing. Spy urgent need to find out who decided to destroy all of humanity."),
+    (1, 26): ("Man or Machine",
+        "The spies are sent on a mission to observe the strange behaviours of world leaders who start to make wrong decisions. In the subplot, Alex and Clover say that Sam is too serious and not funny."),
+    (2, 1): ("Starstruck",
+        "When the spies find out that Tad Baily, one of their favorite soap opera stars, is missing - they freak! They call Jerry and demand to be WOOHPed. Jerry, of course, tells them that finding Tad hardly qualifies as an international crisis, let alone a WOOHP mission. \"Look, Jerry -- we've done a lot for you in the past, now it's time for you to do your part.\" Jerry reluctantly agrees to let the girls use WOOHP resources to find the soap star. Investigation of the soap set suggests that Tad was abducted -- possibly by international spies! The girls follow a trail of clues which takes them around the globe. Ultimately, the villain turns out to be an obsessed fan who has confused fantasy with reality. She abducted Tad to help him defeat his arch-nemesis on the soap show. In a b-story, Clover gets an agent to help launch her acting career."),
+    (2, 2): ("I Want My Mummy",
+        "The spies travel to Egypt to investigate strange occurrences at a pyramid. They unravel an evil archaeologist's plot to resurrect an ancient Egyptian curse that would give the man eternal power as well as the ability to summon mummies as his minions. In a b-story, Clover \"finds\" Mandy's prized diamond ring and struggles with the dilemma of whether or not to give it back."),
+    (2, 3): ("Evil Hair Salon",
+        "The girls investigate an evil hair salon owner that is using a \"special formula\" to grow her clients' hair to massive proportions (in order to make fabulous wigs). The only problem is, the formula is sucking the life out of the customers in the process. In a b-story, the girls try and plan a surprise birthday party for Jerry."),
+    (2, 4): ("The Yuck Factor",
+        "An evil villain shrinks himself down to microscopic size and enters Jerry's body, controlling his brain and forcing him to do evil things."),
+    (2, 5): ("It's How You Play the Game",
+        "When the team from tropical Zanzibar begins sweeping the winter Olympics, the girls are sent in to investigate. What they discover is an evil coach who's engineering super-athletes by injecting dangerous, performance enhancing hormones into their bodies! Can the girls stop him and save the Zanzibar athletes before they \"break down?\" In a b-story, the girls fight over a dreamy new boy at school named David."),
+    (2, 6): ("Here Comes the Sun",
+        "The spies investigate a former beach bunny beauty queen who devises a device which selectively intensifies the sun's rays on certain parts of the world - thereby, subjecting those people to severe heat and sun. The villain then sells her 2000 SPF sun block to those affected. In a b-story, Mandy and Clover compete to be the object of David's new art exhibit."),
+    (2, 7): ("Green with N.V.",
+        "When men all over the world abruptly and unexpectedly leave their wives, the spies are called in to investigate. What they discover is Possession, a new French perfume created by Natalie Valentine. The perfume's secret ingredient? Natalie Valentine's pheromones. Rejected as a teen, N.V.'s seeking revenge by making every man in the universe worship her. Can the spies stop her before she crop-dusts the world with her \"possessive\" scent? In a b-story, each of the girls secretly ask David to a Sadie Hawkins dance -- even though they vowed not to."),
+    (2, 8): ("Boy Bands Will Be Boy Bands",
+        "The Spies investigate the hottest new pop band, Teensicle, when several band members begin to mysteriously disappear. When the band members resurface seemingly safe and sound, the spies detect strange changes in their personalities. It turns out a group of washed up pop stars are stealing the current pop stars faces in order to revive the has-been's careers. In a b-story, Mandy gets a \"cool\" tattoo and claims that Alex isn't cool enough to attend her pool party. Alex wrestles with the dilemma of whether or not to get a tattoo so that she will be perceived as cool."),
+    (2, 9): ("I, Dude",
+        "When tsunamis begin to wipe out tourist spots/resort areas all over the world, WOOHP sends in the spies. What they discover is that the tsunamis are man-made - an evil plot by ex-surfer Frankie Dude to restore the beaches to their natural state and original \"surfability.\" In a b-story, Sam goes on a hunger strike to protest the school cafeteria's firing of lunch lady Mrs. Muckle in favor of an automated system. Really, she just wants to impress David."),
+    (2, 10): ("Mommies Dearest",
+        "It's Mother's Day and the spies decide to take their moms to an exclusive spa to celebrate. Once they get there, however, the girls notice that their moms have begun to act quite strangely. In fact, it quickly becomes apparent to the spies that their moms are trying to kill them. It turns out that their moms are being controlled by the spies' old foe, Tim Scam. Can the girls stop Scam and save their mommies in time to enjoy some spa time? In a b-story, Jerry goes to England to spend Mother's Day with his mum."),
+    (2, 11): ("Zooney World",
+        "When the children of the world start to disappear, the spies uncover a sinister television show and a host who is training the children to take over the adult world. In a b-story, Clover somehow has to complete her mission while being grounded to her bedroom."),
+    (2, 12): ("First Brat",
+        "The girls are assigned babysitting duty at the White House for the President's 11-year-old daughter, Madison. At first Madison seems to be a perfect angel, but, as soon as her dad is out of sight, she turns into a major brat. The spies wish the \"First Brat\" would disappear - until she actually does! Can they save Madison from kidnappers and get her back to the White House before the President comes home? In a b-story, Jerry goes on a fishing trip with the President and vies for a new job at the White House."),
+    (2, 13): ("W.O.W.",
+        "Ariel is the leader of W.O.W. - \"Women of Wrestling,\" a vicious wrestling troop made up of a race of ancient, deadly, tall, and strong warriors! Armed with the \"Amulet of Sisterhood,\" which contains a very old and powerful stone from the early days of the world, Ariel plans to enlarge her army of female warriors to take over the world. In a B-story Clover goes to great lengths to join a boys-only club only to find out the club is dedicated to worshiping Mandy."),
+    (2, 14): ("Stark Raving Mad",
+        "The spies' old nemesis, Mr. Sebastian, is holding extreme underground raves in Beverly Hills. At the raves, his specially engineered music is inciting the ravers to destroy whatever venue they are having the rave in or at. It turns out Sebastian is targeting all the places the spies hold near and dear - the mall, museum, their school. In a B-story Alex breaks a mirror and is convinced she's cursed."),
+    (2, 15): ("S.P.I.",
+        "A new agency of super spies who call themselves SPI (Super Protection International) keep beating Sam, Alex, and Clover to the scene of major international crimes. Each time, the members of SPI save the day just as the Spies arrive. They take all the credit and are getting a lot of publicity. The public loves them. WOOHP is forced to shut down. Eventually, Sam discovers that the bad guys, who SPI captures, and the events they have been saving the world from, have been caused by none other than... SPI!!! Sam, Alex and Clover must figure out how to stop them, and in the end, it's a face to face show down of WOOHP vs. SPI. In a b-story, Alex and Clover try to get jobs at a new, exclusive mall store called Chic Boutique."),
+    (2, 16): ("Animal World",
+        "A sinister zoologist, appalled by the world's treatment of zoo animals, devises a scheme to increase animal intelligence in hopes of making them the dominant species of the world. It's up to the spies to stop the villain and the animals before they put all humans in cages. In a B-story Clover finally lands a date David only to find it conflicts with the WOOHP company picnic."),
+    (2, 17): ("Nature Nightmare",
+        "The spies are sent into the woods to investigate a missing film crew only to find that an evil botanist has engineered giant, intelligent, venus flytrap-like trees that feed on humans. The girls must battle the evil trees and free the missing people from their pods before they're \"digested!\" In a B-story, Clover tries to prove she's not high maintenance to impress an extreme sport boy."),
+    (2, 18): ("Alex Quits",
+        "When Alex screws up on several WOOHP missions, she begins to seriously doubt her spying abilities. Then, when Jerry introduces the girls to Britney -- a pretty, smart, sweet, spy-in-training who's been assigned to help them on their next mission -- Alex only feels worse. In fact, she thinks she's on the verge of being replaced. When she screws up again and lets a villain (who's invented a device that literally slows people down) escape, she decides to quit WOOHP altogether. In a b-story, Alex does an extra credit project for science class (about molecules) that helps her stop the bad guy, save her girlfriends and gain her confidence back."),
+    (2, 19): ("Totally Switched",
+        "The spies are sent to England to investigate abrupt (and very strange) changes in important people's personalities. What they discover is that an evil psychiatrist, Dr. Gray, is \"switching\" the personalities of his patients so that they can stop complaining and learn to \"walk in each others\" shoes.' Can they stop him before he \"switches\" the personality of the President of the United States with that of a rodeo clown? In a b-story, Clover wins a guest VJ spot on the Z-Channel alongside teen hearthrob Anson Carter... and Jerry finds out he's going to be knighted by the Queen of England. Of course, their personalities are \"switched\" by the evil doctor, making their shining moments a little... awkward."),
+    (2, 20): ("Ski Trip",
+        "The spies' class ski trip turns into a disaster when Mandy ends up being the girls' roommate. To make matters worse, an old nemesis, Dr. Gelee, from the \"Ice Man Commeth\" episode, breaks out of jail and tries to do the spies in. When Gelee accidentally abducts Mandy (thinking she was Clover) it's up to the spies to put their personal feelings for Mandy aside and save her life as well as their own vacation."),
+    (2, 21): ("The Elevator",
+        "The spies are called away from a movie date-night at the mall to stop an intruder at the nearby Internal Office Of Information. When they attempt to stop the bad guy from stealing important government documents, he tricks them into following him into the building's elevator - then he promptly escapes out the roof hatch and cuts the elevator's cable, leaving the spies in quite the precarious situation. With no compowders, no gadgets and no hope, the spies prepare for their demise, reminiscing about their days as WOOHP agents. In a b-story, Clover cons Alex and Sam into going on a triple date with her. Alex and Sam are less than thrilled when they discover that Clover gets to date quarterback-cutie Duncan Marcus, but they're stuck with his two dorky brothers - Drew Marcus and Marcus Marcus."),
+    (2, 22): ("Matchmaker",
+        "When mysterious new computerized dating booths start to show up at various hangouts around Beverly Hills, Sam and Alex think it might be a fun way to find dates for the upcoming school dance. But when Sam and Alex (as well as most of the other girls at Beverly High) start to go overboard and devote themselves entirely to their new computerized soul mates, it's up to Clover to investigate. It turns out that a young man with the ability to change his appearance is dating all of the girls who used his dating booths. Clover takes it upon herself to expose the culprit and save her friends from broken hearts."),
+    (2, 23): ("Brain Drain",
+        "Sam wins a spot on the hot new game show, \"The Main Brain.\" The girls blame her easy defeat on stage fright - that is, until the following day, when Sam begins to lose her memory. Investigation by Alex and Clover reveals that game show host Wink Weatherdale is stealing his contestants brainpower and putting it into the mind of his waitress-girlfriend, Margie so that they can dominate the airwaves and eventually the world. Can the girls get Sam's brainpower back before she becomes a total vegetable? In a b-story, Sam tutors a science-class hunk named Zack."),
+    (2, 24): ("Fashion Faux Pas",
+        "Fashion designer Helga Von Guggen (from \"Wild Style\") is back -- and this time she wants revenge. With \"Mystique,\" her new line of hip clothing, she plans on \"squeezing\" her way back to the top of the fashion industry heap - literally. You see, her form-fitting duds are rigged to \"suck the life\" out of anyone who dares to wear them - including Alex, Sam and Clover. Can they free themselves from their \"killer outfits\" and stop Helga before she takes out fashion victims around the world? In a b-story, Sam becomes dependant on her mall psychic buddy, Tiresias."),
+    (2, 25): ("Toying Around",
+        "A high-tech toy manufacturer uses military microchips to make his action figure toys more realistic. Unintentionally the toys start to think for themselves and are bent on world domination. In a B-story, Clover gets a new boy toy who caters to her every whim."),
+    (2, 26): ("A Spy Is Born: Part 2",
+        "The evil filmmaker Lumiere kidnaps Alex and forces Clover and Sam to star in his new spy movie if they ever want to see her alive again. Sam and Clover must unravel a series of clues and dodge danger while Lumiere films them. In the b-story, Sam tries to uncover the mystery of her \"secret admirer.\""),
+    (3, 1): ("Physics 101 Much?",
+        "Sam, Clover and Alex begin gathering intelligence in an attempt to track down a mysterious thief who has been stealing high-tech gadgetry."),
+    (3, 2): ("Freaky Circus Much?",
+        "When people in the Toronto area are suddenly reported missing, Jerry puts the girls on the case. Their investigation leads them to a strange new traveling circus - a circus filled with all kinds of extraordinary things."),
+    (3, 3): ("Computer Creep Much?",
+        "An evil computer software designer -- think Bill Gates, but not quite so evil, has developed a computer virus that turns anyone exposed to it into loyal, zombified followers."),
+    (3, 4): ("Space Much?",
+        "The spies are sent to investigate the unusual fall of very large, very fast meteorites around the world."),
+    (3, 5): ("Evil Coffee Shop Much?",
+        "Das Coffeehaus, a brand new, coffee chain, opens its doors. When patrons are suddenly reported missing, Jerry sends the girls to investigate, where they find out the owner's plot is to flood Vancouver with coffee."),
+    (3, 6): ("Forward to the Past",
+        "When the spies can't find the WOOHP building, they discover that a villain has traveled back in time to persuade a young Jerry to team up with him to start a different kind of WOOHP - the World Organization Of Hurting People."),
+    (3, 7): ("Planet of the Hunks",
+        "A rich and powerful princess (that's \"princess\" in the \"spoiled-brat\" way, not in the \"royal\" way) is abducting hunky men (top athletes, models, etc.) from around the world to keep in her \"human zoo\" for her own amusement."),
+    (3, 8): ("Morphing Is Soooo 1987",
+        "A former villain that the spies once thwarted, Tim Scam, is bent on getting revenge against them. To carry out his plan, he's built a \"morphing robot\" (think T-2), that can effortlessly take on the appearance of any living human."),
+    (3, 9): ("The Incredible Bulk",
+        "When serious exercise aficionados the world over start behaving strangely (i.e., they grow enormous muscles, strangely colored skin, super-human strength and seriously uncontrollable tempers), Jerry puts the girls on the case."),
+    (3, 10): ("Super Nerd Much?",
+        "Arnold accidentally comes into possession of a magic stone that siphons peoples' coolness (turning them into total nerds) and turns Arnold into a total hottie."),
+    (3, 11): ("Dental? More Like Mental",
+        "A bitter formerly world-renown dentist is bent on revenge against those who destroyed his practice. Armed with bizarre dental equipment, he turns his victims into dental disasters - including the spies. In a B-story, Mandy goes broke."),
+    (3, 12): ("Escape from Woohp Island",
+        "When Jerry WOOHPs the girls right in the middle of a homegrown mani-pedi, they know it must be serious... and it is. Jerry informs the spies that fellow teen spy hottie Britney has crashed in a WOOHP chopper on a remote island in the middle of the ocean."),
+    (3, 13): ("Scam Camp Much?",
+        "The spies investigate a strange affliction where numerous talented teens (dancers, skateboarders, singers, etc.) mysteriously have lost their abilities. The spies trace the phenomenon to a talent camp, where teens go to further hone their skills."),
+    (3, 14): ("Evil G.L.A.D.I.S. Much?",
+        "It's X-Mas time and WOOHP is hosting its annual holiday party. The girls are seriously bummed because, like all WOOHP parties, it's a mandatory event - and even more boring than expected. But, like all things WOOHP, the boredom doesn't last long."),
+    (3, 15): ("Super Agent Much?",
+        "When Sam and Alex notice that Clover isn't pulling her weight on missions, they confront her about it. \"Can I help it if my very full social life happens to spill into my spy life?\""),
+    (3, 16): ("Evil Airlines Much?",
+        "When a brand new, super-chic, super-fast airlines debuts (think Concord only waaay cooler), Clover is totally stoked - because she just won a contest to fly on the plane's maiden voyage!!!"),
+    (3, 17): ("Creepy Crawly Much?",
+        "When secret government installations are being invaded by mysterious unseen forces, the spies are sent to investigate."),
+    (3, 18): ("Truth or Scare",
+        "At school, the spies, thanks to Mandy, get roped into playing the latest game, \"Reality or Risk\" (a variation of the classic \"Truth or Dare\"). When Alex chooses \"reality,\" she's asked to reveal who her best friend is."),
+    (3, 19): ("Feng Shui Is Like Sooo Passe",
+        "The girls arrive at WOOHP to find things looking, well, different... pleasant... calming. Then Jerry reveals that it's all thanks to YinYang, WOOHP's brand new Feng Shui guru!"),
+    (3, 20): ("Evil Valentine's Day",
+        "The girls are shocked when Jerry WOOHPs them and announces that he's getting married! Married!?! Hel-lo, the girls didn't even know Jerry was dating anyone!"),
+    (3, 21): ("Halloween Is, Like, So Pagan",
+        "Clover is stuck babysitting Chucky, the obnoxious son of her Mom's best friend, on Halloween night, but luckily she's able to rope Sam and Alex into hanging out with her so it won't be such a drag."),
+    (3, 22): ("Power Yoga Much?",
+        "A hot new yoga instructor is gaining popularity, along with hordes of intensely committed followers. As this almost cult-like group tries to recruit more followers through the use of force, the spies are put on the case."),
+    (3, 23): ("Head Shrinker Much?",
+        "A villain who wants to be the most evolved, advanced person on the face of the planet invents a crazy device which physically shrinks peoples' brains, causing them to regress to a more primitive state. Essentially, he's turning everyone into cave men."),
+    (3, 24): ("Evil Promotion: Part 1",
+        "Jerry summons the girls and (after explaining that his mum is coming to visit) informs them that they're being promoted! They shall officially leave their junior spies days behind them and join the ranks of WOOHP's most elite secret agents, which means more danger, more responsibility and more missions!"),
+    (3, 25): ("Evil Promotion: Part 2",
+        "The girls find themselves between a rock and a hard place. There's no way they're taking out Jerry... and at the same time, they've got to save Dean. And to make matters worse, Terence is watching their every move!"),
+    (3, 26): ("Evil Promotion: Part 3",
+        "The girls uncover the identity of their savior, Jerry! The foursome redouble their efforts to stop Terence and his evil plot... but what is his plot and what is the Spy Droid Project?"),
+    (4, 1): ("The Dream Teens",
+        "Terrence other villains organized community that was named L.U.ZH.A. Clover and Mendi can not decide - whose place the photo on the cover of the magazine. Both girls went out beautifully, so their images are combined into a single photo."),
+    (4, 2): ("Futureshock!",
+        "With the help of a time machine built Dzherry, spies are in the future, where the world is ruled by Mendi. Mendi nail breaks in training. David invited her to participate in a TV show, and she agrees."),
+    (4, 3): ("I Hate the Eighties",
+        "Gas Boogie his weapon back in the eighties residents. Spy can only hope for Dzherry because they have kids."),
+    (4, 4): ("The O.P.",
+        "Spies had an accident next to the O.P, decided to look for help in the city. But suddenly they discover that the inhabitants of O.P. very strange behave. Clover decides to find a guy using electronic a matchmaker."),
+    (4, 5): ("Alex Gets Schooled",
+        "Alex is sent to Dorsal Academy in England after getting all Fs in her report card when it was inadvertently switched with Mandy's report card, only to find out that the principal plans to turns everyone into dolphins! After Sam and Clover have rescued Alex, it's revealed that Alex's grades were really As and Bs and the person who got all Fs was Mandy! In the b-story, Jerry moves to spies' house when the bugs attacked his house. Villain: Principal Sharminston."),
+    (4, 6): ("Mime Your Own Business",
+        "A mime plans to turn everyone into silent mimes with his accordion after a failed performance in order to get revenge, another way to stop Alex from telling Sam & Clover's secrets! In the b-story, Sam and Clover are mad because Alex tells their secrets. Villain: Jazz Hands."),
+    (4, 7): ("Attack of the 50 Foot Mandy",
+        "It's that magical time of year again - time to crown the new Miss Beverly Hills. Among this year's hopeful contestants are Mandy and Clover. In order to get that extra winning edge, both Mandy and Clover unwittingly decide to get a special full-body makeover that promises to make their hair, smiles, eyes and even their attitudes bigger. But as they are getting their treatment, a shadowy figure sneaks into the spa and puts a microchip into Mandy's machine. At first, Mandy is pleased with the results of her treatment which seems to have worked better than Clover's. She doesn't realize it at first, but as she gets larger and larger, she can't deny what's happening to her. As the spies start to investigate a rash of disappearances among Miss Beverly Hills contestants, they find out that Mandy, who has now grown nearly fifty feet tall, is behind the crimes! They also discover that along with becoming bigger physically, Mandy's meanness has also become magnified--and in an effort to win the competition, she decided to take out the other contestants. It's revealed the shadowy figure is Smalls! The spies save the contestants and Mandy attacks the spies. Smalls arrives and turns Clover into a giantess. As Clover and Mandy are fighting, Sam and Alex defeat Smalls and return Clover and Mandy to their normal size. In a b-story, Clover tries out an entire litany of ridiculous talents to find something she's good at so she can win the talent portion of the Miss Beverly Hills competition. Villain: Mandy (Diminutive Smalls)."),
+    (4, 8): ("Evil Jerry",
+        "Tim Scam sends Jerry his favorite chocolate containing Terence's DNA to turn him evil! It's up to spies to save the day. At the end of episode Helga Von Guggen, Tim Scam, and Myrna Beesbottom were arrested. In the b-story, Mandy and her cronies create the spy club. Villain: Terence Lewis (L.A.M.O.S.)."),
+    (4, 9): ("0067",
+        "Jerry is invited to work for a spy film. But what he doesn't know is the director is L. re in disguise and he plans to take revenge on all the other producers for refusing his film! In the b-story, while Jerry is absent, the spies must rule the WOOHP. Villain: Marco L."),
+    (4, 10): ("Arnold the Great",
+        "Following a humiliation in the lunchroom, Arnold is left depressed. That night, as they watch someone breaking into an armored van, Arnold dressed as a superhero appears, and attempts to capture the man. The van seals, and drives off a cliff. Sam, Clover, and Alex save Arnold beforehand, and make him swear to keep their identities secret. Geraldine Husk appears after the spies leave, and gives Arnold a utility belt. The next day, Arnold's superhero alter ego has been reported saving people, but the device is secretly brainwashing Arnold to destroy the spies. In a b story, Alex finds a stray puppy, and looks after him, as she attempts to find the owner. Villain: Geraldine Husk."),
+    (4, 11): ("Mani-Maniac Much?",
+        "Abducted all the ladies who visited one of the nail salons. Spies need to know - whose hands the case. Mandy and Clover are vying for that photo of their manicured nails placed on the cover of the magazine."),
+    (4, 12): ("Déjà Cruise",
+        "Dzherry sent spies to relax on a cruise ship, all of a sudden they have to experience the same events over and over again. Spy dream relax. After completing the mission once they realized - truly relax only at home."),
+    (4, 13): ("Evil Bouquets are So Passe",
+        "The girls must save the world's men from the clutches of Violet Vanderfleet, a jaded Dutch woman who wants all men dead."),
+    (4, 14): ("Evil Heiress Much?",
+        "In the world disappear rich. Spies sent to the house of the future potential victims. But it turns out this is not the innocent lamb. Sam came out against luxury and wealth. It turns out that this is not true."),
+    (4, 15): ("Sis-KaBOOM-Bah",
+        "After listening to a CD with the movements of the support teams, the girls become puppets running villain trying to escape from prison. Mandy and Clover are vying for the position of cheerleader group support. However, as the cheerleaders chose Arnold."),
+    (4, 16): ("Evil Ice Cream Man Much?",
+        "The seller of ice cream tries to drown the city, determined to avenge his reluctance to buy its products. Spy manages to stop him, but now a new attack - the city is moving a mountain of ice cream. Alex broke the mirror, and now believes that it offers some misfortune. And what do you think, what happens."),
+    (4, 17): ("Beauty Is Skin Deep",
+        "With strange makeup on the faces of spies forever fixed smile, melancholy or sadness. Clover is trying to flirt with one of the guys. However, nothing comes out."),
+    (4, 18): ("Like, So Totally Not Spies: Part 1",
+        "Alex, Clover and Sam bought a beautiful bracelet. But wearing them, the girl forgot everything related to espionage affair."),
+    (4, 19): ("Like, So Totally Not Spies: Part 2",
+        "Jerry tried to find out what happened with the spies. But he was kidnapped. Girls are sent to him. They understand that the only Jerry help them."),
+    (4, 20): ("The Suavest Spy",
+        "Spies need to catch a bandit, who can not catch. He was gallant, and is very beautiful, of course, the girls, when they met him forget about everything."),
+    (4, 21): ("Spy Soccer",
+        "Alex plays football in the women's team. But the insidious plans of the coach."),
+    (4, 22): ("Spies on the Farm",
+        "Spies are on the farm. Someone turns the inhabitants into dangerous types of vegetables."),
+    (4, 23): ("Spies in Space",
+        "One of the musicians was lost during the attack of aliens in space. Spies have to save him."),
+    (4, 24): ("Totally Busted!: Part 1",
+        "Dangerous virus got to Mendy. Now, Mendy, Keytlin and Dominic began to hunt for Alex, Clover and Sam. Mymy our spies against their work. Girls need to put an end to spying."),
+    (4, 25): ("Totally Busted!: Part 2",
+        "Mandy stole moms Alex, Clover and Sam. Girls are forced to go to the mountains, to save them, but fall in an avalanche."),
+    (4, 26): ("Totally Busted!: Part 3",
+        "Moms Alex, Clover and Sam could not come to terms with the news of the death of their daughters. Jerry decided to try to teach them to spy things, because we must also stop the Mandy with friends."),
+    (5, 1): ("Evil Graduation",
+        "Alex, Clover and Sam gathered for a graduation ceremony. Suddenly, at the festival all fall asleep."),
+    (5, 2): ("Evil Roommate",
+        "Sam settled with a very touchy girl. As it turns out, it is not quite simple. Jerry decided to give the girls a penthouse, so as not to split friends."),
+    (5, 3): ("Evil Professor",
+        "Fee for penthouse is expensive. Alex, Clover and Sam get a job in a cafe. Spy fall behind bars for helping Professor liar."),
+    (5, 4): ("The Granny",
+        "Jerry asks spies to help in the translation of the old prison criminals. However, as a result of loss of alertness girls, older gang of bandits again begins to rob."),
+    (5, 5): ("Another Evil Boyfriend",
+        "Clover began dating Blaine. However, during the meeting all the time there are different incidents. As it turned out, he wants to kill her."),
+    (5, 6): ("Return of Geraldine",
+        "Geraldine returned. She wants revenge spy. Now, as its hostages were Blaine and Clover."),
+    (5, 7): ("Evil Sorority",
+        "While a powerful mind-control chip goes missing, Clover decides she wants to join a sorority. The sorority starts trying to destroy all the other sororities."),
+    (5, 8): ("Evil Gymnasts",
+        "When the Romanian gymnastics team begin to behave like monkeys, the girls have to defeat their coach Nadia."),
+    (5, 9): ("Evil Pizza Guys",
+        "Spy manages to reconcile the two brothers, cooking pizza. As always, it was even worse - brothers became villains, which we must now stop."),
+    (5, 10): ("Evil Shoe Designer",
+        "Disappear famous critics. Alex, Clover and Sam are trying to find out someone is doing."),
+    (5, 11): ("Virtual Stranger",
+        "With the game helmet, Britney plays the role of \"supplier\" in the real world three computer villains, he immediately decided to take it over."),
+    (5, 12): ("WOOHPersize Me!",
+        "Villain, who previously worked in the agency, it is possible to create an army of students Malibu."),
+    (5, 13): ("Evil Hotel",
+        "Villain with star fever could abduct and lock in the underwater hotel of celebrities."),
+    (5, 14): ("Totally Mystery Much?",
+        "Scientists make a startling discovery in the Antarctic--a Yeti-like snow creature frozen in a block of ice! Meanwhile, Jerry informs Sam, Clover and Alex that there have been reports of a strange being terrorizing a posh ski resort. They Meet up with Martin & Diana."),
+    (5, 15): ("Evil Sushi Chef (Jazz Hands' Return: Part 1)",
+        "Someone attacked sushi restaurants. Jazz Henze is on the loose, and Sam start to lie to her friends about her employment in school."),
+    (5, 16): ("Miss Spirit Fingers (Jazz Hands' Return: Part 2)",
+        "With Sam's something going on. Clover and Alex began to follow her and find out that Sam is with Jazz Henz when it is trying to turn in all the memes, undercover."),
+    (5, 17): ("Mime World (Jazz Hands' Return: Part 3)",
+        "Jazz Henze was able to open the park with mimes. To carry out his plan helps him Sam. Alex and Clover have to learn what happens in reality and what their friend over to the forces of evil."),
+    (5, 18): ("Evil Mascot",
+        "Throughout the campus Malibu someone attacks the students. And what is more surprising, all the victims, it's athletes."),
+    (5, 19): ("The Show Must Go On... Or Else",
+        "Clover began taking lessons of theater, deciding to get as many fans as possible. Her boyfriend, whose name is William, with the words of Sam is just a pile of muscle insensitive."),
+    (5, 20): ("Zero to Hero",
+        "Jerry sent spies to fight with the creator of the serum that turns citizens into giants."),
+    (5, 21): ("WOOHP-Tastic",
+        "The long-standing friendship girls collapsing due to the vagaries of Clover, consider the implementation of the dirty work in jobs below their dignity, because she won the main competition WOOHP."),
+    (5, 22): ("So Not Totally Groovy",
+        "Spies sent to the boutique Gpouv carry out the next mission. They are opposed by villains - robots that once already defeated."),
+    (5, 23): ("Ho-Ho-Ho No!",
+        "Spies have not gone on holiday, despite the holidays. Alex, Clover and Sam must at all costs to defeat the villain, stop the unusual snowstorm, find out what kind of objects appeared over the city."),
+    (5, 24): ("Totally Icky",
+        "Spies need to find out who created the dirty tornadoes, floods of junk and huge dusty clubs have appeared in all the cities."),
+    (5, 25): ("Totally Dunzo: Part 1",
+        "When Jerry's mother, Mrs. Lewis, accidentally ingests a concentrated dose of pure evil, she becomes evil. Going under the pseudonym, \"Mr. X,\" she tricks Jerry into selling WOOHP, and replacing them with robots. The girls are stupefied at the sudden turn of events, and when a crime spree begins at the mall, the robots barely react. The girls call Jerry to see what's going on, but he gets kidnapped by the robots."),
+    (5, 26): ("Totally Dunzo: Part 2",
+        "With the help of a special device, the spy manages to destroy the evil of the world, however, it will not work with robots. Call for help, Mrs. Lewis, spy managed to save the world and now finally deserve a good rest."),
+    (6, 1): ("The Anti-Social Network",
+        "Mandy gets a social network called Mandy Book. with 1300 followers. But what does it have to do with frequent waves in the university."),
+    (6, 2): ("Nine Lives",
+        "Strange things began to happen in the world. All the famous sights of the world someone has turned into a place of entertainment for the cats. Spy to find out what happened, how to get everything back to normal, and why in this mission involved Felin Dion, professor of laboratory, which employs Alex."),
+    (6, 3): ("Vide-o-No!",
+        "They began to disappear game developers. Spies sent on a mission, and suddenly fall into a video game."),
+    (6, 4): ("Super Mega Dance Party Yo!",
+        "Dancers disappear. Mysterious Thief leaves traces only the left leg. Alex invited to a dance contest. Have spies there is another neighbor in the penthouse."),
+    (6, 5): ("Pageant Problems",
+        "Berta took from Jerry's access card to a secret laboratory where he conducted experiments with serum youth. Taking the serum, the woman again became young, and then signed up for the \"Miss Universe\" contest. It was found that the serum is unstable and Jerry instructed spies find Berta and bring her to prevent her death. But the woman does not want to lose his title because of what resists spy."),
+    (6, 6): ("Grabbing the Bully by the Horns",
+        "Clover persuades Alex and Sam learn together design. By Alex returns to her favorite - pig Uenki. On Hawaiian beaches strange creatures seen."),
+    (6, 7): ("The Wedding Crasher",
+        "Peril is afoot at Buckingham Palace when the famous American fashion designer Wera Vann creates a deadly robot wedding dress for the new Princess of England. The spies must defeat Wera or the wedding will be a disaster."),
+    (6, 8): ("Celebrity Swipe",
+        "Worldwide Celebrity disappear. They come back in a strange state. Somewhere to disappear their talents."),
+    (6, 9): ("Super Sweet Cupcake Company",
+        "Ever since the grand opening of a new cupcake company, people have been behaving strangely. Could there be a connection between the two?"),
+    (6, 10): ("The Dusk of Dawn",
+        "In Hollywood, there is something strange. From the film in the real world fall into two characters."),
+    (6, 11): ("Dog Show Showdown",
+        "Disappear famous dog. Spies sent to the dog show to find out what happens."),
+    (6, 12): ("Mandy Doll Mania!",
+        "In the world go Mandy doll. But they begin to happen strange things. They come to life and become angry."),
+    (6, 13): ("Evil Ice Skater",
+        "The girls have to find out what happened to several famous figure skaters, and are eventually involved in a mission to defeat Iceolina Hahiki, a teenage Hawaiian figure skater terrorist."),
+    (6, 14): ("Inferior Designer!",
+        "After investigating the disappearance of German interior designer Ingrid Yardstick, the girls are lead to a disgraced designer named Maggie, and her new objective is to force her designs on everyone in the world."),
+    (6, 15): ("WOOHP-Ahoy!",
+        "Jerry conducts a lecture on shipboard WOOHP. Alex, Clover and Sam too invited. Unexpectedly ship pirates attack."),
+    (6, 16): ("Trent Goes Wild",
+        "Trent finds spies after implementation of mission. Jerry forces to wipe memory to him. However he makes a mistake that results in terrible consequences."),
+    (6, 17): ("Little Dude",
+        "The former star of skateboard parks Krutysh destroys the earth, turning them into a huge platform for skateboarders to once again become popular. Because of its complex formula of cement, the world threatened to descend from its orbit and fly off into space. Spies must stop the old skateboarder to prevent a catastrophe."),
+    (6, 18): ("Totally Switched Again!",
+        "One of the inmates WOOHP invents device and changes bodies with Jerry. Meanwhile, Jerry's mother remembers how to be a spy."),
+    (6, 19): ("Clowning Around!",
+        "Claire Mlaine, an evil clown going by the moniker \"Bozette Slapstick,\" creates a makeup that turns people into clown-faced fools. The girls must go to her international lair \"a Tokyo sushi restaurant\" and fight her."),
+    (6, 20): ("Astro Not",
+        "When strange tides hit and things start floating, the girls are lead to a nutty wannabe astronaut named Aimee \"Cosmo Stratus\" Cooper, who intends on making the troubles continue."),
+    (6, 21): ("Baddies on a Blimp",
+        "Spy hired to accompany the prisoners to the island WOOHP. It happens in the security system fails and the prisoners trying to escape."),
+    (6, 22): ("Jungle Boogie",
+        "When plants take over Rio de Janeiro and other cities, the spies must defeat the technology-hating, forest-loving Brazilian woman Shelly Junglelove."),
+    (6, 23): ("Danger T.V.",
+        "By Clover comes her cousin Normie. Meanwhile, someone kidnaps celebrities. Spy sent on a mission, and Normie stays with Jerry."),
+    (6, 24): ("Solo Spies",
+        "When obsessive spy fan Lisa kidnaps spies for her human menagerie, the girls must stop her."),
+    (6, 25): ("So Totally Versailles!: Part 1",
+        "The Spies fashion design class wins a Trip to Versailles. This is the Part 1 of the one hour special."),
+    (6, 26): ("So Totally Versailles!: Part 2",
+        "Sam, Clover, and Alex realize that something very strange is going on after the attacks in the Palace of Versailles. Not only were they attacked by a very weird creature whose footprints are extremely odd, but they also soon discover that several students from their trip have also gone missing. After Jerry informs the girls that the missing key they discovered earlier is linked to Versailles itself, the spies flee from a palace statue that has come to life, as they are reunited with the rest of their class in a dungeon beneath the palace itself. Eventually they learn that Mr. Auguste used the stolen key to bring the statues at Versailles to life, so that he himself can become king. They must save themselves, their classmates, and the palace before it's too late."),
+    (7, 1): ("Frankenpanda",
+        "A giant panda unleashes frozen terror on the streets of Singapore."),
+    (7, 2): ("It Takes a Slob",
+        "A trashy villain messes with the Spies and Alex's chances with a new coach."),
+    (7, 3): ("Totally Talented",
+        "A vain online celebrity takes her plans for global domination offline."),
+    (7, 4): ("Creepy Crawly Creature Catcher",
+        "The hottest digital game just got real: giant creepy crawlies run riot."),
+    (7, 5): ("Totally Vintage",
+        "A famous chef sabotages digital appliances while Sam's cooking horrifies Clover."),
+    (7, 6): ("It's Totally a Test",
+        "A test turns real when the Spies encounter Vikings at the Singapore Museum."),
+    (7, 7): ("Totally Trolling, Much?",
+        "There's a new troll in town and Sam's video game gets trashed."),
+    (7, 8): ("Mega Moon Cheese",
+        "Paris is in chaos as the city turns to cheese."),
+    (7, 9): ("What Woolly Mammoth",
+        "Woolly mammoths rampage, and Alex tries to upcycle Clover's wardrobe."),
+    (7, 10): ("The Dah-Who?",
+        "Champion snowboarders go missing, and Alex's competitive edge is tested."),
+    (7, 11): ("Totally Pawsome",
+        "After a string of mysterious villain disappearances, Clover suspects a feline conspiracy-but before she can prove it, she's kidnapped by three angelic-looking cats with a sinister plan to infiltrate WOOHP from the inside."),
+    (7, 12): ("Undercover Supervillains",
+        "To thwart a Machiavellian scheme, the Spies go undercover as supervillains, commanding an army of henchmen. But as Alex revels in her new dark persona, her friends worry she might be slipping too far into character."),
+    (7, 13): ("Over-Simulated",
+        "The Spies and Toby's training day is sabotaged - but by whom?"),
+    (7, 14): ("Mystery On the Woohp Express",
+        "On a high-stakes ride aboard the WOOHP EXPRESS, the Spies join forces with Zerlina, Blaine, Britney, and Jerry to safeguard the new WOOHP-R. Clover's excitement at reuniting with her ex, Blaine, is cut short when Zerlina vanishes."),
+    (7, 15): ("The Wild Life",
+        "The spies go to a camp to catch the thief of a protected reserve."),
+    (7, 16): ("Stink-O-Rama",
+        "The spies' ecological perspectives, and especially Alex's, are called into question when they find themselves face to face with the creator of walking durians who attack polluting factories in the Amazon."),
+    (7, 17): ("Pumpkin Particle Peril",
+        "On the eve of Halloween, a space-time rift threatens to destroy LA by releasing pumpkin ghosts from another dimension onto its streets."),
+    (7, 18): ("Something's Fishy",
+        "Something is turning AIYA Academy upside down, and Zerlina goes undercover to investigate with the help of the Spies. The girls discover that having their boss as a teacher isn't as cool as they'd hoped."),
+    (7, 19): ("Forever Liptastic",
+        "When WOOHP stages a fake wedding to trap a villain who petrifies couples on their big day, Sam and Toby step into the roles of bride and groom."),
+    (7, 20): ("Terrible Toddler Toys",
+        "Singapore falls into chaos as a swarm of overexcited babies and their chasm-creating toys take over the city. The Spies soon discover that Cyberchac is behind the bizarre attack, intent on breaking into WOOHP by dismantling its shield."),
+    (7, 21): ("Mandy's Mind-Blowing Mainframe",
+        "When Sam and Glitterstar take an extra class at AIYA, they're shocked to see Mandy teaching, and even more surprised when they are sucked into her digital lesson. Now Clover and Alex must rescue them before they're trapped inside Mandy's world forever."),
+    (7, 22): ("A Dog Gone Day",
+        "A dog swap looks set to blow not only the royal mission but Sam's date."),
+    (7, 23): ("GlitterSpy",
+        "Glitterstar and Toby battle through the jungle to save the spies."),
+    (7, 24): ("Oldies and Goodies",
+        "Pop stars and performers start to go missing, and Toby has been nabbed along with them. The spies embark on an old-fashioned country cruise disguised as a girl group to save them -- which forces Sam to face her paralyzing stage fright."),
+    (7, 25): ("Locked in Space",
+        "When the spies are trapped and sent to WOOHP's space Prison, Toby helps them escape so they can prove their innocence. But in the process, he helps another inmate escape."),
+    (7, 26): ("Cyber Sweetheart",
+        "The ultimate villain rises up to take down the Spies once and for all."),
+}
+
+# Aeon Flux (Toon Diggity): IMDb + Aeon Flux Wiki order, locked Dec 8 2026. S1 = the 1991 Liquid Television
+# shorts compiled as "Pilot"; S2 = the five 1992 shorts; S3 = the ten 1995 half-hours. The feed lists them
+# all as S01 E01-; matched by name first ("Night" = Mirror), then by running number.
+AEON_FLUX = [  # running order: (season, ep, name, synopsis)
+    (1, 1, "Pilot", "Æon cuts a path through an army of Breen soldiers, many already dying from a plague carried by "
+        "a strange blue beetle, to assassinate a sleeping Breen official, but a single stray tack may be her undoing."),
+    (2, 1, "Gravity", "A kiss between passing transports leaves Æon with a hidden photo of a fellow passenger and his "
+        "suitcase. To reach him, she has to make a mid-air leap onto the back of the plane."),
+    (2, 2, "Mirror", "On an assassination mission, Æon slips into her target's home and gets sidetracked by a security "
+        "camera, spilled coffee and a ruined hairdo, never noticing that another intruder got there first."),
+    (2, 3, "Leisure", "After Trevor eats the eggs in her fridge, Æon heads out, aces a training course and infiltrates "
+        "a strange base stocked with the same eggs, where she cracks one open under a microscope."),
+    (2, 4, "Tide", "Æon rides a lift down a sea base level by level, hunting for the locker her key opens, while a "
+        "handcuffed Trevor and her red-clad partner get distracted with each other along the way."),
+    (2, 5, "War", "A full-scale battle between Monicans and Breen soldiers, told as a relay: the camera follows one "
+        "fighter until they fall, then picks up whoever brought them down, with Æon just one hero among many."),
+    (3, 1, "Utopia or Deuteranopia?", "After Bregna's chairman Clavius disappears, Trevor Goodchild takes power "
+        "\"temporarily\" and puts the whole nation under camera surveillance. Æon teams up with Gildemere, a soldier "
+        "still loyal to Clavius, to expose the coup, while Trevor has his own private plans for her."),
+    (3, 2, "Isthmus Crypticus", "Trevor holds two humanoid bird creatures captive and tries to win over the female, "
+        "while a rival scientist schemes to take her for himself. Æon and her old friend Una set out to reunite the "
+        "pair, but Una has fallen for the male."),
+    (3, 3, "Thanatophobia", "Under pressure to make the border more frightening, Trevor quietly lets Æon bomb the "
+        "factory building it. Meanwhile, Breen lovers Onan and Sybil try to escape to Monica, and when a border turret "
+        "wounds Sybil, both Trevor and Æon start meddling in the couple's lives."),
+    (3, 4, "A Last Time for Everything", "Trevor has perfected human cloning, and Æon lets him copy her as part of a "
+        "plan to cause him maximum pain. But as she trades places with her clone, Æon starts to lose herself and fall "
+        "for Trevor all over again."),
+    (3, 5, "The Demiurge", "The Monicans fight to launch the Demiurge, a godlike being that warps the minds of all who "
+        "see it, into space, while Trevor believes it will bring lasting peace. Before it leaves, the Demiurge plants "
+        "pieces of itself in a cat, a bird and a resurrected Monican agent."),
+    (3, 6, "Reraizure", "Æon breaks into a Breen prison to recover compromising photos of herself and Trevor, killing a "
+        "prisoner named Muriel on the way out. When Muriel's partner Rordy turns up, Æon helps him finish their "
+        "mission against the memory-wiping Narghiles while hiding what she did."),
+    (3, 7, "Chronophasia", "Sent to a Breen base researching an ancient virus, Æon finds it looks centuries old though "
+        "it was built a month ago. A mysterious boy guides her through as she relives events again and again, and "
+        "time stops making sense."),
+    (3, 8, "Ether Drift Theory", "Æon and her friend Lindze infiltrate the Habitat, a refuge for mutants and artificial "
+        "lifeforms surrounded by a sea of paralyzing fluid, to rescue Lindze's boyfriend and destroy the facility, just "
+        "as Trevor arrives with an experiment of his own."),
+    (3, 9, "The Purge", "Trevor captures Bambara, a brutal killer Æon has been chasing, and implants him with a "
+        "Custodian, an artificial conscience he hopes to put in every citizen. Æon joins a group of women resisting "
+        "the project, and ends up on a twisted game show built to prove she has a conscience."),
+    (3, 10, "End Sinister", "Trevor's satellite, Aldis B, could speed up human evolution or wipe out half the planet. "
+        "Æon steals its remote and, after meeting a strange alien, sleeps through the ages in its hibernation pod, "
+        "waking in the distant future to see what the human race has become."),
+]
+_AEON_BY_NAME = {re.sub(r"[^a-z]", "", n.lower()): i for i, (_, _, n, _) in enumerate(AEON_FLUX)}
+_AEON_BY_NAME["night"] = _AEON_BY_NAME["mirror"]
+
+# Nightmare Ned (Toon Diggity): Wikipedia's 12 half-hours (our own texts for Robot Ned, Monster Ned, Ants,
+# Magic Bus, Until Undeath; Wikipedia's, tidied, for the rest), each slot airs a whole half-hour (2-3 stories,
+# confirmed on air Dec 8 2026). Names and texts joined with " / ". The feed's S01 E<n> plays half-hour n
+# (Dec 8: the E03 slot aired #3 Monster Ned / Ants, E04 aired #4); its story names are ignored.
+NN_OFFSET = 0
+NIGHTMARE_NED = {
+    1: ("Ned's Life as a Dog / A Doll's House",
+        "When Ned is tricked into eating dog food thanks to a prank by Conrad and Vernon, he has a nightmare where he transforms into a dog. / Irked by his visiting cousins who force him to play with dolls, Ned accidentally breaks one of the dolls and tries to hide the damage. He goes to bed feeling guilty about it and dreams of turning into a doll himself."),
+    2: ("Robot Ned / Dapper Dan",
+        "Ned and his dad build a robot kit, but Dad refuses to read the instructions. That night, Ned dreams the robot is introduced as his new brother, and while it charms the rest of the family, Ned discovers its real plan and must destroy it before it destroys him. / After being scolded by his dad for being too forgetful while playing with his toys, Ned goes to sleep trying to \"remember not to forget,\" but ends up dreaming that he forgets to wear clothes to school."),
+    3: ("Monster Ned / Ants",
+        "When Ned tells his class that if he could be anyone, he'd be Gorpulon, a Godzilla-like monster, everyone laughs, and he's sent to the corner. In his dream he becomes the monster, terrorizing his classmates and battling a giant Abraham Lincoln, William Shakespeare and even Florence Henderson. / Ned's dad tries to get him excited about an old ant farm. Bored, Ned dozes off and dreams that he and his dad shrink down inside the colony, where Dad falls for the ant queen and Ned has to save them both from the ants' obsession with conformity."),
+    4: ("Magic Bus / Until Undeath Do Us Part",
+        "With Mom unable to drive him to school, Ned is stuck taking the bus. That night he dreams it's hijacked by a sinister ventriloquist dummy determined to drive it into the scorching sun, and Ned must defeat the puppet, save the other kids and impress the girl of his dreams. / Ned tries to watch a horror movie at the theater while being pestered by Joanie, a classmate with a crush on him. Hoping to get her off his back, he hands her a plastic toy ring from his candy box, only for Joanie to take it as a marriage proposal. Ned dozes off and dreams he's being chased by a zombie bride who's sure the ring means they're engaged."),
+    5: ("Headless Lester / My, How You've Grown",
+        "While at summer camp, Ned thinks the scary stories his counselors tell are pretty lame, especially the one about the so-called \"Headless Lester.\" Later that night, he dreams of the dreaded Lester chasing him in pursuit of a new human head. / Ned is frustrated with being young and wishes he could be older. Falling asleep, he dreams of becoming a teenager."),
+    6: ("Tooth or Consequences / Show Me the Infidel",
+        "Upset after losing his last baby tooth, Ned hides it so the Tooth Fairy can't find it. In his dream, the Tooth Fairy visits and convinces Ned to come back with her to Tooth Land. However, Ned learns that she actually plans on robbing him of all his teeth. / While at the amusement park with his family, Ned wants nothing more than to ride the house of horrors. While waiting in line, Ned falls asleep and dreams that he's next in line, but is forced to ride with an obnoxious patron named Dirk, who ruins the experience for him."),
+    7: ("Willie Trout / House of Games",
+        "Dad tries to spend some quality time with Ned by taking him on a fishing trip, hoping to catch the legendary \"Willie Trout.\" Bored, Ned falls asleep and dreams Willie Trout has bitten Dad's head off and he must find it within the belly of the enormous fish. / Fearful that the house is haunted, Ned is assured by his dad that the spooky noises he hears are just the house \"expanding and contracting\" and that there's nothing to be afraid of. When Ned falls asleep, he dreams of the house and everything in it coming to life."),
+    8: ("Girl Trouble / Canadian Bacon",
+        "Ned is embarrassed after being tricked into using the girls' restroom by Conrad and Vernon. He ends up falling asleep in the schoolyard and dreams about becoming a girl. In his dream, the two school bullies end up falling for him. / Ned brings home a piglet, but learns that one of his favorite foods, Canadian bacon, is made of pig. That night, Ned dreams that his pet pig can talk and goes to live with its family in Canada. Ned soon finds out that the pig family is trying to fatten him up in order to eat him for Christmas dinner."),
+    9: ("Abduction / Bad Report Card",
+        "After watching news reports of mysterious happenings involving cattle being defaced with mustache drawings, Ned goes to bed in his cow pajamas and dreams of being abducted by aliens, who mistake him for a cow. Now Ned must find a way off the ship and save all of the Earth cows that have been abducted. / Thinking he's received bad grades, Ned tears up his report card and goes to bed feeling guilty about it. He dreams that he's sent to jail for \"one whole weekend\" to reflect upon his actions."),
+    10: ("Testing... Testing... / The Accordion Lesson",
+        "Ned stays up late studying and falls asleep dreaming of receiving a blank exam paper. Attempting to find the questions, Ned ends up in the surreal world of Muck the Answer Bird, who puts him in strange circumstances. / To appease his mom, Ned takes accordion lessons from a strange woman named Madame Olga. Ned falls asleep and dreams that his overly enthusiastic teacher forces him to perform as her organ-grinder monkey."),
+    11: ("Along for the Ride / Steamed Vegetables",
+        "Ned is stuck on a family road trip, and his parents and baby sister are quickly wearing on his nerves. He falls asleep and dreams that he and his family check into a run-down motel, run by an innkeeper who gives him the creeps. / Ned is forced to rehearse for his school play about nutrition and is terribly anxious. He falls asleep practicing his lines and is surprised to find himself on stage with an audience of rather angry \"steamed\" vegetables."),
+    12: ("Lucky Abe / The Dentist / The Ballad of Conrad and Vernon",
+        "Ned accidentally swallows a penny while attempting a magic trick as seen by his idol Frank Grimes. He faints and dreams that the magician himself performs a magical surgery on him to remove the penny, in front of a live audience. / Ned goes to the dentist for a checkup and assures his mom that he's perfectly able to see the dentist on his own. He falls asleep and dreams of his twisted dentist sending him on a terrifying journey through his own mouth of rotting teeth. / A clip show episode in which Ned recites a poem he's written about the two bullies Conrad and Vernon, and all the trouble they've caused Ned throughout the series."),
+}
+
 GUNSMITH_CATS = [  # index = episode - 1: (name, synopsis)
     ("The Neutral Zone",
      "Gun experts Rally Vincent and Minnie May Hopkins, who run a Chicago gun shop, are pushed by "
@@ -2187,6 +2704,7 @@ DESC_CACHE_FILE = "desc_cache.json"
 
 # Force a TMDB show id when search picks the wrong one: {"Show Name": 1234}
 SHOW_TMDB_OVERRIDES = {"DuckTales (1987)": 720,   # TMDB id 720 = the 1987 series, not the 2017 reboot
+                       "Teen Titans": 604,         # the 2003 series; TMDB's top hit is Teen Titans Go!
                        "Digimon: Digital Monsters": 31654}   # Adventure (S1) + Adventure 02 (S2)
 
 _QYEAR = re.compile(r'\s*\(((?:19|20)\d\d)\)\s*$')
@@ -2846,6 +3364,29 @@ def build_eel(tv, root, cache):
                 sub = " / ".join(e[3] for e in _es); _syn = " / ".join(e[4] for e in _es)
                 ep_end, _jse = _joint_nums([(e[0], e[1]) for e in _es])
                 pinned = True
+            elif title == "Nightmare Ned" and ep and (ep - NN_OFFSET) in NIGHTMARE_NED:
+                season, ep = 1, ep - NN_OFFSET
+                sub, _syn = NIGHTMARE_NED[ep]
+                ep_end, pinned = None, True
+            elif re.match(r"^(?:Aeon|Æon) Flux$", title) and (sub or ep):
+                i = _AEON_BY_NAME.get(re.sub(r"[^a-z]", "", (sub or "").lower()))
+                if i is None and ep:                               # no name match: running number
+                    i = ep - 1 if (season or 1) == 1 else next((k for k, r in enumerate(AEON_FLUX)
+                                                                 if r[:2] == (season, ep)), None)
+                if i is not None and 0 <= i < len(AEON_FLUX):
+                    season, ep, sub, _syn = AEON_FLUX[i]
+                    ep_end, pinned = None, True
+            elif re.match(r"^Totally Spies!?(?: \(2001\))?$", title) and ep and (season or 1, ep) in TOTALLY_SPIES:
+                season = season or 1
+                sub, _syn = TOTALLY_SPIES[(season, ep)]          # IMDb (air order); TMDB names/texts are off
+                ep_end, pinned = None, True
+            elif title == "Teen Titans" and re.search(r"(?i)\blost episode\b", (sub or "") + " " + raw_title):
+                sub, _syn = TEEN_TITANS[(0, 0)]               # the Lost Episode -> S00 E00
+                season, ep, ep_end, pinned = 0, 0, None, True
+            elif title == "Teen Titans" and ep and (season or 1, ep) in TEEN_TITANS:
+                season = season or 1
+                sub, _syn = TEEN_TITANS[(season, ep)]
+                ep_end, pinned = None, True
             elif title == "Gunsmith Cats" and ep and 1 <= ep <= len(GUNSMITH_CATS):
                 sub, _syn = GUNSMITH_CATS[ep - 1]
                 season, ep_end, pinned = 1, None, True
@@ -3052,7 +3593,7 @@ def build_eel(tv, root, cache):
                         f"+E{e:02d}" if s_ == joint_se[0][0] else f"+S{s_:02d} E{e:02d}"
                         for s_, e in joint_se[1:])
                 ET.SubElement(np, "episode-num", {"system": "onscreen"}).text = onscr
-                if ep >= 1:                            # E00 (a pilot): xmltv_ns has no episode 0
+                if ep >= 1 and season >= 1:            # E00 / S00: xmltv_ns has no episode or season 0
                     ET.SubElement(np, "episode-num", {"system": "xmltv_ns"}).text = f"{season-1}.{ep-1}."
             tv.append(np); n += 1
         if n: print(f"  {local_id}: {n} programmes (normalized)")
@@ -4369,18 +4910,34 @@ def _em_dash(text):
         if re.search(r"\bSaga$", left) and re.match(r"(?:[A-Z][\w'’.]*\s+){1,4}Saga\b", right):
             return " - "                               # saga span: "Saiyan Saga - Namek Saga"
         return " — "
+    text = re.sub(r"\s*-{2,3}\s*", " \u2014 ", text).strip()   # OMDb/TMDB "--" (any spacing) -> " — ", always
     if re.match(r"\s*(?:sketches|segments|skits)\b", text, re.I):
         return text                                    # sketch lists: " - " belongs to a sketch's name
     return re.sub(r"\s+[-–]\s+", _swap, text)
+
+def _tidy_text(t):
+    """OMDb/TMDB/IMDb clean-up, every Whiplash-repo channel: HTML entities ("&#39;"), mojibake
+    ("â€¦" -> "…"), doubled quotes (""true love"" -> "true love") and "--" (any spacing) -> " — "."""
+    if "&" in t and re.search(r"&(?:#\d+|#x[0-9a-f]+|[a-z]+);", t, re.I):
+        t = html.unescape(t)
+    if re.search(r"â€|Ã[\x80-\xbf]|Â[\xa0-\xbf]", t):
+        try: t = t.encode("cp1252").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError): pass
+    t = re.sub(r'"{2,}', '"', t)
+    t = re.sub(r"[ \t]{2,}", " ", t)                     # double spaces after sentences
+    t = re.sub(r"\s*-{2,3}\s*", " \u2014 ", t)
+    return re.sub(r"[ \t]*\u2014[ \t]*", " \u2014 ", t).strip()     # house style: spaced em dash " — "
 
 def _scrub(root):
     """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss),
     and set em dashes in descriptions on every channel except the ones copied from whiplash.cc."""
     for prog in root.iter("programme"):
-        if prog.get("channel") in _WL_COPIED:
+        if prog.get("channel") in _WL_COPIED:          # copied as-is, except OMDb/TMDB-style "--" -> " — "
+            for d in prog.findall("desc"):
+                if d.text: d.text = _tidy_text(d.text)
             continue
         for d in prog.findall("desc"):
-            if d.text: d.text = _em_dash(d.text)
+            if d.text: d.text = _em_dash(_tidy_text(d.text))
     for el in root.iter():
         if el.text and "\ufffd" in el.text: el.text = el.text.replace("\ufffd", "")
         if el.tail and "\ufffd" in el.tail: el.tail = el.tail.replace("\ufffd", "")
