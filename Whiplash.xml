@@ -7050,7 +7050,7 @@ Point/Counterpoint</desc>
   </programme>
   <programme start="20261209051000 -0500" stop="20261209060000 -0500" channel="eel-channel">
     <title lang="en">Nightwave</title>
-    <desc lang="en">Half past eleven and the signal goes molten.
+    <desc lang="en">The city's asleep and the signal goes molten.
 
 A neon loop of music videos: new drops, deep cuts, and signal-bent classics bleeding one into the next, strobing through the dark like a jukebox nobody can unplug.
 
@@ -7406,7 +7406,7 @@ Games include: Slippery Slope of Slanted Death; Tumbling Dominoes of Doom; Catch
   </programme>
   <programme start="20261210051000 -0500" stop="20261210060000 -0500" channel="eel-channel">
     <title lang="en">Nightwave</title>
-    <desc lang="en">Half past eleven and the signal goes molten.
+    <desc lang="en">The city's asleep and the signal goes molten.
 
 A neon loop of music videos: new drops, deep cuts, and signal-bent classics bleeding one into the next, strobing through the dark like a jukebox nobody can unplug.
 
@@ -7762,7 +7762,7 @@ Games include: Great Holes of Glory; Mudd Butlers; Ball Busters; Rotating Surfbo
   </programme>
   <programme start="20261211052000 -0500" stop="20261211060000 -0500" channel="eel-channel">
     <title lang="en">Nightwave</title>
-    <desc lang="en">Half past eleven and the signal goes molten.
+    <desc lang="en">The city's asleep and the signal goes molten.
 
 A neon loop of music videos: new drops, deep cuts, and signal-bent classics bleeding one into the next, strobing through the dark like a jukebox nobody can unplug.
 
@@ -9264,7 +9264,7 @@ Recycling: Ned, Cookie, and Moze compete to win a mountain bike in a recycling c
   <programme start="20261209031500 -0500" stop="20261209034000 -0500" channel="toon-diggity">
     <title lang="en">The PJs</title>
     <sub-title lang="en">Survival: In Tha Hood</sub-title>
-    <desc lang="en">From TV Guide: "Residents of the Hilton-Jacobs Projects are split into two rival tribes — one led by Muriel and one by Thurgood — for a televised competition, Survival: In tha Hood, sponsored by H.U.D."</desc>
+    <desc lang="en">Residents of the Hilton-Jacobs Projects are split into two rival tribes — one led by Muriel and one by Thurgood — for a televised competition, Survival: In tha Hood, sponsored by H.U.D.</desc>
     <episode-num system="onscreen">S03 E08</episode-num>
     <episode-num system="xmltv_ns">2.7.</episode-num>
   </programme>
@@ -9283,9 +9283,9 @@ Recycling: Ned, Cookie, and Moze compete to win a mountain bike in a recycling c
     <episode-num system="xmltv_ns">3.5.</episode-num>
   </programme>
   <programme start="20261209043000 -0500" stop="20261209045500 -0500" channel="toon-diggity">
-    <title lang="en">The Super Milk-Chan Show</title>
-    <sub-title lang="en">It's Ecology, Milk-Chan!</sub-title>
-    <desc lang="en">It's Ecology, Milk Chan! (Japanese: エコロジーだよミルクちゃんの巻), also known as "The Case of The Endangered Species" in the Americanized dub, is the third episode of the 1998 series.</desc>
+    <title lang="en">OH! Super Milk Chan</title>
+    <sub-title lang="en">The Mysterious Case of the Red Wine Tide Vintage 1961</sub-title>
+    <desc lang="en">A ship carrying a load of wine sinks in the middle of the ocean. Milk is sent to aid the drunken fish.</desc>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.</episode-num>
   </programme>
