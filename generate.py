@@ -18,6 +18,7 @@ import sys
 import json
 import time
 import html
+import difflib
 import unicodedata
 import requests
 import xml.etree.ElementTree as ET
@@ -176,6 +177,9 @@ RENAMES = {
     "MTV's Downtown": "Downtown (1999)",
     "Ed, Edd n Eddy's Boo Haw Haw": "Ed, Edd n Eddy's Boo Haw Haw (2005)",   # Halloween special; desc in FIXED_DESC
     "Super Milk Chan USA": "The Super Milk-Chan Show",   # TMDB/Netflix name
+    "Ed, Edd n Eddy's Jingle Jingle Jangle": "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)",   # Christmas special; desc in FIXED_DESC
+    "The Tick": "The Tick (1994)",                        # Fizz/Toon Diggity air the 1994 cartoon (3x10 exists only there),
+                                                          # not the 2016 live-action TMDB's plain search returns
     "Lupin The Third Part II": "Lupin the Third Part II",
     "Gay Pur-ee": "Gay Purr-ee",                          # real title (feed misspells it; TMDB match)
     "Free for All": "Free for All (2003)",                # Showtime series; year disambiguates lookups
@@ -217,6 +221,12 @@ DESC_TYPOS = {
 
 FIXED_DESC = {
     "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
+    "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)": ("Sick of getting lousy presents, Eddy schemes to get himself "
+        "adopted by one of the cul-de-sac kids so he can cash in on their Christmas gifts. Edd and Ed set out to "
+        "show him what Christmas is really about, while the Kanker sisters follow a mysterious star."),
+    "Minor Threat: Live at the 9:30 Club (1983)": ("Washington, D.C. hardcore pioneers Minor Threat play one of "
+        "their last hometown shows, filmed at the 9:30 Club on June 23, 1983, a few months after the release of "
+        "Out of Step."),
     "Robot Carnival (1987)": ("An anthology of robot-themed animated shorts from some of Japan's top animators of "
                               "the 1980s, including Katsuhiro Otomo, Koji Morimoto and Takashi Nakamura, each one a "
                               "different take, from slapstick and romance to epic battles."),
@@ -3282,14 +3292,100 @@ def _merge_fillers(local_id, progs):
         i = j + 1
     return out
 
-def copy_whiplash(tv, root):
+# Title renames on the copied whiplash.cc channels (applied before the gap-fill lookups)
+WL_TITLE_RENAME = {
+    "The Transformers": "The Transformers (1984)",   # Window TV: the G1 cartoon; the year also steers TMDB
+}
+
+def _wl_rename(prog):
+    t = prog.find("title")
+    if t is not None and t.text and t.text.strip() in WL_TITLE_RENAME:
+        t.text = WL_TITLE_RENAME[t.text.strip()]
+
+_WL_DOTTED = re.compile(r"^[\w'&!,:-]+(?:\.[\w'&!,:-]+)+$")    # "Edward.Scissorhands" (file-name titles)
+_WL_ABS_PREFIX = re.compile(r"^\s*E\d{1,3}\s+")                # "E63 The revenege of bruticus"
+
+def _set_desc(prog, text):
+    """Set a programme's description: fill an empty <desc>, or add one after title/sub-title."""
+    d = prog.find("desc")
+    if d is None:
+        d = ET.Element("desc", {"lang": "en"})
+        pos = max([i + 1 for i, ch in enumerate(list(prog)) if ch.tag in ("title", "sub-title")] or [0])
+        prog.insert(pos, d)
+    d.text = text
+
+def _wl_set_se(prog, season, ep):
+    for en in list(prog.findall("episode-num")):
+        prog.remove(en)
+    pos = max([i + 1 for i, ch in enumerate(list(prog)) if ch.tag in ("title", "sub-title", "desc")] or [1])
+    for system, text in (("xmltv_ns", f"{season - 1}.{ep - 1}.0/1"), ("onscreen", f"S{season:02d} E{ep:02d}")):
+        el = ET.Element("episode-num", {"system": system}); el.text = text
+        prog.insert(pos, el)
+
+def _wl_name_match(show, name, cache):
+    """(season, ep) for an episode name, typo-tolerant ("The god gabit" -> The God Gambit). TVmaze list."""
+    if not ENABLE_TVMAZE:
+        return None
+    tid = _resolve_tvmaze_id(show, cache)
+    if not tid:
+        return None
+    m = _tvmaze_namemap(tid, cache)
+    strip_the = lambda x: re.sub(r"^the ", "", x)
+    want = strip_the(_norm(name))
+    keys = {strip_the(k): k for k in m}
+    hit = keys.get(want) or next(iter(difflib.get_close_matches(want, list(keys), n=1, cutoff=0.85)), None)
+    if hit and hit in keys:
+        hit = keys[hit]
+    return tuple(m[hit]) if hit in m else None
+
+def _wl_fill_gaps(prog, cache):
+    """whiplash.cc channels are copied as-is; only programmes the feed sends WITHOUT a description
+    are touched. Films: file-name titles cleaned ("The.Grand.Budapest.Hotel"), year added, TMDB
+    overview. Episodes: a junk "E63 " prefix dropped, the name matched (typos allowed) to fix the
+    name and S/E ("S02 E00") from TVmaze's list, then the text looked up TMDB first (house order)."""
+    if (prog.findtext("desc") or "").strip() or cache is None:
+        return False
+    t_el, s_el = prog.find("title"), prog.find("sub-title")
+    title = (t_el.text or "").strip() if t_el is not None else ""
+    if not title:
+        return False
+    sub = (s_el.text or "").strip() if s_el is not None and s_el.text else ""
+    desc = None
+    if not sub and prog.find("episode-num") is None:              # a film
+        clean = title.replace(".", " ") if _WL_DOTTED.match(title) else title
+        year, ov = _movie_meta(clean, cache)
+        if year and not re.search(r"\((?:19|20)\d\d\)", clean):
+            clean = f"{clean} ({year})"
+        t_el.text = clean
+        desc = ov
+    elif sub:
+        name = _WL_ABS_PREFIX.sub("", sub)
+        se = _wl_name_match(title, name, cache)
+        if se:                                                    # TVmaze numbering == TMDB's (checked:
+            ov, nm = episode_meta(title, se[0], se[1], cache)    # Transformers S2) -> TMDB, OMDb, TVmaze, TVDB
+            nm = re.sub(r"\s*[-\u2013:]?\s*\bpt\.?\s*(\d{1,2})\s*$", r": Part \1", (nm or name).strip(), flags=re.I)
+            s_el.text = norm_parts(nm)                            # house rule: "(2)" / "pt. 2" -> ": Part 2"
+            _wl_set_se(prog, se[0], se[1])
+            desc = ov
+        else:
+            s_el.text = name
+    if desc:
+        _set_desc(prog, _em_dash(_tidy_text(desc)))   # our own lookup text: full house tidy (feed text stays as sent)
+        return True
+    return False
+
+def copy_whiplash(tv, root, cache=None):
     resolve = _wl_resolve(root)
     for src_id, (local_id, _) in WL_CHANNEL_MAP.items():
         progs = []
         for prog in root.findall("programme"):
             if resolve.get(prog.get("channel")) != src_id: continue
             np = ET.fromstring(ET.tostring(prog)); np.set("channel", local_id)
-            _strip_local_images(np); _space_onscreen(np); _add_fixed_desc(np)
+            _strip_local_images(np); _space_onscreen(np); _add_fixed_desc(np); _wl_rename(np)
+            try:
+                _wl_fill_gaps(np, cache)
+            except Exception as e:                       # a lookup hiccup must never drop the channel
+                print(f"  WHIPLASH gap-fill skipped ({local_id}): {e}")
             progs.append(np)
         n0 = len(progs)
         progs = _merge_fillers(local_id, progs)
@@ -3487,6 +3583,10 @@ def build_eel(tv, root, cache):
                 title = "The Clash: Live in Tokyo (1982)"          # TMDB title; feed puts "Live in Tokyo" in the sub-title
                 sub, season, ep, ep_end, pinned = None, None, None, None, True
                 _syn = FIXED_DESC["The Clash: Live in Tokyo (1982)"]
+            elif raw_title.lower().startswith("minor threat") and re.search(r"9:?30", raw_title):
+                title = "Minor Threat: Live at the 9:30 Club (1983)"   # feed: "Minor Threat - Live at 930 Club (1983)"
+                sub, season, ep, ep_end, pinned = None, None, None, None, True
+                _syn = FIXED_DESC["Minor Threat: Live at the 9:30 Club (1983)"]
             elif raw_title.lower().startswith("black flag") and "stone" in raw_title.lower():
                 title = "Black Flag: Live at The Stone (1984)"     # feed splits it into title + "Live at The Stone (1984)"
                 sub, season, ep, ep_end, pinned = None, None, None, None, True
@@ -4964,7 +5064,7 @@ def build_all(wl_root, eel_root, cache):
     tv = ET.Element("tv", {"generator-info-name": "whiplash-eel-epg-generator"})
     add_channels(tv, WL_CHANNEL_MAP, WL_LOGOS)
     add_channels(tv, EEL_CHANNEL_MAP, EEL_LOGOS)
-    print("Whiplash:"); copy_whiplash(tv, wl_root)
+    print("Whiplash:"); copy_whiplash(tv, wl_root, cache)
     print("Eel:");      build_eel(tv, eel_root, cache)
     return tv
 
