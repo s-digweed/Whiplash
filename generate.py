@@ -476,8 +476,8 @@ FIXED_DESC = {
         "swore you'd forgotten."
         "\n\n"
         "Look busy.",
-    "Nightwave":                              # retired Nov 2026 (no late-night video block); kept for reuse
-        "Half past eleven and the signal goes molten."
+    "Nightwave":                              # feed "Music Videos" outside daytime; back Dec 2026 at ~5:10-6 AM ET
+        "The city's asleep and the signal goes molten."
         "\n\n"
         "A neon loop of music videos: new drops, deep cuts, and signal-bent classics bleeding "
         "one into the next, strobing through the dark like a jukebox nobody can unplug."
@@ -2451,6 +2451,68 @@ NIGHTMARE_NED = {
         "Ned accidentally swallows a penny while attempting a magic trick as seen by his idol Frank Grimes. He faints and dreams that the magician himself performs a magical surgery on him to remove the penny, in front of a live audience. / Ned goes to the dentist for a checkup and assures his mom that he's perfectly able to see the dentist on his own. He falls asleep and dreams of his twisted dentist sending him on a terrifying journey through his own mouth of rotting teeth. / A clip show episode in which Ned recites a poem he's written about the two bullies Conrad and Vernon, and all the trouble they've caused Ned throughout the series."),
 }
 
+# Story order as TVmaze/TMDB number them (the feed's E<n> labels): name -> n
+_NN_STORIES = ["Ned's Life as a Dog", "A Doll's House", "Robot Ned", "Dapper Dan", "Monster Ned", "Ants", "Magic Bus",
+               "Until Undeath Do Us Part", "Headless Lester", "My, How You've Grown", "Tooth or Consequences",
+               "Show Me the Infidel", "Willie Trout", "House of Games", "Girl Trouble", "Canadian Bacon", "Abduction",
+               "Bad Report Card", "Testing... Testing...", "The Accordion Lesson", "Along for the Ride",
+               "Steamed Vegetables", "Lucky Abe", "The Dentist", "The Ballad of Conrad and Vernon"]
+
+def _nn_story(name):
+    k = re.sub(r"[^a-z]", "", name.lower()).replace("til", "until") if name.lower().startswith("'til") else \
+        re.sub(r"[^a-z]", "", name.lower())
+    for i, n in enumerate(_NN_STORIES, 1):
+        if re.sub(r"[^a-z]", "", n.lower()) == k and i in NIGHTMARE_NED:
+            return i
+    return None
+
+# Super Milk Chan, Toon Diggity / Eel (Dec 9 2026). Feed: "Super Milk Chan USA NN". Slot length decides
+# the series: ~25 min = OH! Super Milk Chan (2000, 12 half-hours; confirmed on air Dec 9: "USA 03" =
+# the wine-ship episode, Americanized title on screen), ~8 min = the 1998 shorts (14, original titles).
+MILK_CHAN_1998 = [  # index = episode - 1: (name, desc) — Bandai Channel's official teasers, translated
+    ("Enter Milk Chan", "The mysterious girl Milk Chan appears! We'll be taking it nice and easy."),
+    ("Something Like a Tokarev", "Milk Chan's first mission! This is how she'll be solving cases?"),
+    ("It's Ecology, Milk Chan", "Milk Chan's first capture! We'll just wing it."),
+    ("Totally Unexpected Animal Event", "Milk Chan goes on a rampage! She does whatever she pleases."),
+    ("Milk's Challenger of Fire", "Milk Chan is totally confused!? She's completely forgotten all about it."),
+    ("Milk's Appraise Anything Team", "Milk Chan loses it! Somehow it all counts as solved."),
+    ("Super Milk Chan's Boy Knife", "Milk Chan is furious! She turns it right back on everyone."),
+    ("Stolen Fighting Spirit", "Milk Chan's first title defense!? Mission accomplished."),
+    ("Tomyamkun Illusion", "Milk Chan's big blunder! She plays dumb."),
+    ("Mice Die 2 Times", "Milk Chan is very satisfied! Orders? Forget them."),
+    ("The President That Dashes Through Time", "Milk Chan time-travels! The President has a terrible time of it too."),
+    ("Tetsuko's Blast of a First Date", "Milk Chan, sushi time! Anyway, Tetsuko's not here today, so we just can't do this anymore."),
+    ("Hunting Old Men in the Name of Heaven", "Milk Chan's big disguise! She turns into an old man."),
+    ("Farewell Milk Chan", "Milk Chan is a huge nuisance! She keeps the President company."),
+]
+OH_MILK_CHAN = [  # index = episode - 1: (name, desc) — Americanized (Adult Swim) titles as shown on air; descs Wikipedia, tidied
+    ("The Trouble With Money",
+     "A counterfeiter is making money that closely resembles the real thing. Milk is sent to uncover him, and soon discovers his one weakness: Belgian waffles!"),
+    ("How I Learned to Stop Worrying and Drop the Bomb",
+     "After dreaming that klansmen try to kill him with a guillotine, the President fires a missile at his own country. He tries to get Milk to do something, but ends up getting sidetracked to the point where the missile ends up hitting a random target — the President himself."),
+    ("The Mysterious Case of the Red Wine Tide Vintage 1961",
+     "A ship carrying a load of wine sinks in the middle of the ocean. Milk is sent to aid the drunken fish."),
+    ("Gross Encounters of the Worst Kind",
+     "Aliens, seeking new sources of food, have kidnapped the President. Milk goes out to find him but doesn't know where to start."),
+    ("The Games People Play",
+     "Milk seeks a way to make a better version of her favorite treat, mochi (rice cakes). Her searches are interrupted when the President orders her to find a missing baby."),
+    ("Homeless Is Where the Heart Is",
+     "After the cardboard houses of the homeless burn down, the President orders Milk to build them new homes."),
+    ("When Pigs Fly",
+     "A mishap involving sexual harassment causes trouble at a pig leg factory. Two pigs in love escape and are now defecting. Milk is ordered to stop them, but she's too busy eating her own snacks."),
+    ("Sounds Like Your Problem to Me",
+     "Milk accidentally eats a priceless Tyrannosaurus rex egg, but the President is too busy crying over his lost cat to worry. In order to smooth things over, Milk sets out to find his cat."),
+    ("When Traveling Through Life, Watch Your Baggage",
+     "There's a rash of purse thefts in nursing homes. Milk is sent out, with the aid of an old man robot, to combat it."),
+    ("If It Ain't Broke, Just Wait Awhile 'Cuz It Will Be",
+     "Tetsuko breaks down due to her 2,000th fart. Before Milk has a chance to fix her, she's sent to combat a killer bear."),
+    ("If at First You Don't Succeed, Do Another Take",
+     "An outtakes episode, hosted by Dr. Eyepatch and a man with three eyes who claims to be the show's creator."),
+    ("The Day After the Day After Tomorrow... Last Episode",
+     "Reality is being warped by a machine that resembles a shiitake mushroom. Milk is sent to take care of the problem, but has some trouble as the mushroom's rays keep sending her back in time."),
+]
+_MILK_CHAN_RE = re.compile(r"^(?:the )?(?:oh!? )?super milk[- ]chan(?: show| usa)?$", re.I)
+
 GUNSMITH_CATS = [  # index = episode - 1: (name, synopsis)
     ("The Neutral Zone",
      "Gun experts Rally Vincent and Minnie May Hopkins, who run a Chicago gun shop, are pushed by "
@@ -3364,6 +3426,10 @@ def build_eel(tv, root, cache):
                 sub = " / ".join(e[3] for e in _es); _syn = " / ".join(e[4] for e in _es)
                 ep_end, _jse = _joint_nums([(e[0], e[1]) for e in _es])
                 pinned = True
+            elif title == "Nightmare Ned" and not ep and sub and _nn_story(sub):
+                season, ep = 1, _nn_story(sub)                # feed gave only a story name: its story number
+                sub, _syn = NIGHTMARE_NED[ep]                 # is the half-hour it plays (feed E04 = #4)
+                ep_end, pinned = None, True
             elif title == "Nightmare Ned" and ep and (ep - NN_OFFSET) in NIGHTMARE_NED:
                 season, ep = 1, ep - NN_OFFSET
                 sub, _syn = NIGHTMARE_NED[ep]
@@ -3387,6 +3453,17 @@ def build_eel(tv, root, cache):
                 season = season or 1
                 sub, _syn = TEEN_TITANS[(season, ep)]
                 ep_end, pinned = None, True
+            elif _MILK_CHAN_RE.match(title.strip()) and ep:
+                try:                                      # slot length picks the series (see MILK_CHAN_1998)
+                    _mins = (_wl_t(prog.get("stop") or "") - _wl_t(prog.get("start") or "")).total_seconds() / 60
+                except ValueError:
+                    _mins = 25
+                _mc = (("OH! Super Milk Chan", OH_MILK_CHAN) if _mins >= 15
+                       else ("Super Milk Chan", MILK_CHAN_1998))
+                if 1 <= ep <= len(_mc[1]):
+                    title = _mc[0]
+                    sub, _syn = _mc[1][ep - 1]
+                    season, ep_end, pinned = 1, None, True
             elif title == "Gunsmith Cats" and ep and 1 <= ep <= len(GUNSMITH_CATS):
                 sub, _syn = GUNSMITH_CATS[ep - 1]
                 season, ep_end, pinned = 1, None, True
@@ -4924,6 +5001,13 @@ def _tidy_text(t):
         try: t = t.encode("cp1252").decode("utf-8")
         except (UnicodeEncodeError, UnicodeDecodeError): pass
     t = re.sub(r'"{2,}', '"', t)
+    # source credits like 'From TV Guide: "..."' (TMDB/IMDb copy-paste): drop the credit and the wrapping quotes
+    m = re.match(r'(?i)\s*(?:from|via|source:?|according to)\s+(?:the\s+)?(?:tv\s*guide|tv\.com|imdb|tmdb|'
+                 r'wikipedia|tvmaze|thetvdb|tvdb|netflix|hulu|amazon|press release)\s*[:\-\u2014,]\s*', t)
+    if m:
+        t = t[m.end():].strip()
+        if t.count('"') == 2 and t.startswith('"') and re.search(r'"\W*$', t):
+            t = re.sub(r'"(\W*)$', r"\1", t[1:])
     t = re.sub(r"[ \t]{2,}", " ", t)                     # double spaces after sentences
     t = re.sub(r"\s*-{2,3}\s*", " \u2014 ", t)
     return re.sub(r"[ \t]*\u2014[ \t]*", " \u2014 ", t).strip()     # house style: spaced em dash " — "
