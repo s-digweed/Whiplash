@@ -3031,6 +3031,18 @@
 "n": "And I'm Joyce Kinney",
 "o": "Lois is outraged when local news anchor Joyce Kinney airs a negative profile on her."
 },
+"14540|1|12": {
+"n": "The Tick vs. The Proto-Clown",
+"o": "A clown with a major hang-up. Laugh at him and you'll pay the price."
+},
+"14540|2|5": {
+"n": "Leonardo da Vinci and His Fightin' Genius Time Commandos!",
+"o": "A flunky of air conditioner repair school makes a time machine and goes back and kidnaps the greatest inventors of all time so he can go back in time and reinvent everything."
+},
+"14540|3|10": {
+"n": "Tick vs. Education",
+"o": "The Tick and Arthur are chosen to teach Superhero School and a classroom of unlikely heroes. They must rush into action to take on Uncle Creamy, a corporate mascot turned into a evil ice cream cone who strikes out at the company who made him. Meanwhile Uncle Creamy II attacks, trying to kill Uncle Creamy before he tells the heroes what the company is up to."
+},
 "14769|1|1": {
 "n": "What Life D-D-Doth",
 "o": "When Burbury, Connecticut is infected with a strange virus, Xavier must use his healing powers to save the town from an evil computer."
@@ -36161,6 +36173,7 @@
 "the state (1994) (1994)": null,
 "the super milk-chan show": 34087,
 "the tick": 67487,
+"the tick (1994)": 14540,
 "the tom green show": 22271,
 "the weekenders": 3288,
 "the weird al show": 1518,
@@ -36185,6 +36198,10 @@
 "ōban star-racers": 4335
 },
 "tmdb_movies": {
+"9": {
+"o": "When 9 first comes to life, he finds himself in a post-apocalyptic world. All humans are gone, and it is only by chance that he discovers a small community of others like him taking refuge from fearsome machines that roam the earth intent on their extinction. Despite being the neophyte of the group, 9 convinces the others that hiding will do them no good.",
+"y": "2009"
+},
 "a charlie brown christmas|1965": {
 "o": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas.",
 "y": "1965"
@@ -36249,6 +36266,10 @@
 "o": "An action epic that explores the origins of the Aqua Teen Hunger Force (better known as Master Shake, Frylock, and Meatwad,) who somehow become pitted in a battle over an immortal piece of exercise equipment.",
 "y": "2007"
 },
+"asteroid city": {
+"o": "In an American desert town circa 1955, the itinerary of a Junior Stargazer/Space Cadet convention is spectacularly disrupted by world-changing events.",
+"y": "2023"
+},
 "atlantis the lost empire|2001": {
 "o": "A young linguist named Milo Thatch joins an intrepid group of explorers to find the mysterious lost continent of Atlantis.",
 "y": "2001"
@@ -36282,6 +36303,7 @@
 "o": "An ambitious singing and dancing cat in 1939 Hollywood overcomes several obstacles to fulfill his dream of becoming a movie star.",
 "y": "1997"
 },
+"channel off-air": null,
 "charlie brown's all-stars|1966": null,
 "charlie brown's all-stars|1966|v2": {
 "o": "After their humiliating 999th defeat, Charlie Brown's whole baseball team quits on him. All seems lost...until Charlie Brown learns that his team can join the Little League and become an official team with real uniforms! But as the team's enthusiasm sparks, Charlie Brown learns that neither girls nor Snoopy would be allowed to play. Charlie Brown faces the difficult decision of breaking this horrible news to his excited team.",
@@ -36292,6 +36314,8 @@
 "o": "When the sky really is falling and sanity has flown the coop, who will rise to save the day? Together with his hysterical band of misfit friends, Chicken Little must hatch a plan to save the planet from alien invasion and prove that the world's biggest hero is a little chicken.",
 "y": "2005"
 },
+"clips musicaux indépendants": null,
+"courts-métrages": null,
 "dazed and confused|1993": {
 "o": "The adventures of a group of Texas teens on their last day of school in 1976, centering on student Randall Floyd, who moves easily among stoners, jocks and geeks. Floyd is a star athlete, but he also likes smoking weed, which presents a conundrum when his football coach demands he sign a \"no drugs\" pledge.",
 "y": "1993"
@@ -36300,6 +36324,7 @@
 "o": "The adventures of a group of Texas teens on their last day of school in 1976, centering on student Randall Floyd, who moves easily among stoners, jocks and geeks. Floyd is a star athlete, but he also likes smoking weed, which presents a conundrum when his football coach demands he sign a \"no drugs\" pledge.",
 "y": "1993"
 },
+"democracy now!": null,
 "diary of a wimpy kid 2: rodrick rules|2011|v2": null,
 "diary of a wimpy kid|2010|v2": {
 "o": "Greg Heffley is headed for big things, but first he has to survive the scariest, most humiliating experience of any kid’s life – middle school! That won’t be easy, considering he’s surrounded by hairy-freckled morons, wedgie-loving bullies and a moldy slice of cheese with nuclear cooties!",
@@ -36310,6 +36335,7 @@
 "o": "Unemployed and recently dumped, Mitch and his buddy Sam start a revenge-for-hire business to raise the $50,000 that Sam's father needs to get a heart transplant.",
 "y": "1998"
 },
+"documentaires": null,
 "dodgeball, a true underdog story|2004|v2": {
 "o": "When megalomaniacal White Goodman, the owner of a trendy, high-end fitness center, makes a move to take over the struggling local gym run by happy-go-lucky Pete La Fleur, there's only one way for La Fleur to fight back: dodgeball. Aided by a dodgeball guru and Goodman's attorney, La Fleur and his rag-tag team of underdogs launch a knock-down, drag-out battle in which the winner takes all.",
 "y": "2004"
@@ -36345,6 +36371,14 @@
 "ed, edd n eddy's big picture show|2009|v2": {
 "o": "When a scam goes horribly wrong and leaves the neighborhood kids furious, the Eds embark on a journey to find Eddy's brother in the \"Ed, Edd, n Eddy\" series finale.",
 "y": "2009"
+},
+"edward scissorhands": {
+"o": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward.",
+"y": "1990"
+},
+"elemental": {
+"o": "In a city where fire, water, land and air residents live together, a fiery young woman and a go-with-the-flow guy will discover something elemental: how much they have in common.",
+"y": "2023"
 },
 "elvira, mistress of the dark|1988|v2": {
 "o": "Arriving in the small town of Fallwell, Massachusetts to claim her inheritance, horror hostess Elvira receives a less than enthusiastic reception from the conservative locals, including her sinister uncle Vincent.",
@@ -36489,11 +36523,20 @@
 "o": "Johnny Knoxville and his band of maniacs perform a variety of stunts and gross-out gags on the big screen for the first time. They wander around Japan in panda outfits, wreak havoc on a once civilized golf course, they even do stunts involving LIVE alligators, and so on.",
 "y": "2002"
 },
+"je suis une légende": null,
 "john whitney matrix 1971": null,
+"l'enfant du net": null,
+"la fin des haricots": null,
+"la nuit des morts-vivants": null,
+"la radio libre zén!th": null,
+"la télé qui ne fait pas télé": null,
 "lady and the tramp|1955": {
 "o": "Lady, a golden cocker spaniel, meets up with a mongrel dog who calls himself the Tramp. He is obviously from the wrong side of town, but happenings at Lady's home make her decide to travel with him for a while.",
 "y": "1955"
 },
+"le big direct d'halloween": null,
+"le live particulier": null,
+"le live très particulier": null,
 "life is a circus, charlie brown|1980": null,
 "life is a circus, charlie brown|1980|v2": {
 "o": "When the circus comes to town, Snoopy naturally pays a visit. There he falls for a beautiful poodle performing there. He soon runs away to join it. While he quickly becomes a star performer, Charlie Brown is distraught by Snoopy's decision while Snoopy himself has to face some realities of show business himself.",
@@ -36540,6 +36583,7 @@
 "o": "A listless and alienated teenager decides to help his new friend win the class presidency in their small western high school, while he must deal with his bizarre family life back home.",
 "y": "2004"
 },
+"noob": null,
 "office space|1999|v2": {
 "o": "A depressed white-collar worker tries hypnotherapy, only to find himself in a perpetual state of devil-may-care bliss that prompts him to start living by his own rules, and hatch a hapless attempt to embezzle money from his soul-killing employers.",
 "y": "1999"
@@ -36552,9 +36596,14 @@
 "o": "A devout Mormon living in L.A. becomes a pornographic actor after his martial arts moves impress a big-time director.",
 "y": "1998"
 },
+"p.f.c": null,
 "peter no-tail|1981|v2": {
 "o": "Peter-No-Tail is a cat who's born without a proper tail on a farm by the Swedish countryside. Due to economical difficulties, the farmer is forced to get rid of Peter. The farmer can't bring himself to drown the cat, so he sneaks Peter inside the car of a family who are renting a house close to the farm for their summer vacation. When the family finally reach their home in Uppsala, Sweden, they find Peter and decide to keep him. Without a tail, he becomes the talk of the town among the other cats and, especially Mike, who teases him cruelly. Mean Mike and his two companions, Bill and Bull,  are notorious for the nasty tricks they like to play on other cats. Mike is currently trying to court Molly Silk-Nose, but his rough and silly approach does not impress her, since she becomes interested in the kind and gentle Peter. But Mike won't give up that easily and he has a plan for how he'll get his revenge.",
 "y": "1981"
+},
+"pixel perfect": {
+"o": "Samantha's band, the Zettabytes, is meeting with little success, so her friend Roscoe uses his knowledge of technology designed by his father to create a holographic lead singer, Loretta Modern. The band instantly becomes successful, but Samantha begins to feel alienated, Roscoe discovers feelings for Samantha, and Loretta struggles with individuality.",
+"y": "2004"
 },
 "play it again, charlie brown|1971": null,
 "play it again, charlie brown|1971|v2": {
@@ -36568,6 +36617,10 @@
 "race for your life, charlie brown|1977|v2": {
 "o": "The Peanuts gang, including Snoopy and Woodstock, have gone off to summer camp. After a few days of the usual activities, they all participate in a river-rafting race. Battling treacherous rapids, wild animals and cheating bullies from a rival tent, the teams make their way downriver to the finish line.",
 "y": "1977"
+},
+"ratatouille": {
+"o": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.",
+"y": "2007"
 },
 "ratatouille|2007|v2": {
 "o": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.",
@@ -36693,6 +36746,11 @@
 "o": "When a feisty little fox named Tod is adopted into a farm family, he quickly becomes friends with a fun and adorable hound puppy named Copper. Life is full of hilarious adventures until Copper is expected to take on his role as a hunting dog -- and the object of his search is his best friend!",
 "y": "1981"
 },
+"the fumble zone": null,
+"the grand budapest hotel": {
+"o": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
+"y": "2014"
+},
 "the great mouse detective|1986|v2": {
 "o": "When the diabolical Professor Ratigan kidnaps London's master toymaker, the brilliant master of disguise Basil of Baker Street and his trusted sidekick Dawson try to elude the ultimate trap and foil the perfect crime.",
 "y": "1986"
@@ -36716,6 +36774,10 @@
 "the little mermaid|1989|v2": {
 "o": "This colorful adventure tells the story of an impetuous mermaid princess named Ariel who falls in love with the very human Prince Eric and puts everything on the line for the chance to be with him. Memorable songs and characters -- including the villainous sea witch Ursula.",
 "y": "1989"
+},
+"the nightmare before christmas": {
+"o": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
+"y": "1993"
 },
 "the nightmare before christmas|1993|v2": {
 "o": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly king of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning. But as Christmas approaches, Jack's rag-doll girlfriend, Sally, tries to foil his misguided plans.",
@@ -36749,6 +36811,11 @@
 "o": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments that keep it all real.",
 "y": "1984"
 },
+"tpb afk : the pirate bay away from keyboard": {
+"o": "TPB AFK is a documentary about three computer addicts who redefined the world of media distribution with their hobby homepage The Pirate Bay. How did Tiamo, a beer crazy hardware fanatic, Brokep a tree hugging eco activist and Anakata – a paranoid hacker libertarian – get the White House to threaten the Swedish government with trade sanctions? TPB AFK explores what Hollywood’s most hated pirates go through on a personal level.",
+"y": "2013"
+},
+"tv 168": null,
 "underfist halloween bash|2008": null,
 "up|2009|v2": {
 "o": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life.",
@@ -62094,6 +62161,148 @@
 7
 ]
 },
+"19528": {
+"approach of the demon meteorite": [
+1,
+6
+],
+"battle for defense of the false planet": [
+1,
+20
+],
+"battle to the death on the beehive planet": [
+1,
+19
+],
+"birth of double convoy": [
+1,
+3
+],
+"daniel faces his biggest crisis ever": [
+1,
+18
+],
+"duel on the asteroid": [
+1,
+33
+],
+"explosion on mars maximus is in danger": [
+1,
+14
+],
+"explosion on mars megazarak appears": [
+1,
+15
+],
+"find megazarak s weak spot": [
+1,
+21
+],
+"four warriors come out of the sky": [
+1,
+1
+],
+"head formation of friendship": [
+1,
+22
+],
+"head on fortress maximus": [
+1,
+13
+],
+"i risk my life for earth": [
+1,
+26
+],
+"my friend sixshot": [
+1,
+32
+],
+"mystery of the space pirate ship": [
+1,
+23
+],
+"operation cassette": [
+1,
+4
+],
+"operation destroy the destrons": [
+1,
+31
+],
+"rebellion on planet beast": [
+1,
+5
+],
+"scorponok the shadow emperor": [
+1,
+11
+],
+"seibertron is in grave danger part one": [
+1,
+9
+],
+"seibertron is in grave danger part two": [
+1,
+10
+],
+"sos from planet sandra": [
+1,
+17
+],
+"terror of the six shadows": [
+1,
+8
+],
+"the death of ultra magnus": [
+1,
+24
+],
+"the dormant volcano mysteriously erupts": [
+1,
+12
+],
+"the emperor of destruction vanishes on an iceberg": [
+1,
+25
+],
+"the final showdown on earth part one": [
+1,
+34
+],
+"the final showdown on earth part two": [
+1,
+35
+],
+"the four million year old veil of mystery": [
+1,
+7
+],
+"the master sword is in danger": [
+1,
+29
+],
+"the miracle warriors the targetmasters part one": [
+1,
+27
+],
+"the miracle warriors the targetmasters part two": [
+1,
+28
+],
+"the mystery of planet master": [
+1,
+2
+],
+"the return of the immortal emperor": [
+1,
+16
+],
+"the zarak shield turns the tide": [
+1,
+30
+]
+},
 "55993": {
 "a grand day out with wallace gromit": [
 1989,
@@ -63367,6 +63576,7 @@
 "the state (1994) (1994)": null,
 "the tick": 14116,
 "the tom green show": 37991,
+"the transformers (1984)": 19528,
 "the whitest kids u'know": 3688,
 "three delivery": 30096,
 "timon & pumbaa": 8370,
