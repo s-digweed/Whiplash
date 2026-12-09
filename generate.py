@@ -3302,6 +3302,7 @@ def _wl_rename(prog):
     if t is not None and t.text and t.text.strip() in WL_TITLE_RENAME:
         t.text = WL_TITLE_RENAME[t.text.strip()]
 
+NOW_YEAR = datetime.now(timezone.utc).year
 _WL_DOTTED = re.compile(r"^[\w'&!,:-]+(?:\.[\w'&!,:-]+)+$")    # "Edward.Scissorhands" (file-name titles)
 _WL_ABS_PREFIX = re.compile(r"^\s*E\d{1,3}\s+")                # "E63 The revenege of bruticus"
 
@@ -3352,11 +3353,18 @@ def _wl_fill_gaps(prog, cache):
     sub = (s_el.text or "").strip() if s_el is not None and s_el.text else ""
     desc = None
     if not sub and prog.find("episode-num") is None:              # a film
-        clean = title.replace(".", " ") if _WL_DOTTED.match(title) else title
-        year, ov = _movie_meta(clean, cache)
-        if year and not re.search(r"\((?:19|20)\d\d\)", clean):
-            clean = f"{clean} ({year})"
-        t_el.text = clean
+        dotted = bool(_WL_DOTTED.match(title))
+        clean = title.replace(".", " ") if dotted else title
+        # year(s) already in the title: "(2009)" anywhere at the end, or a bare file-name year
+        # ("The.Grand.Budapest.Hotel.2014"); a bare year in a real title stays ("Blade Runner 2049")
+        yr_tail = r"(?:\s*\(((?:19|20)\d\d)\))+" if not dotted else r"(?:\s*\(?((?:19|20)\d\d)\)?)+"
+        m = re.match(rf"^(.*?){yr_tail}\s*$", clean)
+        base, feed_year = (m.group(1).strip(" ."), m.group(2)) if m and m.group(1).strip(" .") else (clean, None)
+        if feed_year and int(feed_year) > NOW_YEAR + 1:
+            base, feed_year = clean, None
+        year, ov = _movie_meta(f"{base} ({feed_year})" if feed_year else base, cache)
+        year = year or feed_year
+        t_el.text = f"{base} ({year})" if year else base             # exactly one "(YYYY)"
         desc = ov
     elif sub:
         name = _WL_ABS_PREFIX.sub("", sub)
@@ -5115,6 +5123,9 @@ def _tidy_text(t):
 def _scrub(root):
     """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss),
     and set em dashes in descriptions on every channel except the ones copied from whiplash.cc."""
+    for t in root.iter("title"):                       # "9 (2009) (2009)" -> "9 (2009)"
+        if t.text and re.search(r"(\((?:19|20)\d\d\))\s*\1", t.text):
+            t.text = re.sub(r"(\((?:19|20)\d\d\))(?:\s*\1)+", r"\1", t.text)
     for prog in root.iter("programme"):
         if prog.get("channel") in _WL_COPIED:          # copied as-is, except OMDb/TMDB-style "--" -> " — "
             for d in prog.findall("desc"):
