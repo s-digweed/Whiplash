@@ -78,10 +78,10 @@
     <new />
   </programme>
   <programme start="20261121223000 -0500" stop="20261121230000 -0500" channel="Placid">
-    <title lang="en">Samurai Champloo</title>
-    <sub-title lang="en">Elegy of Entrapment (1)</sub-title>
-    <desc lang="en">Mugen defends the honor of beautiful blind songstress, but when the when the trio of wanderers becomes a quartet, Fuu will be faced with an impossible decision.</desc>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <title lang="en">InuYasha</title>
+    <sub-title lang="en">The Lake of the Evil Water God</sub-title>
+    <desc lang="en">Inuyasha and the gang meet Taromaru, the son of a village leader. They go to the Temple of the Water God, where children are being sacrificed. The Water God has a sacred treasure and toys around with the group.</desc>
+    <episode-num system="xmltv_ns">0.26.</episode-num>
     <new />
   </programme>
   <programme start="20261121230000 -0500" stop="20261121233000 -0500" channel="Placid">
@@ -250,10 +250,10 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
     <new />
   </programme>
   <programme start="20261128223000 -0500" stop="20261128230000 -0500" channel="Placid">
-    <title lang="en">Samurai Champloo</title>
-    <sub-title lang="en">Elegy of Entrapment (2)</sub-title>
-    <desc lang="en">Mugen's has his own deadly run-in with the same blind beauty that sent Jin plummeting towards a gruesome end. Who is this seductive assassin, and why is she targeting the Champloo crew?</desc>
-    <episode-num system="xmltv_ns">0.20.</episode-num>
+    <title lang="en">InuYasha</title>
+    <sub-title lang="en">Miroku Falls into a Dangerous Trap!</sub-title>
+    <desc lang="en">After Miroku sucks a mantis demon into his Wind Tunnel, the demon manages to rip the tunnel. Panicked, Miroku returns to the home of his mentor, Mushin, to repair it. Haunted with memories of his father's death, Miroku must come to terms with his Wind Tunnel as demons attack Mushin's temple.</desc>
+    <episode-num system="xmltv_ns">0.27.</episode-num>
     <new />
   </programme>
   <programme start="20261128230000 -0500" stop="20261128233000 -0500" channel="Placid">
@@ -424,13 +424,108 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261212120000 +0000" stop="20261213000000 +0000" channel="Placid">
+  <programme start="20261212120000 +0000" stop="20261212220000 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213120000 +0000" channel="Placid">
+  <programme start="20261212170000 -0500" stop="20261212173000 -0500" channel="Placid">
+    <title lang="en">Girls' Last Tour</title>
+    <sub-title lang="en">Photograph / Temple</sub-title>
+    <desc lang="en">Chito and Yuuri are fixated on using their photograph machine, but they can't seem to get it to work. As they travel, they find a long forgotten temple.</desc>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261212173000 -0500" stop="20261212180000 -0500" channel="Placid">
+    <title lang="en">BOCCHI THE ROCK!</title>
+    <sub-title lang="en">Flightless Fish</sub-title>
+    <desc lang="en">Kessoku Band has their first song and they're ready to play their next concert, but Seika isn't so easily convinced.</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261212180000 -0500" stop="20261212183000 -0500" channel="Placid">
+    <title lang="en">Aria the Animation</title>
+    <sub-title lang="en">That Which You Want to Protect...</sub-title>
+    <desc lang="en">Alice is in a pretty bad mood. Her dorm doesn't allow pets but she's secretly taking care of a kitten; her mentor Athena is an absolute clutz; and to top it all off, she has decided that her left hand isn't as skilled as her right hand, and is therefore useless. Though Alice certainly does have a strange set of problems, and they all seem separate from each other, she's certain to discover that the answers to each all are connected.</desc>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212183000 -0500" stop="20261212190000 -0500" channel="Placid">
+    <title lang="en">Ranma1/2</title>
+    <sub-title lang="en">I Hate Men!</sub-title>
+    <desc lang="en">On Ranma's first day at Furinkan High School, a group of boys — including the sophomore Kuno — ambushes Akane at the school's entrance.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212190000 -0500" stop="20261212193000 -0500" channel="Placid">
+    <title lang="en">JUJUTSU KAISEN</title>
+    <sub-title lang="en">It's Like That</sub-title>
+    <desc lang="en">2018. After finishing a mission one day, Itadori decides to go to the movies, Kugisaki decides to go shopping, and Fushiguro tells them he's going home. After parting ways Kugisaki is approached by a woman who suddenly asks if she was with Itadori-kun.</desc>
+    <episode-num system="xmltv_ns">0.29.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212193000 -0500" stop="20261212200000 -0500" channel="Placid">
+    <title lang="en">Zom 100: Bucket List of the Dead</title>
+    <sub-title lang="en">RV of the Dead</sub-title>
+    <desc lang="en">Akira leaves Tokyo behind and heads back to his hometown, Gunma. When he makes a pit stop to get an RV, he reunites with Shizuka.</desc>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212200000 -0500" stop="20261212203000 -0500" channel="Placid">
+    <title lang="en">Bleach</title>
+    <sub-title lang="en">Reunion, Ichigo and Rukia</sub-title>
+    <desc lang="en">Ichigo Kurosaki arrives at the White Tower and reunites with Rukia Kuchiki.</desc>
+    <episode-num system="xmltv_ns">0.40.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212203000 -0500" stop="20261212210000 -0500" channel="Placid">
+    <title lang="en">Soul Eater</title>
+    <sub-title lang="en">Legend of the Holy Sword 3 - The Academy Gang Leader's Tale?</sub-title>
+    <desc lang="en">The Holy Sword is unleashed! Hero tires of the other students at DWMA taking advantage of him, so he teams up with Excalibur to rule the school. Seriously!</desc>
+    <episode-num system="xmltv_ns">0.31.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212210000 -0500" stop="20261212213000 -0500" channel="Placid">
+    <title lang="en">Eureka Seven</title>
+    <sub-title lang="en">Sky Lock Gate</sub-title>
+    <desc lang="en">Renton doesn't know what to do to make things normal again between him and Eureka, and the Gekko still is in need of repair. The Gekkostate does this by ordering some reflection film from a film craftsman. But once they get there, they find themselves forced to help catch the skyfish needed to make the film.</desc>
+    <episode-num system="xmltv_ns">0.16.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212213000 -0500" stop="20261212220000 -0500" channel="Placid">
+    <title lang="en">IGPX: Immortal Grand Prix</title>
+    <sub-title lang="en">Cat vs. Dog</sub-title>
+    <desc lang="en">Air date: November 9, 2005 The next opponent, Team Edgeraid, is skilled at making strange and acrobatic moves. But there is more. As Amy enhances her abilities by riding an IG machine with Luca, Edgeraid's forward and team leader Bjorn pilots his machine supported by his dog Sola by his side. This next race is going to be a unprecedented competition between a dog and a cat! How is Team Satomi going to fight back the invisible attacks of Team Edgeraid? Meanwhile, Satomi receives a visitor in her office...</desc>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212220000 -0500" stop="20261212223000 -0500" channel="Placid">
+    <title lang="en">The Big O</title>
+    <sub-title lang="en">A Legacy of Amadeus</sub-title>
+    <desc lang="en">After waking Roger up with her piano playing, Roger decides to take Dorothy to see a friend who can help her learn to add feeling to her playing. His friend is a robot named Instro, who was built by a scientist named Amadeus and thought of Instro as a son. Instro remembers how happy Amadeus was when Instro would play the piano for him. While Instro is giving Dorothy a lesson, a mysterious stranger arrives and reminds Instro that he needs to fulfill his creator's legacy.</desc>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212223000 -0500" stop="20261212230000 -0500" channel="Placid">
+    <title lang="en">InuYasha</title>
+    <sub-title lang="en">Sango's Suffering and Kohaku's Life</sub-title>
+    <desc lang="en">Naraku uses one of Sango's fellow demon slayers as a bargaining chip to try to persuade Sango into giving him Inuyasha's sword, Tetsusaiga.</desc>
+    <episode-num system="xmltv_ns">0.28.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212230000 -0500" stop="20261212233000 -0500" channel="Placid">
+    <title lang="en">Samurai Champloo</title>
+    <sub-title lang="en">Cosmic Collisions</sub-title>
+    <desc lang="en">Jin, Mugen, and Fuu fall into the clutches of a hoard of rotting zombie treasure hunters. Next, they get blown to oblivion by an asteroid. Or maybe they just ate some bad mushrooms.</desc>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261212233000 -0500" stop="20261213000000 -0500" channel="Placid">
+    <title lang="en">The Boondocks</title>
+    <sub-title lang="en">Lovely Ebony Brown</sub-title>
+    <desc lang="en">Grandad meets a young black woman who asks him out on a date, and the only person who can spoil Grandad's new romance, is Grandad.</desc>
+    <episode-num system="xmltv_ns">2.10.</episode-num>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213120000 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
@@ -562,7 +657,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261224000000 +0000" stop="20261224021543 +0000" channel="Placid">
+  <programme start="20261224000000 +0000" stop="20261224031543 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
