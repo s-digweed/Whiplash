@@ -583,6 +583,128 @@ EPISODE_PINS = {
 # The feed separates segments with "•", line breaks / runs of spaces, or a spaced dash.
 SKETCH_SPLIT = {"The Kids in the Hall", "The Ben Stiller Show"}
 
+KITH_SKETCHES = {   # Wikipedia episode lists (seasons 1-5 + 2022 season 6); pilot = S01 E00
+    (1, 0): ["You Millionaires!", "Guys On A Break", "Crush Your Head Part 1", "Brian's Bombshell", "Cabbage Head", "Crying Guy", "Crush Your Head Part 2", "Rusty", "David Foley's Power/Mark McKinney's Confession", "Crush Your Head Part 3", "But Do You Love Me?", "Buddy Cole", "Naked For Jesus", "Reg", "Crush Your Head Part 4"],
+    (1, 1): ["Call Girls", "The Eradicator", "Ballet", "Crushing Your Head Part 2", "Cause of Cancer", "Pear", "Kathie and the Blues Guy", "Crushing Your Head Part 3"],
+    (1, 2): ["Thirty Helens 1", "Sketch Comedy", "Thirty Helens 2", "Cabbage Head: Restaurant", "Tractor", "Sarcastic Guy", "Buddy's Better", "Thirty Helens 3", "Womyn"],
+    (1, 3): ["Gunslinger II", "Gorilla", "Hey Man", "Citizen Kane", "Contact Lenses", "Hey Man 2", "Salty Ham", "Hey Man 3"],
+    (1, 4): ["Déjà Vu", "Asshole", "The Daves I Know", "Menstruation", "House Rules", "The Dinner", "Sick of the Swiss", "Country Doctor"],
+    (1, 5): ["Indian Drum", "Geralds", "Crushing Disco 1", "Good Grampa", "Explore Scott", "Are Extraterrestrials Dull?", "Elvis", "Crushing Disco 2"],
+    (1, 6): ["Thirty Helens 1", "Bored Robbers", "Running Faggot", "Thirty Helens 2", "Flogging", "The Trucker", "Can I Keep Him?"],
+    (1, 7): ["Hotel La Rut", "Plummet", "Hotel La Rut 2", "First Poem", "Fletcher Christian", "Hotel La Rut 3", "Joymakers"],
+    (1, 8): ["Ping Pong", "The Vacation", "Ping Pong 2", "Chain Gang", "Banker Doesn't Like Us", "Dinosaurs", "Ping Pong 3", "Tony Comes to Dinner", "Banker Doesn't Like Us 2"],
+    (1, 9): ["A Place to Die", "Secretaries", "A Place to Die 2", "Preacher", "Weston", "A Place to Die 3", "Teddy Bears' Picnic"],
+    (1, 10): ["Hoopla", "McGuillicutty and Green", "Wake Up!", "MacIntyre Name", "One Step at a Time", "Nobody Likes Us", "McGuillicuty and Kurosawa", "Three for the Moon"],
+    (1, 11): ["Night of the Living Dead", "Can Never Go Home", "Thirty Helens Coleslaw", "Under Control", "Gunslinger I", "Star-Crossed Lovers", "Thirty Helens Hawaii", "Barbershop"],
+    (1, 12): ["Turning Over", "Mood Swing", "Billy Dreamer 1", "Folk Music", "Who's Gay in Hollywood?", "Billy Dreamer 2", "Skoora!"],
+    (1, 13): ["Signs of Loneliness", "Networking", "Lopez 1", "Fat Hitch-Hiker", "Lopez 2", "No Regrets", "The Lamp", "Lopez 3", "Indian Woman", "Lopez 4"],
+    (1, 14): ["Editors Intro", "Editors (Film)", "Break Up", "I Lied", "Dull Death", "I'm A Cat", "My Routine", "Schoolroom", "Editors Finale"],
+    (1, 15): ["Death Row", "White Guy", "Crazy Love", "Buddy's Island", "Captain Alan", "Mechanic", "Baby"],
+    (1, 16): ["The Floater", "Is He?", "Thirty Helens: Pens", "Manny Coon", "Thirty Helens: Minds", "Bass Player", "Compensation", "Thirty Helens: Disagree", "Power of My Cock"],
+    (1, 17): ["Boo!", "Dracula", "The Middle", "Crushing Girlfriend", "Mass Murderer", "B & K", "Beautiful Women"],
+    (1, 18): ["Love Me", "Stinky Pink", "Premise Beach", "Crouton", "Olympics", "Premise Beach 2", "Shitty Soup", "She's Gone"],
+    (1, 19): ["Hey Baby", "Island Boys", "Can't Kill Rock", "Tarantula", "Cat's Away", "Mutilated", "Car Ride", "Owww"],
+    (1, 20): ["Fat Man", "How We Met", "Thirty Helens: Photos", "Bank People", "Double Date", "Buddy is Canadian", "Buddy Holly", "Thirty Helens: Helens", "Dr. Seuss Bible"],
+    (2, 1): ["Spring", "Comfortable", "Trucker #2", "Hard Day", "Off Swingin'", "The Doctor", "Bobby and the Devil"],
+    (2, 2): ["Cops: O Canada", "Trapper", "Cabbage Head: Old Friends", "Not Working Out 1", "The Loner", "Not Working Out 2", "Simon and Hecubus", "Not Working Out 3", "Girls of Summer"],
+    (2, 3): ["Mark's Newscast: Paper Airplanes", "Sizzler & Sizzler", "Pageant", "Tony and Nick", "Mark's Newscast: Meech Lake", "A Little Something", "Phone", "Touch Paul Bellini Contest"],
+    (2, 4): ["Nutty Bunnies", "Queer Nation", "Cops: Uniform", "Excellent Dinner", "Cops: Stanze", "The Parrot", "Cops: Running Naked", "Customer", "On the Run"],
+    (2, 5): ["The Jury", "Cops: Shootout", "Prisoner", "Sizzler and the Bank", "Cops 17: 211 In Progress", "Chicken Lady", "Drugs Are Bad", "Cops: Prisoner", "Clean Sheets", "Justice"],
+    (2, 6): ["Second Novel", "Baboon", "Hair Loss", "Conversation", "Buddy: Wood Nymph", "Anecdote", "Groovy Teacher"],
+    (2, 7): ["Lady is a Tramp", "Meet the Geralds", "I'm English", "Lady is a Tramp Part II", "Painting A Chair", "The Lack O Trust Blues", "Lady is A Tramp Part III"],
+    (2, 8): ["I Can't Play the Piano", "Democracy", "Tampa Bay", "Cops: Goose", "Freak", "Cops: Tony Baldwin", "Seminar", "Celebrity", "Liposuction"],
+    (2, 9): ["Cops: Dream", "Crushing Hospital", "Cops: Dad", "Daddy Drank", "The Leash", "Cops: Shelley Long", "Knocked Out", "The Leash: Shelley Long", "The Last Straw", "Parenting", "Dead Dad"],
+    (2, 10): ["Guess Your Weight", "Go For Guilt", "Hustlers: Math Teachers", "Fag Basher", "Friendly Rivals", "Show Within A Show", "Mr. Hugula", "Housework Hustlers", "Chocolate", "Kevin Eats While Showering."],
+    (2, 11): ["Fact #2", "That's America", "Prisoner's Jam", "Fact #3", "Cuttin' It Close 1", "Secret of Broadway", "Cuttin' It Close 2", "Hustlers: Richard Nixon", "Mispronouncer", "Fact #3A", "Dead Fish", "A Walk with the Queen"],
+    (2, 12): ["Cops: Bubble Bath", "How I Sleep", "Old Friends", "Standing", "Vegas", "Carpenter", "Cops: Daughter", "Encounter"],
+    (2, 13): ["Cops: Good Cop Bad Cop", "Brad & The Phone", "Fact: Uncle Tony", "Book Bottle Blonde", "Cops: Money", "Shoes", "Evil T", "Fact: Bigfoot", "Heckler", "Fact: 45 Years of Love", "The Long Note"],
+    (2, 14): ["Report", "Gandar 1", "M. Piedlourde Court un Marathon", "Jazz Music", "Gandar 2", "Touch Bellini #1", "The Affair", "M. Piedlourde Essait L'Auto", "Queen to Queen"],
+    (2, 15): ["M. Piedlourde Donne Un Coup De Pied Au Ballon", "Scott's Not Gay", "First Time", "Bad News", "Poo Guy", "M. Piedlourde A Une Rendez-Vous", "Victim", "Night of the Cow", "M. Piedlourde Sur La Lune"],
+    (2, 16): ["One of These Five Men", "Cincinnati Kid", "Career Ending 2", "30 Second Stories: Joe", "No Words", "30 Second Stories: Dump", "Career Ending 1", "The Trip", "Wild Weekend"],
+    (2, 17): ["Thousand Dollars", "Cops: Towing", "Decorator 1", "Headcrusher: Rival", "Shortest", "Bellini Finale", "Cops: Graveyard", "Governor", "Ham of Truth", "Decorator 2"],
+    (2, 18): ["Clandestine Meeting 1", "The Letter", "Plungers", "Clandestine Meeting 2", "Fact: Aliens Are Super Intelligent", "Mr. Pin", "Liza's Party", "Clandestine Meeting 3"],
+    (2, 19): ["The Cure", "Secretaries: Logey", "30 Second Stories: Tess", "Directions", "Excellent Guy: Big Brother", "30 Second Stories: Office Party", "Taxpayer", "30 Second Stories: Fries", "Into The Doors"],
+    (2, 20): ["Lively Party", "Butcher Shop", "Cops: Sexism", "Who's To Blame", "Cops: Clouds", "Having Tea", "Faux Pas", "Cops: Partners", "Messages", "Tube Top Justice", "Hazy Movie"],
+    (3, 1): ["Plane", "Body Conscious", "Cabbie: Bigot", "Chicken Lady Show", "Cabbies: Pris", "Cops: Abuse", "Small C", "The Pen", "Cops: Movie", "Touch Me There"],
+    (3, 2): ["Clothes Make the Man", "Can't Sleep", "Tiggy", "I Can Live With That", "Excellent TV", "Can't Sleep 2", "Girl Drink Drunk"],
+    (3, 3): ["Asleep on the Job", "Measure", "Nervous Break(fast) Down", "Raise 1", "Gimmel 100", "Raise 2", "Tammy"],
+    (3, 4): ["Golf", "Earring", "Flying Pig 1", "Queen's Address", "Flying Pig 2", "Academy Awards", "Cops: Flying Pig", "Chop Chop", "Flying Pig 3"],
+    (3, 5): ["Presentation", "Tanya's Goodbye", "Open Letter 1", "Tucker", "Open Letter 2", "Until Proven Guilty", "Underage"],
+    (3, 6): ["Cops: Night 1", "Accents", "Original Bat", "Bingo", "Drag Revolution", "Cops: Night 2", "Teamwork", "Cops: Night 3"],
+    (3, 7): ["Mom or Dad", "Evol", "Same As Bruce", "Mocking", "Sacking All Admirals", "Waiting Room", "Kidnapped"],
+    (3, 8): ["Genius", "Gut", "Wedding Virgin", "Terrier", "Wedding Toast", "Freedom of Speech", "Wedding Objection", "Excellent Patio"],
+    (3, 9): ["Cops: Old Lady", "The Gift", "Babysitter", "M. Piedlourde Met ses Pantalons", "Paris", "Street Singers", "M. Piedlourde: Deteste Le Film", "Macaroni"],
+    (3, 10): ["Fact: Stone", "After the Film", "Replaced 1", "Grandpa Geralds", "Wages", "Replaced 2", "Haggle", "Fact: Uncle", "Captain Calm", "Fact: Strike", "Replaced 3"],
+    (3, 11): ["Girls", "Mr. Right", "He's Hip 1", "Extreme", "He's Hip 2", "Harassment", "He's Hip 3", "Stay Down"],
+    (3, 12): ["Cops: Opera", "Back on the Horse", "Ed", "Cops: Shift", "Buddy's Date", "Tea Factory", "Cops: Asleep", "Pickle"],
+    (3, 13): ["Boxing", "Pizzeria", "On the Subject of Me: Cow", "Bartending School", "On the Subject of Me: Caricature", "The Sudelmans", "On the Subject of Me: Moustache", "My Horrible Secret"],
+    (3, 14): ["Poem: 99 Bottles", "Funeral Home", "Poem: The Fall", "The King", "Advice", "Scar", "Poem: The Empress", "Emergency Troupe Meeting"],
+    (3, 15): ["Cops: Potato", "Serial", "Gross 1", "Cops: Thinking", "Home Alone", "Opened Up", "Gross 2", "Shirlers"],
+    (3, 16): ["Resemble", "Treatment", "Fact: Ears", "Night Train", "Garbage Man", "Fact: Vanilla Ice", "Bauer"],
+    (3, 17): ["Father Figure 1", "God", "Darcy & Francesca", "Father Figure 2", "Letters from a Sick Bed", "Joint", "Father Figure 3", "Joint Tag"],
+    (3, 18): ["Old Yeller 1", "Skeletons", "Ugly Situation", "Vicky", "Old Yeller 2", "Armada", "Horsey"],
+    (3, 19): ["What", "Cattle Call", "Clock Radio", "Excellent Mom Frame", "Cattle Call 2", "Long Story", "Celebration"],
+    (3, 20): ["On the Subject of Me: Spleen", "Chicken Wedding", "Whatever", "Regrets", "Check-Up", "On the Subject of Me: Caesarian", "Spy Models"],
+    (4, 1): ["Cameraman Memorial", "Connecting With My Dog", "Taxi Birth", "Hookers: Undercover", "Repair", "Hair Styles", "Rude Awakening", "Hookers: Tourist", "Would You Do An Alien?", "Work Pig"],
+    (4, 2): ["Showdown: Phone Call (Parents)", "Age", "Showdown: Good Looking", "Darill Dream", "Showdown: Creature", "Virtual Sex", "Deer By The Water", "The Escape Artist"],
+    (4, 3): ["Fiore!", "Hookers: Holdin' Out", "Fantasy", "Plastic Surgeon", "Hookers: Ventolin", "Can You Dig It?", "The Big House", "The Pains", "Hookers: John Wayne"],
+    (4, 4): ["The Pardoning", "No Contest", "Showdown: Fish", "Hookers: Phone Sex", "Evil Patients", "Showdown: Bruce and Dave", "Cheating", "The Sandwich People", "Mr. Wrong", "Mrs. Ondaatje"],
+    (4, 5): ["Newscasters", "The Fun Never Stops", "Perks", "Neckbone", "So Says You", "Sex Girl Patrol"],
+    (4, 6): ["Deer By the Water: Radio", "Cathy", "Apartment Games 1", "Knife Sharpener", "Food", "Apartment Games 2", "Forceful Friends", "Maria", "Apartment Games 3"],
+    (4, 7): ["The Beatles", "Chicken Lady Homecoming", "He's Hip: Hiring 1", "Patient/Doctor", "Things to Do", "He's Hip: Hiring 2", "He's Hip: Hiring 3", "Judy Fran & Gaugin"],
+    (4, 8): ["Hookers: Rich Guy", "Gavin: Religion", "Try It Now!", "Just Terrific", "Hookers: Puppet", "Coincidence", "Listening In", "Hookers: New Coke", "Thanksgiving"],
+    (4, 9): ["Chalet 2000: A Hilarious Episode-Long Sketch Starring Buddy and the Queen of the United Kingdom"],
+    (4, 10): ["Receptionist", "Walk a Mile In My Shoes", "Cops: Rookie Trick Question", "A Soulfulness They Never Had", "Cops: Rookie Coffee", "Answering Machine", "Celebrity", "Cops: Rookie Puke", "Divorce Court"],
+    (4, 11): ["Alan Bouvier", "Career Crisis", "Nice Day For Work", "Hookers: Plastic Surgery", "Armada: Understudy", "Hookers: Commitment", "Lost and Found", "Clothesline", "Hookers: Too Easy", "Comfortable High"],
+    (4, 12): ["Luck", "Fine Line", "Tuck It In", "Losing My Religion", "Serpico", "The Hangover", "Wild Man"],
+    (4, 13): ["Cops: Fridge", "Third Time Lucky", "Cops: Spring", "Exposed", "Hookers: Documentaries", "Nudity", "Cops: Europe", "Business World", "Katnapped"],
+    (4, 14): ["Cannibal", "Children", "Bellini Contest", "Wrong Number", "Tammy: Roses", "Borrowed Art"],
+    (4, 15): ["New Guy", "Dad and Son Phone Call", "Cops: Puck", "Clear the Air", "Seat 12B", "Cops: Hair", "Roller Bladers", "Love and Sausages"],
+    (4, 16): ["Guilt", "The Kathi's: Monday Meeting", "The Voices", "Steps: Hot", "Becoming A Man", "Steps: Drag", "The Collector", "Steps: Issues"],
+    (4, 17): ["Pops", "Poker Face", "Cheers", "Cops: Worms", "The Nap", "Cops: Hungover", "Contest", "Just One Bite"],
+    (4, 18): ["Hookers: Transvestite", "Excellent Composer", "Hookers: Movie Star", "Quarter Life Crisis", "Cemetery", "Drunk As a Crow", "Advantage"],
+    (4, 19): ["People: Bike Courier", "Ricardo", "Chargin' Ya", "Atrium", "People: Winnipeg Chick", "Art Studio", "People: Hopeless Romantic", "Surrogate"],
+    (4, 20): ["Cabbie", "Seminar: \"Gezbo\"", "Diploma", "Cabbie Two", "On Board", "Scary Sandwich", "Extreme Argument"],
+    (5, 1): ["Idiot Boy: Assistant", "Cops: Interrogation 1", "Feelyat", "Cops: Interrogation 2", "Catching Up", "Martyr", "Cops: Interrogation 4", "The Beard"],
+    (5, 2): ["Cops: Interrogation 5", "Please Please Please", "Special Sauce", "Chance Meeting", "Cops: Interrogation 7", "Document", "Grizzly", "Cops: Interrogation Finale"],
+    (5, 3): ["Hookers: Drum Up Business", "How To", "Just One Guy", "Hookers: Rap Music", "Por-eef", "Jug Head", "The Hit"],
+    (5, 4): ["God is Dead", "New Boots", "Hookers: Porno", "Rockey", "Hookers: Price List", "Montreal 2", "Hookers: Clock", "Dessert"],
+    (5, 5): ["Steps: Lesbian & Gay Pride", "Waiter With Stumps For Hands", "Squealin'", "Gavin: Leaking", "Steps: Protest", "Good to Cry 2", "Steps: Drag Queens & Leather People", "Sounds"],
+    (5, 6): ["Cruisin' For a Bruisin' 1", "Teen Reporters", "Mad With Power", "Sick About Crime", "Business Opportunity", "Cruisin' For a Bruisin' 2", "New Poets New Philosophers", "Cruisin' For a Bruisin' 3", "Each Day We Work"],
+    (5, 7): ["Slo-Mo", "Relocation", "Hookers: Heart", "Lookin' For Love", "Take A Letter", "Hookers: Date", "Duck Blind", "Hookers: Skanky", "Big In France"],
+    (5, 8): ["Call Me 1", "Hobby Horse", "Old People", "Got Ya", "Call Me 2", "Step Class", "Call Me 3", "Needed Elsewhere"],
+    (5, 9): ["Steps: Parents", "Loud American Shopping", "Loves Ya", "The DT's", "Great Ideas", "At the Movies"],
+    (5, 10): ["Small Town Pride", "Last Call", "Lovers 3", "The Bank", "Elk", "The Trick", "Lovers 4", "My Training"],
+    (5, 11): ["Test Tube Baby", "Dry Cleaners", "Hookers: Kid", "Dignity", "Let Sleeping Dogs Lie", "Hookers: Mom", "Problem With Relationships"],
+    (5, 12): ["Good Connection", "Extreme Roommates", "Armada: Check 1", "Shoe Shine", "The Monkeys", "Under Dog", "Armada: Camera Man", "Danny Husk: Husk Musk"],
+    (5, 13): ["Poor Richard", "Bartending Wedding", "Hookers: Hopeful", "Darn Near Puked", "Hookers: Boyfriend", "Activist: Die", "Armada: Mute", "Dance"],
+    (5, 14): ["Cops: Looting", "It's Nothing", "The Bikini Inspector", "Cops: Guns Fired", "Yes Minister", "Written in Haste", "High-Tech Car Alarm"],
+    (5, 15): ["Uncouth", "Play Back", "Penny", "Brucio", "All's Fair in Love", "Fran: Identity"],
+    (5, 16): ["Secret Pleasure", "Errands", "Gazebo", "What If?", "Experiment"],
+    (5, 17): ["Creative Possibilities", "Butch's Phone Sex Party", "Weekend With Daddy", "Living Proof", "Big Bucks"],
+    (5, 18): ["Cops: Why", "Personal", "Exercise", "Steps: Cause of AIDs", "Bye Stan", "Bellini Day"],
+    (5, 19): ["Francesca Syntax", "Sperm Bank 1", "Unannounced", "Sperm Bank 2", "Impulsive", "Sperm Bank 3", "Operation", "Sperm Bank 4"],
+    (5, 20): ["Armada: Check 2", "Crowd Control", "Encyclopedia", "Junk Mail", "Armada: Nice Face", "Liquidation", "Sam and Janet", "Stair Climber"],
+    (5, 21): ["Bellini Opening", "Armada: But Does Armada Make It?", "Tribute to Berman", "Empty Bar", "Things We Couldn't Show", "AT and Death", "Bellini Speaks"],
+    (6, 1): ["The Curse", "Money Mart", "The Last Fax", "Friends of Kids in the Hall: Donovan", "Foodie's Tarte", "60 on the Pole", "Don and Marv Discuss KITH"],
+    (6, 2): ["Speed Racer", "Drop Average Pt. 1", "The Last Gloryhole", "Drop Average Pt. 2", "Imaginary Girlfriend", "Friends of Kids in the Hall - Charlene", "Masturbation Policy"],
+    (6, 3): ["Doomsday DJ PT 1", "Ambumblance", "Doomsday DJ PT 2", "Shakespeare's Bust", "Friends of Kids in the Hall: Ron", "Gut Spigot", "Danny's New Shoes", "Doomsday DJ PT 3"],
+    (6, 4): ["Super Drunk PT 1", "Hotel la Rut", "Super Drunk PT 2", "Friends of Kids in the Hall: Aaron", "Antique", "Super Drunk PT 3", "The Patrol"],
+    (6, 5): ["We're Having a Baby", "Couple's Counseling PT 1", "Cats", "Couples Counseling PT 2", "Surprise", "Couples Counseling PT 3", "Friends of Kids in the Hall: Jill", "Assassin"],
+    (6, 6): ["Don and Marv: Amazon", "The Baby", "Fran and Gordon PT 1", "Friends of Kids in the Hall: Michael", "Flags of Mark", "Fran and Gordon PT 2", "Cops - Parade", "Bananas", "Don and Marv Reach the End of the Hall", "Fran and Gordon PT 3"],
+    (6, 7): ["Taddli Guy - No Smoking", "Lukewarm", "Taddli Guy - Recycle Right", "The Eradicator", "Taddli Guy - No Dancing", "Friends of Kids in the Hall: Lainie; The Professor"],
+    (6, 8): ["I'm Not Crazy", "I Just Lost My Glasses", "Must Wash Hair", "Friends of Kids in the Hall: Sasha", "Much too Much", "My Card", "Cliffhanger", "Don and Marv - Reburial"],
+}
+
+def _kith_desc(season, ep):
+    """Kids in the Hall: Wikipedia sketch list in the segment standard -> "Sketches: A / B / C." """
+    items = KITH_SKETCHES.get((season, ep))
+    if not items:
+        return None
+    d = " / ".join(re.sub(r"(?<=\w )A(?= \w)", "a", _segment_case(x)) for x in items)   # "Guys on a Break"
+    return "Sketches: " + (d if re.search(r"[.!?]$", d) else d + ".")
+
+
 def _segment_case(item):
     """Bare sketch names get title-case small words ('Cops In Ancient Egypt' -> 'Cops in Ancient Egypt')."""
     if re.search(r"[.!?:;]", item[:-1]):
@@ -3762,10 +3884,15 @@ def build_eel(tv, root, cache):
             np.set("channel", local_id)
             ET.SubElement(np, "title", {"lang": "en"}).text = title
             if sub: ET.SubElement(np, "sub-title", {"lang": "en"}).text = sub
+            _kith = _kith_desc(season, ep) if title == "The Kids in the Hall" and season is not None else None
+            if _kith:                                     # Wikipedia sketch lists beat TMDB's text
+                desc = _kith
             if desc:
                 for _bad, _good in DESC_TYPOS.items():              # source typos, fixed on the way out
                     desc = desc.replace(_bad, _good)
-                if title in SKETCH_SPLIT:
+                if _kith:
+                    pass
+                elif title in SKETCH_SPLIT:
                     desc = _sketch_split(desc)
                 elif title == "In Living Color":
                     desc = _ilc_split(desc)
