@@ -581,7 +581,15 @@ EPISODE_PINS = {
 #   "Sketches: — A: x — B: y."                      ->  "A: x. / B: y."
 # In Living Color has its own form (_ilc_split): "Sketches include: A / B / Close featuring X."
 # The feed separates segments with "•", line breaks / runs of spaces, or a spaced dash.
-SKETCH_SPLIT = {"The Kids in the Hall", "The Ben Stiller Show"}
+SKETCH_SPLIT = {"The Kids in the Hall", "The Ben Stiller Show", "The Whitest Kids U'Know"}
+STUNT_LIST = {"Jackass"}         # "1. A - 2. B - 3. C"  ->  "Stunts: A / B / C."
+
+def _stunt_split(desc):
+    parts = [p.strip(" -–—") for p in re.split(r"(?:^|\s+[-–—]?\s*)\d{1,2}\.\s+", desc.strip()) if p.strip(" -–—")]
+    if len(parts) < 2:
+        return desc
+    d = " / ".join(parts)
+    return "Stunts: " + (d if re.search(r"[.!?]$", d) else d + ".")
 
 KITH_SKETCHES = {   # Wikipedia episode lists (seasons 1-5 + 2022 season 6); pilot = S01 E00
     (1, 0): ["You Millionaires!", "Guys On A Break", "Crush Your Head Part 1", "Brian's Bombshell", "Cabbage Head", "Crying Guy", "Crush Your Head Part 2", "Rusty", "David Foley's Power/Mark McKinney's Confession", "Crush Your Head Part 3", "But Do You Love Me?", "Buddy Cole", "Naked For Jesus", "Reg", "Crush Your Head Part 4"],
@@ -728,8 +736,8 @@ def _sketch_split(desc):
     parts = [_segment_case(p.strip()) for p in parts if p.strip()]
     # sentences keep a period; bare names don't; one period closes the whole list
     _end = r"[.!?…]['\"”’)]*$"
-    parts = [p if re.search(_end, p) or not re.search(r"[:;]|\.\s", p) else p + "." for p in parts]
-    parts = [p.rstrip(".") if i < len(parts) - 1 and not re.search(r"[:;]|\.\s", p) and not p.endswith("..")
+    parts = [p if re.search(_end, p) or not re.search(r"[:;]|(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bDr)(?<!\bSt)\.\s", p) else p + "." for p in parts]
+    parts = [p.rstrip(".") if i < len(parts) - 1 and not re.search(r"[:;]|(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bDr)(?<!\bSt)\.\s", p) and not p.endswith("..")
              and not re.search(r"\b[A-Z][a-z]?\.$", p) else p for i, p in enumerate(parts)]
     if parts and not re.search(_end, parts[-1]):
         parts[-1] += "."
@@ -3245,11 +3253,13 @@ def episode_meta(show, season, ep, cache):
         return None, None
     if show in LOOKUP_AS and season == 1:                       # "Digimon Adventure 02" S01 E03 -> 31654 S02 E03
         show, season = LOOKUP_AS[show]
-    ov = nm = ""
+    ov = nm = cut = ""
     def take(res):
-        nonlocal ov, nm
+        nonlocal ov, nm, cut
         o, n = res
-        if o and not ov and not _looks_foreign(o): ov = o
+        if o and not ov and not _looks_foreign(o):
+            if _looks_cut(o): cut = cut or o            # source stopped mid-sentence: try the next source
+            else: ov = o
         if n and not nm and not _PLACEHOLDER_EP.match(n.strip()): nm = n
         return bool(ov and nm)
     if take(_tmdb_meta(show, season, ep, cache)):                 return ov, nm
@@ -3257,7 +3267,7 @@ def episode_meta(show, season, ep, cache):
     if ENABLE_TVMAZE and take(_tvmaze_meta(show, season, ep, cache)): return ov, nm
     if ENABLE_TVDB and take(_tvdb_meta(show, season, ep, cache)):     return ov, nm
     if season == 1: take(_absolute_meta(show, ep, cache))
-    return (ov or None), (nm or None)
+    return (ov or cut or None), (nm or None)
 
 def episode_overview(show, season, ep, cache):
     return episode_meta(show, season, ep, cache)[0]
@@ -3481,14 +3491,45 @@ def _wl_set_se(prog, season, ep):
         el = ET.Element("episode-num", {"system": system}); el.text = text
         prog.insert(pos, el)
 
+def _tmdb_namemap(show, cache):
+    """{normalized episode name: [season, ep]} from TMDB's season lists (seasons 1+)."""
+    if not TMDB_KEY:
+        return {}
+    sid = _resolve_show_id(show, cache)
+    if not sid:
+        return {}
+    store = cache.setdefault("tmdb_namemap", {})
+    if str(sid) in store:
+        return store[str(sid)]
+    m = {}
+    info = _tmdb_get(f"/tv/{sid}", language=TMDB_LANG) or {}
+    for sn in range(1, int(info.get("number_of_seasons") or 0) + 1):
+        data = _tmdb_get(f"/tv/{sid}/season/{sn}", language=TMDB_LANG) or {}
+        for e in data.get("episodes") or []:
+            nm = _norm(e.get("name")); num = e.get("episode_number")
+            if nm and num:
+                m.setdefault(nm, [sn, num])
+    store[str(sid)] = m
+    return m
+
 def _wl_name_match(show, name, cache):
-    """(season, ep) for an episode name, typo-tolerant ("The god gabit" -> The God Gambit). TVmaze list."""
+    """(season, ep) for an episode name, typo-tolerant ("The god gabit" -> The God Gambit).
+    TVmaze's episode list first, TMDB's season lists as backup."""
+    for m in (_wl_tvmaze_map(show, cache), _tmdb_namemap(show, cache)):
+        se = _wl_match_in(m, name)
+        if se:
+            return se
+    return None
+
+def _wl_tvmaze_map(show, cache):
     if not ENABLE_TVMAZE:
-        return None
+        return {}
     tid = _resolve_tvmaze_id(show, cache)
-    if not tid:
+    return _tvmaze_namemap(tid, cache) if tid else {}
+
+def _wl_match_in(m, name):
+    if not m:
         return None
-    m = _tvmaze_namemap(tid, cache)
     strip_the = lambda x: re.sub(r"^the ", "", x)
     want = strip_the(_norm(name))
     keys = {strip_the(k): k for k in m}
@@ -3535,10 +3576,148 @@ def _wl_fill_gaps(prog, cache):
             desc = ov
         else:
             s_el.text = name
+            ns = next((e.text for e in prog.findall("episode-num") if e.get("system") == "xmltv_ns"), "") or ""
+            mm = re.match(r"\s*(\d+)\s*\.\s*(\d+)", ns)          # feed S/E is real (not "S02 E00")
+            if mm:
+                desc = episode_meta(title, int(mm.group(1)) + 1, int(mm.group(2)) + 1, cache)[0]
+            if not desc:
+                print(f"  WHIPLASH gap-fill: no match for {title} | {name}")
     if desc:
         _set_desc(prog, _em_dash(_tidy_text(desc)))   # our own lookup text: full house tidy (feed text stays as sent)
         return True
     return False
+
+TRANSFORMERS_1984 = {   # Window TV: IMDb episode list (tidied); (season, ep): (name, desc)
+    (1, 1): ("More Than Meets the Eye: Part 1", "As the Energon supply runs low on the planet Cybertron, the Autobots leave to find a new energy source. Their enemies, the Decepticons, follow. After a vicious battle in space, both of their ships crash-land on Earth."),
+    (1, 2): ("More Than Meets the Eye: Part 2", "The Decepticons attempt to gather every amount of energy that they can, from Earth, in order to head back to Cybertron. Along with their new human allies, the Autobots attempt to stop them from plundering Earth's resources."),
+    (1, 3): ("More Than Meets the Eye: Part 3", "The Autobots make one last stand to stop the Decepticons from returning to Cybertron."),
+    (1, 4): ("Transport to Oblivion", "Shockwave creates a new space bridge to transport the Decepticons back to Cybertron. But it's dangerous. To test it out, the Decepticons capture Bumblebee and Spike."),
+    (1, 5): ("Roll for It", "The Decepticons go after the Anti-Matter Formula in order to gain ultimate power. The laboratory scientist sends the formula to a young genius named Chip. The Autobots must keep him and the formula safe."),
+    (1, 6): ("Divide and Conquer", "Optimus sacrifices himself to protect the humans. To repair him, the Autobots need an extra cos-matron from Wheeljack's lab on Cybertron. Can they get it in time before the Decepticons act on their advantage?"),
+    (1, 7): ("S.O.S. Dinobots", "After finding dinosaur bones hidden near their base, the Autobots decide to create mechanical dinosaurs called the Dinobots."),
+    (1, 8): ("The Ultimate Doom: Part 1 - Brainwash", "The Decepticons have Dr. Archeville create a hypnotic chip, which they plant into Spike's dad, Sparkplug. With Sparkplug under their control, the Decepticons get ready to create a new space bridge to bring Cybertron to Earth."),
+    (1, 9): ("The Ultimate Doom: Part 2 - Search", "With Cybertron inside Earth's orbit, the Earth starts to erupt into chaos. The Decepticons gather more human slaves to prepare to send their Energon cubes to Cybertron. While the Dinobots protect Earth, the Autobots head for Cybertron."),
+    (1, 10): ("The Ultimate Doom: Part 3 - Revival", "Wheeljack creates a gadget with the ability to cancel out the hypnotic chips. With Sparkplug back, and all other humans free, the Autobots' next problem is getting Cybertron back into space."),
+    (1, 11): ("War of the Dinobots", "A meteor crashes on Earth and the Decepticons want its power. But with the Dinobots guarding it, they can't get to it. Megatron tries to trick the Dinobots to betray the Autobots."),
+    (1, 12): ("Countdown to Extinction", "Starscream kidnaps Dr. Archeville and forces him to take him to his secret laboratory. Starscream plans to blow up the lab's ultimate power source in order to destroy Earth and claim the universe's ultimate power for himself."),
+    (1, 13): ("Fire in the Sky", "While draining the Earth of its heat down at the Arctic Circle, the Decepticons stumble across an old friend of Starscream's, Skyfire, frozen in the ice. But will Skyfire be able to do what is right?"),
+    (1, 14): ("Heavy Metal War", "Megatron challenges Optimus to a battle in which the loser and his team are exiled from Earth forever."),
+    (1, 15): ("Fire on the Mountain", "The Decepticons invade an ancient temple, in Peru, to find the Crystal of Power. The Autobots must stop them before the Decepticons destroy the nearby village."),
+    (1, 16): ("A Plague of Insecticons", "The Autobots and Decepticons investigate reports of a new group of giant robots in the form of insects."),
+    (2, 1): ("Autobot Spike", "After a vicious battle with the Decepticons, Spike is seriously injured. The Autobots use Sparkplug's new invention, Autobot X, as a body for Spike's mind until his human body can recover. But the side effects could be disastrous."),
+    (2, 2): ("The Immobilizer", "Wheeljack's new invention, the immobilizer, freezes anything that it's pointed at. Now Megatron wants it for his own."),
+    (2, 3): ("Dinobot Island: Part 1", "The Dinobots are destroying the Autobot base because there is no room for them to train. Bumblebee and Powerglide find a mysterious prehistoric island and believe it will be the perfect home for the Dinobots."),
+    (2, 4): ("Dinobot Island: Part 2", "When the Decepticons begin to steal the energy from Dinobot Island, time warps begin to appear all over the world releasing more prehistoric civilizations into modern times."),
+    (2, 5): ("Traitor", "The Decepticons steal the Electro Cells from the research center and plan to use them to create energon cubes. When Mirage tries to stop them on his own, Cliffjumper begins to think that Mirage is a Decepticon spy."),
+    (2, 6): ("Enter the Nightbird", "Dr. Fujiyama has created a ninja robot called Nightbird. When the Decepticons steal her, the Autobots must try to rescue Nightbird without harming her."),
+    (2, 7): ("Changing Gears", "The Decepticons set up a trap for the Autobots and kidnap Gears. Now, with Gears as his slave, Megatron creates a solar needle in order to steal the sun's energy. But the consequences could be disastrous."),
+    (2, 8): ("A Prime Problem", "Megatron creates an Optimus Prime clone to lure the Autobots into a crevasse of Korlonium Crystals set to explode on contact."),
+    (2, 9): ("Atlantis, Arise!", "The Decepticons discover an underwater city in the middle of the Atlantic Ocean and make friends with its people. Now they're out to destroy the surface world."),
+    (2, 10): ("Attack of the Autobots", "While distracting the Autobots with a surprise attack, Megatron secretly sets a trap inside their base that will force the Autobots to do his bidding."),
+    (2, 11): ("Microbots", "Megatron recovers the Heart of Cybertron from an ancient spaceship and uses its power on the Autobots. Perceptor suggests using his shrink ray to enter Megatron's body and steal the Heart."),
+    (2, 12): ("The Master Builders", "Grapple has dreamed of building a solar tower to collect energy from the sun. To achieve this dream, he rashly allies himself with the Constructicons."),
+    (2, 13): ("The Insecticon Syndrome", "The Insecticons return and attack the nova power plant in order to get enough energy to seize the defense computer at Iron Mountain."),
+    (2, 14): ("Day of the Machines", "Megatron reprograms the human-built supercomputer TORQ III with his own personality and has it controlling machines of all types by using Remote Control Circuit Linker cards."),
+    (2, 15): ("Megatron's Master Plan: Part 1", "The Decepticons convince the humans that the Autobots are the true enemies, with the help of a greedy candidate for mayor, named Sean Burger."),
+    (2, 16): ("Megatron's Master Plan: Part 2", "With the Autobots destroyed by the sun, the Decepticons claim the Earth for their own and make the humans into their slaves."),
+    (2, 17): ("Auto Berserk", "While the Autobots try to protect the Mega-Faider, Red Alert becomes damaged and starts believing the Autobots are plotting against him. Starscream plans to use this to his own advantage."),
+    (2, 18): ("City of Steel", "Megatron has decided to turn New York City into New Cybertron. Optimus Prime is captured, and his body is made into multiple parts of the city's defense system."),
+    (2, 19): ("Desertion of the Dinobots: Part 1", "When Autobots and Decepticons both begin to suffer from violent mechanical breakdowns, the cure for the condition is discovered on Cybertron. The Autobots' only hope for survival lies with the unaffected Dinobots. But Grimlock sees the crisis as an opportunity to rebel against Optimus Prime's leadership."),
+    (2, 20): ("Desertion of the Dinobots: Part 2", "With the Dinobots captured by Shockwave, and the Autobots' malfunctioning reaching terminal levels, Spike and Carly must fight their way through the bowels of Cybertron to acquire the coveted Cybertonium element before all the Earth Transformers are rendered inoperable."),
+    (2, 21): ("Blaster Blues", "When the Decepticons hijack Earth's airwaves, the music-loving Autobot Blaster is the only one who can stop them."),
+    (2, 22): ("A Decepticon Raider in King Arthur's Court", "Starscream accidentally activates a time machine that throws both Autobots and Decepticons back into medieval times."),
+    (2, 23): ("The God Gambit", "After a battle in space, Cosmos lands on a planet inhabited by superstitious beings. The Decepticons follow and Astrotrain convinces the natives that he is a god."),
+    (2, 24): ("The Core", "The Decepticons endanger the Earth by drilling into its core to tap into the planet's geothermal energy. In order to stop them, the Autobots must hijack and reprogram Devastator."),
+    (2, 25): ("Make Tracks", "After an accident, Tracks makes a human friend named Raoul. The two of them discover a Decepticon plot to turn cars in New York City into an army serving Megatron."),
+    (2, 26): ("The Autobot Run", "While the Autobots perform stunts and race for charity, Megatron attacks them with a weapon that can freeze Transformers in their vehicle form."),
+    (2, 27): ("The Golden Lagoon", "The Decepticons coat themselves with electrum that they find in a golden lagoon. They become impervious to laser fire and attack the Autobots."),
+    (2, 28): ("Quest for Survival", "To combat the growing number of Insecticons on Earth, Cosmos is sent off-world to retrieve a robotic insecticide. When he returns, he carries with him a robotic plant that grows out of control."),
+    (2, 29): ("The Secret of Omega Supreme", "Omega Supreme used to be very different. He tells a story back when Autobots and Decepticons lived peacefully together. He remembers the friendship he had with the Constructicons. And the fateful day that changed everything."),
+    (2, 30): ("Child's Play", "Autobots and Decepticons are transported to a world where they are no larger than children's toys."),
+    (2, 31): ("The Gambler", "After the Autobots are captured by an alien named Bosch, Smokescreen agrees to go to a gambling asteroid in an effort to win them back."),
+    (2, 32): ("The Search for Alpha Trion", "Optimus Prime travels to Cybertron to rescue Elita One, the leader of the female Autobots."),
+    (2, 33): ("Auto-Bop", "Tracks and Blaster team up with Raoul and discover a Decepticon plot to take over people's minds at a nightclub."),
+    (2, 34): ("Prime Target", "A wealthy and eccentric big game hunter named Lord Chumley attempts to capture Optimus Prime in order to complete his collection of exotic trophies."),
+    (2, 35): ("The Girl Who Loved Powerglide", "Spoiled heiress Astoria inherits the tech company of her deceased father, and when the Decepticons try to capture her Powerglide rescues her, and she falls in love with him."),
+    (2, 36): ("Triple Takeover", "Astrotrain and Blitzwing manipulate Starscream into helping them sideline Megatron so they can lead the Decepticons."),
+    (2, 37): ("Sea Change", "Seaspray and Bumblebee go to save an aquatic world and its natives from Decepticon dictatorship. Seaspray falls in love with a native during the adventure."),
+    (2, 38): ("Hoist Goes Hollywood", "After stumbling upon a film shoot, Hoist is hired to play a role in an action movie."),
+    (2, 39): ("The Key to Vector Sigma: Part 1", "Megatron wants to challenge the Autobots on the road, so he builds the Stunticons. But he needs Vector Sigma, the main computer on Cybertron to give them life. Now he must find the Key that will allow him to reactivate Vector Sigma."),
+    (2, 40): ("The Key to Vector Sigma: Part 2", "In response to the Stunticons, Optimus builds the Aerialbots. Megatron still has the key to Vector Sigma, and discovers that it has unexpected powers on Earth."),
+    (2, 41): ("Aerial Assault", "The Aerialbots go to a Middle Eastern country to look for clues behind a series of aircraft thefts."),
+    (2, 42): ("Masquerade", "The Autobots secretly pose as Stunticons in an effort to discover Megatron's secret plans."),
+    (2, 43): ("Trans-Europe Express", "Megatron searches for the powerful Pearl of Bahoudin while the Autobots race in the Europa 2000 for charity."),
+    (2, 44): ("War Dawn", "Some Aerialbots start to have doubts about their cause, some have started to admire Megatron, and are thinking of switching sides. They get pulled into a time warp, and end up on Cybertron, before the current war began. They will discover more about Megatron, and the origin of one of their own."),
+    (2, 45): ("Cosmic Rust", "Megatron gets hit by some meteor fragments. The areas that were hit begin to rust. The Decepticons capture Perceptor to find a cure for their leader. But once cured, Megatron hatches a scheme to infect the Autobots with Cosmic Rust."),
+    (2, 46): ("Kremzeek!", "A surge of electricity comes alive and Megatron decides to unleash it on the Autobots. The living electric then tears through almost every Autobot and makes them go bezerko."),
+    (2, 47): ("Starscream's Brigade", "After being exiled from the Decepticons, Starscream frees five Cybertronian criminals from prison and re-purposes them into his own troops, the Combaticons. With these new warriors at his command, he challenges Megatron for control of the Decepticons."),
+    (2, 48): ("The Revenge of Bruticus", "Seeking revenge against Autobot and Decepticon alike, the Combaticons hijack the Space Bridge and use it to alter Earth's orbit, putting it on a collision course with the Sun. With the only means to get off-world damaged in battle, Optimus Prime and Megatron must race against time to stop the Combaticons before the Earth is destroyed."),
+    (2, 49): ("B.O.T.", "College students build their own robot and unknowingly use a Decepticon part, causing chaos. Megatron gets Swindle to reassemble the Combaticons after a battle, but uses a time bomb as motivation."),
+    (3, 1): ("Five Faces of Darkness: Part 1", "A year after assuming leadership of the Autobots, Rodimus Prime hosts an intergalactic sporting event, which falls victim to an attack, resulting in the abduction of Spike Witwicky, Kup, and Ultra Magnus. Rodimus is quick to blame the Decepticons, who are divided and weakened by the loss of their leader, Galvatron. But Galvatron's fellow reformatted Decepticons, Scourge and Cyclonus, may have found a way to restore their leader to power. The real culprit may be a new face, but one with a link to the histories of both Autobot and Decepticon, manipulating both sides to take their own revenge."),
+    (3, 2): ("Five Faces of Darkness: Part 2", "Rodimus Prime devises a plan to rescue Ultra Magnus, Kup, and Spike from the Quintessons, even as he attempts to probe their connection to the Autobots' past. Meanwhile, the Decepticons revive Galvatron and restore him to full strength."),
+    (3, 3): ("Five Faces of Darkness: Part 3", "After escaping Quintessa, the Autobots are stranded on the interstellar garbage dump, Goo 8739B. As they attempt to find a way off world, the Quintessons forge an uneasy alliance with the Decepticons."),
+    (3, 4): ("Five Faces of Darkness: Part 4", "Rodimus Prime goes on a \"vision quest\" inside the Matrix to learn the Quintessons' true role in the Transformers' origins. Meanwhile, Galvatron plans a two-pronged attack on Cybertron and Earth with his newest creation: Trypticon."),
+    (3, 5): ("Five Faces of Darkness: Part 5", "Titans clash as the Autobots and Decepticons battle for control of Cybertron, while Trypticon and Metroplex duel on Earth. And in the shadows, the Quintessons prepare their sinister endgame that will destroy them all."),
+    (3, 6): ("The Killing Jar", "A Quintesson scientist kidnaps Ultra Magnus, Wreck-Gar, Cyclonus, and Captain Faireborn for a series of twisted experiments. But greater concerns arise when the scientist's ship is damaged in an ion storm, causing it to drift helplessly through space."),
+    (3, 7): ("Chaos", "In his younger days, Kup experienced his greatest personal failure when he encountered the alien monster known as Chaos. The beast's unique crystals are the deadliest element in the galaxy, attracting the attention of Galvatron, who plans to use them against the Autobots. When a human space station is destroyed, Kup is sent spiraling irrevocably toward a second confrontation with Chaos."),
+    (3, 8): ("Dark Awakening", "Several Autobots seek shelter to make repairs to their ship and find a Mausoleum they built for their casualties. They discover that Optimus Prime is no longer in his tomb, they find him alive, trying to build an escape shuttle. Rodimus happily hands the Matrix back to Optimus, but their former leader is not himself. Soon they'll discover who brought Optimus back and why."),
+    (3, 9): ("Starscream's Ghost", "After being exiled from the Decepticons, Octane has become a smuggler. While being hunted by the Sweeps, he inadvertently awakens the \"ghost\" of Starscream, who possesses Cyclonus and starts plotting his revenge."),
+    (3, 10): ("Thief in the Night", "While the Autobots believe him destroyed by Metroplex, Trypticon secretly regains his strength in the Socialist Democratic Federated Republic of Carbomya. With the help of the renegade triple-changer Octane the Decepticon duo glut themselves on super-energon refined from Carbomyan oil, prolonging their stay by appeasing the African nation's ruler Abdul Fakadi with an ongoing supply of stolen monuments from around the world. Galvatron and the Decepticons discover Trypticon's location and attempt to take over Carbomya outright, but the Autobots come to the rescue with the aid of the mighty Metroplex."),
+    (3, 11): ("Forever Is a Long Time Coming", "The Autobots find an asteroid where Quintessons have made a time window back to the rebellion on Cybertron. The window is damaged in battle and several Autobots are trapped in the past while Alpha Trion is brought into the present."),
+    (3, 12): ("Surprise Party", "Daniel and Wheelie want to throw Ultra Magnus a surprise birthday party, but his creation date is unknown. They go in search of a missing storage asteroid containing Autobot archives, but are captured by Scourge and Cyclonus."),
+    (3, 13): ("Madman's Paradise", "Daniel and Grimlock fall through an old Quintesson portal into another world. They meet a red wizard who seeks to use Grimlock against the forces of his enemy the Golden One. The Autobots learn of their absence and send in a rescue team."),
+    (3, 14): ("Carnage in C-Minor", "The Decepticons discover a world where the people speak in music. Galvatron wants to find three of them so that their combined harmony can be used to destroy Autobots."),
+    (3, 15): ("Fight or Flee", "Weakened from battle, Cyclonus and Scourge escape through a mysterious space anomaly. After crashing on a planet, they are nursed to health by the pacifist robotic inhabitants, and take over their world."),
+    (3, 16): ("Webworld", "Cyclonus is concerned about Galvatron's mental and emotional state and takes him to a planet where he can get treatment."),
+    (3, 17): ("Ghost in the Machine", "In an effort to get his body back, Starscream's ghost possesses Scourge and makes a deal with Unicron to perform three tasks."),
+    (3, 18): ("The Dweller in the Depths", "The Quintessons trick the Decepticons into unleashing an underground trans-organic creature developed on Cybertron in the years before the Transformers."),
+    (3, 19): ("Nightmare Planet", "The Quintessons create a device that makes Daniel's nightmares attack both Autobots and Decepticons."),
+    (3, 20): ("The Ultimate Weapon", "First Aid quits the Autobots over his pacifism. This becomes a problem when Trypticon attacks a malfunctioning Metroplex."),
+    (3, 21): ("The Quintesson Journal", "The alien worlds Xetaxxis and Lanarq have been at war for thousands of years, and will destroy each other within a generation unless Rodimus Prime can convince their leaders to sue for peace. The Quintessons have been manipulating the conflict for personal gain, and have misplaced a journal that incriminates them. The Autobots must retrieve the journal before the peace talks break down, but the Decepticons are also seeking to acquire it."),
+    (3, 22): ("The Big Broadcast of 2006", "The Quintessons invade the planet Junkion and use subliminal messaging tactics to convince the Junkions to be efficient and tidy...and that all other races are their enemies. When the transmitter sending out the messages is damaged in a battle between the Autobots and Decepticons, the Junkions decide to send their message across the galaxy, leading to warfare erupting on numerous planets..."),
+    (3, 23): ("Only Human", "Criminals get help from a mysterious person called \"Snake.\" He has a device which transfers the personalities of Rodimus, Springer, and Arcee into human bodies. The criminals take the Transformers' bodies on a crime spree. The human Autobots must find a way to get their bodies back. Watch for a surprising twist for the masked person known as \"Snake.\""),
+    (3, 24): ("Grimlock's New Brain", "While fighting the Decepticons, Grimlock bites some controls. The feedback boosts Grimlock's intelligence. When many of the Autobots are captured, Grimlock builds the Technobots, and makes a sacrifice so that his new creations will be better suited to fight the Terrorcons."),
+    (3, 25): ("Money Is Everything", "Captain Marissa Faireborn and the Technobots run afoul of a smuggler named Dirk Manus who is working with the Quintessons."),
+    (3, 26): ("Call of the Primitives", "Autobots and Decepticons with animal modes are summoned to battle an energy being named Tornedron."),
+    (3, 27): ("The Burden Hardest to Bear", "Rodimus is having problems with all the responsibilities that come with being a leader. He is attacked by Decepticons who manage to take the Matrix from him, transforming him back into Hot Rod. The Autobots want to go after the Decepticons right away to get the Matrix back. But Hot Rod isn't as anxious. Scourge tries to give the Matrix to Galvatron, but it doesn't work for him, Scourge uses the Matrix on himself, and becomes more powerful, and attacks Galvatron, and then goes on a rampage. Hot Rod witnesses a sensei training a student, and learns a valuable lesson, and realizes what he has to do."),
+    (3, 28): ("The Face of the Nijika", "A clash with Autobots forces Quintessons to flee. A Quadrant Lock is the Quintessons' only possible refuge, but things go very wrong. The Autobots and the Quintessons find themselves unable to exit the Quadrant Lock the way they entered, and they aren't alone. It turns out that the entire planet Zimojin has spent thousands of years there because of the Quintessons. Naturally, the Zimojins still hold quite a grudge. The key to escape for all ultimately lies in Perceptor, but Katsudan inadvertently gives him trouble first."),
+    (3, 29): ("The Return of Optimus Prime: Part 1", "A group of scientists find the body of Optimus Prime, and some spores that bring out aggressive tendencies with whomever makes contact with it. The scientists have a grudge against the Autobots, and use Optimus's body to lure them into a trap. As the spores spread through the Autobots and Decepticons, Rodimus orders Sky Lynx to find a Quintesson in a desperate attempt to bring Optimus Prime back to life."),
+    (3, 30): ("The Return of Optimus Prime: Part 2", "The spores have spread across the galaxy. Optimus hopes to find a cure in the Matrix, which is inside Rodimus Prime, but Rodimus has been infected by the spores. Optimus must find a way to get the Matrix without becoming infected."),
+    (4, 1): ("The Rebirth: Part 1", "Some Autobots are captured. The remaining Autobots team up with some rebels to free their friends; the rebels know all the weaknesses of their enemies' machines. They merge with the Autobots to become Headmasters to free their friends."),
+    (4, 2): ("The Rebirth: Part 2", "The HIVE forms an alliance with the Decepticons. Cyclonus allows the HIVE to modify the heads of the Animal Decepticons, so they can become Headmasters. The remaining Decepticons offer their weapons to become Targetmasters. After they face the Autobots, the rescued Autobots become Targetmasters."),
+    (4, 3): ("The Rebirth: Part 3", "Optimus and Galvatron find out how their respective groups have been modified. Optimus welcomes his newfound allies, While Galvatron wants nothing to do with them."),
+}
+
+def _transformers_pin(prog):
+    """Window TV: every "The Transformers (1984)" slot takes its name, S/E and text from the IMDb
+    list above - matched by the feed's episode name (typos and an "E63 " prefix allowed), else by
+    the feed's own S/E when it is a real one."""
+    t = prog.find("title")
+    if t is None or (t.text or "").strip() != "The Transformers (1984)":
+        return False
+    s_el = prog.find("sub-title")
+    name = _WL_ABS_PREFIX.sub("", (s_el.text or "") if s_el is not None else "").strip()
+    se = None
+    if name:
+        norm = lambda x: re.sub(r"^the ", "", _norm(x))
+        names = {norm(v[0]): k for k, v in TRANSFORMERS_1984.items()}
+        hit = names.get(norm(name)) or names.get(next(iter(difflib.get_close_matches(
+            norm(name), list(names), n=1, cutoff=0.85)), ""))
+        se = hit
+    if not se:
+        ns = next((e.text for e in prog.findall("episode-num") if e.get("system") == "xmltv_ns"), "") or ""
+        mm = re.match(r"\s*(\d+)\s*\.\s*(\d+)", ns)
+        if mm and (int(mm.group(1)) + 1, int(mm.group(2)) + 1) in TRANSFORMERS_1984:
+            se = (int(mm.group(1)) + 1, int(mm.group(2)) + 1)
+    if not se:
+        return False
+    nm, desc = TRANSFORMERS_1984[se]
+    if s_el is None:
+        s_el = ET.Element("sub-title", {"lang": "en"}); prog.insert(list(prog).index(t) + 1, s_el)
+    s_el.text = nm
+    _wl_set_se(prog, se[0], se[1])
+    _set_desc(prog, desc)
+    return True
 
 def copy_whiplash(tv, root, cache=None):
     resolve = _wl_resolve(root)
@@ -3549,7 +3728,7 @@ def copy_whiplash(tv, root, cache=None):
             np = ET.fromstring(ET.tostring(prog)); np.set("channel", local_id)
             _strip_local_images(np); _space_onscreen(np); _add_fixed_desc(np); _wl_rename(np)
             try:
-                _wl_fill_gaps(np, cache)
+                _transformers_pin(np) or _wl_fill_gaps(np, cache)
             except Exception as e:                       # a lookup hiccup must never drop the channel
                 print(f"  WHIPLASH gap-fill skipped ({local_id}): {e}")
             progs.append(np)
@@ -3928,8 +4107,12 @@ def build_eel(tv, root, cache):
                     desc = desc.replace(_bad, _good)
                 if _kith:
                     pass
+                elif title in STUNT_LIST:
+                    desc = _stunt_split(desc)
                 elif title in SKETCH_SPLIT:
                     desc = _sketch_split(desc)
+                    if title == "The Whitest Kids U'Know" and not re.match(r"(?i)\s*(?:sketches|skits)", desc):
+                        desc = "Sketches: " + desc
                 elif title == "In Living Color":
                     desc = _ilc_split(desc)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
@@ -5283,6 +5466,29 @@ def _tidy_text(t):
     t = re.sub(r"\s*-{2,3}\s*", " \u2014 ", t)
     return re.sub(r"[ \t]*\u2014[ \t]*", " \u2014 ", t).strip()     # house style: spaced em dash " — "
 
+_DANGLING = re.compile(r"(?i)\b(?:it|the|a|an|to|of|and|or|but|in|on|at|for|with|that|really|is|was|"
+                       r"his|her|their|its|as|by|from|who|which|when|so|very)$")
+
+def _looks_cut(t):
+    """True when a source description stops mid-sentence ("... the mantle is plastic. It")."""
+    t = (t or "").rstrip()
+    return bool(t) and not re.search(r"[.!?…:;\"'”’)\]]$", t) and bool(_DANGLING.search(t))
+
+def _end_punct(t):
+    """House rule: a description ends with punctuation. A sentence the source cut off mid-way
+    ("... Scientists often say that the mantle is plastic. It") loses its broken tail; anything
+    else (a list, a complete thought) just gets a closing period."""
+    t = t.rstrip()
+    if not t or re.search(r"[.!?…:;\"'”’)\]]$", t):
+        return t
+    last = t.rfind("\n")
+    para = t[last + 1:]
+    m = list(re.finditer(r"[.!?…][\"'”’)]*\s+(?=[A-Z])", para))
+    cut_word = _looks_cut(t)                                   # every source stopped mid-sentence
+    if m and cut_word and not re.search(r"(?i)^(?:games|sketches|segments)", para):
+        return t[:last + 1] + para[:m[-1].end()].rstrip()
+    return t + "."
+
 def _scrub(root):
     """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss),
     and set em dashes in descriptions on every channel except the ones copied from whiplash.cc."""
@@ -5295,7 +5501,7 @@ def _scrub(root):
                 if d.text: d.text = _tidy_text(d.text)
             continue
         for d in prog.findall("desc"):
-            if d.text: d.text = _em_dash(_tidy_text(d.text))
+            if d.text: d.text = _end_punct(_em_dash(_tidy_text(d.text)))
     for el in root.iter():
         if el.text and "\ufffd" in el.text: el.text = el.text.replace("\ufffd", "")
         if el.tail and "\ufffd" in el.tail: el.tail = el.tail.replace("\ufffd", "")
