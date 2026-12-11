@@ -7551,6 +7551,7 @@ Pull up a folding chair.</desc>
   <programme start="20261213031500 -0500" stop="20261213033000 -0500" channel="eel-channel">
     <title lang="en">Sealab 2021</title>
     <sub-title lang="en">Stimutacs</sub-title>
+    <desc lang="en">Sparks starts pushing a new, "mostly kelp" energy pill that proves to be highly addictive.</desc>
     <episode-num system="onscreen">S01 E12</episode-num>
     <episode-num system="xmltv_ns">0.11.</episode-num>
   </programme>
@@ -7700,6 +7701,7 @@ Lights low, voltage high.</desc>
   </programme>
   <programme start="20261213121500 -0500" stop="20261213130000 -0500" channel="eel-channel">
     <title lang="en">Suicidal Tendencies at Orange County Speedway (1994)</title>
+    <desc lang="en">Suicidal Tendencies tear through a support slot on Metallica's Shit Hits the Sheds tour at the Orange County Fair Speedway in Middletown, New York, on June 17, 1994.</desc>
   </programme>
   <programme start="20261213130000 -0500" stop="20261213150000 -0500" channel="eel-channel">
     <title lang="en">The Break Room</title>
@@ -9897,7 +9899,7 @@ No requests.</desc>
     <episode-num system="xmltv_ns">5.9.</episode-num>
   </programme>
   <programme start="20261213220000 -0500" stop="20261213234500 -0500" channel="toon-diggity">
-    <title lang="en">Lupin III</title>
-    <sub-title lang="en">The Mystery Of Mamo (1978)</sub-title>
+    <title lang="en">Lupin the Third: The Mystery of Mamo (1978)</title>
+    <desc lang="en">While attempting to win the affections of a beautiful rival, a master thief risks death to learn the secret intentions of a wealthy and seemingly immortal, but certainly ruthless, recluse.</desc>
   </programme>
 </tv>
