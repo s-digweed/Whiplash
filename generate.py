@@ -5512,8 +5512,9 @@ def _scrub(root):
             for d in prog.findall("desc"):
                 if d.text: d.text = _tidy_text(d.text)
             continue
-        for d in prog.findall("desc"):
-            if d.text: d.text = _end_punct(_em_dash(_tidy_text(d.text)))
+        keep_hyphen = (prog.findtext("title") or "").strip() in (SKETCH_SPLIT | STUNT_LIST)
+        for d in prog.findall("desc"):                 # sketch/stunt lists keep their " - " (house rule)
+            if d.text: d.text = _end_punct(_tidy_text(d.text) if keep_hyphen else _em_dash(_tidy_text(d.text)))
     for el in root.iter():
         if el.text and "\ufffd" in el.text: el.text = el.text.replace("\ufffd", "")
         if el.tail and "\ufffd" in el.tail: el.tail = el.tail.replace("\ufffd", "")
