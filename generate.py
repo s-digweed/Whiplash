@@ -3287,11 +3287,47 @@ def fetch_xml(url, headers=None):
     resp = requests.get(url, headers=headers or HEADERS, timeout=30); resp.raise_for_status()
     return ET.fromstring(_sanitize(resp.content.decode("utf-8-sig", errors="replace")))
 
-def fetch_xml_safe(url, name, headers=None):
-    try: return fetch_xml(url, headers=headers)
-    except (ET.ParseError, requests.RequestException) as e:
-        print(f"WARNING: {name} fetch/parse error ({e}) - skipping {name} this run")
-        return ET.fromstring("<tv></tv>")
+def fetch_xml_safe(url, name, headers=None, tries=3):
+    """Fetch a feed; retry (with a pause) when it errors OR comes back with no programmes -
+    whiplash.cc sometimes serves an empty <tv> for a moment while it rebuilds its files."""
+    for n in range(1, tries + 1):
+        try:
+            root = fetch_xml(url, headers=headers)
+            if root.find("programme") is not None or n == tries:
+                if root.find("programme") is None:
+                    print(f"WARNING: {name} returned NO programmes after {tries} tries")
+                return root
+            print(f"  {name}: empty feed (try {n}/{tries}), retrying in 20s")
+        except (ET.ParseError, requests.RequestException) as e:
+            print(f"WARNING: {name} fetch/parse error ({e}) (try {n}/{tries})")
+            if n == tries:
+                print(f"WARNING: skipping {name} this run")
+                return ET.fromstring("<tv></tv>")
+        time.sleep(20)
+    return ET.fromstring("<tv></tv>")
+
+def _carry_over_empty(tv, old_path):
+    """Any channel that came out EMPTY this run keeps its programmes from the last published
+    guide (only ones that haven't finished yet), so a feed blip never blanks a channel.
+    Returns the channel ids that were carried over."""
+    have = {p.get("channel") for p in tv.findall("programme")}
+    empty = [c.get("id") for c in tv.findall("channel") if c.get("id") not in have]
+    if not empty or not os.path.exists(old_path):
+        return []
+    try:
+        old = ET.parse(old_path).getroot()
+    except ET.ParseError:
+        return []
+    now = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    carried = []
+    for cid in empty:
+        keep = [p for p in old.findall("programme")
+                if p.get("channel") == cid and (p.get("stop") or "")[:14] > now]
+        for p in keep:
+            tv.append(p)
+        if keep:
+            carried.append(f"{cid} ({len(keep)})")
+    return carried
 
 def _http_diag(name, status, hdrs):
     """Log why a fetch was refused (Cloudflare / IP block / auth) instead of guessing."""
@@ -5274,8 +5310,14 @@ def main():
     print(f"Fetching {WL_URL} ...");  wl_root  = fetch_xml_safe(WL_URL, "Whiplash")
     print(f"Fetching {EEL_URL} ..."); eel_root = fetch_xml_safe(EEL_URL, "Eel")
     tv = build_all(wl_root, eel_root, cache)
-    indent(tv)
-    ET.ElementTree(_scrub(tv)).write(EPG_OUTPUT, encoding="UTF-8", xml_declaration=True)
+    carried = _carry_over_empty(tv, EPG_OUTPUT)
+    if carried:
+        print(f"WARNING: empty this run, kept from the last guide: {', '.join(carried)}")
+    if tv.find("programme") is None:
+        print(f"ERROR: no programmes at all - keeping the previous {EPG_OUTPUT}, not overwriting it")
+    else:
+        indent(tv)
+        ET.ElementTree(_scrub(tv)).write(EPG_OUTPUT, encoding="UTF-8", xml_declaration=True)
     with open(M3U_OUTPUT, "w", encoding="utf-8") as f: f.write(build_m3u())
     print(f"Wrote {EPG_OUTPUT} and {M3U_OUTPUT}")
     print(f"Channels: {len(tv.findall('channel'))}, programmes: {len(tv.findall('programme'))}")
