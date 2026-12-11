@@ -220,6 +220,12 @@ DESC_TYPOS = {
 }
 
 FIXED_DESC = {
+    "Lupin the Third: The Mystery of Mamo (1978)": ("While attempting to win the affections of a beautiful "
+        "rival, a master thief risks death to learn the secret intentions of a wealthy and seemingly immortal, "
+        "but certainly ruthless, recluse."),                                      # IMDb; title as TMDB
+    "Suicidal Tendencies at Orange County Speedway (1994)": ("Suicidal Tendencies tear through a support slot on "
+        "Metallica's Shit Hits the Sheds tour at the Orange County Fair Speedway in Middletown, New York, on "
+        "June 17, 1994."),                                                        # written for us (no source synopsis)
     "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
     "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)": ("Sick of getting lousy presents, Eddy schemes to get himself "
         "adopted by one of the cul-de-sac kids so he can cash in on their Christmas gifts. Edd and Ed set out to "
@@ -572,6 +578,8 @@ AD02_SYNOPSES = {
 EPISODE_PINS = {
     ("Digimon Adventure 02", 1, 2): ("The Digiteam Complete", AD02_SYNOPSES[2]),   # TMDB name, IMDb synopsis
     ("Digimon Adventure 02", 1, 3): ("A New Digitude", AD02_SYNOPSES[3]),          # TMDB came back empty
+    ("Sealab 2021", 1, 12): ("Stimutacs",                                           # Wikipedia; lookups empty
+        'Sparks starts pushing a new, "mostly kelp" energy pill that proves to be highly addictive.'),
 }
 
 # Eel shows that keep S/E and a description but never show an episode name (sub-title)
@@ -3940,6 +3948,10 @@ def build_eel(tv, root, cache):
                 sub, ep_end, pinned = None, None, True
                 season = season or 1
                 _syn = FIXED_DESC["World Shut Your Mouth"]
+            elif title == "Lupin III" and sub and "mamo" in sub.lower():   # feed: "Lupin III" + "The Mystery Of Mamo (1978)"
+                title = "Lupin the Third: The Mystery of Mamo (1978)"    # a film: TMDB title, no sub-title / S/E
+                sub, season, ep, ep_end, pinned = None, None, None, None, True
+                _syn = FIXED_DESC[title]
             elif (title, season, ep) in EPISODE_PINS:        # single episodes the lookups come back empty for
                 sub, _syn = EPISODE_PINS[(title, season, ep)]
                 ep_end, pinned = None, True
