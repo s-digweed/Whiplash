@@ -4060,7 +4060,10 @@ Jeremy drives the Chrysler Crossfire, Richard drives the Smart Car, which has be
   </programme>
   <programme start="20261210124000 +0000" stop="20261210130500 +0000" channel="whiplashwindowtv">
     <title lang="en">The Transformers (1984)</title>
-    <sub-title lang="en">Childs play</sub-title>
+    <sub-title lang="en">Child's Play</sub-title>
+    <desc lang="en">Autobots and Decepticons are transported to a world where they are no larger than children's toys.</desc>
+    <episode-num system="onscreen">S02 E30</episode-num>
+    <episode-num system="xmltv_ns">1.29.0/1</episode-num>
     <category lang="en">Series</category>
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -4068,8 +4071,6 @@ Jeremy drives the Chrysler Crossfire, Richard drives the Smart Car, which has be
     <category lang="en">Children</category>
     <category lang="en">Family</category>
     <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S02 E00</episode-num>
-    <episode-num system="xmltv_ns">1.-1.0/1</episode-num>
     <rating>
       <value>TV-Y7</value>
     </rating>
@@ -4196,6 +4197,9 @@ Away from the house hunt, Nicki encounters the prehistoric fish behind the world
   <programme start="20261210194000 +0000" stop="20261210200500 +0000" channel="whiplashwindowtv">
     <title lang="en">The Transformers (1984)</title>
     <sub-title lang="en">Traitor</sub-title>
+    <desc lang="en">The Decepticons steal the Electro Cells from the research center and plan to use them to create energon cubes. When Mirage tries to stop them on his own, Cliffjumper begins to think that Mirage is a Decepticon spy.</desc>
+    <episode-num system="onscreen">S02 E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
     <category lang="en">Series</category>
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -4203,8 +4207,6 @@ Away from the house hunt, Nicki encounters the prehistoric fish behind the world
     <category lang="en">Children</category>
     <category lang="en">Family</category>
     <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S02 E05</episode-num>
-    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
     <rating>
       <value>TV-Y7</value>
     </rating>
@@ -4593,6 +4595,9 @@ Yet, despite debts of £100k and the prospect of putting his home at risk and hi
   <programme start="20261211161500 +0000" stop="20261211164000 +0000" channel="whiplashwindowtv">
     <title lang="en">The Transformers (1984)</title>
     <sub-title lang="en">Roll for It</sub-title>
+    <desc lang="en">The Decepticons go after the Anti-Matter Formula in order to gain ultimate power. The laboratory scientist sends the formula to a young genius named Chip. The Autobots must keep him and the formula safe.</desc>
+    <episode-num system="onscreen">S01 E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <category lang="en">Series</category>
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -4600,8 +4605,6 @@ Yet, despite debts of £100k and the prospect of putting his home at risk and hi
     <category lang="en">Children</category>
     <category lang="en">Family</category>
     <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
       <value>TV-Y7</value>
     </rating>
@@ -4796,6 +4799,9 @@ Yet, despite debts of £100k and the prospect of putting his home at risk and hi
   <programme start="20261212032000 +0000" stop="20261212034500 +0000" channel="whiplashwindowtv">
     <title lang="en">The Transformers (1984)</title>
     <sub-title lang="en">Forever Is a Long Time Coming</sub-title>
+    <desc lang="en">The Autobots find an asteroid where Quintessons have made a time window back to the rebellion on Cybertron. The window is damaged in battle and several Autobots are trapped in the past while Alpha Trion is brought into the present.</desc>
+    <episode-num system="onscreen">S03 E11</episode-num>
+    <episode-num system="xmltv_ns">2.10.0/1</episode-num>
     <category lang="en">Series</category>
     <category lang="en">Action</category>
     <category lang="en">Adventure</category>
@@ -4803,8 +4809,6 @@ Yet, despite debts of £100k and the prospect of putting his home at risk and hi
     <category lang="en">Children</category>
     <category lang="en">Family</category>
     <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S03 E11</episode-num>
-    <episode-num system="xmltv_ns">2.10.0/1</episode-num>
     <rating>
       <value>TV-Y7</value>
     </rating>
@@ -7107,7 +7111,7 @@ Pull up a folding chair.</desc>
     <sub-title lang="en">The World of Hip Hop vs. Hollywood Horror Movies</sub-title>
     <desc lang="en">Bling bling takes on slashers on this edition of MXC. Also, Vic breaks up Kenny's raging hip-hop party and special guests from horror film "The Bloody Polyp", "Colon Mole" and "Fraudzilla" visit.
 
-Games include: Cheeze Squeezers; Runaway Stump; Dash to Death; Sinkers and Floaters</desc>
+Games include: Cheeze Squeezers; Runaway Stump; Dash to Death; Sinkers and Floaters.</desc>
     <episode-num system="onscreen">S04 E13</episode-num>
     <episode-num system="xmltv_ns">3.12.</episode-num>
   </programme>
@@ -7116,7 +7120,7 @@ Games include: Cheeze Squeezers; Runaway Stump; Dash to Death; Sinkers and Float
     <sub-title lang="en">Mega-Millionaires vs. Where Are They Now?</sub-title>
     <desc lang="en">Money takes on mediocrity on this MXC battle when multi-millionaires challenge those who have had their fifteen minutes of fame.
 
-Games include: Great Holes of Glory; Mudd Butlers; Ball Busters; Rotating Surfboard of Death</desc>
+Games include: Great Holes of Glory; Mudd Butlers; Ball Busters; Rotating Surfboard of Death.</desc>
     <episode-num system="onscreen">S04 E14</episode-num>
     <episode-num system="xmltv_ns">3.13.</episode-num>
   </programme>
@@ -7360,7 +7364,7 @@ Lights low, voltage high.</desc>
   <programme start="20261211083000 -0500" stop="20261211085500 -0500" channel="eel-channel">
     <title lang="en">Everybody Hates Chris</title>
     <sub-title lang="en">Everybody Hates the BFD</sub-title>
-    <desc lang="en">Chris has to take part in Mr. Omar's Black Funeral Director's scholarship fund when he tries ti raise enough money to go to a Run DMC concert. Meanwhile, Rochelle jumps at the chance to get a break at home when she injures her arm</desc>
+    <desc lang="en">Chris has to take part in Mr. Omar's Black Funeral Director's scholarship fund when he tries ti raise enough money to go to a Run DMC concert. Meanwhile, Rochelle jumps at the chance to get a break at home when she injures her arm.</desc>
     <episode-num system="onscreen">S03 E16</episode-num>
     <episode-num system="xmltv_ns">2.15.</episode-num>
   </programme>
@@ -7463,7 +7467,7 @@ Pull up a folding chair.</desc>
     <sub-title lang="en">NASCAR vs. Box Office Bombs</sub-title>
     <desc lang="en">Ishtar takes on fast cars as some of Hollywood's biggest box office duds take on NASCAR in this high-powered edition of MXC.
 
-Games include: Drop Dead Line; Muddy Runs; Chum in the Mouth; Battlefeltch Earth</desc>
+Games include: Drop Dead Line; Muddy Runs; Chum in the Mouth; Battlefeltch Earth.</desc>
     <episode-num system="onscreen">S04 E15</episode-num>
     <episode-num system="xmltv_ns">3.14.</episode-num>
   </programme>
@@ -7491,9 +7495,7 @@ Games include: Drop Dead Line; Muddy Runs; Chum in the Mouth; Battlefeltch Earth
   <programme start="20261211182000 -0500" stop="20261211184000 -0500" channel="eel-channel">
     <title lang="en">Viva La Bam</title>
     <sub-title lang="en">Drive-Way Skate Park</sub-title>
-    <desc lang="en">On a beautiful Saturday morning at Castle Bam, Ryan and Bam pick up the mail at the mailbox. As Bam gathers his mail, the box collapses to the ground. Suddenly, Bam gets an idea to turn his driveway into a driveway skate park. Resident carpenter and ramp building expert, Tim Glomb, is put on the job to build Bam's skateboarding vision. While Glomb is busy building the skate park's walls, Bam takes the family out to Los Angeles to find Hollywood flair. Bam's plan is to decorate the skate park with objects collected from celebrities. Bam travels around Hollywood paying visits to Jack Osbourne, Tommy Lee, Dave Grohl and N.E.R.D. Bam collects a smashed watch from Jack, a pair of drumsticks and a snare drum from Tommy Lee, a belt from Dave Grohl and an autographed trucker cap from N.E.R.D.
-
-Meanwhile, Don Vito is bent on finding the Playboy mansion. Rake and Raab accompany Don Vito on his quest. Eventually, Don Vito finds the Playboy mansion but is denied entrance. Don Vito starts to really</desc>
+    <desc lang="en">Glomb is left behind to build a skate-park in Bam's driveway as Bam and the rest of the crew head to Hollywood to find some items to decorate it with. While there, Vito gets in trouble at the Playboy Mansion.</desc>
     <episode-num system="onscreen">S03 E01</episode-num>
     <episode-num system="xmltv_ns">2.0.</episode-num>
   </programme>
@@ -7567,19 +7569,7 @@ Meanwhile, Don Vito is bent on finding the Playboy mansion. Rake and Raab accomp
   <programme start="20261211232000 -0500" stop="20261211234500 -0500" channel="eel-channel">
     <title lang="en">The Whitest Kids U'Know</title>
     <sub-title lang="en">Scaring Babies, Funeral Request, Opposite Day Lawyer</sub-title>
-    <desc lang="en">Pie
-
-Acting Class
-
-Demon Ouija Board
-
-Flower Monster
-
-Rape Role Play
-
-Timmy Dance
-
-Sam in the Bag</desc>
+    <desc lang="en">Sketches: Pie / Acting Class / Demon Ouija Board / Flower Monster / Rape Role Play / Timmy Dance / Sam in the Bag.</desc>
     <episode-num system="onscreen">S01 E08</episode-num>
     <episode-num system="xmltv_ns">0.7.</episode-num>
   </programme>
@@ -7881,14 +7871,14 @@ Pull up a folding chair.</desc>
   <programme start="20261212182000 -0500" stop="20261212184500 -0500" channel="eel-channel">
     <title lang="en">Jackass</title>
     <sub-title lang="en">Slip &amp; Slide</sub-title>
-    <desc lang="en">1. Slip &amp; Slide — 2. Rude Johnny 1 - 3. Body Cast — 4. Snowboarding — 5. Crapper Sled — 6. Human Pinate — 7. Bucket Slide — 8. Carpet Skating — 9. Rude Johnny 2 - 10. Hunchback At Notre Dame — 11. Metro Bunny — 12. Rude Johnny 3 - 13. Paintball Duel — 14. Jumping Hurdles — 15. Pigeons On Johnny's Crack — 16. Wee King — 17. Rude Johnny 4 - 18. Nutball</desc>
+    <desc lang="en">Stunts: Slip &amp; Slide / Rude Johnny 1 / Body Cast / Snowboarding / Crapper Sled / Human Pinate / Bucket Slide / Carpet Skating / Rude Johnny 2 / Hunchback At Notre Dame / Metro Bunny / Rude Johnny 3 / Paintball Duel / Jumping Hurdles / Pigeons On Johnny's Crack / Wee King / Rude Johnny 4 / Nutball.</desc>
     <episode-num system="onscreen">S03 E04</episode-num>
     <episode-num system="xmltv_ns">2.3.</episode-num>
   </programme>
   <programme start="20261212184500 -0500" stop="20261212191000 -0500" channel="eel-channel">
     <title lang="en">Jackass</title>
     <sub-title lang="en">Bloody Windshield</sub-title>
-    <desc lang="en">1. Bloody Windshield — 2. Pogo skateboard — 3. Stupid Idea 1 - 4. Drop Knee Land Boogie — 5. Snow Tubing — 6. Stupid Idea 2 - 7. Human Car Wash — 8. Bug Kisses — 9. Skunk Car — 10. Kiss Me! — 11. Snow Ladder — 12. Belt Sander Skates — 13. Ass Face — 14. Dutch Girl — 15. Tube Skateboarding</desc>
+    <desc lang="en">Stunts: Bloody Windshield / Pogo skateboard / Stupid Idea 1 / Drop Knee Land Boogie / Snow Tubing / Stupid Idea 2 / Human Car Wash / Bug Kisses / Skunk Car / Kiss Me! / Snow Ladder / Belt Sander Skates / Ass Face / Dutch Girl / Tube Skateboarding.</desc>
     <episode-num system="onscreen">S03 E05</episode-num>
     <episode-num system="xmltv_ns">2.4.</episode-num>
   </programme>
@@ -7924,19 +7914,7 @@ Pull up a folding chair.</desc>
   <programme start="20261212225000 -0500" stop="20261212231500 -0500" channel="eel-channel">
     <title lang="en">The Whitest Kids U'Know</title>
     <sub-title lang="en">Glory Hole, Attention Guy, Tattoo Parlor</sub-title>
-    <desc lang="en">Pirates
-
-Glory Hole
-
-Attention Guy
-
-Bank Heist
-
-Mrs. President
-
-Steven's Parents' Divorce
-
-Tattoo Parlor</desc>
+    <desc lang="en">Sketches: Pirates / Glory Hole / Attention Guy / Bank Heist / Mrs. President / Steven's Parents' Divorce / Tattoo Parlor.</desc>
     <episode-num system="onscreen">S01 E09</episode-num>
     <episode-num system="xmltv_ns">0.8.</episode-num>
   </programme>
@@ -8377,7 +8355,7 @@ Stay up, it's worth it.</desc>
     <sub-title lang="en">Girl Trouble</sub-title>
     <desc lang="en">While out joy-riding, Chiro stumbles upon an old space station where he finds two girls that are being held as slaves by a monster. Meanwhile, the girl's father goes to the monkeys for help. But he isn't exactly what he seems to be...
 
-Guest appearance: Lacey Chabert as Surthanna, Busy Philipps as Korlianne, and Kurtwood Smith as Ciracus</desc>
+Guest appearance: Lacey Chabert as Surthanna, Busy Philipps as Korlianne, and Kurtwood Smith as Ciracus.</desc>
     <episode-num system="onscreen">S03 E06</episode-num>
     <episode-num system="xmltv_ns">2.5.</episode-num>
   </programme>
@@ -8434,14 +8412,14 @@ Guest appearance: Lacey Chabert as Surthanna, Busy Philipps as Korlianne, and Ku
   <programme start="20261211062500 -0500" stop="20261211065000 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Forests</sub-title>
-    <desc lang="en">In Bill Nye the Science Guy: Forests, Nye shows students the levels of a forest, which include the canopy, the under story, and the floor. His special guest is Nalini Nadkarni, who has no qualms about going high up in the canopy to check out the wildlife and other happenings there</desc>
+    <desc lang="en">In Bill Nye the Science Guy: Forests, Nye shows students the levels of a forest, which include the canopy, the under story, and the floor. His special guest is Nalini Nadkarni, who has no qualms about going high up in the canopy to check out the wildlife and other happenings there.</desc>
     <episode-num system="onscreen">S02 E15</episode-num>
     <episode-num system="xmltv_ns">1.14.</episode-num>
   </programme>
   <programme start="20261211065000 -0500" stop="20261211071500 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Earth's Crust</sub-title>
-    <desc lang="en">Don't just go with the flow. Settle down on the crust. Imagine a world without any crust. There would be no pies, just goopy filling, no bread, no hamburger buns, and no you or me. That's right. You, and every living thing we know of, live on or in the Earth's crust. And, living things need the Earth's crust to survive. Let's look at the science of the surface. By carefully studying the Earth's surface, scientists have discovered that the Earth is made up of gigantic layers. At the center of the Earth, there is a core — a big ball of solid metal mostly iron. The core is surrounded by a layer of liquid iron and other minerals. We usually just call it the outer core. The next layer, around the outer core is called the mantle. You may have seen a mantle above a fireplace. Well, the mantle is above the Earth's hot core places. The mantle is gooey hot nearly melted rock that flows the way asphalt does on a hot summer day. Scientists often say that the mantle is plastic. It</desc>
+    <desc lang="en">Bill Nye goes to the depths of the Earth (literally) to explain how the Earth's surface and its inner mantle differ.</desc>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
@@ -8490,7 +8468,7 @@ Guest appearance: Lacey Chabert as Surthanna, Busy Philipps as Korlianne, and Ku
   <programme start="20261211090000 -0500" stop="20261211092500 -0500" channel="fizz">
     <title lang="en">Pucca</title>
     <sub-title lang="en">Chop Chewie</sub-title>
-    <desc lang="en">The Vagabonds bring a plague of termites to the village</desc>
+    <desc lang="en">The Vagabonds bring a plague of termites to the village.</desc>
     <episode-num system="onscreen">S02 E10</episode-num>
     <episode-num system="xmltv_ns">1.9.</episode-num>
   </programme>
@@ -8768,7 +8746,7 @@ Stay up, it's worth it.</desc>
     <sub-title lang="en">Brothers in Arms</sub-title>
     <desc lang="en">Still on their journey, Gibson's lecture on wormholes is interrupted when an alien robot mech unexpectedly attacks the Super Robot. The Monkey Team fights back, only to lose Gibson during the battle. Stranded on a strange world, the blue monkey finds that he is not alone — also stranded is a member of the team whose mech attacked them. At first it seems the two will never get along, but when a new enemy arises, can they work together to save their teams — and themselves?
 
-Guest appearance: Aaron Ruell as Suupa</desc>
+Guest appearance: Aaron Ruell as Suupa.</desc>
     <episode-num system="onscreen">S03 E07</episode-num>
     <episode-num system="xmltv_ns">2.6.</episode-num>
   </programme>
@@ -9171,7 +9149,7 @@ Excuses: When a dog actually eats Ned's homework, nobody believes his excuse.</d
   <programme start="20261210035000 -0500" stop="20261210041500 -0500" channel="toon-diggity">
     <title lang="en">Kevin Spencer</title>
     <sub-title lang="en">Bingo</sub-title>
-    <desc lang="en">Percy is bribed into making a TV commercial against drinking and driving in exchange for parole. Later Percy and Anastasia are off to BINGO and to no one's surprise Percy blows his entire welfare check in a frustrated exuberance to win the BIG prize. In the meanwhile Kevin tries to blow off steam at the Lazertag Park</desc>
+    <desc lang="en">Percy is bribed into making a TV commercial against drinking and driving in exchange for parole. Later Percy and Anastasia are off to BINGO and to no one's surprise Percy blows his entire welfare check in a frustrated exuberance to win the BIG prize. In the meanwhile Kevin tries to blow off steam at the Lazertag Park.</desc>
     <episode-num system="onscreen">S04 E01</episode-num>
     <episode-num system="xmltv_ns">3.0.</episode-num>
   </programme>
