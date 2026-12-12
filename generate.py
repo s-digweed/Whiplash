@@ -3444,6 +3444,14 @@ def _merge_fillers(local_id, progs):
         return progs
     keys = cfg["match"] if isinstance(cfg["match"], tuple) else (cfg["match"],)
     is_fill = lambda p: any(k in (p.findtext("title") or "").lower() for k in keys)
+    # real programmes the feed lays ON TOP of its off-air filler (Dec 2026: Whiplash Cinema's daily
+    # movie sits inside a 24/7 off-air block) - the filler is cut around them, never overlaps
+    real = sorted((_wl_t(p.get("start")), _wl_t(p.get("stop"))) for p in progs if not is_fill(p))
+    def _minus_real(x, y):
+        segs = [(x, y)]
+        for ra, rb in real:
+            segs = [s for sa, sb in segs for s in ((sa, min(sb, ra)), (max(sa, rb), sb)) if s[1] > s[0]]
+        return [(sa, sb) for sa, sb in segs if (sb - sa).total_seconds() >= 60]
     out, i = [], 0
     while i < len(progs):
         if not is_fill(progs[i]):
@@ -3460,7 +3468,8 @@ def _merge_fillers(local_id, progs):
             while nxt <= a: nxt += step
             while nxt < b: cuts.append(nxt); nxt += step
         cuts.append(b)
-        for x, y in zip(cuts, cuts[1:]):
+        for x0, y0 in zip(cuts, cuts[1:]):
+          for x, y in _minus_real(x0, y0):
             np = ET.Element("programme", {"start": _wl_s(x), "stop": _wl_s(y), "channel": local_id})
             ET.SubElement(np, "title", {"lang": "en"}).text = title
             ET.SubElement(np, "desc", {"lang": "en"}).text = cfg["desc"]
@@ -3727,6 +3736,32 @@ def _transformers_pin(prog):
     _set_desc(prog, desc)
     return True
 
+def _cinema_tidy(progs, cache):
+    """Whiplash Cinema: the ~3-min "WhiplashCinemaTree" intro is folded into the film after it
+    (the film's slot starts at the intro), and films get their release year in the title."""
+    by_start = {p.get("start"): p for p in progs}
+    out = []
+    for p in progs:
+        if re.fullmatch(r"(?i)whiplash\s*cinema\s*tree", (p.findtext("title") or "").strip()):
+            nxt = by_start.get(p.get("stop"))
+            if nxt is not None:
+                nxt.set("start", p.get("start"))
+                continue
+        out.append(p)
+    for p in out:
+        t = p.find("title")
+        name = (t.text or "").strip() if t is not None else ""
+        if (not name or "off-air" in name.lower() or "suspended" in name.lower()
+                or p.find("episode-num") is not None or re.search(r"\((?:19|20)\d\d\)$", name)):
+            continue
+        try:
+            year = _movie_meta(name, cache)[0] if cache is not None else None
+        except Exception:
+            year = None
+        if year:
+            t.text = f"{name} ({year})"
+    return out
+
 def copy_whiplash(tv, root, cache=None):
     resolve = _wl_resolve(root)
     for src_id, (local_id, _) in WL_CHANNEL_MAP.items():
@@ -3741,6 +3776,8 @@ def copy_whiplash(tv, root, cache=None):
                 print(f"  WHIPLASH gap-fill skipped ({local_id}): {e}")
             progs.append(np)
         n0 = len(progs)
+        if local_id == "whiplashcinema":
+            progs = _cinema_tidy(progs, cache)
         progs = _merge_fillers(local_id, progs)
         for np in progs: tv.append(np)
         if progs:
