@@ -4,19 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261121173000 -0500" stop="20261121180000 -0500" channel="Placid">
-    <title lang="en">BOCCHI THE ROCK!</title>
-    <sub-title lang="en">See You Tomorrow</sub-title>
-    <desc lang="en">Nijika proposes that the band save up money for their next gig by doing part-time work at Starry.</desc>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261121180000 -0500" stop="20261121183000 -0500" channel="Placid">
-    <title lang="en">Aria the Animation</title>
-    <sub-title lang="en">That Undeliverable Letter...</sub-title>
-    <desc lang="en">Akari and President Aria are wandering through the marketplace one evening, when President Aria suddenly leads Akari to a plaza she's never seen before. There, a little girl with a bell around her neck gives Akari a letter, and asks her to deliver it. It seems very important. But if Akari's going to have any chance of keeping her promise, she'll have to enlist the help of flying messengers known as Sylphs!</desc>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <new />
-  </programme>
   <programme start="20261121183000 -0500" stop="20261121190000 -0500" channel="Placid">
     <title lang="en">Keep Your Hands Off Eizouken!</title>
     <sub-title lang="en">The Eizouken Takes the Stage!</sub-title>
@@ -681,7 +668,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261226120000 +0000" stop="20261226221540 +0000" channel="Placid">
+  <programme start="20261226120000 +0000" stop="20261226231540 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
