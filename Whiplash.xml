@@ -2685,12 +2685,8 @@ The UK's Labour Party has painted a campaign van pink in an attempt to attract w
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261211150800 -0500" stop="20261211151100 -0500" channel="whiplashcinema">
-    <title lang="en">WhiplashCinemaTree</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261211151100 -0500" stop="20261211163747 -0500" channel="whiplashcinema">
-    <title lang="en">Neon Genesis Evangelion: The End of Evangelion</title>
+  <programme start="20261211150800 -0500" stop="20261211163747 -0500" channel="whiplashcinema">
+    <title lang="en">Neon Genesis Evangelion: The End of Evangelion (1997)</title>
     <desc lang="en">NERV takes on the Eighteenth Angel, but in the end the fate of the world depends on Shinji's choices.</desc>
     <date>1997</date>
     <category lang="en">Movie</category>
@@ -2702,12 +2698,8 @@ The UK's Labour Party has painted a campaign van pink in an attempt to attract w
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212150800 -0500" stop="20261212151100 -0500" channel="whiplashcinema">
-    <title lang="en">WhiplashCinemaTree</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261212151100 -0500" stop="20261212163747 -0500" channel="whiplashcinema">
-    <title lang="en">Neon Genesis Evangelion: The End of Evangelion</title>
+  <programme start="20261212150800 -0500" stop="20261212163747 -0500" channel="whiplashcinema">
+    <title lang="en">Neon Genesis Evangelion: The End of Evangelion (1997)</title>
     <desc lang="en">NERV takes on the Eighteenth Angel, but in the end the fate of the world depends on Shinji's choices.</desc>
     <date>1997</date>
     <category lang="en">Movie</category>
@@ -2719,12 +2711,8 @@ The UK's Labour Party has painted a campaign van pink in an attempt to attract w
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261213150800 -0500" stop="20261213151100 -0500" channel="whiplashcinema">
-    <title lang="en">WhiplashCinemaTree</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261213151100 -0500" stop="20261213163747 -0500" channel="whiplashcinema">
-    <title lang="en">Neon Genesis Evangelion: The End of Evangelion</title>
+  <programme start="20261213150800 -0500" stop="20261213163747 -0500" channel="whiplashcinema">
+    <title lang="en">Neon Genesis Evangelion: The End of Evangelion (1997)</title>
     <desc lang="en">NERV takes on the Eighteenth Angel, but in the end the fate of the world depends on Shinji's choices.</desc>
     <date>1997</date>
     <category lang="en">Movie</category>
@@ -2748,7 +2736,13 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261212120000 +0000" stop="20261213000000 +0000" channel="whiplashcinema">
+  <programme start="20261212120000 +0000" stop="20261212200800 +0000" channel="whiplashcinema">
+    <title lang="en">CHANNEL OFF-AIR</title>
+    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
+
+We hope to return in a hopefully much improved state soon.</desc>
+  </programme>
+  <programme start="20261212213747 +0000" stop="20261213000000 +0000" channel="whiplashcinema">
     <title lang="en">CHANNEL OFF-AIR</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
@@ -2760,7 +2754,13 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261213120000 +0000" stop="20261214000000 +0000" channel="whiplashcinema">
+  <programme start="20261213120000 +0000" stop="20261213200800 +0000" channel="whiplashcinema">
+    <title lang="en">CHANNEL OFF-AIR</title>
+    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
+
+We hope to return in a hopefully much improved state soon.</desc>
+  </programme>
+  <programme start="20261213213747 +0000" stop="20261214000000 +0000" channel="whiplashcinema">
     <title lang="en">CHANNEL OFF-AIR</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
