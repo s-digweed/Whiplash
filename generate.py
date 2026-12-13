@@ -3423,7 +3423,7 @@ WL_FILLER_MERGE = {
                          "desc":  "We'll be back at 6AM.",
                          "block_h": None},
     "whiplashcinema":   {"match": ("programming has been suspended", "channel off-air"),   # Dec 2026 wording
-                         "title": "CHANNEL OFF-AIR",
+                         "title": "Channel Off-Air",
                          "desc":  "Programming on Whiplash Cinema is currently suspended."
                                   "\n\n"
                                   "We hope to return in a hopefully much improved state soon.",
@@ -3480,6 +3480,7 @@ def _merge_fillers(local_id, progs):
 # Title renames on the copied whiplash.cc channels (applied before the gap-fill lookups)
 WL_TITLE_RENAME = {
     "The Transformers": "The Transformers (1984)",   # Window TV: the G1 cartoon; the year also steers TMDB
+    "CHANNEL OFF-AIR": "Channel Off-Air",            # Whiplash Cinema filler: no block capitals
 }
 
 def _wl_rename(prog):
@@ -3504,7 +3505,10 @@ def _wl_set_se(prog, season, ep):
     for en in list(prog.findall("episode-num")):
         prog.remove(en)
     pos = max([i + 1 for i, ch in enumerate(list(prog)) if ch.tag in ("title", "sub-title", "desc")] or [1])
-    for system, text in (("xmltv_ns", f"{season - 1}.{ep - 1}.0/1"), ("onscreen", f"S{season:02d} E{ep:02d}")):
+    pairs = [("onscreen", f"S{season:02d} E{ep:02d}")]
+    if season >= 1:                                   # specials (S00): no xmltv_ns, "-1" is invalid
+        pairs.insert(0, ("xmltv_ns", f"{season - 1}.{ep - 1}.0/1"))
+    for system, text in pairs:
         el = ET.Element("episode-num", {"system": system}); el.text = text
         prog.insert(pos, el)
 
@@ -3705,6 +3709,138 @@ TRANSFORMERS_1984 = {   # Window TV: IMDb episode list (tidied); (season, ep): (
     (4, 3): ("The Rebirth: Part 3", "Optimus and Galvatron find out how their respective groups have been modified. Optimus welcomes his newfound allies, While Galvatron wants nothing to do with them."),
 }
 
+# Top Gear specials (TMDB season 0), matched by the feed's sub-title. S/E -> S00 E<n>.
+TOPGEAR_SPECIALS = {
+    4: ('Stars In Fast Cars', "The Top Gear special feature for Sports Relief, first broadcast on 10 July 2004. Top Gear's Jeremy Clarkson went bumper to bumper with Jodie Kidd, Alan Davies, Patrick Kielty, Darren Jordan and Jimmy Carr in a series of tyre-screechingly fast paced challenges designed to test their pedal power to the max. Among the highlights were a classic car race around the circuit, car-skittles and a double-decker banger challenge. Richard Hammond and James May presided over the action and offered their usual critique on contestants' skill levels."),
+    8: ('Best of: The Special Guests', 'Carr: Jimmy Carr takes us on a short tour of the Top Gear production offices, green room, make-up, etc. Challenge: Clarkson, in an Audi RS4, vs. speed mountain-climbers, at a gorge in France, from Series 7, Episode 2. Carr: Jimmy tours The Stig\'s room, then goes to the track, where Walliams is doing his laps, and interview The Stig. Challenge: Hammond joins Sabine Schmitz at the Nürburgring, where she attempts a lap of less than ten minutes, in a Transit van, from Series 6, Episode 7. Carr: Jimmy tours the car park, commenting on the cars held therein. He then interviews May, who relates a tale of being "the other guy". Challenge: Clarkson drives the Mercedes SLK55 AMG and Porsche Boxster S around a deserted village, whilst being shot at be an elite 8-man sniper squadron, from Series 6, Episode 5. Reviews: Hamster and Slow play "Road Test Roulette", reviewing the cars of drunk people, from Series 6, Episode 9. Carr: The crowd is interviewed, and The Stig bothered. Review: Clarkson tests the Aston Martin Vanquish S in a race against Steve Coogan, driving his Ferrari F575, from Series 5, Episode 4.'),
+    12: ('Polar Special', "The distance between Resolute in northern Canada and the magnetic North Pole at Ellef Ringnes Island is 450 miles. It's a journey across sea ice and unforgiving mountainous terrain where temperatures can drop to minus 65ºC - a temperature at which exposed skin can freeze in less than 30 seconds. Only fools would attempt such a journey. So Jeremy and James are attempting to do it in the now legendary Toyota Hilux and Richard hopes to make it on a sled pulled by ten Canadian Inuit dogs. Watch the complaints from environmentalists roll in."),
+    22: ('Top Gear of the Pops', 'Top Gear of the Pops is a one-off musical special of the motoring show featuring Travis, Supergrass, McFly (given the task of writing a song in ten minutes) and finally Justin Hawkins - supported by Clarkson on drums, Hammond on bass and May on the keys. It was shown as part of the Comic Relief 16 March 2007 appeal, mixing elements of Top Gear with Top of the Pops, the British music chart show cancelled in 2006, and the news segment features the hosts arguing about the state of the modern music scene.  Not to be missed.'),
+    28: ('Top Ground Gear Force', 'The Top Gear team of Jeremy Clarkson, James May and Richard Hammond decided, for Sport Relief, to impersonate and belittle the show Ground Force, and provide a garden makeover to the garden of one of Britain\'s sporting legends, namely Steve Redgrave. Helping them was a team of "Foreign Nationals", and on hand to provide advice on Redgrave\'s tastes was his wife, Ann Redgrave, who was erroneously addressed and referred to as "Lady Ann" rather than the proper "Lady Redgrave".'),
+    41: ('Middle East Special', 'In a special extended version of the programme, Jeremy Clarkson, Richard Hammond and James May embark on an appropriately seasonal road trip as they attempt to follow the path of the Three Wise Men across the Middle East.'),
+    44: ('India Special', "Jeremy Clarkson, Richard Hammond and James May set out to boost the British economy by embarking on a trade mission to India. Equipped with three old British cars and a range of uniquely British products, they set off on an epic road trip across one of the world's most fascinating and challenging countries, devotedly promoting Britain with distinctly mixed results."),
+    47: ('The Perfect Road Trip', 'Seven days, more than 1,000 miles, 20 cars, two boats, a motorbike and one dream...The Perfect Road Trip. The aim: to select the ideal mode of transport for each leg of a pilgrimage from Venice, Italy to Pau in France – home to a legendary street circuit and the origins of Grand Prix racing. On the way we prepare by taking to the track at Monza – the home of Italian Formula One. We try to get noticed on the road course in Monaco in a Bugatti, a Lamborghini and a Model T Ford. After cruising the canals in Venice we take to the tarmac and things look good - thanks to the Ferrari F12 Berlinetta and Mercedes SLS Black. Throw in a Pagani Huayra, Porsche Cayman S and a GT3 as well as the Aston Martin Vanquish centenary edition, Bentley V8 convertible, Rolls Royce Phantom coupe and the face-bending BAC Mono all seems pretty perfect to us. There’s culture too. An all-out effort to get the Birmingham burger-boy to savour the culinary delights of Italy and France – including octopus and an old balcony. Then it’s time to turn up the heat even more with a Top Gear race... and the worst forfeit in television history Finally we head to the historic road course in Pau. Surely nothing could spoil our Perfect Road Trip... Enjoy...! Jeremy Clarkson & Richard Hammond.'),
+    48: ('Top Gear: Uncovered', "Presented by Richard Hammond and featuring stunts and tomfoolery never before seen on TV, Top Gear Uncovered is the ultimate insight into the Top Gear world, with an exclusive look at the world of Top Gear Scientific Research, the Top Gear Diet, the Top Gear Presenter's Wardrobe and the Top Gear complaints procedure."),
+    51: ('50 Years of Bond Cars', "Richard celebrates 50 years of James Bond films with a look back at the film's different vehicles, including the Aston Martin DB5 and the Lotus Esprit. He also chats to Daniel Craig and Roger Moore and goes behind the scenes on the latest Bond adventure Skyfall."),
+    55: ('Top Gear Festival: Sydney', 'The Top Gear Festival special kicks off with Clarkson and May smoking V8 race utes to settle the Holden vs Ford debate, then Mark Webber turns up.'),
+    68: ('Patagonia Special: Part 1', 'Jeremy, Richard and James will take a Porsche 928, Lotus Esprit and Ford Mustang through their most grueling challenge to date: a 1600-mile trek through Patagonia to the southernmost city in the world, in order to stage an epic game of car football against Argentina. There will be swamps, deserts, forests, beaches, and ski slopes for the three V8 sports cars to suffer. There will also be broken bones, mechanical calamities and even some cows. Plus, a climax that wasn’t really on the cards.'),
+    69: ('Patagonia Special: Part 2', 'Jeremy, Richard and James will take a Porsche 928, Lotus Esprit and Ford Mustang through their most grueling challenge to date: a 1600-mile trek through Patagonia to the southernmost city in the world, in order to stage an epic game of car football against Argentina. There will be swamps, deserts, forests, beaches, and ski slopes for the three V8 sports cars to suffer. There will also be broken bones, mechanical calamities and even some cows. Plus, a climax that wasn’t really on the cards.'),
+    70: ('An Evening with Top Gear', 'The Top Gear team preview the new series in front of a studio audience.'),
+    89: ('Nepal Special', 'Top Gear sets out on a high-altitude voyage from Kathmandu, capital of Nepal, to the Forbidden City of Lo Manthang, a secretive kingdom perched high on the Tibetan plateau, on the far side of the Himalayas. It is a five-day expedition through the highest mountains, deepest gorges and harshest terrain on the planet. On their journey, the Top Gear presenters battle river crossings, mudslides and dizzying mountain passes on a trip that would test even the hardiest new 4x4s on the planet to the limit. But Paddy, Freddie and Chris aren’t crossing the Himalayas in new 4x4s. They are crossing the Himalayas in a very small old Peugeot, a very small old Renault and Nepal’s first (and only) home-built car.'),
+    102: ('Driving Home for Christmas', "In this special Christmas episode, Freddie, Chris and Paddy play 'car secret Santa' for a festive road trip across Britain, transporting a giant Christmas tree as they head to Top Gear's very own winter wonderland."),
+    121: ('The Big Send Off Special', ''),
+    153: ('USA Road Trip', "Jeremy Clarkson, Richard Hammond and James May compare the Mercedes SLS, the Porsche 911 GT3 RS and the Ferrari 458 Italia in an epic road trip up America's east coast. Along the way they undertake a series of challenges culminating in a fight to find the fastest way into New York, all in the name of crowning the world's greatest sports car. Plus, a round up of car-related Christmas stuff and another celebrity takes to the track as the star in a Reasonably Priced Car."),
+    171: ('Apocalypse', 'Just what will motoring be like in a post apocalyptic world that’s been blown to bits by nuclear bombs or a massive comet? It’s a burning question that’s on literally nobody’s mind, and we give you all the answers in this brand new, incredibly cheerful Top Gear DVD. Embarking on a terrifying journey into the future, we show you how to drive to work in the perpetual darkness of a Nuclear Winter, how to make motorsport exciting when there’s only two racing drivers left alive, and, in a world where all cars are bristling with weapons, how to survive the savage, explosive fury of a Doomsday M.O.T test. And amongst all the nuclear carnage, we also tackle the ultimate petrolhead’s dilemma – what cars would you take for a final drive if there was only one barrel of petrol left on the planet? The explosions are huge, the cars are superb, so relax and enjoy. PS. This frightening vision of a post nuclear world is backed up by top scientists, in case you think it’s us just cocking about.'),
+    203: ('The Worst Car In The History Of The World', "For the first time ever, Jeremy Clarkson and James May join forces to bring you this Ultimate Top Gear Special and they are on the search for the worst car in the world... and that doesn't just mean clapped out old bangers!"),
+    204: ('The Perfect Road Trip', "Seven days, more than 1,000 miles, 20 cars, two boats, a motorbike, and one dream...The Perfect Road Trip.  (Fix the original entry can't be edited)"),
+    205: ('The Perfect Road Trip 2', 'In 2013 Jeremy Clarkson and Richard Hammond embarked on what they hoped would be the perfect road trip. It started well and ended, quite frankly, very badly. Unbowed, the Top Gear pair are back for another crack and this time they’re hoping to avoid inconveniences like apprehension by the French police. Welcome, then, to The Perfect Road Trip… 2. Once again, Clarkson and Hammond are seeking joy and perfection wherever it may be with a range of fast, beautiful and exciting cars unleashed on glorious roads amongst gorgeous scenery and drenched in Mediterranean sunshine. As part of their arduous research into perfection, the duo will also undertake some ridiculous challenges and hilarious stunts culminating in a strangely literal car race on the island of Capri. Top Gear – The Perfect Road Trip 2. This time it really is perfect. Except for the bits that aren’t.'),
+    206: ('Top Gear At the Movies', 'Cars! Film! Cars on film! Film involving cars! You get the idea. It’s basically a Blu-ray involving those two things. Gasp as we find the perfect drift car for a gritty, Bourne Identity-style chase! Cheer as we stage a race for all those unsung heroes of the movie industry! Whoop as we find the car that makes the perfect dramatic exhaust note to dub onto an action sequence! Make some other sort of noise we haven’t thought of yet as we re-attempt the classic Man With The Golden Gun barrel roll, having frankly made a total hash of it when we first tried it on telly! All this plus a vast fleet of sexy supercars and a man with a jet pack racing a Skoda. Top Gear At The Movies. It’s better than an actual movie. Probably. Actually, it depends on which movie we’re talking about. Truth is, you’d be better judging this on a case-by-case basis. Why not write to us with the name of a film and we’ll tell you whether this Blu-ray is better or not. Actually, on second thoughts, don’t.'),
+    301: ('From A-Z: Part 1', 'Alphabetical celebration of the best of the Clarkson, Hammond and May years.'),
+    302: ('From A-Z: Part 2', 'Alphabetical celebration of the best of the Clarkson, Hammond and May years.'),
+    312: ('Top Fails: Volume 1', 'Part one includes the team building trains out of cars which they subsequently race, attempting to outrun the Stig in a police car while driving an industrial van and destroying houses with different military equipment.'),
+    313: ('Top Fails: Volume 2', "Part two includes the boys attempting to beat the train-based food delivery system in India. They later try their hand at playing with life-sized remote control cars, and James gets himself concussed in the Middle East. As if this weren't enough, we look back at the never ending attempts to destroy a Toyota Hilux that proved pointless."),
+    314: ('Top Gear: The Craziest Races - Episode 2 (Italian-Style Heist)', 'Since the beginning of Top Gear, the phrase "We\'ve decided to have a race" has appeared often. Some of the races have been brief, and some have been nothing short of epic. Matt LeBlanc, one of the fastest celebrities of all time on the Top Gear test track, presents a selection of the biggest and most entertaining races of the past 13 years. Matt LeBlanc guides us through another batch of races, including an Alfa Romeo 4C versus an amphibious quad bike in the Italian lakes, a four-way race through London, and a Porsche 911 Turbo against the unstoppable force of gravity.'),
+    315: ('Top Gear: The Craziest Races - Episode 6', 'Since the beginning of Top Gear, the phrase "We\'ve decided to have a race" has appeared often. Some of the races have been brief, and some have been nothing short of epic. Matt LeBlanc, one of the fastest celebrities of all time on the Top Gear test track, presents a selection of the biggest and most entertaining races from the past 13 years. In this batch of the best races from the Top Gear archives, can a Ferrari 612 beat public transport in a marathon through the French Alps? Plus, Jeremy races against the sun itself in a supercharged Jaguar, and a US military driverless vehicle goes head-to-head with the latest Range Rover.'),
+    316: ('A Tribute to Sabine Schmitz', 'Freddie Flintoff, Chris Harris, Paddy McGuinness and former hosts, Jeremy Clarkson, Richard Hammond, James May, Matt LeBlanc and Rory Reid, join well-known figures from the world of motoring to share their fondest memories of their colleague Sabine, Queen of the Nurburgring.'),
+    317: ('Top Gear: Ayrton Senna Tribute', 'Clarkson looks at the reasons why Ayrton Senna is considered to be - not only the best driver of his generation but the Greatest F1 Driver of all time - he won the Formula One World Drivers\' Championship in 1988, 1990 and 1991 earning him the nickname \'The King Of The Rain\'... but sadly passed on May the 1st, 1994 after crashing his car mid-race at the San Marino Grand Prix on the Autodromo Enzo e Dino Ferrari circuit located in Imola, Italy. Originally airing on the 25th of July 2010 as a segment on the main show but was sadly pulled and cut afterwards from the DVD/Blu-Ray and streaming services because of the use of unlicensed content within the segment. #RememberSenna. "Being second is to be the first of the ones who lose." - Ayrton Senna.'),
+    318: ('Winter Blunderland: Part 1', "Oh, the weather outside is frightful... so get out there and start doing some stupid stuff in cars. Yes, whether it's racing a rally car against a bobsleigh, playing ice hockey with tiny Suzukis, or seeing if a Ferrari can get you from Britain to the ski slopes quicker than a plane, Top Gear has always been at the cutting edge of cold-weather, car-based messing about. Can a combine harvester be turned into a snow plough? What happens if you ski-jump a rocket-powered Mini? Does a Jaguar estate make a good ski lift? This collection sees Jeremy, James and Richard - a trio well versed in trading on thin ice - answering these vital questions, and more besides. Uniting, for the first time, some of the best Top Gear winter adventures, it's a snowy, slippery celebration of all things sub-zero. When the temperature plummets, the fun begins..."),
+    319: ('Winter Blunderland: Part 2', "Oh, the weather outside is frightful... so get out there and start doing some stupid stuff in cars. Yes, whether it's racing a rally car against a bobsleigh, playing ice hockey with tiny Suzukis, or seeing if a Ferrari can get you from Britain to the ski slopes quicker than a plane, Top Gear has always been at the cutting edge of cold-weather, car-based messing about. Can a combine harvester be turned into a snow plough? What happens if you ski-jump a rocket-powered Mini? Does a Jaguar estate make a good ski lift? This collection sees Jeremy, James and Richard - a trio well versed in trading on thin ice - answering these vital questions, and more besides. Uniting, for the first time, some of the best Top Gear winter adventures, it's a snowy, slippery celebration of all things sub-zero. When the temperature plummets, the fun begins..."),
+    320: ('Winter Blunderland: Part 3', "Oh, the weather outside is frightful... so get out there and start doing some stupid stuff in cars. Yes, whether it's racing a rally car against a bobsleigh, playing ice hockey with tiny Suzukis, or seeing if a Ferrari can get you from Britain to the ski slopes quicker than a plane, Top Gear has always been at the cutting edge of cold-weather, car-based messing about. Can a combine harvester be turned into a snow plough? What happens if you ski-jump a rocket-powered Mini? Does a Jaguar estate make a good ski lift? This collection sees Jeremy, James and Richard - a trio well versed in trading on thin ice - answering these vital questions, and more besides. Uniting, for the first time, some of the best Top Gear winter adventures, it's a snowy, slippery celebration of all things sub-zero. When the temperature plummets, the fun begins..."),
+    321: ('Top Gear: Back in the Fast Lane', 'A special containing some of the finest and funniest moments from the the first two series, featuring a variety of the most powerful vehicles ever made. Presented by outspoken pundit Jeremy Clarkson, includes guest appearances by Harry Enfield, Jonathan Ross, Jay Kay, Steve Coogan, Anne Robinson and Tara Palmer-Tompkinson. Highlights include reviews of Aston Martin Vanquish, DB7, Pagani Zonda, Lotus Elise and Esprit plus ‘Doughnut Grannies’, ‘Plane vs. Car’ and ‘Bus Jumping Over Motorbike’.'),
+    322: ('Top Gear: Revved Up', "In between mercilessly pulverising the motoring industry's slackers and bagging themselves a place in the cockpit of the latest, sleekest and fastest drives, Jeremy Clarkson, James May and Richard Hammond have had some fun racing, crashing and generally mucking about in the most unlikely vehicles. Now direct from the Top Gear bunker, Richard brings us the best, and most requested petrolhead stunts from the unmissable show's recent series."),
+    323: ('Top Gear Top 41: Part 1', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    324: ('Top Gear Top 41: Part 2', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    325: ('Top Gear Top 41: Part 3', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    326: ('Top Gear Top 41: Part 4', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    327: ('Top Gear Top 41: Part 5', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    328: ('Top Gear Top 41: Part 6', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    329: ('Top Gear Top 41: Part 7', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    330: ('Top Gear Top 41: Part 8', 'Richard Hammond counts down the top forty-one, best moments from the last decade of the world’s biggest car show, ‘Top Gear,’ as chosen by the ‘Top Gear’ team. Highlights are wide and varied golden moments from the iconic series. The action packed eight-part countdown series kicks off with a supercar road trip through Romania, James May driving up an active volcano, and the identity of The Stig is finally revealed!'),
+    331: ('Best Of - Episode 1', 'This week the boys head to Kazakhstan to test three very high-mileage motors, and Matt makes a special bond with an Aston Martin before getting dusty in the desert in the Ariel Nomad.'),
+    332: ('Best Of - Episode 2', 'This week Chris and Matt test two all-season supercars, Chris gets sideways in an Alfa Romeo, Rory goes retro-arcade gaming in a Renault Twingo, and Matt gets to grips with a go-anywhere SUV from Russia.'),
+    333: ('Best Of - Episode 3', "Chris tests two new sports cars from Japan, Matt challenges Chris to a very expensive race, Chris shows Matt the charms of the Citroen 2CV, and Rory has a special plan for the world's ugliest car."),
+    334: ('Best Of - Episode 4', "This week Chris takes on Sabine in the world's toughest off-road race, and Matt puts the Dodge Demon through its paces at Nasa and then speeds up farming with an all-new tractor."),
+    335: ('Best Of - Episode 5', "Matt takes Chris on a hunt for Bigfoot, Rory delves into Japan's underground car scene, Chris tears up the tarmac in the Ferrari FXX K and Matt goes on a very fast sightseeing trip around London."),
+    336: ('The Best Of British', 'Jeremy, Richard and James put British cars through their paces, from the Aston Martin V8 Vantage, Noble M15 and Lotus Exige, to the Rolls Royce Phantom and the Bentley Arnage T.'),
+    337: ('Best of ’14-’15: Part 1', 'Another choice compilation of horsepower, tire smoke and calamity as Jeremy Clarkson, Richard Hammond and James May engage in more high octane horseplay.'),
+    338: ('Best of ’14-’15: Part 2', 'Richard Hammond marks the imminent demise of the legendary Land Rover Defender with a heart stopping attempt to drive one straight up the side of a dam.'),
+    339: ('Best of ’14-’15: Part 3', 'The new series of the world’s favorite car program continues with a valuable piece of consumer research as Jeremy Clarkson, Richard Hammond and James May attempt to improve and enhance the ambulance.'),
+    340: ('Best of ’14-’15: Part 4', 'James May makes a rare trip to the ‘Top Gear’ track to test the brand new 500 horsepower Mercedes-AMG GT.'),
+    341: ('Best of Australia: Part 1', 'The guys challenge the hosts of the Australian version of the show to experience wildlife in cars with questionable quality.'),
+    342: ('Best of Australia: Part 2', 'The hosts of the Australian version of the show offer suggestions about towing travel trailers.'),
+    343: ('Best of Australia: Part 3', "The hosts of the Australian version of the show race four-wheel drive vehicles upa mountain and torture test Australia's cheapest car."),
+    401: ('Series 1 Best of', 'A summary of the best clips and bits from Series 1.'),
+    402: ('Series 2 Best of', 'A summary of the best clips and bits from Series 2.'),
+    403: ('Series 3 Best of', 'Highlights from Season 3.'),
+    404: ('Series 4 Best of', 'Highlights from Season 4.'),
+    405: ('Series 5 Best of', 'Highlights from Season 5.'),
+    406: ('Series 7 Best of', 'clips from the best moments of season 7.'),
+    407: ('Series 8 Best of: Part 1', 'Highlights from Season 8.'),
+    408: ('Series 8 Best of: Part 2', 'Highlights from Season 8.'),
+    409: ('Series 8 Best of: Part 3', 'Highlights from Season 8.'),
+    410: ('Series 9 Best of', 'Summary of the best clips from Season 9.'),
+    411: ('Series 10 Best of: Part 1', 'The team take a look back at highlights of the motoring series, including the fastest new models, the most desirable classics and the craziest stunts. Plus, the best - and worst - of Star in a Reasonably Priced Car.'),
+    412: ('Series 10 Best of: Part 2', 'The team take a look back at highlights of the motoring series, including the fastest new models, the most desirable classics and the craziest stunts. Plus, the best - and worst - of Star in a Reasonably Priced Car.'),
+    413: ('Series 10 Best of: Part 3', 'The team take a look back at highlights of the motoring series, including the fastest new models, the most desirable classics and the craziest stunts. Plus, the best - and worst - of Star in a Reasonably Priced Car.'),
+    414: ('Series 10 Best of: Part 4', "A selection of highlights from the 2007 series, including an experiment conducted to determine the fastest way of travelling across London during peak time. James May decides whether the Rolls Royce Phantom Drophead Coupe deserves the title of the world's most luxurious car, while Jeremy Clarkson puts the speedy Ascari A10 through its paces. With Simon Cowell and Lawrence Dallaglio featuring in Star in a Reasonably Priced Car."),
+    415: ('Series 11 Best of', 'Highlights from Season 11.'),
+    416: ('Series 12 Best of: Part 1', "Richard Hammond and James May travel to the Riviera to race a classic Ferrari Daytona against a state of the art powerboat. Meanwhile, Jeremy Clarkson conducts a 'serious' road test of the new Ford Fiesta - with a little help from the Royal Marines."),
+    417: ('Series 12 Best of: Part 2', 'A special featuring a selection of highlights from Top Gear in 2008. Jeremy, James and Richard fall in love with three old Alfa Romeos when they take them on a road trip across England. Also in the show, Richard discovers the possible future of personal transport in Japan whilst James May conducts a power test of the new Zonda F convertible hypercar. The star in the reasonably priced car is Will Young.'),
+    418: ('Series 12 Best of: Part 3', 'Jeremy Clarkson, James May and Richard Hammond travel to Japan for an epic race between the Nissan GTR and the Bullet Train. Also in the show, Jeremy takes the awesome Mercedes CLK Black for a test drive in Wales and James heads to California where he discovers that Honda have saved the world. The star in the reasonably priced car is Jay Kay.'),
+    419: ('Series 12 Best of: Part 4', "Motoring news and views from the usual team. Jeremy, James and Richard travel to Belgium to do battle with the German presenters of D Motor - Top Gear's German equivalent. Also in the show, Richard travels to the Alps where he races his Audi RS6 against two extreme speed skiers, and Jeremy travels to the countryside to go foxhunting in a Daihatsu Terios. The star in a reasonably priced car is the Mayor of London, Boris Johnson."),
+    420: ('Series 13 and 14 Best of: Part 1', 'Jeremy Clarkson, Richard Hammond and James May star in a compilation of their finest moments from 2009 featuring amazing challenges, spectacular stunts and a small amount of bickering. Plus The Stig attacks the track in a new sports car and there is another chance to see a classic celebrity guest in the Reasonably Priced Car.'),
+    421: ('Series 13 and 14 Best of: Part 2', ''),
+    422: ('Series 13 and 14 Best of: Part 3', ''),
+    423: ('Series 13 and 14 Best of: Part 4', ''),
+    424: ('Best of Season 15: Part 1', ''),
+    425: ('Best of Season 15: Part 2', ''),
+    426: ('Best of Season 16: Part 1', 'Highlights of season 16, including a test drive in Albania with a mafia theme, Clarkson test drives the Skoda Yeti and compares it in a number of unusual challenges and John Bishop is the Star in a Reasonably Car.'),
+    427: ('Best of Season 16: Part 2', 'Highlights of season 16, including Top Gears attempt at dealing with snow on the roads by converting a combine harvester, Clarkson test drives the Zonda R and Jonathan Ross is the the Star in a Reasonably Car.'),
+    428: ('Best of Season 17 and 18: Part 1', 'A compilation of amazing challenges, spectacular stunts and a small amount of bickering.'),
+    429: ('Best of Season 17 and 18: Part 2', 'A compilation of amazing challenges, spectacular stunts and a small amount of bickering.'),
+    430: ('Best of Season 17 and 18: Part 3', 'A compilation of amazing challenges, spectacular stunts and a small amount of bickering.'),
+    431: ('Best of Season 17 and 18: Part 4', 'A compilation of amazing challenges, spectacular stunts and a small amount of bickering.'),
+    432: ('Best of Season 19: Part 1', 'Jeremy Clarkson, Richard Hammond and James May star in a compilation of their finest moments from Series 19 featuring amazing challenges, spectacular stunts and a small amount of bickering. Plus another chance to see a classic celebrity guest in the Reasonably Priced Car.'),
+    433: ('Best of Season 19: Part 2', 'Jeremy Clarkson, Richard Hammond and James May star in a compilation of their finest moments from Series 19, featuring amazing challenges, spectacular stunts and a small amount of bickering. Plus another chance to see a classic celebrity guest in the Reasonably Priced Car.'),
+    434: ('Best of Season 20 and Season 21: Part 1', 'Another choice compilation of horsepower, tyre smoke and calamity as Jeremy Clarkson, Richard Hammond and James May engage in more high-octane horseplay.'),
+    435: ('Best of Season 20 and Season 21: Part 2', 'Another choice compilation of horsepower, tyre smoke and calamity as Jeremy Clarkson, Richard Hammond and James May engage in more high-octane horseplay.'),
+    436: ('Best of Season 20 and Season 21: Part 3', 'Another choice compilation of horsepower, tyre smoke and calamity as Jeremy Clarkson, Richard Hammond and James May engage in more high-octane horseplay.'),
+    437: ('Best of Season 20 and Season 21: Part 4', 'Another choice compilation of horsepower, tyre smoke and calamity as Jeremy Clarkson, Richard Hammond and James May engage in more high-octane horseplay.'),
+    438: ('Best of Top Gear Series 29 & 30: Part 1', 'Another chance to see some highlights of the recent series featuring Chris Harris, Freddie Flintoff and Paddy McGuinness messing around in cars. Freddie attempts to drive 200mph in a Jaguar XJ220, the team try out some of James Bond’s greatest cars, and the Lamborghini Sian gets a test drive.'),
+}
+
+# Single episodes on the whiplash.cc channels whose source S/E is wrong (title, sub-title):
+# (season, episode, description) - Taqi's numbers and text.
+WL_EPISODE_PINS = {
+    ("Dad's Army", "The Love of Three Oranges"): (8, 8,
+        "The platoon decide to help the vicar with his bazaar to raise money for comforts for the troops. "
+        "Three oranges are to be auctioned, and Captain Mainwaring is determined to get one for his wife."),
+    ("King of the Hill", "The Honeymooners"): (13, 21,
+        "Hank is shocked when his mother announces she is marrying a man she has only known for a few weeks. "
+        "Soon after, the newlyweds celebrate by purchasing an RV and heading to Hank's."),
+}
+
+def _wl_pin(prog):
+    """whiplash.cc channels: pinned single episodes, and Top Gear specials (S00, TMDB names/text)."""
+    title = (prog.findtext("title") or "").strip()
+    s_el = prog.find("sub-title")
+    sub = (s_el.text or "").strip() if s_el is not None else ""
+    pin = WL_EPISODE_PINS.get((title, sub))
+    if pin:
+        _wl_set_se(prog, pin[0], pin[1]); _set_desc(prog, pin[2])
+        return True
+    if title == "Top Gear" and sub:
+        norm = lambda x: re.sub(r"[^a-z0-9]+", " ", x.lower().replace(": part ", " ")).strip()
+        names = {norm(t): n for n, (t, _) in TOPGEAR_SPECIALS.items()}
+        n = names.get(norm(sub)) or names.get(norm(re.sub(r"\s*\((\d)\)$", r" \1", sub)))
+        if n:
+            nm, desc = TOPGEAR_SPECIALS[n]
+            s_el.text = nm
+            _wl_set_se(prog, 0, n)
+            if desc:
+                _set_desc(prog, desc)
+            return True
+    return False
+
 def _transformers_pin(prog):
     """Window TV: every "The Transformers (1984)" slot takes its name, S/E and text from the IMDb
     list above - matched by the feed's episode name (typos and an "E63 " prefix allowed), else by
@@ -3789,7 +3925,7 @@ def copy_whiplash(tv, root, cache=None):
             np = ET.fromstring(ET.tostring(prog)); np.set("channel", local_id)
             _strip_local_images(np); _space_onscreen(np); _add_fixed_desc(np); _wl_rename(np)
             try:
-                _transformers_pin(np) or _wl_fill_gaps(np, cache)
+                _wl_pin(np) or _transformers_pin(np) or _wl_fill_gaps(np, cache)
             except Exception as e:                       # a lookup hiccup must never drop the channel
                 print(f"  WHIPLASH gap-fill skipped ({local_id}): {e}")
             progs.append(np)
@@ -4007,6 +4143,19 @@ def build_eel(tv, root, cache):
                 title = "Lupin the Third: The Mystery of Mamo (1978)"    # a film: TMDB title, no sub-title / S/E
                 sub, season, ep, ep_end, pinned = None, None, None, None, True
                 _syn = FIXED_DESC[title]
+            elif title == "Lupin III" and sub and re.search(r"\((?:19|20)\d\d\)\s*$", sub):
+                # any other Lupin film: "Lupin III" + "The Castle of Cagliostro (1979)"
+                title = f"Lupin the Third: {sub.strip()}"                 # TMDB title, no sub-title / S/E
+                sub, season, ep, ep_end, pinned = None, None, None, None, True
+                _syn = FIXED_DESC.get(title)
+                if not _syn:
+                    try:
+                        _syn = _movie_meta(title, cache)[1]
+                        if not _syn and OMDB_KEY:
+                            _syn = _omdb_plot(re.sub(r"\s*\(\d{4}\)$", "", title), cache, "movie")
+                    except Exception:
+                        _syn = None
+                    _syn = _syn or None
             elif (title, season, ep) in EPISODE_PINS:        # single episodes the lookups come back empty for
                 sub, _syn = EPISODE_PINS[(title, season, ep)]
                 ep_end, pinned = None, True
@@ -5566,9 +5715,20 @@ def _scrub(root):
             print(f"  WARNING: double year fixed: {t.text!r} -> {fixed!r}")
             t.text = fixed
     for prog in root.iter("programme"):
-        if prog.get("channel") in _WL_COPIED:          # copied as-is, except OMDb/TMDB-style "--" -> " — "
+        for en in list(prog.findall("episode-num")):   # season 0 written as "-1.x.": invalid, players choke
+            if en.get("system") == "xmltv_ns" and (en.text or "").strip().startswith("-"):
+                prog.remove(en)
+        if prog.get("channel") in _WL_COPIED:          # copied as-is, except "--" -> " — " and a closing full stop
             for d in prog.findall("desc"):
-                if d.text: d.text = _tidy_text(d.text)
+                if not d.text:
+                    continue
+                t = _tidy_text(d.text).rstrip()
+                if _looks_cut(t):                      # never trimmed: left as-is and logged so it can be fixed
+                    print(f"  WARNING: cut-off description ({prog.get('channel')}): "
+                          f"{prog.findtext('title')!r} / {prog.findtext('sub-title') or ''!r}: ...{t[-60:]!r}")
+                elif t and t[-1].isalnum():
+                    t += "."
+                d.text = t
             continue
         keep_hyphen = (prog.findtext("title") or "").strip() in (SKETCH_SPLIT | STUNT_LIST)
         for d in prog.findall("desc"):                 # sketch/stunt lists keep their " - " (house rule)
