@@ -223,7 +223,7 @@
   <programme start="20261213032500 -0500" stop="20261213035000 -0500" channel="whiplash">
     <title lang="en">Bob's Burgers</title>
     <sub-title lang="en">The Belchies</sub-title>
-    <desc lang="en">The kids hunt for treasure in an abandoned taffy factory and Bob and Linda must find them before the factory’s scheduled demolition</desc>
+    <desc lang="en">The kids hunt for treasure in an abandoned taffy factory and Bob and Linda must find them before the factory’s scheduled demolition.</desc>
     <category lang="en">Series</category>
     <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
@@ -251,7 +251,7 @@
   <programme start="20261213041500 -0500" stop="20261213050000 -0500" channel="whiplash">
     <title lang="en">Gordon Ramsay's 24 Hours to Hell and Back</title>
     <sub-title lang="en">The Trolley Stop Café</sub-title>
-    <desc lang="en">Gordon Ramsay's "Hell On Wheels" travels to the Trolley Stop Café, a classic Cajun-inspired restaurant located in the heart of New Orleans, LA</desc>
+    <desc lang="en">Gordon Ramsay's "Hell On Wheels" travels to the Trolley Stop Café, a classic Cajun-inspired restaurant located in the heart of New Orleans, LA.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
     <episode-num system="onscreen">S02 E01</episode-num>
@@ -457,7 +457,7 @@
   <programme start="20261213123000 -0500" stop="20261213132000 -0500" channel="whiplash">
     <title lang="en">Gogglebox</title>
     <sub-title lang="en">Episode 9</sub-title>
-    <desc lang="en">The Goggleboxers have been watching: Michael McIntyre's The Wheel, Jamie's £1 Wonders, Top Gear, Guillermo del Toro's Cabinet of Curiosities, Drink Masters and Wild Croc Territory</desc>
+    <desc lang="en">The Goggleboxers have been watching: Michael McIntyre's The Wheel, Jamie's £1 Wonders, Top Gear, Guillermo del Toro's Cabinet of Curiosities, Drink Masters and Wild Croc Territory.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
     <episode-num system="onscreen">S20 E09</episode-num>
@@ -2098,7 +2098,7 @@
   <programme start="20261214005500 -0500" stop="20261214012000 -0500" channel="whiplash2">
     <title lang="en">New Girl</title>
     <sub-title lang="en">Tinfinity</sub-title>
-    <desc lang="en">Jess catches the eye of a professional football player, with whom Winston landed an exclusive interview for his radio station. Meanwhile, Nick and Schmidt argue over the planning of their "TinFinity" party celebrating their tenth anniversary of living together, and Cece gets a surprise offer</desc>
+    <desc lang="en">Jess catches the eye of a professional football player, with whom Winston landed an exclusive interview for his radio station. Meanwhile, Nick and Schmidt argue over the planning of their "TinFinity" party celebrating their tenth anniversary of living together, and Cece gets a surprise offer.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <episode-num system="onscreen">S02 E18</episode-num>
@@ -2660,37 +2660,37 @@
     <previously-shown />
   </programme>
   <programme start="20261212235831 +0000" stop="20261213000000 +0000" channel="whiplashcinema">
-    <title lang="en">CHANNEL OFF-AIR</title>
+    <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213120000 +0000" channel="whiplashcinema">
-    <title lang="en">CHANNEL OFF-AIR</title>
+    <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
   <programme start="20261213120000 +0000" stop="20261214000000 +0000" channel="whiplashcinema">
-    <title lang="en">CHANNEL OFF-AIR</title>
+    <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
   <programme start="20261214000000 +0000" stop="20261214120000 +0000" channel="whiplashcinema">
-    <title lang="en">CHANNEL OFF-AIR</title>
+    <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
   <programme start="20261214120000 +0000" stop="20261215000000 +0000" channel="whiplashcinema">
-    <title lang="en">CHANNEL OFF-AIR</title>
+    <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
   <programme start="20261215000000 +0000" stop="20261215040255 +0000" channel="whiplashcinema">
-    <title lang="en">CHANNEL OFF-AIR</title>
+    <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
@@ -4089,14 +4089,13 @@ James May defies his status as Captain Slow by blasting two Caterhams around the
   <programme start="20261213204000 +0000" stop="20261213214500 +0000" channel="whiplashwindowtv">
     <title lang="en">Top Gear</title>
     <sub-title lang="en">Series 1 Best of</sub-title>
-    <desc lang="en">Summary of best clips, season 1</desc>
+    <desc lang="en">A summary of the best clips and bits from Series 1.</desc>
+    <episode-num system="onscreen">S00 E401</episode-num>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
     <category lang="en">Talk Show</category>
     <category lang="en">Travel</category>
-    <episode-num system="onscreen">S00 E01</episode-num>
-    <episode-num system="xmltv_ns">-1.0.0/1</episode-num>
     <rating>
       <value>TV-PG</value>
     </rating>
@@ -4555,12 +4554,12 @@ While in the county, Jonnie visits the last castle built in Britain to learn abo
   <programme start="20261214213500 +0000" stop="20261214221000 +0000" channel="whiplashwindowtv">
     <title lang="en">Dad's Army</title>
     <sub-title lang="en">The Love of Three Oranges</sub-title>
-    <desc lang="en">To raise money for the Comforts For The Troops Fund, the vicar organises a bazaar to which each member of the platoon donates. Hodges the greengrocer donates three oranges, which are much sought after due to wartime rationing. Mrs. Mainwaring fails to show, and Capt. Mainwaring has only one chance of redemption - get his hands on one of Hodges' oranges.</desc>
+    <desc lang="en">The platoon decide to help the vicar with his bazaar to raise money for comforts for the troops. Three oranges are to be auctioned, and Captain Mainwaring is determined to get one for his wife.</desc>
+    <episode-num system="onscreen">S08 E08</episode-num>
+    <episode-num system="xmltv_ns">7.7.0/1</episode-num>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">War</category>
-    <episode-num system="onscreen">S00 E03</episode-num>
-    <episode-num system="xmltv_ns">-1.2.0/1</episode-num>
     <rating>
       <value>TV-PG</value>
     </rating>
@@ -6378,13 +6377,13 @@ Hank refuses to pay for a movie he never rented, and sets out to prove that the 
   <programme start="20261214201621 -0500" stop="20261214203818 -0500" channel="whiplashbiwi">
     <title lang="en">King of the Hill</title>
     <sub-title lang="en">The Honeymooners</sub-title>
-    <desc lang="en">Hank gets protective of his mother when he finds out that she's marrying a man she's only known for a few months. However, it becomes clear soon afterwards that it's Tilly herself he needs to keep tabs on.</desc>
+    <desc lang="en">Hank is shocked when his mother announces she is marrying a man she has only known for a few weeks. Soon after, the newlyweds celebrate by purchasing an RV and heading to Hank's.</desc>
+    <episode-num system="onscreen">S13 E21</episode-num>
+    <episode-num system="xmltv_ns">12.20.0/1</episode-num>
     <category lang="en">Series</category>
     <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S00 E10</episode-num>
-    <episode-num system="xmltv_ns">-1.9.0/1</episode-num>
     <rating>
       <value>TV-PG</value>
     </rating>
@@ -7864,8 +7863,8 @@ Guest appearance: Mako Iwamatsu as Master Offay.</desc>
   </programme>
   <programme start="20261213042500 -0500" stop="20261213045000 -0500" channel="fizz">
     <title lang="en">Timon &amp; Pumbaa</title>
-    <sub-title lang="en">The Laughing Hyenas: TV Dinner</sub-title>
-    <desc lang="en">The hyenas try to get on Martin Pardon's "Kingdom of the Creatures" show to get at the big meals Pardon feeds his animal stars.</desc>
+    <sub-title lang="en">Monster Massachusetts / Handle with Caribbean</sub-title>
+    <desc lang="en">Mad scientist Dr. Cagliostro wants to make Timon and Pumbaa beautiful with his Metamorphotron. However, the machine makes his test subjects ugly. Can they change back so they can get out of the Cagliostro laboratory? / Timon and Pumbaa try to get to Nashville, Tennessee. After they accidentally arrive on a pirate ship, a group of dimwitted pirates elect Timon to be their captain. When the pirates mess up on the directions to Nashville, Timon and Pumbaa go there themselves.</desc>
     <episode-num system="onscreen">S02 E18</episode-num>
     <episode-num system="xmltv_ns">1.17.</episode-num>
   </programme>
@@ -8249,8 +8248,8 @@ Guest appearance: John Kassir as the Wigglenog.</desc>
   </programme>
   <programme start="20261214042500 -0500" stop="20261214045000 -0500" channel="fizz">
     <title lang="en">Timon &amp; Pumbaa</title>
-    <sub-title lang="en">The Law of the Jungle</sub-title>
-    <desc lang="en">Timon uses the Forbidden Stick to scratch his back, incurring the wrath of Judge Rhino and the Vulture Police who make up laws and punishments to persecute Timon.</desc>
+    <sub-title lang="en">Don't Break the China / The Laughing Hyenas: Can't Take A Yolk / Song: Stand by Me</sub-title>
+    <desc lang="en">Timon and Pumbaa attempt to reunite a lost baby panda with its parents by trekking all over China. / When morning comes, Shenzi, Banzai, and Ed try to steal an ostrich egg away from its mother, but keep failing until they disguised themselves as birds. / Song: Stand by Me.</desc>
     <episode-num system="onscreen">S01 E20</episode-num>
     <episode-num system="xmltv_ns">0.19.</episode-num>
   </programme>
@@ -8643,6 +8642,8 @@ Guest appearance: Diedrich Bader as the Craven gang and Dee Bradley Baker as the
   </programme>
   <programme start="20261215042500 -0500" stop="20261215045000 -0500" channel="fizz">
     <title lang="en">Timon &amp; Pumbaa</title>
+    <sub-title lang="en">Mook Island / Cliphangers</sub-title>
+    <desc lang="en">Because of Timon's rudeness, he and Pumbaa get kicked off a cruise ship, and they sail to a deserted island. There they are greeted by a mad scientist who wants to clone Timon. / After trying to get a worm on the Cliffs of Moher, Timon and Pumbaa fall down, nearly plummeting to death, and discuss their past (seen through flashbacks). However, after Pumbaa pulls out an umbrella, the two safely land, and try to eat the worm from before.</desc>
     <episode-num system="onscreen">S03 E39</episode-num>
     <episode-num system="xmltv_ns">2.38.</episode-num>
   </programme>
@@ -8941,6 +8942,8 @@ Career Week: Vice Principal Crubbs wants Ned to pursue a career in education, bu
   </programme>
   <programme start="20261215203500 -0500" stop="20261215210000 -0500" channel="fizz">
     <title lang="en">Timon &amp; Pumbaa</title>
+    <sub-title lang="en">The Running of the Bullies / Special Defects</sub-title>
+    <desc lang="en">While in Spain, Timon agitates El Toro during the Running of the Bulls. / Timon and Pumbaa ask for Rafiki's help to fix the problems both hate about each other which keeps going horribly wrong.</desc>
     <episode-num system="onscreen">S03 E29</episode-num>
     <episode-num system="xmltv_ns">2.28.</episode-num>
   </programme>
@@ -9914,7 +9917,6 @@ No requests.</desc>
     <episode-num system="xmltv_ns">5.13.</episode-num>
   </programme>
   <programme start="20261215220000 -0500" stop="20261215234000 -0500" channel="toon-diggity">
-    <title lang="en">Lupin III</title>
-    <sub-title lang="en">The Castle of Cagliostro (1979)</sub-title>
+    <title lang="en">Lupin the Third: The Castle of Cagliostro (1979)</title>
   </programme>
 </tv>
