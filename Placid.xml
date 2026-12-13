@@ -4,103 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261121223000 -0500" stop="20261121230000 -0500" channel="Placid">
-    <title lang="en">InuYasha</title>
-    <sub-title lang="en">The Lake of the Evil Water God</sub-title>
-    <desc lang="en">Inuyasha and the gang meet Taromaru, the son of a village leader. They go to the Temple of the Water God, where children are being sacrificed. The Water God has a sacred treasure and toys around with the group.</desc>
-    <episode-num system="xmltv_ns">0.26.</episode-num>
-    <new />
-  </programme>
-  <programme start="20261121230000 -0500" stop="20261121233000 -0500" channel="Placid">
-    <title lang="en">The Boondocks</title>
-    <sub-title lang="en">A Date with the Booty Warrior</sub-title>
-    <desc lang="en">Having conquered his fear of prison rape, Tom volunteers to lead Huey, Riley, and some classmates on a trip to jail as part of a Scared Stiff program. But when a riot breaks out, Tom has to get the kids, and his delicate backside, out of jail in one piece.</desc>
-    <episode-num system="xmltv_ns">2.8.</episode-num>
-  </programme>
-  <programme start="20261122043000 +0000" stop="20261122120000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261122120000 +0000" stop="20261123000000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261123000000 +0000" stop="20261123120000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261123120000 +0000" stop="20261124000000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261124000000 +0000" stop="20261124120000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261124120000 +0000" stop="20261125000000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261125000000 +0000" stop="20261125120000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261125120000 +0000" stop="20261126000000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261126000000 +0000" stop="20261126120000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261126120000 +0000" stop="20261127000000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261127000000 +0000" stop="20261127120000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261127120000 +0000" stop="20261128000000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261128000000 +0000" stop="20261128120000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
-  <programme start="20261128120000 +0000" stop="20261128220000 +0000" channel="Placid">
-    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
-    <desc lang="en">Only the best in anime(tion).
-
-Placid is live every Saturday at 5:00 PM EST.</desc>
-  </programme>
   <programme start="20261128170000 -0500" stop="20261128173000 -0500" channel="Placid">
     <title lang="en">Girls' Last Tour</title>
     <sub-title lang="en">Encounter / City / Streetlights</sub-title>
@@ -620,7 +523,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261227000000 +0000" stop="20261227031545 +0000" channel="Placid">
+  <programme start="20261227000000 +0000" stop="20261227041557 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
