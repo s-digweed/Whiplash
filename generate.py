@@ -3736,6 +3736,24 @@ def _transformers_pin(prog):
     _set_desc(prog, desc)
     return True
 
+_YEAR_IN_TITLE = re.compile(r"\(\s*(?:19|20)\d\d\s*\)|\[\s*(?:19|20)\d\d\s*\]")
+
+def _one_year(title):
+    """House rule, enforced on EVERY title before writing: at most one release year.
+    Keeps the first "(YYYY)" and drops any later one, wherever they sit
+    ("Film (1997) (1997)", "Film (1995) [Dub] (1995)", "Film [1997] (1997)")."""
+    if not title:
+        return title
+    title = re.sub(r"\b((?:19|20)\d\d)\s*\(\s*\1\s*\)", r"(\1)", title)   # "Film 1997 (1997)"
+    hits = list(_YEAR_IN_TITLE.finditer(title))
+    if len(hits) < 2:
+        return title
+    out = title[:hits[0].end()]
+    for prev, h in zip(hits, hits[1:]):
+        out += title[prev.end():h.start()].rstrip() if title[prev.end():h.start()].strip() else ""
+    out += title[hits[-1].end():]
+    return re.sub(r"\s{2,}", " ", out).strip()
+
 def _cinema_tidy(progs, cache):
     """Whiplash Cinema: the ~3-min "WhiplashCinemaTree" intro is folded into the film after it
     (the film's slot starts at the intro), and films get their release year in the title."""
@@ -3752,7 +3770,7 @@ def _cinema_tidy(progs, cache):
         t = p.find("title")
         name = (t.text or "").strip() if t is not None else ""
         if (not name or "off-air" in name.lower() or "suspended" in name.lower()
-                or p.find("episode-num") is not None or re.search(r"\((?:19|20)\d\d\)$", name)):
+                or p.find("episode-num") is not None or _YEAR_IN_TITLE.search(name)):
             continue
         try:
             year = _movie_meta(name, cache)[0] if cache is not None else None
@@ -5541,9 +5559,12 @@ def _end_punct(t):
 def _scrub(root):
     """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss),
     and set em dashes in descriptions on every channel except the ones copied from whiplash.cc."""
-    for t in root.iter("title"):                       # "9 (2009) (2009)" -> "9 (2009)"
-        if t.text and re.search(r"(\((?:19|20)\d\d\))\s*\1", t.text):
-            t.text = re.sub(r"(\((?:19|20)\d\d\))(?:\s*\1)+", r"\1", t.text)
+    for t in root.iter("title"):                       # never two years in one title, on any channel
+        if t.text and (len(_YEAR_IN_TITLE.findall(t.text)) > 1
+                       or re.search(r"\b((?:19|20)\d\d)\s*\(\s*\1\s*\)", t.text)):
+            fixed = _one_year(t.text)
+            print(f"  WARNING: double year fixed: {t.text!r} -> {fixed!r}")
+            t.text = fixed
     for prog in root.iter("programme"):
         if prog.get("channel") in _WL_COPIED:          # copied as-is, except OMDb/TMDB-style "--" -> " — "
             for d in prog.findall("desc"):
