@@ -523,56 +523,56 @@
     <display-name>CHANNEL REQUIRES SETUP FROM PORTAL.....</display-name>
     <url system="MistLive">https://mistlive.tv/channels/DMUSIC</url>
   </channel>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="mist-info.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="mist-info.iptv.mistlive.tv">
     <title>Mist Live Information Channel</title>
     <desc>This is the ***mist live*** information channel.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Information</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/d953785e-c1c2-4ef3-b52c-fcf05a6a67eb?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/cc507052-3e22-47c9-939c-c3ff851f0cc1?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/59c5ada8-7755-45bb-bbd8-6f30c4fa3081?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="mist.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="mist.iptv.mistlive.tv">
     <title>Mist Creative Team Stream</title>
     <desc># Welcome!
 This is the official stream for the Mist Creative Team!</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <icon src="https://api.mistlive.tv/api/v1.5/image/fcf9e56f-cb27-414d-85f1-95c2ab7030c6?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/e3f5d112-f5fd-44b6-be95-dffc89127214?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/9a8d4e40-1a7b-4250-96a6-178aa022ea6e?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="wilb.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="wilb.iptv.mistlive.tv">
     <title>ichigoleite broadcasting - Zap2It Guide</title>
     <desc>## Welcome!
 This is a stream of our Zap2It guide, using ***mist live***'s data as the source.
 
 To submit an ad, go to https://forms.gle/8uFrDrH1ZT9Tf82AA.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Information</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/47f705f9-65bf-4221-8227-2892ea8e2f53?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/50b0f932-115a-4ac8-bbdd-52b7641fb2eb?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/d60e3e03-2253-4d34-857a-2a77a8212a2e?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="magicaltv.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="magicaltv.iptv.mistlive.tv">
     <title>Magical</title>
     <desc>Magical is an indie network that is aimed at female otakus (mainly aged 12-17). Magical is a paradise that offers shows of various genres like Action, Music, Comedy, and more! We are also famous for fandubbing with Magical airing various fandubs from both our in-house studio and other studios we partner with.
 
 DISCLAIMER: Magical is a non profit unofficial network, no money will be made from this at all.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <icon src="https://api.mistlive.tv/api/v1.5/image/18e66fa7-34c7-4ee8-9c4c-74397d936664?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/4846b690-f734-4ffd-8957-cb8f617e712b?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/b119a84e-caf1-4e9a-8520-6ce935406ef3?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="thebbchnl-ch01.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="thebbchnl-ch01.iptv.mistlive.tv">
     <title>The Birdbrain Channel - Channel 1</title>
     <desc>Weather that covers the Orlando area!</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/a5598938-80c6-46d0-8cc1-9b9576ae90ca?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/c2176df0-9cee-44dc-8338-7478ded77cbe?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/c2176df0-9cee-44dc-8338-7478ded77cbe?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="blitz.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="blitz.iptv.mistlive.tv">
     <title>Blitz</title>
     <desc>## Game On!
 (this is in a pre-launch phase so dont expect anything complete...yet.)
@@ -583,42 +583,42 @@ Airing from Friday @ 4:00p — Sunday @ 12:00a.
 All times in EST.
 
 [Discord Server](https://discord.gg/ZPRGyBwqn5)</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Entertainment</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/1e94ff66-3b60-4faf-ad29-891688e42007?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/873192a7-6652-4a09-8827-84cabaeb628a?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/1f3dbbe2-a30c-4b7c-b6cc-ada3ec2baea0?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="wbtv.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="wbtv.iptv.mistlive.tv">
     <title>Butterfly Channel</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Comedy</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/e5034101-97f6-4326-ad95-9e52f3c17ed9?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/55599dd4-65cb-41a7-a439-57c5c2b7f4b7?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/b041bc46-550f-4054-94bb-92f2d0a5a3b7?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="meteo.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="meteo.iptv.mistlive.tv">
     <title>TeleWeather TV in SD: 24/7 Canadian Weather</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Local</category>
     <category>Information</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/fe8b6d7f-df60-4eaa-9ba5-d4c0b9786c06?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="kokoraii.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="kokoraii.iptv.mistlive.tv">
     <title>CWRS Saskatoon &amp; Environment Canada Radar</title>
     <desc>Canadian Weather Radio Service — Saskatoon &amp; Environment Canada Radar.
 
 Learn more about the Canadian Weather Radio Service &amp; TeleWeather projects here: — https://cwrs.rai.blue/ — https://teleweather.ca/.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Radio</category>
     <category>Local</category>
     <category>Information</category>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="spcplainfieldtv-2.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="spcplainfieldtv-2.iptv.mistlive.tv">
     <title>Plainfield TV Weatherscan Network</title>
     <desc>The weatherscan revival brought to you by Jeslinfield Productions. Also used to run live programs from the main station while away from home.
 
@@ -633,51 +633,51 @@ RAM: 20 GB (1x16 GB &amp; 1x4 GB @ 2666 MHz)
 Storage 1.16 TB (256 GB SSD &amp; 2 512 GB SATA SSD's (Used for file storage)
 
 OS: Windows 11 Pro 25H2.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Information</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/d5278ef8-8111-4fd4-aa4a-57e8c6b19eeb?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/70b975b1-1d16-4ede-acd0-0582e98b75be?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/45643edd-5b74-4be5-acac-cd9d6e8f84e4?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="nermal_ch01.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="nermal_ch01.iptv.mistlive.tv">
     <title>NermalTheCat77's New Weatherscan</title>
     <desc>this is V3 of NermalTheCat2026's Weatherscan stream airing in northeastern Pennsylvania. Get you local forecast in less than 10 minutes. And, it features 3 special music tracks from the short "Here Comes Garfield" (1982).</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <icon src="https://api.mistlive.tv/api/v1.5/image/1c2cd9fd-7c34-4483-a3df-35b3ab8e1797?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="twckodster.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="twckodster.iptv.mistlive.tv">
     <title>IntelliSTAR 2 xD | Greenville, SC | WKOD-TV/DT 4.1</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/d4f2eb5e-ae10-4b72-8756-c89f68b90edc?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/0e6eaff1-ca2b-4b3b-bacd-6980661a6f88?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="zonexero-vent01.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="zonexero-vent01.iptv.mistlive.tv">
     <title>WeatherZone | Tampa Bay</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Local</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/a3a624c7-9f30-4194-8ec8-848e538141ef?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/c017d45e-402a-4ecd-844d-ada15e31db6a?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="zonexero-vent02.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="zonexero-vent02.iptv.mistlive.tv">
     <title>WeatherZone | Chattanooga</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Local</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/aa2cdf24-e077-4801-8a14-aba0c3d2a840?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/7b044c26-d7c9-4a0f-bc01-b219739a8ff1?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="spc-aei.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="spc-aei.iptv.mistlive.tv">
     <title>St. Petersburg College | Information and Weather</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Local</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/356bb8ce-3eb3-4a22-94c9-d3464bd952dc?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="highland-networks-ch1.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="highland-networks-ch1.iptv.mistlive.tv">
     <title>Highland Weather 24/7 Monitoring - LIVE Forecasts &amp; Alerts</title>
     <desc>HIGHLAND WEATHER — 24/7 LIVE SEVERE WEATHER MONITORING:
 Welcome to your 24/7 watch on severe weather across the Western Carolina's, Northeast Georgia, and 3 counties in East TN. Our automated system keeps you ahead of the storm with real-time tracking, and instant warning notifications.
@@ -727,7 +727,7 @@ FOLLOW HIGHLAND WEATHER ON SOCIAL MEDIA:
 • Twitch: https://www.twitch.tv/highlandweather
 • National Weather Network: https://nationalweathernetwork.com/organization/highland-weather-television-network
 • Website: https://sites.google.com/view/highlandwx/home.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Information</category>
     <category>News</category>
@@ -740,14 +740,14 @@ FOLLOW HIGHLAND WEATHER ON SOCIAL MEDIA:
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/1b042a78-bc2b-4a55-8b3a-8de64b14ebac?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/78183dc9-0b74-44b6-84db-1244410a7699?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="highland-networks-ch2.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="highland-networks-ch2.iptv.mistlive.tv">
     <title>AFN Feed 1 (Ground Tower) | Asheville Flight Network</title>
     <desc>You are watching the LIVE AIR TRAFFIC CONTROL FEED from Asheville Regional Airport (KAVL), featuring Ground Control, Tower Control, and Approach Control for expanded coverage of aircraft arrivals, departures, and ground operations.
 
 Asheville Flight Network (AFN) broadcasts live audio from available air traffic control frequencies, alongside live weather information from Highland Weather and an EXCLUSIVE live flight-tracking map from Webb Media Group.
 
 Watch aircraft arrive, depart, and taxi at Asheville Regional Airport, all in one place on AFN!</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>News</category>
     <category>Talk</category>
@@ -762,22 +762,22 @@ Watch aircraft arrive, depart, and taxi at Asheville Regional Airport, all in on
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/980994cb-0f71-46c3-8981-ec51f6c854d3?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/3669404b-1e1a-4db2-98ab-8e7ed28e099e?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="lcn01.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="lcn01.iptv.mistlive.tv">
     <title>Layne Cox Network </title>
     <desc>The best of television and the finest in news and information.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Information</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/96e37eeb-bee5-47cc-bc26-735ac6c5f7f1?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/05c2dd08-3579-4eea-803e-1616cbd2717d?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/cc28db53-2cac-4e58-b665-1f14ec7b4428?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="tues.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="tues.iptv.mistlive.tv">
     <title>EAS Details Channel</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Information</category>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="wlce.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="wlce.iptv.mistlive.tv">
     <title>24/7 Music &amp; Weather | WiderScan: Oregon, Ohio</title>
     <desc>The familiar WeatherScan everyone knows and loves, but it's 16:9, and cleverly named WiderScan because it's wider than before.
 
@@ -788,7 +788,7 @@ This playlist contains music with sensitive themes.
 An official playlist can be found here: https://tinyurl.com/WiderScanPlaylist
 
 Comments? Email me at [rukasu@mistwx.com](mailto:rukasu@mistwx.com).</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Radio</category>
     <category>Information</category>
@@ -797,103 +797,84 @@ Comments? Email me at [rukasu@mistwx.com](mailto:rukasu@mistwx.com).</desc>
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/a3354f25-93f4-42e3-b49b-a3119b847ffb?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/576d6290-3c56-457b-bdac-b796f6eb8a1c?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="nj247.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="nj247.iptv.mistlive.tv">
     <title>New Jersey 24/7 - Live Weather, Traffic, Headlines, and Cams</title>
     <desc>Weather, Traffic, and Live Headlines for New Jersey.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Local</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/4f456bba-8193-4b0a-9269-89042235757d?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="wilb-jr.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="wilb-jr.iptv.mistlive.tv">
     <title>ichigoleite broadcasting - WeatherStar Jr Sim (London, UK)</title>
     <desc>A test of a WeatherStar Jr simulator.
 Input is WILB.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Information</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/fd26e36f-0546-4eca-9e88-3e171e1edee5?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/4b035d2c-e8b5-4054-b650-8984176c18a7?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/63bf8b03-d984-4a58-b13f-9eb4741dc71a?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="ultra.iptv.mistlive.tv">
-    <title>ULTRA!</title>
-    <desc>ITS ALL HERE FOR YA! 
-©2026 ULTRAMEDIAWORKS.</desc>
-    <date>20261213231534 +0000</date>
-    <category>Gaming</category>
-    <category>Other</category>
-    <category>Movie</category>
-    <category>Entertainment</category>
-    <icon src="https://api.mistlive.tv/api/v1.5/image/7e818550-b494-47af-b3d2-1929fbc5c283?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
-    <image type="poster">https://api.mistlive.tv/api/v1.5/image/32d44f08-132d-4dcb-af27-b329a6a6670c?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
-    <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/fd650ceb-205e-4650-9b57-1ea83684670a?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
-  </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="trcsd.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="trcsd.iptv.mistlive.tv">
     <title>TRCSD</title>
     <desc>E.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Information</category>
     <category>Weather</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/615c7235-b7c1-444a-a5ea-ab1c38e51309?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/d6772fd4-fde0-496b-b99b-ccfab75d9593?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="wags01.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="wags01.iptv.mistlive.tv">
     <title>WAGS-IPTV</title>
     <desc>WAGS-IPTV with SAGE 3644/XBOB-4 CG.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <category>Radio</category>
     <category>Information</category>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="arn.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="trchd.iptv.mistlive.tv">
+    <title>TRCHD</title>
+    <desc />
+    <date>20261213232247 +0000</date>
+    <category>Information</category>
+    <category>Local</category>
+    <category>Weather</category>
+    <icon src="https://api.mistlive.tv/api/v1.5/image/820e07e7-24d4-4e27-bf44-703d2b96644b?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
+    <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/2843ce2f-6f00-4bc3-819a-037bf01ecc0b?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
+  </programme>
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="arn.iptv.mistlive.tv">
     <title>ARN National</title>
     <desc>Continuous stream of tv shows and movies for ARN affiliates to tap into.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>News</category>
     <category>Varied</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/d81fa522-29b9-434a-b35c-0887bba5d268?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="rtwcr01.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="rtwcr01.iptv.mistlive.tv">
     <title>Live Weather Information -  Lakeland, FL on the STAR4</title>
     <desc>Our live 1-to-1 replica of The WeatherSTAR 4000! This is a homebuilt 1-1 with modern hardware and homebuilt software!
 
 **ALL MUSIC BELONGS TO RIGHTFUL COPYRIGHT OWNERS, AND POWER OUTAGES MAY KNOCK STREAM OFFLINE**.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/5b860700-1d85-4f90-8344-120e4b0a00af?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/1b0e757e-b628-4b4d-be3e-92f1f6a6df5d?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>
     <image type="backdrop">https://api.mistlive.tv/api/v1.5/image/c3077509-d1b6-43ae-a69b-28878c21ef13?width=1920&amp;height=1080&amp;fit=inside&amp;format=png</image>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="wtwtb.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="wtwtb.iptv.mistlive.tv">
     <title>WatchingTheWeather Thunder Bay</title>
     <desc>This channel has no description.</desc>
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Weather</category>
   </programme>
-  <programme start="20261213231534 +0000" stop="20261225015534 +0000" channel="kpdc.iptv.mistlive.tv">
+  <programme start="20261213232247 +0000" stop="20261225020247 +0000" channel="kpdc.iptv.mistlive.tv">
     <title>Cat Network</title>
     <desc />
-    <date>20261213231534 +0000</date>
+    <date>20261213232247 +0000</date>
     <category>Movie</category>
     <category>Entertainment</category>
     <category>Weather</category>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261207000000 +0000" channel="ditto.iptv.mistlive.tv">
-    <title lang="en">Ditto - The Home of Nostalgia</title>
-    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207060000 +0000" channel="ditto.iptv.mistlive.tv">
-    <title lang="en">Ditto - The Home of Nostalgia</title>
-    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
-  </programme>
-  <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="ditto.iptv.mistlive.tv">
-    <title lang="en">Ditto - The Home of Nostalgia</title>
-    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207180000 +0000" channel="ditto.iptv.mistlive.tv">
-    <title lang="en">Ditto - The Home of Nostalgia</title>
-    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
   </programme>
   <programme start="20261212230000 -0600" stop="20261214150000 -0600" channel="spcplainfieldtv.iptv.mistlive.tv">
     <title lang="en">Jeslinfield Productions Vault</title>
@@ -1001,6 +982,22 @@ Yahtzee CD-ROM Episode 145.</desc>
     <title lang="en">Weekend Fun &amp; Games Show</title>
     <desc lang="en">It's the weekend and the fun has only just begun. Join me as I play some of your favorite games to keep the weekend fun going, including The Game of Life, Play Nine, Way Sorry!, Deal or No Deal, Yu-Gi-Oh!, and the Random Character Extravaganza.</desc>
     <new />
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261207000000 +0000" channel="ditto.iptv.mistlive.tv">
+    <title lang="en">Ditto - The Home of Nostalgia</title>
+    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207060000 +0000" channel="ditto.iptv.mistlive.tv">
+    <title lang="en">Ditto - The Home of Nostalgia</title>
+    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="ditto.iptv.mistlive.tv">
+    <title lang="en">Ditto - The Home of Nostalgia</title>
+    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207180000 +0000" channel="ditto.iptv.mistlive.tv">
+    <title lang="en">Ditto - The Home of Nostalgia</title>
+    <desc lang="en">Ditto — The Home of Nostalgia.</desc>
   </programme>
   <programme start="20260831171500 -0700" stop="20260901171500 -0700" channel="kwsf01.iptv.mistlive.tv">
     <title lang="en">Off-Air</title>
@@ -1655,6 +1652,111 @@ For TEIO Digital Cable Notices, click TEIO Digital Cable Notice Board on our web
     <rating>
       <value>G</value>
     </rating>
+  </programme>
+  <programme start="20261213000000 -0400" stop="20261214000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261214000000 -0400" stop="20261215000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261215000000 -0400" stop="20261216000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261216000000 -0400" stop="20261217000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261217000000 -0400" stop="20261218000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261218000000 -0400" stop="20261219000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261219000000 -0400" stop="20261220000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261220000000 -0400" stop="20261221000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261221000000 -0400" stop="20261222000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261222000000 -0400" stop="20261223000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261223000000 -0400" stop="20261224000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261224000000 -0400" stop="20261225000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261225000000 -0400" stop="20261226000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261226000000 -0400" stop="20261227000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261227000000 -0400" stop="20261228000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261228000000 -0400" stop="20261229000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261229000000 -0400" stop="20261230000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261230000000 -0400" stop="20261231000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20261231000000 -0400" stop="20270101000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20270101000000 -0400" stop="20270102000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
+  </programme>
+  <programme start="20270102000000 -0400" stop="20270103000000 -0400" channel="prism.iptv.mistlive.tv">
+    <title>Prism Christmas</title>
+    <desc>Celebrate the holidays with Prism!</desc>
+    <category>Holiday, Special, Prism</category>
   </programme>
   <programme start="20261213135853 -0500" stop="20261213140342 -0500" channel="wilb-radio-2.iptv.mistlive.tv">
     <title lang="en">SUPER EUROBEAT PRESENTS INITIAL D D SELECTION</title>
@@ -8083,6 +8185,132 @@ For TEIO Digital Cable Notices, click TEIO Digital Cable Notice Board on our web
     <category lang="en">Soundtrack</category>
     <icon src="https://iptv.ichigoleite.com/iptv/artwork/thumbnails/D6E612EC5738DF962A97CB4F8BD22901A223A41E.jpg?v=639327816306647035" />
     <previously-shown />
+  </programme>
+  <programme start="20261213000000 -0400" stop="20261214000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261214000000 -0400" stop="20261215000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261215000000 -0400" stop="20261216000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261216000000 -0400" stop="20261217000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261217000000 -0400" stop="20261218000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261218000000 -0400" stop="20261219000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261219000000 -0400" stop="20261220000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261220000000 -0400" stop="20261221000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261221000000 -0400" stop="20261222000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261222000000 -0400" stop="20261223000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261223000000 -0400" stop="20261224000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261224000000 -0400" stop="20261225000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261225000000 -0400" stop="20261226000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261226000000 -0400" stop="20261227000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261227000000 -0400" stop="20261228000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261228000000 -0400" stop="20261229000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261229000000 -0400" stop="20261230000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261230000000 -0400" stop="20261231000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20261231000000 -0400" stop="20270101000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20270101000000 -0400" stop="20270102000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
+  </programme>
+  <programme start="20270102000000 -0400" stop="20270103000000 -0400" channel="prism2.iptv.mistlive.tv">
+    <title>To Be Announced</title>
+    <sub-title>gay</sub-title>
+    <desc>gay.</desc>
+    <category>gay</category>
   </programme>
   <programme start="20261213174700 -0500" stop="20261213181157 -0500" channel="wilb-tv.iptv.mistlive.tv">
     <title lang="en">Initial D</title>
@@ -18383,111 +18611,6 @@ Enclosed with Nichijou Vol.2 Special Edition BD (KAXA-3202).</desc>
     <icon src="https://iptv.ichigoleite.com/iptv/artwork/thumbnails/F38610305E944B3ACCC9472D27F8DFEDA4059A87.jpg?v=639327816306647035" />
     <previously-shown />
   </programme>
-  <programme start="20261213000000 -0400" stop="20261214000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261214000000 -0400" stop="20261215000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261215000000 -0400" stop="20261216000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261216000000 -0400" stop="20261217000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261217000000 -0400" stop="20261218000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261218000000 -0400" stop="20261219000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261219000000 -0400" stop="20261220000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261220000000 -0400" stop="20261221000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261221000000 -0400" stop="20261222000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261222000000 -0400" stop="20261223000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261223000000 -0400" stop="20261224000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261224000000 -0400" stop="20261225000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261225000000 -0400" stop="20261226000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261226000000 -0400" stop="20261227000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261227000000 -0400" stop="20261228000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261228000000 -0400" stop="20261229000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261229000000 -0400" stop="20261230000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261230000000 -0400" stop="20261231000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20261231000000 -0400" stop="20270101000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20270101000000 -0400" stop="20270102000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
-  <programme start="20270102000000 -0400" stop="20270103000000 -0400" channel="prism.iptv.mistlive.tv">
-    <title>Prism Christmas</title>
-    <desc>Celebrate the holidays with Prism!</desc>
-    <category>Holiday, Special, Prism</category>
-  </programme>
   <programme start="20261213135859 -0500" stop="20261213140400 -0500" channel="wilb-radio-1.iptv.mistlive.tv">
     <title lang="en">Azumanga Daioh Character CD Series, Volume 6: Koyomi Mizuhara</title>
     <sub-title lang="en">Sorezore no One Way | Rie Tanaka</sub-title>
@@ -24966,132 +25089,6 @@ Enclosed with Nichijou Vol.2 Special Edition BD (KAXA-3202).</desc>
     <icon src="https://iptv.ichigoleite.com/iptv/artwork/thumbnails/D56F5AAFEEC942E07ED1240DAB364FD1E9886767.jpg?v=639327816306647035" />
     <previously-shown />
   </programme>
-  <programme start="20261213000000 -0400" stop="20261214000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261214000000 -0400" stop="20261215000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261215000000 -0400" stop="20261216000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261216000000 -0400" stop="20261217000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261217000000 -0400" stop="20261218000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261218000000 -0400" stop="20261219000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261219000000 -0400" stop="20261220000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261220000000 -0400" stop="20261221000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261221000000 -0400" stop="20261222000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261222000000 -0400" stop="20261223000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261223000000 -0400" stop="20261224000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261224000000 -0400" stop="20261225000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261225000000 -0400" stop="20261226000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261226000000 -0400" stop="20261227000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261227000000 -0400" stop="20261228000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261228000000 -0400" stop="20261229000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261229000000 -0400" stop="20261230000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261230000000 -0400" stop="20261231000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20261231000000 -0400" stop="20270101000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20270101000000 -0400" stop="20270102000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
-  <programme start="20270102000000 -0400" stop="20270103000000 -0400" channel="prism2.iptv.mistlive.tv">
-    <title>To Be Announced</title>
-    <sub-title>gay</sub-title>
-    <desc>gay.</desc>
-    <category>gay</category>
-  </programme>
   <programme start="20261206223000 -0600" stop="20261211153000 -0600" channel="wtkz.iptv.mistlive.tv">
     <title lang="en">SIGN OFF</title>
     <desc lang="en">Weird TV is currently off the air.</desc>
@@ -25223,10 +25220,10 @@ Enclosed with Nichijou Vol.2 Special Edition BD (KAXA-3202).</desc>
     <title lang="en">SIGN OFF</title>
     <desc lang="en">Weird TV is currently off the air.</desc>
   </programme>
-  <programme start="20261213231544 +0000" stop="20261225015544 +0000" channel="ntnch01.iptv.mistlive.tv">
+  <programme start="20261213232257 +0000" stop="20261225020257 +0000" channel="ntnch01.iptv.mistlive.tv">
     <title>ntn24: your local information channel</title>
     <desc>You'll never see this description. &gt;;) (hello there ;) -picelboi) (hey whats up guys -astinkyroach)</desc>
-    <date>20261213231544 +0000</date>
+    <date>20261213232257 +0000</date>
     <category>Information</category>
     <icon src="https://api.mistlive.tv/api/v1.5/image/69cb4245-bba9-4a9e-a654-c155b98a5b74?width=256&amp;height=256&amp;fit=inside&amp;format=png" width="256" height="256" />
     <image type="poster">https://api.mistlive.tv/api/v1.5/image/45efd3bc-54ff-444f-a965-2268dbe17123?width=854&amp;height=480&amp;fit=inside&amp;format=png</image>

@@ -9260,7 +9260,7 @@ No requests.</desc>
     <episode-num system="xmltv_ns">1.4.</episode-num>
   </programme>
   <programme start="20261213195500 -0500" stop="20261213202000 -0500" channel="toon-diggity">
-    <title lang="en">Lupin the Third Part II</title>
+    <title lang="en">Lupin the Third: Part II</title>
     <sub-title lang="en">Keep an Eye on the Beauty Contest</sub-title>
     <desc lang="en">Smith is an art thief that is selling stolen paintings under the guise of a beauty contest.</desc>
     <episode-num system="onscreen">S01 E18</episode-num>
@@ -9295,7 +9295,7 @@ No requests.</desc>
     <episode-num system="xmltv_ns">5.9.</episode-num>
   </programme>
   <programme start="20261213220000 -0500" stop="20261213234500 -0500" channel="toon-diggity">
-    <title lang="en">Lupin the Third: The Mystery of Mamo (1978)</title>
+    <title lang="en">Lupin III: The Mystery of Mamo (1978)</title>
     <desc lang="en">While attempting to win the affections of a beautiful rival, a master thief risks death to learn the secret intentions of a wealthy and seemingly immortal, but certainly ruthless, recluse.</desc>
   </programme>
   <programme start="20261213234500 -0500" stop="20261214001000 -0500" channel="toon-diggity">
@@ -9565,7 +9565,7 @@ No requests.</desc>
     <episode-num system="xmltv_ns">1.5.</episode-num>
   </programme>
   <programme start="20261214195000 -0500" stop="20261214201500 -0500" channel="toon-diggity">
-    <title lang="en">Lupin the Third Part II</title>
+    <title lang="en">Lupin the Third: Part II</title>
     <sub-title lang="en">Which of the Third Generation Will Win!</sub-title>
     <desc lang="en">Inspector Ganimard III is the grandson of Lupin I's archnemesis. He has come to Japan has the head of security for the 1972 France Fair but also intends to restore his family's honor by arresting Lupin III. Ganimard publicly baits Lupin into trying to steal the Fair's exhibits by insulting Lupin's family pride. Ganimard is convinced that reason and science will capture Lupin.</desc>
     <episode-num system="onscreen">S01 E19</episode-num>
@@ -9882,7 +9882,7 @@ No requests.</desc>
     <episode-num system="xmltv_ns">1.6.</episode-num>
   </programme>
   <programme start="20261215195500 -0500" stop="20261215202000 -0500" channel="toon-diggity">
-    <title lang="en">Lupin the Third Part II</title>
+    <title lang="en">Lupin the Third: Part II</title>
     <sub-title lang="en">Catch the Phony Lupin!</sub-title>
     <desc lang="en">Someone is committing thefts under Lupin's name. Lupin follows the imposters back to their island hideout. He has apparently stumbled into a whole island of thieves.</desc>
     <episode-num system="onscreen">S01 E20</episode-num>
@@ -9917,6 +9917,7 @@ No requests.</desc>
     <episode-num system="xmltv_ns">5.13.</episode-num>
   </programme>
   <programme start="20261215220000 -0500" stop="20261215234000 -0500" channel="toon-diggity">
-    <title lang="en">Lupin the Third: The Castle of Cagliostro (1979)</title>
+    <title lang="en">Lupin III: The Castle of Cagliostro (1979)</title>
+    <desc lang="en">A dashing thief, his gang of desperadoes and an intrepid cop struggle to free a princess from an evil count, and learn the secret of a treasure that she holds part of the key to.</desc>
   </programme>
 </tv>
