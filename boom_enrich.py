@@ -131,6 +131,10 @@ _QD = ("Quick Draw McGraw is a dimwitted, lanky horse who causes chaos across th
        "named Baba Looey, does his best to help. Also on the show: cartoons featuring Snooper and Blabber, and "
        "Augie Doggie and Doggie Daddy.")
 FIXED_DESC = {
+    # CN Classic: the 30-min slots are the US half-hour series (Taqi's text, show level)
+    "OH! Super Milk Chan": "Milk Chan is a drooling, potty-mouthed baby who lives in an apartment with an "
+                           "obsolete robot named Tetsuko, a slug named Hanage, and an uncontrollable pet named "
+                           "Robodog, sent on missions by the President of Everything.",
     "Tom and Jerry": _TJ, "Tom & Jerry": _TJ,
     "Dexter's Laboratory": _DL, "Dexter's Lab": _DL,
     "The Jetsons": _JS,
@@ -246,7 +250,10 @@ CN_RENAME = {
     "Zatch Bell": "Zatch Bell!",
     # capitalisation / punctuation of the official title
     "Attack On Titan": "Attack on Titan",
-    "Lupin The Third": "Lupin the Third",
+    "Lupin The Third": "Lupin III",                       # official name (Dec 2026)
+    "Lupin the Third": "Lupin III",                       # (earlier runs' spelling, already in the file)
+    "Lupin the Third Part 2": "Lupin the Third: Part II",
+    "Lupin the Third Part II": "Lupin the Third: Part II",
     "Is this a Zombie?": "Is This a Zombie?",
     "Your Pretty Face is Going to Hell": "Your Pretty Face Is Going to Hell",
     "God, The Devil and Bob": "God, the Devil and Bob",
@@ -477,6 +484,7 @@ def resolve_cn(title, mins):
     if ent and (not OMDB_KEY or left <= 0):
         return ent["desc"]
     name = LOOKUP.get(title, YEAR_RE.sub("", title))
+    name = {"Lupin III": "Lupin the Third", "Lupin the Third: Part II": "Lupin the Third Part II"}.get(name, name)
     r = omdb_find(name, "series")
     if r is None:
         return ""                                       # out of budget: retry next run
@@ -502,7 +510,8 @@ AX_RENAME = {
     "Bakugan: Battle Brawlers": "Bakugan Battle Brawlers",
     "Kimba The White Lion": "Kimba the White Lion",
     "Lupin The 3rd": "Lupin the 3rd",
-    "Lupin The 3rd: The Castle of Cagliostro (1979)": "Lupin the 3rd: The Castle of Cagliostro (1979)",
+    "Lupin The 3rd: The Castle of Cagliostro (1979)": "Lupin III: The Castle of Cagliostro (1979)",
+    "Lupin the 3rd: The Castle of Cagliostro (1979)": "Lupin III: The Castle of Cagliostro (1979)",
     "Popee The Performer": "Popee the Performer",
     "Pokemon: DP": "Pokémon: Diamond and Pearl",
     "Gundam Wing": "Mobile Suit Gundam Wing",
@@ -606,6 +615,11 @@ def main():
             t = te.text.strip()
             if t in CN_RENAME:
                 t = te.text = CN_RENAME[t]; renamed += 1
+            if t in ("Super Milk-chan", "Super Milk Chan", "OH! Super Milk Chan"):
+                # 15+ min = the US half-hour series, shorter = the 1998 shorts (same rule as Toon Diggity)
+                new = "OH! Super Milk Chan" if minutes(p) >= 15 else "Super Milk Chan"
+                if new != t:
+                    t = te.text = new; renamed += 1
             if t in FIXED_DESC:
                 set_desc(p, te, FIXED_DESC[t], force=True)
             elif p.find("desc") is None:

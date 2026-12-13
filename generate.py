@@ -220,7 +220,7 @@ DESC_TYPOS = {
 }
 
 FIXED_DESC = {
-    "Lupin the Third: The Mystery of Mamo (1978)": ("While attempting to win the affections of a beautiful "
+    "Lupin III: The Mystery of Mamo (1978)": ("While attempting to win the affections of a beautiful "
         "rival, a master thief risks death to learn the secret intentions of a wealthy and seemingly immortal, "
         "but certainly ruthless, recluse."),                                      # IMDb; title as TMDB
     "Suicidal Tendencies at Orange County Speedway (1994)": ("Suicidal Tendencies tear through a support slot on "
@@ -4140,17 +4140,17 @@ def build_eel(tv, root, cache):
                 season = season or 1
                 _syn = FIXED_DESC["World Shut Your Mouth"]
             elif title == "Lupin III" and sub and "mamo" in sub.lower():   # feed: "Lupin III" + "The Mystery Of Mamo (1978)"
-                title = "Lupin the Third: The Mystery of Mamo (1978)"    # a film: TMDB title, no sub-title / S/E
+                title = "Lupin III: The Mystery of Mamo (1978)"          # a film: official title, no sub-title / S/E
                 sub, season, ep, ep_end, pinned = None, None, None, None, True
                 _syn = FIXED_DESC[title]
             elif title == "Lupin III" and sub and re.search(r"\((?:19|20)\d\d\)\s*$", sub):
                 # any other Lupin film: "Lupin III" + "The Castle of Cagliostro (1979)"
-                title = f"Lupin the Third: {sub.strip()}"                 # TMDB title, no sub-title / S/E
+                title = f"Lupin III: {sub.strip()}"                       # official title, no sub-title / S/E
                 sub, season, ep, ep_end, pinned = None, None, None, None, True
                 _syn = FIXED_DESC.get(title)
                 if not _syn:
-                    try:
-                        _syn = _movie_meta(title, cache)[1]
+                    try:                                                  # TMDB files the films as "Lupin the Third: ..."
+                        _syn = _movie_meta(title.replace("Lupin III:", "Lupin the Third:"), cache)[1]
                         if not _syn and OMDB_KEY:
                             _syn = _omdb_plot(re.sub(r"\s*\(\d{4}\)$", "", title), cache, "movie")
                     except Exception:
@@ -5705,9 +5705,31 @@ def _end_punct(t):
         return t[:last + 1] + para[:m[-1].end()].rstrip()
     return t + "."
 
+# Official Lupin names, on every channel (lookups keep the database spellings, so this is display only):
+# the 1971 series "Lupin III", the 1977 series "Lupin the Third: Part II", films "Lupin III: Film (Year)".
+LUPIN_DISPLAY = {
+    "Lupin the Third": "Lupin III", "Lupin The Third": "Lupin III",
+    "Lupin the 3rd": "Lupin III", "Lupin The 3rd": "Lupin III",
+    "Lupin the Third Part II": "Lupin the Third: Part II", "Lupin The Third Part II": "Lupin the Third: Part II",
+    "Lupin the Third Part 2": "Lupin the Third: Part II", "Lupin the 3rd Part II": "Lupin the Third: Part II",
+    "Lupin The 3rd Part II": "Lupin the Third: Part II",
+}
+_LUPIN_FILM = re.compile(r"^Lupin (?:the|The) (?:Third|3rd)\s*[:\-]\s*(?!Part\b)(.+\((?:19|20)\d\d\))$")
+
+def _lupin_display(t):
+    t = (t or "").strip()
+    if t in LUPIN_DISPLAY:
+        return LUPIN_DISPLAY[t]
+    m = _LUPIN_FILM.match(t)
+    return f"Lupin III: {m.group(1)}" if m else None
+
 def _scrub(root):
     """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss),
     and set em dashes in descriptions on every channel except the ones copied from whiplash.cc."""
+    for t in root.iter("title"):                       # official Lupin names, every channel
+        new = _lupin_display(t.text)
+        if new:
+            t.text = new
     for t in root.iter("title"):                       # never two years in one title, on any channel
         if t.text and (len(_YEAR_IN_TITLE.findall(t.text)) > 1
                        or re.search(r"\b((?:19|20)\d\d)\s*\(\s*\1\s*\)", t.text)):
