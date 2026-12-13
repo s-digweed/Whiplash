@@ -40,33 +40,7 @@
     <display-name>Toon Diggity</display-name>
     <icon src="https://i.imgur.com/GhzJMF9.png" />
   </channel>
-  <programme start="20261212175510 -0500" stop="20261212182000 -0500" channel="whiplash">
-    <title lang="en">Modern Family</title>
-    <sub-title lang="en">Moon Landing</sub-title>
-    <desc lang="en">Claire feels slightly inadequate when her old friend, Valerie, visits and is nothing like Claire remembered. Meanwhile Jay has an unsettling locker room moment when he and Cameron go play racquetball, and Mitchell tries to help Gloria with some legal problems</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261212182000 -0500" stop="20261212184500 -0500" channel="whiplash">
-    <title lang="en">Modern Family</title>
-    <sub-title lang="en">My Funky Valentine</sub-title>
-    <desc lang="en">Phil and Claire break from their traditional Valentine's Day dinner date and plan a little "role play" excursion. Meanwhile, Jay and Gloria's ideas of romance clash when he takes her to a comedy show, and Mitchell and Cameron play cupid for Manny.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E15</episode-num>
-    <episode-num system="xmltv_ns">0.14.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261212184500 -0500" stop="20261212193000 -0500" channel="whiplash">
+  <programme start="20261212184510 -0500" stop="20261212193000 -0500" channel="whiplash">
     <title lang="en">Canal Boat Diaries</title>
     <sub-title lang="en">Bugbrooke to Milton Keynes</sub-title>
     <desc lang="en">A window gets smashed onboard the Naughty Lass and Robbie receives a soaking inside the very wet Blisworth Tunnel on the Grand Union Canal.</desc>
@@ -1293,7 +1267,7 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261214215500 -0500" stop="20261214221917 -0500" channel="whiplash">
+  <programme start="20261214215500 -0500" stop="20261214222000 -0500" channel="whiplash">
     <title lang="en">Cheers</title>
     <sub-title lang="en">Diane's Perfect Date</sub-title>
     <desc lang="en">Sam and Diane dare each other to find the other's perfect date, but Sam's last minute choice doesn't quite measure up.</desc>
@@ -1307,19 +1281,36 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212180500 -0500" stop="20261212185000 -0500" channel="whiplash2">
-    <title lang="en">Mel Giedroyc: Unforgivable</title>
-    <sub-title lang="en">Episode 4</sub-title>
-    <desc lang="en">Mel and Lou are joined by Rafe Spall, Carol Vorderman and Dan Tiernan as Rafe lifts the lid on how he evacuated a swimming pool and Carol reveals how she ruined a wedding.</desc>
+  <programme start="20261214222000 -0500" stop="20261214224500 -0500" channel="whiplash">
+    <title lang="en">Cheers</title>
+    <sub-title lang="en">No Contest</sub-title>
+    <desc lang="en">Sam enters Diane in the "Miss Boston Barmaid" contest without telling her.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S04 E04</episode-num>
-    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S01 E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212185000 -0500" stop="20261212191500 -0500" channel="whiplash2">
+  <programme start="20261214224500 -0500" stop="20261214232444 -0500" channel="whiplash">
+    <title lang="en">Hell's Kitchen (US)</title>
+    <sub-title lang="en">Day 1</sub-title>
+    <desc lang="en">In this two-hour season premiere, twelve Hell's Kitchen chefs begin their journey for the final prize of an executive chef position at the newly opened Las Vegas casino, Red Rock Casino Resort.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Food</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S02 E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261212185010 -0500" stop="20261212191500 -0500" channel="whiplash2">
     <title lang="en">The Carbonaro Effect</title>
     <sub-title lang="en">There's Life in Here</sub-title>
     <desc lang="en">Michael gives a confused woman the license to speed at the Department of Motor Vehicles.</desc>
@@ -2629,7 +2620,7 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261214215500 -0500" stop="20261214221643 -0500" channel="whiplash2">
+  <programme start="20261214215500 -0500" stop="20261214222000 -0500" channel="whiplash2">
     <title lang="en">Abbott Elementary</title>
     <sub-title lang="en">Panel</sub-title>
     <desc lang="en">Ava and Gregory are invited to speak on a panel about public schools. Elsewhere, the other teachers must complete CPR training, and Janine faces challenges securing district approval for her librarian extension program.</desc>
@@ -2642,7 +2633,33 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212225830 +0000" stop="20261213000000 +0000" channel="whiplashcinema">
+  <programme start="20261214222000 -0500" stop="20261214224500 -0500" channel="whiplash2">
+    <title lang="en">Abbott Elementary</title>
+    <sub-title lang="en">Alex</sub-title>
+    <desc lang="en">Jacob is shocked when he finds out his colleagues are not invested in his frequent email messages and haven’t even been writing their own replies. Meanwhile, Gregory turns to Janine for help with a former student.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E09</episode-num>
+    <episode-num system="xmltv_ns">2.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261214224500 -0500" stop="20261214230643 -0500" channel="whiplash2">
+    <title lang="en">Abbott Elementary</title>
+    <sub-title lang="en">2 Ava 2 Fest</sub-title>
+    <desc lang="en">Ava Fest is back, and with the help of the teachers, Ava’s set on outdoing last year by any means necessary. After Janine accepts the offer for a full-time position at the district, she just has to check off one last thing to make it official.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E10</episode-num>
+    <episode-num system="xmltv_ns">2.9.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261212235831 +0000" stop="20261213000000 +0000" channel="whiplashcinema">
     <title lang="en">CHANNEL OFF-AIR</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
@@ -2672,23 +2689,13 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261215000000 +0000" stop="20261215030253 +0000" channel="whiplashcinema">
+  <programme start="20261215000000 +0000" stop="20261215040255 +0000" channel="whiplashcinema">
     <title lang="en">CHANNEL OFF-AIR</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261212174015 -0500" stop="20261212183000 -0500" channel="whiplashatlas">
-    <title lang="en">The Hotel Inspector</title>
-    <sub-title lang="en">Sparkles Hotel</sub-title>
-    <desc lang="en">Ruth Watson visits Sparkles, a child-friendly hotel in Blackpool suffering from financial problems due to a severe lack of guests. Owner Sue spent £1 million turning the former terraced house into a themed B&amp;B, but unless she is prepared to tone down the decor and cut her prices - something she seems reluctant to do - Ruth predicts she is heading for disaster.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S02 E04</episode-num>
-    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261212183000 -0500" stop="20261212191500 -0500" channel="whiplashatlas">
+  <programme start="20261212183015 -0500" stop="20261212191500 -0500" channel="whiplashatlas">
     <title lang="en">Guy Martin: Proper Jobs</title>
     <sub-title lang="en">Mountain Rescue Dog Handler</sub-title>
     <desc lang="en">Guy heads to the Cairngorms – one of Britain's most dangerous mountain ranges – where he's given an intense course of Mountain Rescue training and learns a little about why the volunteers who do this extreme job repeatedly risk everything to save others. Then he practices, repeatedly, how to work with an experienced search and rescue dog called Pippa, learning how to efficiently cover a search area with her.</desc>
@@ -3651,7 +3658,7 @@ And do mountains of toast equal a five star breakfast?</desc>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261214214500 -0500" stop="20261214223414 -0500" channel="whiplashatlas">
+  <programme start="20261214214500 -0500" stop="20261214223500 -0500" channel="whiplashatlas">
     <title lang="en">Planet Earth</title>
     <sub-title lang="en">Ocean Deep</sub-title>
     <desc lang="en">An exploration of the deepest, darkest realms of the ocean, spanning countless species to a depth of 2,000 meters.</desc>
@@ -3664,21 +3671,20 @@ And do mountains of toast equal a five star breakfast?</desc>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212225515 +0000" stop="20261212232500 +0000" channel="whiplashwindowtv">
-    <title lang="en">The Bill</title>
-    <sub-title lang="en">Climate</sub-title>
-    <desc lang="en">June has been seeing a married man. Bob is worried about having his tires slashed during the night. Sgt. Peters has his own troubles and doesn't want to listen to Bob's. Roache talks to June about a witness in a case similar to two murders in Essex. The witness came forward with information about an attack on a young girl. His attitude when spoken to by Roache and Lines put their backs up as well as June's. They are only able to get further information out of the witness when they push him. Yorkie gets hit by an old lady.</desc>
+  <programme start="20261214223500 -0500" stop="20261214232454 -0500" channel="whiplashatlas">
+    <title lang="en">MythBusters</title>
+    <sub-title lang="en">Penny Drop</sub-title>
+    <desc lang="en">Can a penny dropped from a skyscraper kill a person below? Is it possible to "bake yourself" on a tanning bed? Did Lucille Ball expose a spy ring by hearing radio signals from her tooth fillings?</desc>
     <category lang="en">Series</category>
-    <category lang="en">Crime</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S05 E21</episode-num>
-    <episode-num system="xmltv_ns">4.20.0/1</episode-num>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
     <rating>
-      <value>TV-14</value>
+      <value>TV-PG</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212232500 +0000" stop="20261213001500 +0000" channel="whiplashwindowtv">
+  <programme start="20261212232515 +0000" stop="20261213001500 +0000" channel="whiplashwindowtv">
     <title lang="en">The Chase</title>
     <sub-title lang="en">05/01/2018</sub-title>
     <desc lang="en">Contestants team up to build a cash prize, then take on a quiz genius known as a Chaser in a final head-to-head chase. Hosted by Bradley Walsh.</desc>
@@ -4643,7 +4649,7 @@ While in the county, Jonnie visits the last castle built in Britain to learn abo
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261215023000 +0000" stop="20261215032840 +0000" channel="whiplashwindowtv">
+  <programme start="20261215023000 +0000" stop="20261215033000 +0000" channel="whiplashwindowtv">
     <title lang="en">Top Gear</title>
     <sub-title lang="en">Episode 3</sub-title>
     <desc lang="en">Jeremy Clarkson reviews the new Mini Cooper and Toyota Yaris Verso, while the Westfield XTR2 takes on the Pagani Zonda in a track battle. Elsewhere, some spirited grannies perform doughnuts, and actor Ross Kemp laps the test track as the Star in a Reasonably Priced Car.</desc>
@@ -4659,14 +4665,36 @@ While in the county, Jonnie visits the last castle built in Britain to learn abo
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212172725 -0500" stop="20261212184649 -0500" channel="whiplashbiwi">
-    <title lang="en">9 (2009)</title>
-    <desc lang="en">When 9 first comes to life, he finds himself in a post-apocalyptic world. All humans are gone, and it is only by chance that he discovers a small community of others like him taking refuge from fearsome machines that roam the earth intent on their extinction. Despite being the neophyte of the group, 9 convinces the others that hiding will do them no good.</desc>
-    <date>2009</date>
-    <category lang="en">Movie</category>
+  <programme start="20261215033000 +0000" stop="20261215040000 +0000" channel="whiplashwindowtv">
+    <title lang="en">The Bill</title>
+    <sub-title lang="en">Witness</sub-title>
+    <desc lang="en">P.C. Ramsey and P.C. Smith are looking after a witness in a court case. Ramsey is amused that the witness, Andrew Pike, has a high opinion of the police and is applying to become a special constable. Ramsey gets bored at the flat, and convinces Pike to have a day out at the dog races. At the track, Ramsey throws a drunk out of the toilets, and Pike takes offence to his handling of the situation and threatens to report him. Smith goes to get a cuppa and Ramsey is watching the race. Pike disappears, and they manage to rescue him just in time. P.C. Edwards is in court, testifying in the case of an assault on a woman. His notes end up in the toilet and the case is dismissed as not proven.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S04 E28</episode-num>
+    <episode-num system="xmltv_ns">3.27.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261212184649 -0500" stop="20261212190844 -0500" channel="whiplashbiwi">
+  <programme start="20261215040000 +0000" stop="20261215044438 +0000" channel="whiplashwindowtv">
+    <title lang="en">House</title>
+    <sub-title lang="en">Role Model</sub-title>
+    <desc lang="en">House and his team battle to save a presidential hopeful, and House refuses to give in to Vogler's ultimatum when given the chance to save one of his team members.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Suspense</category>
+    <episode-num system="onscreen">S01 E17</episode-num>
+    <episode-num system="xmltv_ns">0.16.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261212184704 -0500" stop="20261212190844 -0500" channel="whiplashbiwi">
     <title lang="en">King of the Hill</title>
     <sub-title lang="en">Pregnant Paws</sub-title>
     <desc lang="en">Hank wants to breed Ladybird, but the veterinarian says that she has a narrow uterus and probably can't have children. Hank becomes obsessed with finding a way to get Ladybird pregnant, which annoys Peggy, because she's the one who really wants another baby. Meanwhile, Dale becomes a bounty hunter and is assigned to hunt down a man with several unpaid parking tickets. He decides that he needs a hound to accompany him on his first bounty, so he nabs Ladybird, to Hank's horror.</desc>
@@ -6406,7 +6434,7 @@ Hank refuses to pay for a movie he never rented, and sets out to prove that the 
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261214214623 -0500" stop="20261214221052 -0500" channel="whiplashbiwi">
+  <programme start="20261214214623 -0500" stop="20261214221102 -0500" channel="whiplashbiwi">
     <title lang="en">Invader ZIM</title>
     <sub-title lang="en">Bolognius Maximus / Game Slave 2</sub-title>
     <desc lang="en">When Dib once again notices that Zim isn’t eating his food, he throws a piece of bologna at him in order to taunt him, in which the bologna fuses with Zim’s skin, causing him immense pain. Zim vows to get his revenge and during the next day of school, Dib sits on a tack, which causes Zim to begin laughing hysterically. Dib believes Zim is just being pathetic, but when Dib begins to transform into a living piece of bologna, he realizes that Zim’s plan was better than he had thought and he must formulate a method of curing himself before it’s too late.
@@ -6425,6 +6453,49 @@ Hank refuses to pay for a movie he never rented, and sets out to prove that the 
     <episode-num system="xmltv_ns">0.19.0/1</episode-num>
     <rating>
       <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261214221102 -0500" stop="20261214223406 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">King of the Hill</sub-title>
+    <desc lang="en">After Rainier Wolfcastle helps Homer get in shape, Homer accepts a challenge to climb the Murderhorn, the tallest mountain in Springfield.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S09 E23</episode-num>
+    <episode-num system="xmltv_ns">8.22.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261214223406 -0500" stop="20261214224537 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">Dennis Rodman; Haley Joel Osment</sub-title>
+    <desc lang="en">Basketball player Dennis Rodman and actor Haley Joel Osment are interviewed; David Alan Grier and Alan Thicke perform.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S04 E09</episode-num>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261214224537 -0500" stop="20261214230754 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Doggone Crazy</sub-title>
+    <desc lang="en">Ladybird is put on a list of vicious dogs after she gets a little crazy and bites Hank. Afterwards, Hank is urged by a veterinarian to take Ladybird to a "dog spiritualist".</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S12 E10</episode-num>
+    <episode-num system="xmltv_ns">11.9.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
     </rating>
     <previously-shown />
   </programme>
