@@ -4,19 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261121183000 -0500" stop="20261121190000 -0500" channel="Placid">
-    <title lang="en">Keep Your Hands Off Eizouken!</title>
-    <sub-title lang="en">The Eizouken Takes the Stage!</sub-title>
-    <desc lang="en">As Mizusaki is banned from joining the anime club by her parents, the only way for the three of them to make anime is to set up a new club. At the staff room, their teacher tells them that they will be granted a certain budget if the objective of their club was to create a live-action movie. Kanamori suggest that they will call their club "Eizou (Film) club" and use its name as a disguise. Thus "Eizou-ken" came into existence! They head off to a storage space previously used by the anime club and realized all kinds of treasures behind the door!</desc>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261121190000 -0500" stop="20261121193000 -0500" channel="Placid">
-    <title lang="en">JUJUTSU KAISEN</title>
-    <sub-title lang="en">Hidden Inventory 4</sub-title>
-    <desc lang="en">"Let's go home, Riko-chan." The moment Geto extends a hand to Amanai, the worst that could possibly happen does. Geto is left dumbstruck as Toji Fushiguro makes his appearance. Toji then declares that he killed Satoru Gojo.</desc>
-    <episode-num system="xmltv_ns">0.27.</episode-num>
-    <new />
-  </programme>
   <programme start="20261121193000 -0500" stop="20261121200000 -0500" channel="Placid">
     <title lang="en">Zom 100: Bucket List of the Dead</title>
     <sub-title lang="en">Flight Attendant of the Dead</sub-title>
@@ -668,7 +655,13 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261226120000 +0000" stop="20261226231540 +0000" channel="Placid">
+  <programme start="20261226120000 +0000" stop="20261227000000 +0000" channel="Placid">
+    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
+    <desc lang="en">Only the best in anime(tion).
+
+Placid is live every Saturday at 5:00 PM EST.</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227001543 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
