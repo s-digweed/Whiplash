@@ -3484,10 +3484,18 @@ WL_TITLE_RENAME = {
     "Bangers and Cash": "Bangers & Cash",             # official title (Window TV)
 }
 
+# Window TV's off-air placeholder: "..programmes start at 5pm GMT" -> tidy title + a blurb (Taqi's text).
+_WL_START_AT = re.compile(r"^[.\s]*programmes start at (\d{1,2})(?::(\d\d))?\s*([ap]m)\s*GMT\.?$", re.I)
+
 def _wl_rename(prog):
     t = prog.find("title")
     if t is not None and t.text and t.text.strip() in WL_TITLE_RENAME:
         t.text = WL_TITLE_RENAME[t.text.strip()]
+    m = _WL_START_AT.match(t.text or "") if t is not None else None
+    if m:
+        h, mm, ap = m.group(1), m.group(2), m.group(3).lower()
+        t.text = f"Programmes Start at {h}{':' + mm if mm else ''} {ap.upper()} GMT"
+        _set_desc(prog, f"Window TV will return at {h}{':' + mm if mm else ''}{ap} GMT.")
 
 NOW_YEAR = datetime.now(timezone.utc).year
 _WL_DOTTED = re.compile(r"^[\w'&!,:-]+(?:\.[\w'&!,:-]+)+$")    # "Edward.Scissorhands" (file-name titles)
