@@ -3820,6 +3820,49 @@ WL_EPISODE_PINS = {
         "Soon after, the newlyweds celebrate by purchasing an RV and heading to Hank's."),
 }
 
+# Episode titles for whiplash.cc shows whose feed only says "Episode N": from Taqi's IMDb pages, normalized
+# (house capitals, " / " between segments, ": Part N", no trailing ":"). whiplash_guide.json =
+# {show: {"S.E": [title, IMDb plot]}}; only episodes IMDb has a real title AND a plot for are in it.
+WL_GUIDE_FILE = "whiplash_guide.json"
+try:
+    with open(WL_GUIDE_FILE, encoding="utf-8") as _f:
+        WL_GUIDE = json.load(_f)
+except Exception as _e:
+    print(f"  {WL_GUIDE_FILE} not loaded ({_e}) - those sub-titles stay as the feed has them")
+    WL_GUIDE = {}
+_WL_GUIDE_STOP = {"The", "And", "This", "That", "With", "For", "From", "Plus", "Meanwhile", "Elsewhere", "Also",
+                  "Top", "Gear", "Jeremy", "Clarkson", "Richard", "Hammond", "James", "May", "Star", "Reasonably",
+                  "Priced", "Car", "Episode", "They", "Their", "Its", "Into", "When", "While", "After", "Four",
+                  "Contains"}
+
+def _wl_guide_words(text):
+    return {w for w in re.findall(r"\b[A-Z][A-Za-z0-9'-]{2,}|\b\d{2,}\b", text or "") if w not in _WL_GUIDE_STOP}
+
+def _wl_guide(prog, title, s_el):
+    """Placeholder "Episode N" sub-title -> the IMDb title, but only if the feed's own (TMDB) description
+    and the IMDb plot name at least two of the same things (cars, places, guests); otherwise logged and left.
+    No IMDb title/plot for the episode -> the placeholder goes."""
+    eps = WL_GUIDE.get(title)
+    if not eps or (s_el is not None and s_el.text and not re.fullmatch(r"\s*Episode\s*\d+\s*", s_el.text)):
+        return
+    on = next((en.text for en in prog.findall("episode-num") if en.get("system") == "onscreen"), "") or ""
+    m = re.match(r"^S(\d+) E(\d+)", on.strip())
+    if not m:
+        return
+    entry = eps.get(f"{int(m.group(1))}.{int(m.group(2))}")
+    if not entry:
+        if s_el is not None:
+            prog.remove(s_el)                          # nothing on IMDb: no placeholder sub-title
+        return
+    desc = prog.findtext("desc") or ""
+    if desc and len(_wl_guide_words(desc) & _wl_guide_words(entry[1])) < 2:
+        print(f"  WARNING: IMDb title not added, description doesn't match: {title} {on} -> {entry[0]!r}")
+        return
+    if s_el is None:
+        s_el = ET.Element("sub-title", {"lang": "en"})
+        prog.insert(1, s_el)
+    s_el.text = entry[0]
+
 def _wl_pin(prog):
     """whiplash.cc channels: pinned single episodes, and Top Gear specials (S00, TMDB names/text)."""
     title = (prog.findtext("title") or "").strip()
@@ -3829,6 +3872,10 @@ def _wl_pin(prog):
     if pin:
         _wl_set_se(prog, pin[0], pin[1]); _set_desc(prog, pin[2])
         return True
+    if title in WL_GUIDE:
+        _wl_guide(prog, title, s_el)
+        s_el = prog.find("sub-title")
+        sub = (s_el.text or "").strip() if s_el is not None else ""
     if title == "Top Gear" and sub:
         norm = lambda x: re.sub(r"[^a-z0-9]+", " ", x.lower().replace(": part ", " ")).strip()
         names = {norm(t): n for n, (t, _) in TOPGEAR_SPECIALS.items()}
