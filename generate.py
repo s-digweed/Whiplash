@@ -3481,6 +3481,7 @@ def _merge_fillers(local_id, progs):
 WL_TITLE_RENAME = {
     "The Transformers": "The Transformers (1984)",   # Window TV: the G1 cartoon; the year also steers TMDB
     "CHANNEL OFF-AIR": "Channel Off-Air",            # Whiplash Cinema filler: no block capitals
+    "Bangers and Cash": "Bangers & Cash",             # official title (Window TV)
 }
 
 def _wl_rename(prog):
@@ -5723,6 +5724,37 @@ def _lupin_display(t):
     m = _LUPIN_FILM.match(t)
     return f"Lupin III: {m.group(1)}" if m else None
 
+_PART_PAREN = re.compile(r"\s*\((?:Part\s*)?(\d{1,2})\)(?=\s*(?:/|$))", re.I)
+_DOUBLE_PART = re.compile(r"^(?P<n>.+?): Part (?P<a>\d+) / (?P=n): Part (?P<b>\d+)$")
+
+# whiplash.cc shows with no episode titles: their "Episode N" sub-title only repeats the S/E, so it goes
+# (only while the programme has an S/E). Taqi-confirmed shows only.
+WL_NO_EP_TITLES = {"Gogglebox", "Mel Giedroyc: Unforgivable"}
+
+def _wl_parts(prog):
+    """whiplash.cc channels: "Pete (1) / Pete (2)" -> "Pete: Part 1 / Pete: Part 2" (house rule ": Part N",
+    segments always " / "), and a same-name consecutive double gets a ranged S/E: S08 E06-07."""
+    s_el = prog.find("sub-title")
+    if s_el is None or not s_el.text:
+        return
+    if ((prog.findtext("title") or "").strip() in WL_NO_EP_TITLES
+            and re.fullmatch(r"\s*Episode\s*\d+\s*", s_el.text)
+            and any(en.get("system") == "onscreen" for en in prog.findall("episode-num"))):
+        prog.remove(s_el)
+        return
+    sub = re.sub(r"\s+/\s*|\s*/\s+", " / ", s_el.text.strip())   # " /", "/ " -> " / " (never "24/7", "AC/DC")
+    sub = _PART_PAREN.sub(lambda m: f": Part {m.group(1)}", sub)
+    s_el.text = sub
+    m = _DOUBLE_PART.match(sub)
+    if not m or int(m.group("b")) != int(m.group("a")) + 1:
+        return
+    for en in prog.findall("episode-num"):
+        if en.get("system") == "onscreen":
+            mm = re.match(r"^(S\d+ )E(\d+)$", (en.text or "").strip())
+            if mm:
+                e = int(mm.group(2))
+                en.text = f"{mm.group(1)}E{e:02d}-{e + 1:02d}"
+
 def _scrub(root):
     """Safety net before any guide is written: drop U+FFFD (garbled characters crash IPTVBoss),
     and set em dashes in descriptions on every channel except the ones copied from whiplash.cc."""
@@ -5737,10 +5769,17 @@ def _scrub(root):
             print(f"  WARNING: double year fixed: {t.text!r} -> {fixed!r}")
             t.text = fixed
     for prog in root.iter("programme"):
+        # A <date> next to a title that already carries "(Year)": TiviMate prints the date after the title,
+        # so "The Shining (1980)" + <date>1980</date> showed as "The Shining (1980) (1980)". The title keeps
+        # the year (house rule), the <date> goes.
+        if _YEAR_IN_TITLE.search(prog.findtext("title") or ""):
+            for dt in list(prog.findall("date")):
+                prog.remove(dt)
         for en in list(prog.findall("episode-num")):   # season 0 written as "-1.x.": invalid, players choke
             if en.get("system") == "xmltv_ns" and (en.text or "").strip().startswith("-"):
                 prog.remove(en)
         if prog.get("channel") in _WL_COPIED:          # copied as-is, except "--" -> " — " and a closing full stop
+            _wl_parts(prog)
             for d in prog.findall("desc"):
                 if not d.text:
                     continue
