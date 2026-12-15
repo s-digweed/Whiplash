@@ -4174,7 +4174,7 @@ On arrival, the guests are suitably impressed, but Lesley Miller suspects the ch
   </programme>
   <programme start="20261216005500 -0500" stop="20261216015500 -0500" channel="whiplashatlas">
     <title lang="en">The Great British Bake Off</title>
-    <sub-title lang="en">Pastry</sub-title>
+    <sub-title lang="en">Quarter-final: Pastry Week</sub-title>
     <desc lang="en">The remaining bakers have their knowledge of pastry tested to the max with a savoury take on a French classic, a multi-layered Moroccan Technical, and a towering Showstopper.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
@@ -4190,7 +4190,7 @@ On arrival, the guests are suitably impressed, but Lesley Miller suspects the ch
   </programme>
   <programme start="20261216015500 -0500" stop="20261216025500 -0500" channel="whiplashatlas">
     <title lang="en">The Great British Bake Off</title>
-    <sub-title lang="en">Episode 9</sub-title>
+    <sub-title lang="en">Semi-final: Patisserie Week</sub-title>
     <desc lang="en">It's the semi-final, and the remaining bakers are tested on their patisserie skills, with a domed Signature dish, a towering Technical and a display case Showstopper.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
@@ -4746,8 +4746,9 @@ He appoints himself as Captain and recruits his chief bank clerk Arthur Wilson a
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261215053500 +0000" stop="20261215165500 +0000" channel="whiplashwindowtv">
-    <title lang="en">..programmes start at 5pm</title>
+  <programme start="20261215053500 +0000" stop="20261215170000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Programmes Start at 5 PM GMT</title>
+    <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
   </programme>
   <programme start="20261215170000 +0000" stop="20261215173000 +0000" channel="whiplashwindowtv">
@@ -5047,8 +5048,9 @@ Subtitle: Mare in the Moon.</desc>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261216053500 +0000" stop="20261216165500 +0000" channel="whiplashwindowtv">
-    <title lang="en">..programmes start at 5pm</title>
+  <programme start="20261216053500 +0000" stop="20261216170000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Programmes Start at 5 PM GMT</title>
+    <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
   </programme>
   <programme start="20261216170000 +0000" stop="20261216172221 +0000" channel="whiplashwindowtv">
@@ -8047,8 +8049,8 @@ Lights low, voltage high.</desc>
     <episode-num system="xmltv_ns">2.10.</episode-num>
   </programme>
   <programme start="20261216121500 -0500" stop="20261216132500 -0500" channel="eel-channel">
-    <title lang="en">Bad Religion</title>
-    <sub-title lang="en">Live at Country Club (1991)</sub-title>
+    <title lang="en">Bad Religion: Live at the Country Club (1991)</title>
+    <desc lang="en">Bad Religion's Live at Country Club (1991) captures the punk band performing on May 24, 1991, at the Country Club in Reseda, California. Circulating as archival concert footage — including camera recordings paired with soundboard audio — the show highlights the band's intense, chaotic energy and deep catalog during the Against the Grain era.</desc>
   </programme>
   <programme start="20261216132500 -0500" stop="20261216150000 -0500" channel="eel-channel">
     <title lang="en">The Break Room</title>
@@ -8136,6 +8138,7 @@ The next day, Phil and Don Vito go to a singing instructor. The instructor puts 
   </programme>
   <programme start="20261216200500 -0500" stop="20261216214500 -0500" channel="eel-channel">
     <title lang="en">Cannibal! The Musical (1993)</title>
+    <desc lang="en">The sole survivor of an ill-fated mining expedition tells how his taste for gold was replaced by that of human flesh.</desc>
   </programme>
   <programme start="20261216214500 -0500" stop="20261216221000 -0500" channel="eel-channel">
     <title lang="en">It's Always Sunny in Philadelphia</title>
