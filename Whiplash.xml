@@ -8049,10 +8049,10 @@ Beep beep.</desc>
   </programme>
   <programme start="20261215174000 -0500" stop="20261215180500 -0500" channel="toon-diggity">
     <title lang="en">The Ren &amp; Stimpy Show</title>
-    <sub-title lang="en">A Friend in Your Face!</sub-title>
-    <desc lang="en">Stimpy has a friend in his face (like a tick), then Ren ends up with the friend's friend, which starts to annoy him to no end.</desc>
-    <episode-num system="onscreen">S04 E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.</episode-num>
+    <sub-title lang="en">House of Next Tuesday / A Friend in Your Face!</sub-title>
+    <desc lang="en">Ren and Stimpy spend some time in a flawed futuristic house. / Ren and Stimpy have parasitic creatures living in their heads, annoying Ren immensely.</desc>
+    <episode-num system="onscreen">S04 E02</episode-num>
+    <episode-num system="xmltv_ns">3.1.</episode-num>
   </programme>
   <programme start="20261215180500 -0500" stop="20261215183000 -0500" channel="toon-diggity">
     <title lang="en">Courage the Cowardly Dog</title>
@@ -8359,8 +8359,8 @@ Beep beep.</desc>
   </programme>
   <programme start="20261216174000 -0500" stop="20261216180500 -0500" channel="toon-diggity">
     <title lang="en">The Ren &amp; Stimpy Show</title>
-    <sub-title lang="en">In the Army</sub-title>
-    <desc lang="en">Ren and Stimpy join the Army, where they begin basic training under a very demanding Drill Sargent.</desc>
+    <sub-title lang="en">In the Army / Powdered Toast Man</sub-title>
+    <desc lang="en">Ren and Stimpy join the Army, where they begin basic training under a very demanding drill sergeant. / We follow the unusual and bizarre adventures of "Powdered Toast Man" as he is called on for various rescue missions.</desc>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
@@ -8669,10 +8669,10 @@ Beep beep.</desc>
   </programme>
   <programme start="20261217174000 -0500" stop="20261217180500 -0500" channel="toon-diggity">
     <title lang="en">The Ren &amp; Stimpy Show</title>
-    <sub-title lang="en">Space Dogged</sub-title>
-    <desc lang="en">Ren and Stimpy are going to be the first dog and cat sent up to space in the Russian space program.</desc>
-    <episode-num system="onscreen">S05 E01</episode-num>
-    <episode-num system="xmltv_ns">4.0.</episode-num>
+    <sub-title lang="en">Space Dogged / Feud for Sale</sub-title>
+    <desc lang="en">Ren and Stimpy are going to be the first dog and cat sent up to space in the Russian space program. / In the spirit of the Hatfields and McCoys, Ren and Stimpy present the Nitwits and the Dimwits.</desc>
+    <episode-num system="onscreen">S05 E02</episode-num>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
   </programme>
   <programme start="20261217180500 -0500" stop="20261217183000 -0500" channel="toon-diggity">
     <title lang="en">Courage the Cowardly Dog</title>
