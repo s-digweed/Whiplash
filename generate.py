@@ -191,6 +191,8 @@ RENAMES = {
 # Fuzzy renames: (pattern, canonical) applied when the exact table misses.
 # Catches truncated / variant titles, e.g. a bare "It's Always Sunny".
 REGEX_RENAMES = [
+    (re.compile(r"^Bad Religion:?\s+Live at (?:the )?Country Club(?: \(1991\))?$", re.I),
+     "Bad Religion: Live at the Country Club (1991)"),
     (re.compile(r"^Bad Religion:?\s+Live at the Palladium$", re.I),
      "Bad Religion: Live at the Palladium (2006)"),
     (re.compile(r"^Dead Kennedys:?\s+Live at (?:the )?Wust Radio Music Hall$", re.I),
@@ -426,6 +428,14 @@ FIXED_DESC = {
         "\n\n"
         "No requests.",
     # ── one-off specials ──
+    "Bad Religion: Live at the Country Club (1991)":                              # Taqi's text
+        "Bad Religion's Live at Country Club (1991) captures the punk band performing on May 24, 1991, "
+        "at the Country Club in Reseda, California. Circulating as archival concert footage — including "
+        "camera recordings paired with soundboard audio — the show highlights the band's intense, "
+        "chaotic energy and deep catalog during the Against the Grain era.",
+    "Cannibal! The Musical (1993)":                                               # IMDb
+        "The sole survivor of an ill-fated mining expedition tells how his taste for gold was "
+        "replaced by that of human flesh.",
     "Bad Religion: Live at the Palladium (2006)":
         "Live at the Palladium is a live concert DVD by the punk band Bad Religion, released in "
         "March 2006. It features footage from two nights at the Palladium in Hollywood, "
@@ -1530,13 +1540,14 @@ DBZ_SPECIALS = [
 ]
 
 def _joint_nums(se):
-    """House rule for joint slots: 1 ep -> (None, None); 2 eps -> "S05 E01+E02" (joint list);
-    3+ consecutive eps in one season -> range "S05 E01-E03" (ep_end)."""
+    """House rule for joint slots: 1 ep -> (None, None); consecutive eps in one season (2 or more)
+    -> range "S07 E37-38" (ep_end); anything else (gaps, two seasons) -> joint list "S07 E14+E16"."""
     if len(se) < 2:
         return None, None
-    if len(se) == 2 or len({s for s, _ in se}) > 1:
-        return None, [list(x) for x in se]
-    return se[-1][1], None
+    eps = [e for _, e in se]
+    if len({s for s, _ in se}) == 1 and eps == list(range(eps[0], eps[0] + len(eps))):
+        return se[-1][1], None
+    return None, [list(x) for x in se]
 
 # ── Gunsmith Cats (1995-96 OVA, 3 episodes; IMDb list, typos tidied) ─────────
 DUCKTALES = {  # DuckTales (1987), IMDb list keyed on the feed's (season, episode): (name, synopsis)
@@ -3485,7 +3496,7 @@ WL_TITLE_RENAME = {
 }
 
 # Window TV's off-air placeholder: "..programmes start at 5pm GMT" -> tidy title + a blurb (Taqi's text).
-_WL_START_AT = re.compile(r"^[.\s]*programmes start at (\d{1,2})(?::(\d\d))?\s*([ap]m)\s*GMT\.?$", re.I)
+_WL_START_AT = re.compile(r"^[.\s]*programmes start at (\d{1,2})(?::(\d\d))?\s*([ap]m)(?:\s*GMT)?\.?$", re.I)
 
 def _wl_rename(prog):
     t = prog.find("title")
@@ -3846,12 +3857,17 @@ _WL_GUIDE_STOP = {"The", "And", "This", "That", "With", "For", "From", "Plus", "
 def _wl_guide_words(text):
     return {w for w in re.findall(r"\b[A-Z][A-Za-z0-9'-]{2,}|\b\d{2,}\b", text or "") if w not in _WL_GUIDE_STOP}
 
+# Shows whose feed S/E always matches IMDb's: the IMDb title is used without the description check,
+# and a named sub-title is standardized to it when they share a word ("Pastry" -> "Pastry Week").
+WL_GUIDE_TRUST = {"The Great British Bake Off"}
+
 def _wl_guide(prog, title, s_el):
     """Placeholder "Episode N" sub-title -> the IMDb title, but only if the feed's own (TMDB) description
     and the IMDb plot name at least two of the same things (cars, places, guests); otherwise logged and left.
     No IMDb title/plot for the episode -> the placeholder goes."""
     eps = WL_GUIDE.get(title)
-    if not eps or (s_el is not None and s_el.text and not re.fullmatch(r"\s*Episode\s*\d+\s*", s_el.text)):
+    placeholder = s_el is None or not s_el.text or re.fullmatch(r"\s*Episode\s*\d+\s*", s_el.text)
+    if not eps or (not placeholder and title not in WL_GUIDE_TRUST):
         return
     on = next((en.text for en in prog.findall("episode-num") if en.get("system") == "onscreen"), "") or ""
     m = re.match(r"^S(\d+) E(\d+)", on.strip())
@@ -3861,6 +3877,18 @@ def _wl_guide(prog, title, s_el):
     if not entry:
         if s_el is not None:
             prog.remove(s_el)                          # nothing on IMDb: no placeholder sub-title
+        return
+    if title in WL_GUIDE_TRUST:
+        if not placeholder:
+            words = lambda x: set(re.findall(r"[a-z]{4,}", x.lower())) - {"week", "final", "semi", "quarter", "great"}
+            if not (words(s_el.text) & words(entry[0])):
+                if s_el.text.strip() != entry[0]:
+                    print(f"  NOTE: {title} {on}: feed sub-title {s_el.text!r} kept, IMDb says {entry[0]!r}")
+                return
+        if s_el is None:
+            s_el = ET.Element("sub-title", {"lang": "en"})
+            prog.insert(1, s_el)
+        s_el.text = entry[0]
         return
     desc = prog.findtext("desc") or ""
     if desc and len(_wl_guide_words(desc) & _wl_guide_words(entry[1])) < 2:
@@ -4390,7 +4418,7 @@ def build_eel(tv, root, cache):
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
             if season is not None:
-                onscr = f"S{season:02d} E{ep:02d}" + (f"-E{ep_end:02d}" if ep_end else "")
+                onscr = f"S{season:02d} E{ep:02d}" + (f"-{ep_end:02d}" if ep_end else "")
                 if joint_se and len(joint_se) > 1:     # joint episode: "S07 E14+E16"
                     onscr = f"S{joint_se[0][0]:02d} E{joint_se[0][1]:02d}" + "".join(
                         f"+E{e:02d}" if s_ == joint_se[0][0] else f"+S{s_:02d} E{e:02d}"
@@ -5741,6 +5769,39 @@ def _tidy_text(t):
 _DANGLING = re.compile(r"(?i)\b(?:it|the|a|an|to|of|and|or|but|in|on|at|for|with|that|really|is|was|"
                        r"his|her|their|its|as|by|from|who|which|when|so|very)$")
 
+_SCRUB_CACHE = None          # the description cache, handed to _scrub by main()
+
+def _complete_cut(prog, t):
+    """A copied description that stops with "..." or mid-sentence: look for the full text on TMDB,
+    then OMDb (IMDb). It's only replaced when the found text starts with the same words, so a
+    deliberate teaser ("...") that differs from TMDB/IMDb is left alone. Returns the full text or None."""
+    if _SCRUB_CACHE is None:
+        return None
+    title = (prog.findtext("title") or "").strip()
+    on = prog.find("episode-num[@system='onscreen']")
+    m = re.match(r"S(\d+)\s*E(\d+)", (on.text or "") if on is not None else "")
+    norm = lambda x: re.sub(r"[^a-z0-9]+", " ", (x or "").lower()).strip()
+    stem = norm(re.sub(r"(\.\.\.|\u2026)\s*$", "", t))
+    stem = stem.rsplit(" ", 1)[0] if " " in stem else stem       # the last word may itself be cut
+    if len(stem) < 25:
+        return None
+    cands = []
+    try:
+        if m:
+            s_, e_ = int(m.group(1)), int(m.group(2))
+            cands.append(_tmdb_meta(title, s_, e_, _SCRUB_CACHE)[0])
+            cands.append(_omdb_episode(title, s_, e_, _SCRUB_CACHE)[0])
+        elif _YEAR_IN_TITLE.search(title):
+            cands.append(_movie_meta(title, _SCRUB_CACHE)[1])
+            cands.append(_omdb_plot(re.sub(r"\s*\((?:19|20)\d\d\)$", "", title), _SCRUB_CACHE, "movie"))
+    except Exception:
+        return None
+    for c in cands:
+        c = (c or "").strip()
+        if c and not _cut(c) and len(norm(c)) > len(stem) and norm(c).startswith(stem):
+            return c
+    return None
+
 def _looks_cut(t):
     """True when a source description stops mid-sentence ("... the mantle is plastic. It")."""
     t = (t or "").rstrip()
@@ -5839,9 +5900,17 @@ def _scrub(root):
                 if not d.text:
                     continue
                 t = _tidy_text(d.text).rstrip()
-                if _looks_cut(t):                      # never trimmed: left as-is and logged so it can be fixed
-                    print(f"  WARNING: cut-off description ({prog.get('channel')}): "
-                          f"{prog.findtext('title')!r} / {prog.findtext('sub-title') or ''!r}: ...{t[-60:]!r}")
+                if _looks_cut(t) or _cut(t):           # never trimmed: completed from TMDB/OMDb, else logged
+                    full = _complete_cut(prog, t)
+                    if full:
+                        print(f"  cut-off description completed ({prog.get('channel')}): {prog.findtext('title')!r}")
+                        t = _em_dash(_tidy_text(full)).rstrip()
+                        if t and t[-1].isalnum():
+                            t += "."
+                    else:
+                        print(f"  WARNING: cut-off description ({prog.get('channel')}): "
+                              f"{prog.findtext('title')!r} / {prog.findtext('sub-title') or ''!r}: ...{t[-60:]!r}"
+                              " - no matching full text on TMDB/OMDb (may be a deliberate teaser)")
                 elif t and t[-1].isalnum():
                     t += "."
                 d.text = t
@@ -5849,6 +5918,20 @@ def _scrub(root):
         keep_hyphen = (prog.findtext("title") or "").strip() in (SKETCH_SPLIT | STUNT_LIST)
         for d in prog.findall("desc"):                 # sketch/stunt lists keep their " - " (house rule)
             if d.text: d.text = _end_punct(_tidy_text(d.text) if keep_hyphen else _em_dash(_tidy_text(d.text)))
+    _byc = {}
+    for prog in root.iter("programme"):
+        _byc.setdefault(prog.get("channel"), []).append(prog)
+    for prog_list in _byc.values():                    # Window TV's off-air card runs up to the next programme
+        prog_list.sort(key=lambda p: p.get("start", ""))
+        for a, b in zip(prog_list, prog_list[1:]):
+            if (a.findtext("title") or "").startswith("Programmes Start at"):
+                try:
+                    gap = (datetime.strptime(b.get("start")[:14], "%Y%m%d%H%M%S")
+                           - datetime.strptime(a.get("stop")[:14], "%Y%m%d%H%M%S")).total_seconds()
+                except (TypeError, ValueError):
+                    continue
+                if 0 < gap <= 15 * 60:
+                    a.set("stop", b.get("start"))
     for el in root.iter():
         if el.text and "\ufffd" in el.text: el.text = el.text.replace("\ufffd", "")
         if el.tail and "\ufffd" in el.tail: el.tail = el.tail.replace("\ufffd", "")
@@ -5857,7 +5940,9 @@ def _scrub(root):
     return root
 
 def main():
+    global _SCRUB_CACHE
     cache = load_desc_cache()
+    _SCRUB_CACHE = cache
     if not TMDB_KEY:
         print("NOTE: TMDB_API_KEY not set - descriptions skipped this run.")
     print(f"Fetching {WL_URL} ...");  wl_root  = fetch_xml_safe(WL_URL, "Whiplash")
