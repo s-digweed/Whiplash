@@ -8093,5 +8093,1099 @@
    }
   },
   "mode": "se"
+ },
+ "Ned's Declassified School Survival Guide": {
+  "mode": "name",
+  "renumber": true,
+  "eps": {
+   "firstdayandlockers": {
+    "title": "First Day & Lockers",
+    "desc": "Ned helps us survive the first day of school with tips from his guide. / Ned deals with a smelly locker neighbor.",
+    "se": [
+     1,
+     1
+    ]
+   },
+   "guidetofirstdayandlockers": {
+    "title": "First Day & Lockers",
+    "desc": "Ned helps us survive the first day of school with tips from his guide. / Ned deals with a smelly locker neighbor.",
+    "se": [
+     1,
+     1
+    ]
+   },
+   "bathroomsandprojectpartners": {
+    "title": "Bathrooms & Project Partners",
+    "desc": "Moze discovers that Ned has a secret admirer. / Moze chooses hottie Seth Powers as her project partner in spite of Ned's tips.",
+    "se": [
+     1,
+     2
+    ]
+   },
+   "guidetobathroomsandprojectpartners": {
+    "title": "Bathrooms & Project Partners",
+    "desc": "Moze discovers that Ned has a secret admirer. / Moze chooses hottie Seth Powers as her project partner in spite of Ned's tips.",
+    "se": [
+     1,
+     2
+    ]
+   },
+   "guidetoteachersanddetention": {
+    "title": "Teachers & Detention",
+    "desc": "Ned deals with evil teacher Mr. Sweeney. / Cookie turns bad boy when a paper airplane propels Ned, Moze and him to detention.",
+    "se": [
+     1,
+     3
+    ]
+   },
+   "teachersanddetention": {
+    "title": "Teachers & Detention",
+    "desc": "Ned deals with evil teacher Mr. Sweeney. / Cookie turns bad boy when a paper airplane propels Ned, Moze and him to detention.",
+    "se": [
+     1,
+     3
+    ]
+   },
+   "detentionandteachers": {
+    "title": "Teachers & Detention",
+    "desc": "Ned deals with evil teacher Mr. Sweeney. / Cookie turns bad boy when a paper airplane propels Ned, Moze and him to detention.",
+    "se": [
+     1,
+     3
+    ]
+   },
+   "guidetodetentionandteachers": {
+    "title": "Teachers & Detention",
+    "desc": "Ned deals with evil teacher Mr. Sweeney. / Cookie turns bad boy when a paper airplane propels Ned, Moze and him to detention.",
+    "se": [
+     1,
+     3
+    ]
+   },
+   "guidetoseatingandtryouts": {
+    "title": "Seating & Tryouts",
+    "desc": "Ned devises a plan to sit at the \"cool table\" in the lunchroom. / Ned worries he'll fall short at basketball tryouts while Moze is head and shoulders above her competition.",
+    "se": [
+     1,
+     4
+    ]
+   },
+   "seatingandtryouts": {
+    "title": "Seating & Tryouts",
+    "desc": "Ned devises a plan to sit at the \"cool table\" in the lunchroom. / Ned worries he'll fall short at basketball tryouts while Moze is head and shoulders above her competition.",
+    "se": [
+     1,
+     4
+    ]
+   },
+   "guidetocrushesanddances": {
+    "title": "Crushes and Dances",
+    "desc": "Ned explains tips for dealing with a crush. / Ned tells Moze his plan to dance with Suzie Crabgrass.",
+    "se": [
+     1,
+     5
+    ]
+   },
+   "crushesanddances": {
+    "title": "Crushes and Dances",
+    "desc": "Ned explains tips for dealing with a crush. / Ned tells Moze his plan to dance with Suzie Crabgrass.",
+    "se": [
+     1,
+     5
+    ]
+   },
+   "sickdaysandspellingbee": {
+    "title": "Sick Days & Spelling Bee",
+    "desc": "Ned must avoid getting sick when he finds out special guest Matt Hoffman is going to visit school. / Ned helps Cookie try to beat rivals in a spelling bee.",
+    "se": [
+     1,
+     6
+    ]
+   },
+   "sickdaysandspellingbees": {
+    "title": "Sick Days & Spelling Bee",
+    "desc": "Ned must avoid getting sick when he finds out special guest Matt Hoffman is going to visit school. / Ned helps Cookie try to beat rivals in a spelling bee.",
+    "se": [
+     1,
+     6
+    ]
+   },
+   "guidetosickdaysandspellingbees": {
+    "title": "Sick Days & Spelling Bee",
+    "desc": "Ned must avoid getting sick when he finds out special guest Matt Hoffman is going to visit school. / Ned helps Cookie try to beat rivals in a spelling bee.",
+    "se": [
+     1,
+     6
+    ]
+   },
+   "guidetosickdaysandspellingbee": {
+    "title": "Sick Days & Spelling Bee",
+    "desc": "Ned must avoid getting sick when he finds out special guest Matt Hoffman is going to visit school. / Ned helps Cookie try to beat rivals in a spelling bee.",
+    "se": [
+     1,
+     6
+    ]
+   },
+   "guidetorumorsandphotoday": {
+    "title": "Rumors & Photo Day",
+    "desc": "A rumor spreads that Ned and Moze are dating. / Ned helps Moze learn how to smile for her school photo.",
+    "se": [
+     1,
+     7
+    ]
+   },
+   "rumorsandphotoday": {
+    "title": "Rumors & Photo Day",
+    "desc": "A rumor spreads that Ned and Moze are dating. / Ned helps Moze learn how to smile for her school photo.",
+    "se": [
+     1,
+     7
+    ]
+   },
+   "guidetoschoolelectionsandtalentshow": {
+    "title": "School Elections & Talent Show",
+    "desc": "Ned is drafted into the student body election. / Ned, Moze, and Cookie blow out the \"Talentpalooza.\"",
+    "se": [
+     1,
+     8
+    ]
+   },
+   "schoolelectionsandtalentshow": {
+    "title": "School Elections & Talent Show",
+    "desc": "Ned is drafted into the student body election. / Ned, Moze, and Cookie blow out the \"Talentpalooza.\"",
+    "se": [
+     1,
+     8
+    ]
+   },
+   "talentshowsandelections": {
+    "title": "School Elections & Talent Show",
+    "desc": "Ned is drafted into the student body election. / Ned, Moze, and Cookie blow out the \"Talentpalooza.\"",
+    "se": [
+     1,
+     8
+    ]
+   },
+   "guidetotalentshowsandelections": {
+    "title": "School Elections & Talent Show",
+    "desc": "Ned is drafted into the student body election. / Ned, Moze, and Cookie blow out the \"Talentpalooza.\"",
+    "se": [
+     1,
+     8
+    ]
+   },
+   "computerlabsandbackpacks": {
+    "title": "Computer Labs & Backpacks",
+    "desc": "Cookie becomes more man than machine when his computer breaks down. / Ned's old backpack is falling apart. Moze falls apart when her diary is lost. Cookie gets in a sticky situation.",
+    "se": [
+     1,
+     9
+    ]
+   },
+   "guidetocomputerlabsandbackpacks": {
+    "title": "Computer Labs & Backpacks",
+    "desc": "Cookie becomes more man than machine when his computer breaks down. / Ned's old backpack is falling apart. Moze falls apart when her diary is lost. Cookie gets in a sticky situation.",
+    "se": [
+     1,
+     9
+    ]
+   },
+   "guidetonotesandbestfriends": {
+    "title": "Notes & Best Friends",
+    "desc": "Ned is busted handing notes in Sweeney's class. Cookie uses forged notes to get out of work. / Ned and Cookie's friendship is threatened when Cookie joins the Killer Bees.",
+    "se": [
+     1,
+     10
+    ]
+   },
+   "notesandbestfriends": {
+    "title": "Notes & Best Friends",
+    "desc": "Ned is busted handing notes in Sweeney's class. Cookie uses forged notes to get out of work. / Ned and Cookie's friendship is threatened when Cookie joins the Killer Bees.",
+    "se": [
+     1,
+     10
+    ]
+   },
+   "daydreamingandgym": {
+    "title": "Daydreaming & Gym",
+    "desc": "Ned daydreams for an answer and gets help from Cookie, Moze and some \"Fairly Odd\" friends. / Moze and Ned face off in martial arts class. Cookie thinks gym is no sweat.",
+    "se": [
+     1,
+     11
+    ]
+   },
+   "guidetodaydreamingandgym": {
+    "title": "Daydreaming & Gym",
+    "desc": "Ned daydreams for an answer and gets help from Cookie, Moze and some \"Fairly Odd\" friends. / Moze and Ned face off in martial arts class. Cookie thinks gym is no sweat.",
+    "se": [
+     1,
+     11
+    ]
+   },
+   "cheatersandbullies": {
+    "title": "Cheaters & Bullies",
+    "desc": "Moze catches Bitsy cheating. Ned comes face to face with a test. Cookie learns the naked truth about cheating. / Ned and Cookie go crazy when Loomer bullies them.",
+    "se": [
+     1,
+     12
+    ]
+   },
+   "guidetocheatersandbullies": {
+    "title": "Cheaters & Bullies",
+    "desc": "Moze catches Bitsy cheating. Ned comes face to face with a test. Cookie learns the naked truth about cheating. / Ned and Cookie go crazy when Loomer bullies them.",
+    "se": [
+     1,
+     12
+    ]
+   },
+   "emergencydrillsandlatebus": {
+    "title": "Emergency Drills & Late Bus",
+    "desc": "Earthquake, tornado and fire drills interfere with Ned's attempts to ask Suzie out. / Ned gives Loomer a \"Ned makeover\" while Cookie takes a group on an after school tour. Moze may have found a new best friend.",
+    "se": [
+     1,
+     13
+    ]
+   },
+   "emergencydrillsandthelatebus": {
+    "title": "Emergency Drills & Late Bus",
+    "desc": "Earthquake, tornado and fire drills interfere with Ned's attempts to ask Suzie out. / Ned gives Loomer a \"Ned makeover\" while Cookie takes a group on an after school tour. Moze may have found a new best friend.",
+    "se": [
+     1,
+     13
+    ]
+   },
+   "guidetoemergencydrillsandthelatebus": {
+    "title": "Emergency Drills & Late Bus",
+    "desc": "Earthquake, tornado and fire drills interfere with Ned's attempts to ask Suzie out. / Ned gives Loomer a \"Ned makeover\" while Cookie takes a group on an after school tour. Moze may have found a new best friend.",
+    "se": [
+     1,
+     13
+    ]
+   },
+   "guidetoemergencydrillsandlatebus": {
+    "title": "Emergency Drills & Late Bus",
+    "desc": "Earthquake, tornado and fire drills interfere with Ned's attempts to ask Suzie out. / Ned gives Loomer a \"Ned makeover\" while Cookie takes a group on an after school tour. Moze may have found a new best friend.",
+    "se": [
+     1,
+     13
+    ]
+   },
+   "newsemesterandelectives": {
+    "title": "New Semester & Electives",
+    "desc": "Ned seeks his first kiss from Suzie Crabgrass. / Ned, Moze, and Cookie try out different electives so they can finally get a class together and get and easy \"A.\"",
+    "se": [
+     2,
+     1
+    ]
+   },
+   "guidetonewsemesterandelectives": {
+    "title": "New Semester & Electives",
+    "desc": "Ned seeks his first kiss from Suzie Crabgrass. / Ned, Moze, and Cookie try out different electives so they can finally get a class together and get and easy \"A.\"",
+    "se": [
+     2,
+     1
+    ]
+   },
+   "pepralliesandlunch": {
+    "title": "Pep Rallies and Lunch",
+    "desc": "Ned becomes school mascot Wolfie so he can miss class. / Ned tries to stop a kid who's taking \"one-bite\" of everyone's lunch.",
+    "se": [
+     2,
+     2
+    ]
+   },
+   "guidetopepralliesandlunch": {
+    "title": "Pep Rallies and Lunch",
+    "desc": "Ned becomes school mascot Wolfie so he can miss class. / Ned tries to stop a kid who's taking \"one-bite\" of everyone's lunch.",
+    "se": [
+     2,
+     2
+    ]
+   },
+   "guidetovideoprojectsandschoolclubs": {
+    "title": "Video Projects and School Clubs",
+    "desc": "Ned tries to stop Missy's Declassified School Survival Manual Club. / Ned and Cookie team up to make the ultimate video project.",
+    "se": [
+     2,
+     3
+    ]
+   },
+   "videoprojectsandschoolclubs": {
+    "title": "Video Projects and School Clubs",
+    "desc": "Ned tries to stop Missy's Declassified School Survival Manual Club. / Ned and Cookie team up to make the ultimate video project.",
+    "se": [
+     2,
+     3
+    ]
+   },
+   "guidetoschoolclubsandvideoprojects": {
+    "title": "Video Projects and School Clubs",
+    "desc": "Ned tries to stop Missy's Declassified School Survival Manual Club. / Ned and Cookie team up to make the ultimate video project.",
+    "se": [
+     2,
+     3
+    ]
+   },
+   "schoolclubsandvideoprojects": {
+    "title": "Video Projects and School Clubs",
+    "desc": "Ned tries to stop Missy's Declassified School Survival Manual Club. / Ned and Cookie team up to make the ultimate video project.",
+    "se": [
+     2,
+     3
+    ]
+   },
+   "notebooksandmath": {
+    "title": "Notebooks & Math",
+    "desc": "Ned and Gordy caper to swipe Sweeney's \"Golden Notebook.\" / Ned starts a math study group with the smartest kids in class.",
+    "se": [
+     2,
+     4
+    ]
+   },
+   "guidetonotebooksandmath": {
+    "title": "Notebooks & Math",
+    "desc": "Ned and Gordy caper to swipe Sweeney's \"Golden Notebook.\" / Ned starts a math study group with the smartest kids in class.",
+    "se": [
+     2,
+     4
+    ]
+   },
+   "guidetoviceprincipalsandmondays": {
+    "title": "Vice Principals & Mondays",
+    "desc": "Ned, Cookie, and Moze become prime suspects in an electric sander incident. / Ned and Moze try to come up with tips to beat the Monday blues.",
+    "se": [
+     2,
+     5
+    ]
+   },
+   "viceprincipalsandmondays": {
+    "title": "Vice Principals & Mondays",
+    "desc": "Ned, Cookie, and Moze become prime suspects in an electric sander incident. / Ned and Moze try to come up with tips to beat the Monday blues.",
+    "se": [
+     2,
+     5
+    ]
+   },
+   "yourbodyandprocrastination": {
+    "title": "Your Body & Procrastination",
+    "desc": "Unhappy with his body, Ned sets out to get stronger. / Moze bets Ned 'the usual' that he'll never beat his procrastination problem and finish a big social studies project on time.",
+    "se": [
+     2,
+     6
+    ]
+   },
+   "guidetoyourbodyandprocrastination": {
+    "title": "Your Body & Procrastination",
+    "desc": "Unhappy with his body, Ned sets out to get stronger. / Moze bets Ned 'the usual' that he'll never beat his procrastination problem and finish a big social studies project on time.",
+    "se": [
+     2,
+     6
+    ]
+   },
+   "guidetogrossbiologydissectionandupperclassmen": {
+    "title": "Upperclassmen & Gross Biology Dissection",
+    "desc": "When Upperclassman Ned offers to give a Polk tour to an incoming 5th grader, he gets assigned wild-child Palmer Noid. / Cookie and Gordy try to swipe and set Mr. Sweeney's lab frog free.",
+    "se": [
+     2,
+     7
+    ]
+   },
+   "guidetoupperclassmenandgrossbiologydissection": {
+    "title": "Upperclassmen & Gross Biology Dissection",
+    "desc": "When Upperclassman Ned offers to give a Polk tour to an incoming 5th grader, he gets assigned wild-child Palmer Noid. / Cookie and Gordy try to swipe and set Mr. Sweeney's lab frog free.",
+    "se": [
+     2,
+     7
+    ]
+   },
+   "upperclassmenandgrossbiologydissection": {
+    "title": "Upperclassmen & Gross Biology Dissection",
+    "desc": "When Upperclassman Ned offers to give a Polk tour to an incoming 5th grader, he gets assigned wild-child Palmer Noid. / Cookie and Gordy try to swipe and set Mr. Sweeney's lab frog free.",
+    "se": [
+     2,
+     7
+    ]
+   },
+   "grossbiologydissectionandupperclassmen": {
+    "title": "Upperclassmen & Gross Biology Dissection",
+    "desc": "When Upperclassman Ned offers to give a Polk tour to an incoming 5th grader, he gets assigned wild-child Palmer Noid. / Cookie and Gordy try to swipe and set Mr. Sweeney's lab frog free.",
+    "se": [
+     2,
+     7
+    ]
+   },
+   "guidetodaresandbadhabits": {
+    "title": "Dares and Bad Habits",
+    "desc": "Ned is dared to ask super popular Missy Meeney out on a date. Moze is dared to wear a pretty dress for 24 hours. / The gang tries to create new tips to conquer their bad habits.",
+    "se": [
+     2,
+     8
+    ]
+   },
+   "daresandbadhabits": {
+    "title": "Dares and Bad Habits",
+    "desc": "Ned is dared to ask super popular Missy Meeney out on a date. Moze is dared to wear a pretty dress for 24 hours. / The gang tries to create new tips to conquer their bad habits.",
+    "se": [
+     2,
+     8
+    ]
+   },
+   "guidetosubstituteteachersandthenewkid": {
+    "title": "Substitute Teachers and the New Kid",
+    "desc": "Ned helps his favorite elementary sub, Mr. Wiener \"connect\" with middle school kids. Cookie poses as a sixth grade substitute teacher. / Moze discovers she's part bad-girl and behaves badly to the new science sub.",
+    "se": [
+     2,
+     9
+    ]
+   },
+   "substituteteachersandthenewkid": {
+    "title": "Substitute Teachers and the New Kid",
+    "desc": "Ned helps his favorite elementary sub, Mr. Wiener \"connect\" with middle school kids. Cookie poses as a sixth grade substitute teacher. / Moze discovers she's part bad-girl and behaves badly to the new science sub.",
+    "se": [
+     2,
+     9
+    ]
+   },
+   "guidetoschoolwebsitesandvalentinesday": {
+    "title": "School Websites and Valentine's Day",
+    "desc": "Ned gives tips on the best way to send a Valentine's Day card, and then messes up big time sending one to Suzie. / The Polk weasel gets tangled up in Cookie's new Hallway Cam and captures everyone doing embarrassing things.",
+    "se": [
+     2,
+     10
+    ]
+   },
+   "guidetovalentinesdayandschoolwebsites": {
+    "title": "School Websites and Valentine's Day",
+    "desc": "Ned gives tips on the best way to send a Valentine's Day card, and then messes up big time sending one to Suzie. / The Polk weasel gets tangled up in Cookie's new Hallway Cam and captures everyone doing embarrassing things.",
+    "se": [
+     2,
+     10
+    ]
+   },
+   "schoolwebsitesandvalentinesday": {
+    "title": "School Websites and Valentine's Day",
+    "desc": "Ned gives tips on the best way to send a Valentine's Day card, and then messes up big time sending one to Suzie. / The Polk weasel gets tangled up in Cookie's new Hallway Cam and captures everyone doing embarrassing things.",
+    "se": [
+     2,
+     10
+    ]
+   },
+   "valentinesdayandschoolwebsites": {
+    "title": "School Websites and Valentine's Day",
+    "desc": "Ned gives tips on the best way to send a Valentine's Day card, and then messes up big time sending one to Suzie. / The Polk weasel gets tangled up in Cookie's new Hallway Cam and captures everyone doing embarrassing things.",
+    "se": [
+     2,
+     10
+    ]
+   },
+   "guidetoshynessandnicknames": {
+    "title": "Nicknames and Shyness",
+    "desc": "Tired of everyone having a cool nickname but him, Ned tries to create a nickname and get it to stick. / Ned and Moze team up to help the Oboe Twins break out of their super shyness.",
+    "se": [
+     2,
+     11
+    ]
+   },
+   "guidetonicknamesandshyness": {
+    "title": "Nicknames and Shyness",
+    "desc": "Tired of everyone having a cool nickname but him, Ned tries to create a nickname and get it to stick. / Ned and Moze team up to help the Oboe Twins break out of their super shyness.",
+    "se": [
+     2,
+     11
+    ]
+   },
+   "shynessandnicknames": {
+    "title": "Nicknames and Shyness",
+    "desc": "Tired of everyone having a cool nickname but him, Ned tries to create a nickname and get it to stick. / Ned and Moze team up to help the Oboe Twins break out of their super shyness.",
+    "se": [
+     2,
+     11
+    ]
+   },
+   "nicknamesandshyness": {
+    "title": "Nicknames and Shyness",
+    "desc": "Tired of everyone having a cool nickname but him, Ned tries to create a nickname and get it to stick. / Ned and Moze team up to help the Oboe Twins break out of their super shyness.",
+    "se": [
+     2,
+     11
+    ]
+   },
+   "guidetoaskingsomeoneoutandrecycling": {
+    "title": "Asking Someone Out & Recycling",
+    "desc": "Ned sends out \"ambassadors\" to find out if Suzie Crabgrass will go on a date with him. Cookie helps Dr. Xavier get a date with Gordy. / Ned, Moze, Cookie, and entire school body compete to collect the most recyclables to win a new Mountain bike.",
+    "se": [
+     2,
+     12
+    ]
+   },
+   "askingsomeoneoutandrecycling": {
+    "title": "Asking Someone Out & Recycling",
+    "desc": "Ned sends out \"ambassadors\" to find out if Suzie Crabgrass will go on a date with him. Cookie helps Dr. Xavier get a date with Gordy. / Ned, Moze, Cookie, and entire school body compete to collect the most recyclables to win a new Mountain bike.",
+    "se": [
+     2,
+     12
+    ]
+   },
+   "guidetoaprilfoolsdayandexcuses": {
+    "title": "April Fools Day & Excuses",
+    "desc": "Ned, Cookie, and Gordy team up to fool the king of April Fooling: Vice Principal Crubbs. / When a dog actually eats Ned's homework, nobody believes his excuse.",
+    "se": [
+     2,
+     13
+    ]
+   },
+   "aprilfoolsdayandexcuses": {
+    "title": "April Fools Day & Excuses",
+    "desc": "Ned, Cookie, and Gordy team up to fool the king of April Fooling: Vice Principal Crubbs. / When a dog actually eats Ned's homework, nobody believes his excuse.",
+    "se": [
+     2,
+     13
+    ]
+   },
+   "secretsandschoolcarwash": {
+    "title": "Secrets & School Car Wash",
+    "desc": "Ned and all the boys compete against Moze and all girls in a super soaking Polk fundraiser and the winner decides how the money will be spent. / Ned and Cookie see Loomer kissing Missy but are warned not to tell Suzie.",
+    "se": [
+     2,
+     14
+    ]
+   },
+   "guidetosecretsandschoolcarwash": {
+    "title": "Secrets & School Car Wash",
+    "desc": "Ned and all the boys compete against Moze and all girls in a super soaking Polk fundraiser and the winner decides how the money will be spent. / Ned and Cookie see Loomer kissing Missy but are warned not to tell Suzie.",
+    "se": [
+     2,
+     14
+    ]
+   },
+   "spiritweekandclothes": {
+    "title": "Spirit Week & Clothes",
+    "desc": "Ned gets in an all out battle with Martin Qwerly for Spirit Week King. / Ned and Moze get tickets from Missy's newly formed fashion police. Cookie creates a uni-sex school uniform that will end fashion as we know it.",
+    "se": [
+     2,
+     15
+    ]
+   },
+   "guidetospiritweekandclothes": {
+    "title": "Spirit Week & Clothes",
+    "desc": "Ned gets in an all out battle with Martin Qwerly for Spirit Week King. / Ned and Moze get tickets from Missy's newly formed fashion police. Cookie creates a uni-sex school uniform that will end fashion as we know it.",
+    "se": [
+     2,
+     15
+    ]
+   },
+   "yearbookandcareerweek": {
+    "title": "Yearbook & Career Week",
+    "desc": "Ned tries to win \"Best Smile\" in order to be next to Suzie Crabgrass in the yearbook forever. / Vice Principal Crubbs wants Ned to pursue a career in education, but Ned wants to be anything but.",
+    "se": [
+     2,
+     16
+    ]
+   },
+   "guidetoyearbookandcareerweek": {
+    "title": "Yearbook & Career Week",
+    "desc": "Ned tries to win \"Best Smile\" in order to be next to Suzie Crabgrass in the yearbook forever. / Vice Principal Crubbs wants Ned to pursue a career in education, but Ned wants to be anything but.",
+    "se": [
+     2,
+     16
+    ]
+   },
+   "sciencefairandstudyhall": {
+    "title": "Science Fair & Study Hall",
+    "desc": "Ned, with Moze's help, tries to disprove Sweeney's scientific theory that Ned can never win a ribbon. / While Ned actually uses study hall to \"study\" for an important test, Cookie tries to sneak out to meet Vanessa.",
+    "se": [
+     2,
+     17
+    ]
+   },
+   "guidetosciencefairandstudyhall": {
+    "title": "Science Fair & Study Hall",
+    "desc": "Ned, with Moze's help, tries to disprove Sweeney's scientific theory that Ned can never win a ribbon. / While Ned actually uses study hall to \"study\" for an important test, Cookie tries to sneak out to meet Vanessa.",
+    "se": [
+     2,
+     17
+    ]
+   },
+   "guidetomusicclassandclassclown": {
+    "title": "Music Class & Class Clown",
+    "desc": "Ned and Cookie try to survive the boredom and tedium of learning an instrument in Music Instruction class while Moze gets Mozart music stuck in her head and can't get it out. / The class clown moves out of town, so the teachers pile on quizzes and homework; Ned and Cookie audition to replace him, while Moze finds a student who's only funny around her.",
+    "se": [
+     2,
+     18
+    ]
+   },
+   "musicclassandclassclown": {
+    "title": "Music Class & Class Clown",
+    "desc": "Ned and Cookie try to survive the boredom and tedium of learning an instrument in Music Instruction class while Moze gets Mozart music stuck in her head and can't get it out. / The class clown moves out of town, so the teachers pile on quizzes and homework; Ned and Cookie audition to replace him, while Moze finds a student who's only funny around her.",
+    "se": [
+     2,
+     18
+    ]
+   },
+   "guidetofailingandtutors": {
+    "title": "Failing & Tutors",
+    "desc": "Ned tries to become a top notch student to get into the 8th Grade. / Unless Ned can find a good tutor, he will go to Summer School.",
+    "se": [
+     2,
+     19
+    ]
+   },
+   "failingandtutors": {
+    "title": "Failing & Tutors",
+    "desc": "Ned tries to become a top notch student to get into the 8th Grade. / Unless Ned can find a good tutor, he will go to Summer School.",
+    "se": [
+     2,
+     19
+    ]
+   },
+   "guidetodoubledatingandthelastday": {
+    "title": "Double Dating & the Last Day",
+    "desc": "For the final dance of the school year, Ned and Suzie double date with Moze and hunk Jock Bitterman. / Ned and Moze try to figure the best way to tell Suzie about \"the kiss\".",
+    "se": [
+     2,
+     20
+    ]
+   },
+   "doubledatingandthelastday": {
+    "title": "Double Dating & the Last Day",
+    "desc": "For the final dance of the school year, Ned and Suzie double date with Moze and hunk Jock Bitterman. / Ned and Moze try to figure the best way to tell Suzie about \"the kiss\".",
+    "se": [
+     2,
+     20
+    ]
+   },
+   "guidetoanewgradeanddodgeball": {
+    "title": "New Grade & Dodgeball",
+    "desc": "Ned becomes the new class bully. / Ned must battle Loomer in dodgeball.",
+    "se": [
+     3,
+     1
+    ]
+   },
+   "guidetonewgradeanddodgeball": {
+    "title": "New Grade & Dodgeball",
+    "desc": "Ned becomes the new class bully. / Ned must battle Loomer in dodgeball.",
+    "se": [
+     3,
+     1
+    ]
+   },
+   "newgradeanddodgeball": {
+    "title": "New Grade & Dodgeball",
+    "desc": "Ned becomes the new class bully. / Ned must battle Loomer in dodgeball.",
+    "se": [
+     3,
+     1
+    ]
+   },
+   "anewgradeanddodgeball": {
+    "title": "New Grade & Dodgeball",
+    "desc": "Ned becomes the new class bully. / Ned must battle Loomer in dodgeball.",
+    "se": [
+     3,
+     1
+    ]
+   },
+   "readingandprincipals": {
+    "title": "Reading & Principals",
+    "desc": "Ned tries ways to avoid his reading assignments. Moze starts a girls-only book club that Cookie desperately wants to be in it. / Principal Pal is retiring. It's up to Ned, Moze and Cookie to find a new replace, or VP Crubbs will get the job.",
+    "se": [
+     3,
+     2
+    ]
+   },
+   "guidetoreadingandprincipals": {
+    "title": "Reading & Principals",
+    "desc": "Ned tries ways to avoid his reading assignments. Moze starts a girls-only book club that Cookie desperately wants to be in it. / Principal Pal is retiring. It's up to Ned, Moze and Cookie to find a new replace, or VP Crubbs will get the job.",
+    "se": [
+     3,
+     2
+    ]
+   },
+   "guidetohalloweenandvampireswerewolvesghostsandzombies": {
+    "title": "Halloween & Vampires, Werewolves, Ghosts and Zombies",
+    "desc": "Ned, Moze and Cookie sorta, kinda, accidentally kill Principal Pal. / It's the spookiest Ned's ever. Ned is a vampire, Moze is a ghost and Cookie is a werewolf.",
+    "se": [
+     3,
+     3
+    ]
+   },
+   "halloweenandvampireswerewolvesghostsandzombies": {
+    "title": "Halloween & Vampires, Werewolves, Ghosts and Zombies",
+    "desc": "Ned, Moze and Cookie sorta, kinda, accidentally kill Principal Pal. / It's the spookiest Ned's ever. Ned is a vampire, Moze is a ghost and Cookie is a werewolf.",
+    "se": [
+     3,
+     3
+    ]
+   },
+   "halloweenandvampiresghostswerewolvesandzombies": {
+    "title": "Halloween & Vampires, Werewolves, Ghosts and Zombies",
+    "desc": "Ned, Moze and Cookie sorta, kinda, accidentally kill Principal Pal. / It's the spookiest Ned's ever. Ned is a vampire, Moze is a ghost and Cookie is a werewolf.",
+    "se": [
+     3,
+     3
+    ]
+   },
+   "guidetohalloweenandvampiresghostswerewolvesandzombies": {
+    "title": "Halloween & Vampires, Werewolves, Ghosts and Zombies",
+    "desc": "Ned, Moze and Cookie sorta, kinda, accidentally kill Principal Pal. / It's the spookiest Ned's ever. Ned is a vampire, Moze is a ghost and Cookie is a werewolf.",
+    "se": [
+     3,
+     3
+    ]
+   },
+   "guidetopopularityandstressinout": {
+    "title": "Popularity & Stressin' Out",
+    "desc": "Ned and Cookie try everything to become more popular. / Ned is stressed because Suzie has a new boyfriend.",
+    "se": [
+     3,
+     4
+    ]
+   },
+   "popularityandstressinout": {
+    "title": "Popularity & Stressin' Out",
+    "desc": "Ned and Cookie try everything to become more popular. / Ned is stressed because Suzie has a new boyfriend.",
+    "se": [
+     3,
+     4
+    ]
+   },
+   "guidetoartclassandlostandfound": {
+    "title": "Art Class & Lost and Found",
+    "desc": "Ned accidentally draws a picture of a naked lady. / Ned and Mose battle over a pair of expensive sneakers they spot in the Lost & Found.",
+    "se": [
+     3,
+     5
+    ]
+   },
+   "artclassandlostandfound": {
+    "title": "Art Class & Lost and Found",
+    "desc": "Ned accidentally draws a picture of a naked lady. / Ned and Mose battle over a pair of expensive sneakers they spot in the Lost & Found.",
+    "se": [
+     3,
+     5
+    ]
+   },
+   "socialstudiesandembarrassment": {
+    "title": "Social Studies & Embarrassment",
+    "desc": "Ned picks Suzie as his Social Studies partner and Moze is jealous. Cookie is stuck teaming up with crazy Evelyn. / Ned is embarrassed after he farts in class. Moze is too embarrassed to talk to her new crush.",
+    "se": [
+     3,
+     6
+    ]
+   },
+   "guidetosocialstudiesandembarrassment": {
+    "title": "Social Studies & Embarrassment",
+    "desc": "Ned picks Suzie as his Social Studies partner and Moze is jealous. Cookie is stuck teaming up with crazy Evelyn. / Ned is embarrassed after he farts in class. Moze is too embarrassed to talk to her new crush.",
+    "se": [
+     3,
+     6
+    ]
+   },
+   "thebusandbadhairdays": {
+    "title": "The Bus & Bad Hair Days",
+    "desc": "Ned has to get to school before Suzie finds an embarrassing love note. Moze tries to sit next to her new crush, Faymen. Cookie misses the bus. / Ned tries to sneak out of school to get a hair cut.",
+    "se": [
+     3,
+     7
+    ]
+   },
+   "guidetothebusandbadhairdays": {
+    "title": "The Bus & Bad Hair Days",
+    "desc": "Ned has to get to school before Suzie finds an embarrassing love note. Moze tries to sit next to her new crush, Faymen. Cookie misses the bus. / Ned tries to sneak out of school to get a hair cut.",
+    "se": [
+     3,
+     7
+    ]
+   },
+   "dismissalandtheschoolplay": {
+    "title": "Dismissal & School Plays",
+    "desc": "Suzie moves into Ned's locker. Cookie accidentally kisses Evelyn. / Ned tries to stop Suzie from kissing another boy. Moze tries to stop Ned from ruining the play and Cookie tries anything to get on stage.",
+    "se": [
+     3,
+     8
+    ]
+   },
+   "guidetodismissalandschoolplays": {
+    "title": "Dismissal & School Plays",
+    "desc": "Suzie moves into Ned's locker. Cookie accidentally kisses Evelyn. / Ned tries to stop Suzie from kissing another boy. Moze tries to stop Ned from ruining the play and Cookie tries anything to get on stage.",
+    "se": [
+     3,
+     8
+    ]
+   },
+   "dismissalandschoolplays": {
+    "title": "Dismissal & School Plays",
+    "desc": "Suzie moves into Ned's locker. Cookie accidentally kisses Evelyn. / Ned tries to stop Suzie from kissing another boy. Moze tries to stop Ned from ruining the play and Cookie tries anything to get on stage.",
+    "se": [
+     3,
+     8
+    ]
+   },
+   "guidetodismissalandtheschoolplay": {
+    "title": "Dismissal & School Plays",
+    "desc": "Suzie moves into Ned's locker. Cookie accidentally kisses Evelyn. / Ned tries to stop Suzie from kissing another boy. Moze tries to stop Ned from ruining the play and Cookie tries anything to get on stage.",
+    "se": [
+     3,
+     8
+    ]
+   },
+   "guidetorevengeandschoolrecords": {
+    "title": "Revenge & School Records",
+    "desc": "Ned becomes \"The Revenger!\" Moze tries stop a new team mate from ruining the volleyball team. / Ned finds out his bad \"permanent record\" will follow him to high school.",
+    "se": [
+     3,
+     9
+    ]
+   },
+   "revengeandschoolrecords": {
+    "title": "Revenge & School Records",
+    "desc": "Ned becomes \"The Revenger!\" Moze tries stop a new team mate from ruining the volleyball team. / Ned finds out his bad \"permanent record\" will follow him to high school.",
+    "se": [
+     3,
+     9
+    ]
+   },
+   "hallwaysandfriendsmoving": {
+    "title": "Hallways & Friends Moving",
+    "desc": "Ned becomes Hall Monitor. Moze tries to spend time with Faymen and Cookie creates a Hallway Traffic Report. / Ned and Moze find out Faymen is moving away.",
+    "se": [
+     3,
+     10
+    ]
+   },
+   "guidetohallwaysandfriendsmoving": {
+    "title": "Hallways & Friends Moving",
+    "desc": "Ned becomes Hall Monitor. Moze tries to spend time with Faymen and Cookie creates a Hallway Traffic Report. / Ned and Moze find out Faymen is moving away.",
+    "se": [
+     3,
+     10
+    ]
+   },
+   "guidetoboysandgirls": {
+    "title": "Boys & Girls",
+    "desc": "Ned's bummed Suzie moved away and stops writing the Guide and Cookie tries to cheer him up. Moze teaches nerdy girls about boys. / Ned tries to find a new girlfriend with Moze's help and Cookie goes undercover dressed as girl.",
+    "se": [
+     3,
+     11
+    ]
+   },
+   "boysandgirls": {
+    "title": "Boys & Girls",
+    "desc": "Ned's bummed Suzie moved away and stops writing the Guide and Cookie tries to cheer him up. Moze teaches nerdy girls about boys. / Ned tries to find a new girlfriend with Moze's help and Cookie goes undercover dressed as girl.",
+    "se": [
+     3,
+     11
+    ]
+   },
+   "cellphonesandwoodshop": {
+    "title": "Cellphones & Woodshop",
+    "desc": "Ned messes up his relationship with Suzie after he calls her. Cookie tries to win a car on a radio contest. / Ned thinks he may like Moze. Moze works on a secret project while Cookie battles an evil power saw.",
+    "se": [
+     3,
+     12
+    ]
+   },
+   "guidetocellphonesandwoodshop": {
+    "title": "Cellphones & Woodshop",
+    "desc": "Ned messes up his relationship with Suzie after he calls her. Cookie tries to win a car on a radio contest. / Ned thinks he may like Moze. Moze works on a secret project while Cookie battles an evil power saw.",
+    "se": [
+     3,
+     12
+    ]
+   },
+   "guidetovolunteeringandthelibrary": {
+    "title": "Volunteering & the Library",
+    "desc": "Ned volunteers at a nursing home. Moze and Loomer try to fix up the school. Cookie works at the school store with Evelyn. / Ned and Cookie try and bust Loomer and his book stealing ring.",
+    "se": [
+     3,
+     13
+    ]
+   },
+   "guidetothelibraryandvolunteering": {
+    "title": "Volunteering & the Library",
+    "desc": "Ned volunteers at a nursing home. Moze and Loomer try to fix up the school. Cookie works at the school store with Evelyn. / Ned and Cookie try and bust Loomer and his book stealing ring.",
+    "se": [
+     3,
+     13
+    ]
+   },
+   "volunteeringandthelibrary": {
+    "title": "Volunteering & the Library",
+    "desc": "Ned volunteers at a nursing home. Moze and Loomer try to fix up the school. Cookie works at the school store with Evelyn. / Ned and Cookie try and bust Loomer and his book stealing ring.",
+    "se": [
+     3,
+     13
+    ]
+   },
+   "thelibraryandvolunteering": {
+    "title": "Volunteering & the Library",
+    "desc": "Ned volunteers at a nursing home. Moze and Loomer try to fix up the school. Cookie works at the school store with Evelyn. / Ned and Cookie try and bust Loomer and his book stealing ring.",
+    "se": [
+     3,
+     13
+    ]
+   },
+   "guidetogettingorganizedandextracredit": {
+    "title": "Getting Organized & Extra Credit",
+    "desc": "Ned needs to get organized while Moze and Cookie organize a protest against Crubbs to get their favorite snack back. / Ned tries to use the same extra credit project for four subjects. Also, Moze wants the best extra credit volcano project ever and Cookie's got his dad's credit card.",
+    "se": [
+     3,
+     14
+    ]
+   },
+   "gettingorganizedandextracredit": {
+    "title": "Getting Organized & Extra Credit",
+    "desc": "Ned needs to get organized while Moze and Cookie organize a protest against Crubbs to get their favorite snack back. / Ned tries to use the same extra credit project for four subjects. Also, Moze wants the best extra credit volcano project ever and Cookie's got his dad's credit card.",
+    "se": [
+     3,
+     14
+    ]
+   },
+   "fundraisingandcompetition": {
+    "title": "Fundraising & Competition",
+    "desc": "Ned and Cookie try to raise the money for the school but keep getting more in debt and Moze can't sell her last candy bar. / Ned is in a major Social Studies class competition. Moze thinks she lost her competitive edge.",
+    "se": [
+     3,
+     15
+    ]
+   },
+   "guidetofundraisingandcompetition": {
+    "title": "Fundraising & Competition",
+    "desc": "Ned and Cookie try to raise the money for the school but keep getting more in debt and Moze can't sell her last candy bar. / Ned is in a major Social Studies class competition. Moze thinks she lost her competitive edge.",
+    "se": [
+     3,
+     15
+    ]
+   },
+   "guidetomakingnewfriendsandpositivesandnegatives": {
+    "title": "Making New Friends & Positives and Negatives",
+    "desc": "Ned is forced by Moze to make friends with Faymen; Moze tries to make a new girl friend; Cookie befriends the Weasel, much to Gordy's disapproval. / Ned practices what he has learned in science class about positives and negatives by trying to romantically fix up two negative kids whom he thinks are alike.",
+    "se": [
+     3,
+     16
+    ]
+   },
+   "makingnewfriendsandpositivesandnegatives": {
+    "title": "Making New Friends & Positives and Negatives",
+    "desc": "Ned is forced by Moze to make friends with Faymen; Moze tries to make a new girl friend; Cookie befriends the Weasel, much to Gordy's disapproval. / Ned practices what he has learned in science class about positives and negatives by trying to romantically fix up two negative kids whom he thinks are alike.",
+    "se": [
+     3,
+     16
+    ]
+   },
+   "guidetomoneyandparties": {
+    "title": "Money & Parties",
+    "desc": "Ned, Moze and Cookie try to raise money to go to a rock concert. / Ned takes Missy to a party and tries to dump her when Suzie arrives. Moze tries to kiss Ned and Cookie sneaks into the party dressed as girl.",
+    "se": [
+     3,
+     17
+    ]
+   },
+   "moneyandparties": {
+    "title": "Money & Parties",
+    "desc": "Ned, Moze and Cookie try to raise money to go to a rock concert. / Ned takes Missy to a party and tries to dump her when Suzie arrives. Moze tries to kiss Ned and Cookie sneaks into the party dressed as girl.",
+    "se": [
+     3,
+     17
+    ]
+   },
+   "guidetospringfeverandschoolnewspaper": {
+    "title": "Spring Fever & the School Newspaper",
+    "desc": "Ned gets Spring Fever and tries to break out of school. / Ned and Moze try to get a juicy news story as they investigate a school scandal.",
+    "se": [
+     3,
+     18
+    ]
+   },
+   "springfeverandschoolnewspaper": {
+    "title": "Spring Fever & the School Newspaper",
+    "desc": "Ned gets Spring Fever and tries to break out of school. / Ned and Moze try to get a juicy news story as they investigate a school scandal.",
+    "se": [
+     3,
+     18
+    ]
+   },
+   "springfeverandtheschoolnewspaper": {
+    "title": "Spring Fever & the School Newspaper",
+    "desc": "Ned gets Spring Fever and tries to break out of school. / Ned and Moze try to get a juicy news story as they investigate a school scandal.",
+    "se": [
+     3,
+     18
+    ]
+   },
+   "guidetospringfeverandtheschoolnewspaper": {
+    "title": "Spring Fever & the School Newspaper",
+    "desc": "Ned gets Spring Fever and tries to break out of school. / Ned and Moze try to get a juicy news story as they investigate a school scandal.",
+    "se": [
+     3,
+     18
+    ]
+   },
+   "healthandjealousy": {
+    "title": "Health & Jealousy",
+    "desc": "Ned gets an itch he can't scratch. Moze steals the gross CPR doll so she can clean it up. / Ned and Moze pretend to date to get a jealous Missy out of Ned's hair.",
+    "se": [
+     3,
+     19
+    ]
+   },
+   "guidetohealthandjealousy": {
+    "title": "Health & Jealousy",
+    "desc": "Ned gets an itch he can't scratch. Moze steals the gross CPR doll so she can clean it up. / Ned and Moze pretend to date to get a jealous Missy out of Ned's hair.",
+    "se": [
+     3,
+     19
+    ]
+   },
+   "guidetotestsandwhenyoulikesomeonewhoisgoingoutwithsomeoneelse": {
+    "title": "Tests and When You Like Someone Who Is Seeing Someone Else",
+    "desc": "Ned becomes a geek in order to pass three big tests given on the same day. / Ned realizes he likes Moze. Moze finally decides between Ned and Faymen.",
+    "se": [
+     3,
+     20
+    ]
+   },
+   "testsandwhenyoulikesomeonewhoisseeingsomeoneelse": {
+    "title": "Tests and When You Like Someone Who Is Seeing Someone Else",
+    "desc": "Ned becomes a geek in order to pass three big tests given on the same day. / Ned realizes he likes Moze. Moze finally decides between Ned and Faymen.",
+    "se": [
+     3,
+     20
+    ]
+   },
+   "testsandwhenyoulikesomeonewhoisgoingoutwithsomeoneelse": {
+    "title": "Tests and When You Like Someone Who Is Seeing Someone Else",
+    "desc": "Ned becomes a geek in order to pass three big tests given on the same day. / Ned realizes he likes Moze. Moze finally decides between Ned and Faymen.",
+    "se": [
+     3,
+     20
+    ]
+   },
+   "guidetotestsandwhenyoulikesomeonewhoisseeingsomeoneelse": {
+    "title": "Tests and When You Like Someone Who Is Seeing Someone Else",
+    "desc": "Ned becomes a geek in order to pass three big tests given on the same day. / Ned realizes he likes Moze. Moze finally decides between Ned and Faymen.",
+    "se": [
+     3,
+     20
+    ]
+   },
+   "guidetofieldtripspermissionslipssignsandweasels": {
+    "title": "Field Trips, Permission Slips, Signs and Weasels",
+    "desc": "Ned's Declassified is busting out of school and going on a Field Trip. Ned just wants to hang with the girl of his dreams. The only problem is he doesn't know if the girl is Suzie or Moze.",
+    "se": [
+     3,
+     21
+    ]
+   },
+   "fieldtripspermissionslipssignsandweasels": {
+    "title": "Field Trips, Permission Slips, Signs and Weasels",
+    "desc": "Ned's Declassified is busting out of school and going on a Field Trip. Ned just wants to hang with the girl of his dreams. The only problem is he doesn't know if the girl is Suzie or Moze.",
+    "se": [
+     3,
+     21
+    ]
+   }
+  }
  }
 }
