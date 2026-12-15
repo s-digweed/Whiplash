@@ -6932,10 +6932,8 @@ CLOSING: 3 big blokes try to get Amanda to eat clams.</desc>
   </programme>
   <programme start="20261215180500 -0500" stop="20261215183000 -0500" channel="fizz">
     <title lang="en">Ned's Declassified School Survival Guide</title>
-    <sub-title lang="en">Guide to: Yearbook &amp; Career Week</sub-title>
-    <desc lang="en">Yearbook: Ned tries to win “Best Smile” in order to be next to Suzie Crabgrass in the yearbook forever. Cookie tries hacks into the yearbook and makes some changes.
-
-Career Week: Vice Principal Crubbs wants Ned to pursue a career in education, but Ned isn't interested. Cookie decides he wants to be a sports agent and signs Moze as his client.</desc>
+    <sub-title lang="en">Yearbook &amp; Career Week</sub-title>
+    <desc lang="en">Ned tries to win "Best Smile" in order to be next to Suzie Crabgrass in the yearbook forever. / Vice Principal Crubbs wants Ned to pursue a career in education, but Ned wants to be anything but.</desc>
     <episode-num system="onscreen">S02 E16</episode-num>
     <episode-num system="xmltv_ns">1.15.</episode-num>
   </programme>
@@ -7326,12 +7324,10 @@ Guest appearance: Scott Menville as Slingshot/Prometheus Five.</desc>
   </programme>
   <programme start="20261216180500 -0500" stop="20261216183000 -0500" channel="fizz">
     <title lang="en">Ned's Declassified School Survival Guide</title>
-    <sub-title lang="en">Guide to: Music Class &amp; Class Clown</sub-title>
-    <desc lang="en">Music Class: Ned and Cookie try to survive the boredom and tedium of learning an instrument in Music Instruction class while Moze gets Mozart music stuck in her head in Music Appreciation and can't get it out.
-
-Class Clown: When the Class Clown moves to Cleveland, Ned, Cookie, and Moze do an all out search for a new clown before things get to depressing at Polk. But everyone who tries gets in trouble with Crubbs.</desc>
-    <episode-num system="onscreen">S02 E17</episode-num>
-    <episode-num system="xmltv_ns">1.16.</episode-num>
+    <sub-title lang="en">Music Class &amp; Class Clown</sub-title>
+    <desc lang="en">Ned and Cookie try to survive the boredom and tedium of learning an instrument in Music Instruction class while Moze gets Mozart music stuck in her head and can't get it out. / The class clown moves out of town, so the teachers pile on quizzes and homework; Ned and Cookie audition to replace him, while Moze finds a student who's only funny around her.</desc>
+    <episode-num system="onscreen">S02 E18</episode-num>
+    <episode-num system="xmltv_ns">1.17.</episode-num>
   </programme>
   <programme start="20261216183000 -0500" stop="20261216185500 -0500" channel="fizz">
     <title lang="en">Boy Meets World</title>
@@ -7720,12 +7716,10 @@ Guest appearance: Jim Cummings as The Being.</desc>
   </programme>
   <programme start="20261217180500 -0500" stop="20261217183000 -0500" channel="fizz">
     <title lang="en">Ned's Declassified School Survival Guide</title>
-    <sub-title lang="en">Guide to: Failing &amp; Tutors</sub-title>
-    <desc lang="en">Failing: Ned is warned that he must ace all his final exams or he might stay back a grade. Moze gets her first "F" ever and panics, doing everything she can to plan more study time, including quitting volleyball and not wahing her hair. Cookie tries to fail tests on purpose to avoid advancing to High School.
-
-Tutors: Ned has to find a tutor in order to avoid summer school. Moze gets into some tutor trouble by having a bunch of sixth graders fall in love with her. Cookie is paired up with the nastiest "tooter" of all for his final Social Studies project.</desc>
-    <episode-num system="onscreen">S02 E18</episode-num>
-    <episode-num system="xmltv_ns">1.17.</episode-num>
+    <sub-title lang="en">Failing &amp; Tutors</sub-title>
+    <desc lang="en">Ned tries to become a top notch student to get into the 8th Grade. / Unless Ned can find a good tutor, he will go to Summer School.</desc>
+    <episode-num system="onscreen">S02 E19</episode-num>
+    <episode-num system="xmltv_ns">1.18.</episode-num>
   </programme>
   <programme start="20261217183000 -0500" stop="20261217185500 -0500" channel="fizz">
     <title lang="en">Boy Meets World</title>
