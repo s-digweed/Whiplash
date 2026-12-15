@@ -7103,365 +7103,6 @@ Subtitle: Mare in the Moon.</desc>
   <programme start="20261219000000 +0100" stop="20261220000000 +0100" channel="whiplashzenith">
     <title>La télé qui ne fait pas télé (mais un peu quand même avec ces rediffs)</title>
   </programme>
-  <programme start="20261213231000 -0500" stop="20261213233500 -0500" channel="eel-channel">
-    <title lang="en">The Andy Milonakis Show</title>
-    <sub-title lang="en">Fat Joe</sub-title>
-    <desc lang="en">Fat Joe plays battle ships with Andy.</desc>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-  </programme>
-  <programme start="20261213233500 -0500" stop="20261214000000 -0500" channel="eel-channel">
-    <title lang="en">Modern Toss</title>
-    <desc lang="en">Alan makes last-minute alterations to a couple's wedding-day plans; the Drive-by Abuser heaps some on a pair of lovers.</desc>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261214000000 -0500" stop="20261214002500 -0500" channel="eel-channel">
-    <title lang="en">South Park</title>
-    <sub-title lang="en">The Snuke</sub-title>
-    <desc lang="en">The citizens of South Park are gearing up for the arrival of Hillary Clinton for a big campaign rally. Meanwhile, Cartman suspects that a new Muslim student is involved in a possible terrorist attack. Every minute counts for Cartman as he uses his own interrogation methods on his suspect. But could the plan to target Clinton be just the tip of the iceberg?</desc>
-    <episode-num system="onscreen">S11 E04</episode-num>
-    <episode-num system="xmltv_ns">10.3.</episode-num>
-  </programme>
-  <programme start="20261214002500 -0500" stop="20261214005000 -0500" channel="eel-channel">
-    <title lang="en">South Park</title>
-    <sub-title lang="en">Fantastic Easter Special</sub-title>
-    <desc lang="en">Stan wants to know the real reason kids have to decorate eggs for Easter, and what, if anything eggs and bunnies have to do with Jesus dying for his sins. To get to the bottom of it, Kyle and Stan get wrapped up in a bizarre society that guards a legendary secret.</desc>
-    <episode-num system="onscreen">S11 E05</episode-num>
-    <episode-num system="xmltv_ns">10.4.</episode-num>
-  </programme>
-  <programme start="20261214005000 -0500" stop="20261214011500 -0500" channel="eel-channel">
-    <title lang="en">The Boondocks</title>
-    <sub-title lang="en">The Trial of Robert Kelly</sub-title>
-    <desc lang="en">When the trial of R&amp;B star R. Kelly comes to town and Tom Dubois is the ADA, Huey and Riley are on opposing sides of the hot-button "underage peeing" issue. Meanwhile, Granddad and Uncle Ruckus argue about white people during a game of checkers.</desc>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261214011500 -0500" stop="20261214013000 -0500" channel="eel-channel">
-    <title lang="en">Beavis and Butt-Head</title>
-    <sub-title lang="en">The Pipe of Doom</sub-title>
-    <desc lang="en">Beavis and Butthead are exploring a construction site, when Butthead starts to crawl inside of pipe and gets stuck.</desc>
-    <episode-num system="onscreen">S04 E22</episode-num>
-    <episode-num system="xmltv_ns">3.21.</episode-num>
-  </programme>
-  <programme start="20261214013000 -0500" stop="20261214014500 -0500" channel="eel-channel">
-    <title lang="en">Beavis and Butt-Head</title>
-    <sub-title lang="en">Walking Erect</sub-title>
-    <desc lang="en">Beavis and Butt-Head visit the local zoo and cause a panic.</desc>
-    <episode-num system="onscreen">S05 E10</episode-num>
-    <episode-num system="xmltv_ns">4.9.</episode-num>
-  </programme>
-  <programme start="20261214014500 -0500" stop="20261214020000 -0500" channel="eel-channel">
-    <title lang="en">Aqua Teen Hunger Force</title>
-    <sub-title lang="en">Intervention</sub-title>
-    <desc lang="en">Carl must face the consequences of his drinking.</desc>
-    <episode-num system="onscreen">S08 E03</episode-num>
-    <episode-num system="xmltv_ns">7.2.</episode-num>
-  </programme>
-  <programme start="20261214020000 -0500" stop="20261214021500 -0500" channel="eel-channel">
-    <title lang="en">Aqua Teen Hunger Force</title>
-    <sub-title lang="en">Freedom Cobra</sub-title>
-    <desc lang="en">Master Shake gets a tattoo that is alive and controls him.</desc>
-    <episode-num system="onscreen">S08 E04</episode-num>
-    <episode-num system="xmltv_ns">7.3.</episode-num>
-  </programme>
-  <programme start="20261214021500 -0500" stop="20261214024000 -0500" channel="eel-channel">
-    <title lang="en">Squidbillies</title>
-    <sub-title lang="en">Thou Shale Not Drill</sub-title>
-    <desc lang="en">The squids debate fracture mining.</desc>
-    <episode-num system="onscreen">S08 E07</episode-num>
-    <episode-num system="xmltv_ns">7.6.</episode-num>
-  </programme>
-  <programme start="20261214024000 -0500" stop="20261214025500 -0500" channel="eel-channel">
-    <title lang="en">Squidbillies</title>
-    <sub-title lang="en">The Squid Stays in the Picture</sub-title>
-    <desc lang="en">Early is taken in by liberal Hollywood.</desc>
-    <episode-num system="onscreen">S08 E08</episode-num>
-    <episode-num system="xmltv_ns">7.7.</episode-num>
-  </programme>
-  <programme start="20261214025500 -0500" stop="20261214031000 -0500" channel="eel-channel">
-    <title lang="en">Space Ghost Coast to Coast</title>
-    <sub-title lang="en">Punch</sub-title>
-    <desc lang="en">Space Ghost finds himself making his interview with The Jerky Boys extremly awkward when he accidentally insults them and tries to change the subject by saying "Punch" multiple time to prove it loses all it's meaning when repeated.</desc>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-  </programme>
-  <programme start="20261214031000 -0500" stop="20261214032500 -0500" channel="eel-channel">
-    <title lang="en">Space Ghost Coast to Coast</title>
-    <sub-title lang="en">Story Book House</sub-title>
-    <desc lang="en">Kirk the Storyteller and Carl the Cartoonist offer Space Ghost viewers, through Carl's drawings and Kirk's narration, "exciting" versions of classic Space Ghost: Coast 2 Coast adventures.</desc>
-    <episode-num system="onscreen">S02 E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-  </programme>
-  <programme start="20261214032500 -0500" stop="20261214034000 -0500" channel="eel-channel">
-    <title lang="en">Xavier Renegade Angel</title>
-    <sub-title lang="en">What Life D-D-Doth</sub-title>
-    <desc lang="en">When Burbury, Connecticut is infected with a strange virus, Xavier must use his healing powers to save the town from an evil computer.</desc>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261214034000 -0500" stop="20261214035500 -0500" channel="eel-channel">
-    <title lang="en">Xavier Renegade Angel</title>
-    <sub-title lang="en">Chief Beef Loco</sub-title>
-    <desc lang="en">When a boy named Percy wishes he could impress the Loco's with his mascot outfit, he has Xavier pretend to be him in a costume. The Loco's decide to let Xavier lead them for a while and things get a bit out of hand.</desc>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261214035500 -0500" stop="20261214042000 -0500" channel="eel-channel">
-    <title lang="en">Malcolm in the Middle</title>
-    <sub-title lang="en">The Bots and the Bees</sub-title>
-    <desc lang="en">Malcolm and his Krelboyne classmates enlist the help of Hal for a school project, which involves a robot, and an enormous swarm of bees. Lois visits Francis at his school after he becomes injured and soon clashes with Spangler.</desc>
-    <episode-num system="onscreen">S01 E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-  </programme>
-  <programme start="20261214042000 -0500" stop="20261214044500 -0500" channel="eel-channel">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">Charlie Work</sub-title>
-    <desc lang="en">Charlie goes into overdrive when he's notified that the health inspector will be arriving that day. Meanwhile, the rest of the gang is trying to exploit a flaw in the air-miles reward system.</desc>
-    <episode-num system="onscreen">S10 E04</episode-num>
-    <episode-num system="xmltv_ns">9.3.</episode-num>
-  </programme>
-  <programme start="20261214044500 -0500" stop="20261214051000 -0500" channel="eel-channel">
-    <title lang="en">South Park</title>
-    <sub-title lang="en">Towelie</sub-title>
-    <desc lang="en">The boys get a new video game system and their plans for the next 38 hours is to play it! Untill they discover Towelie, a government secret, genetically engineered towel that gets his special powers from gettin' high. When the government steals Stan's new Game Sphere the boys will stop at nothing to get it back. Losing precious gaming time they find Towelie and begin the struggle of the century.</desc>
-    <episode-num system="onscreen">S05 E08</episode-num>
-    <episode-num system="xmltv_ns">4.7.</episode-num>
-  </programme>
-  <programme start="20261214051000 -0500" stop="20261214060000 -0500" channel="eel-channel">
-    <title lang="en">Nightwave</title>
-    <desc lang="en">The city's asleep and the signal goes molten.
-
-A neon loop of music videos: new drops, deep cuts, and signal-bent classics bleeding one into the next, strobing through the dark like a jukebox nobody can unplug.
-
-Lights low, voltage high.</desc>
-  </programme>
-  <programme start="20261214060000 -0500" stop="20261214062500 -0500" channel="eel-channel">
-    <title lang="en">1000 Ways to Die</title>
-    <sub-title lang="en">Waking Up Dead</sub-title>
-    <desc lang="en">An acupuncture patient misses the point; a construction worker takes a deadly bathroom break; a stowaway gets his ass-sets frozen; a nagging housewife blows her own fuse; and a cheating gambler gets squeezed.</desc>
-    <episode-num system="onscreen">S02 E09</episode-num>
-    <episode-num system="xmltv_ns">1.8.</episode-num>
-  </programme>
-  <programme start="20261214062500 -0500" stop="20261214065000 -0500" channel="eel-channel">
-    <title lang="en">1000 Ways to Die</title>
-    <sub-title lang="en">Death Bites!</sub-title>
-    <desc lang="en">A chubby chaser lands big; a frat boy suffers frat burn; a fiddler hits a sour note; an ex-con gets exterminated; a French maid dusts her boss; mobsters lose face; and a limp lover goes down hard.</desc>
-    <episode-num system="onscreen">S02 E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-  </programme>
-  <programme start="20261214065000 -0500" stop="20261214071500 -0500" channel="eel-channel">
-    <title lang="en">The Kids in the Hall</title>
-    <desc lang="en">Sketches: People: Bike Courier / Ricardo / Chargin' Ya / Atrium / People: Winnipeg Chick / Art Studio / People: Hopeless Romantic / Surrogate.</desc>
-    <episode-num system="onscreen">S04 E19</episode-num>
-    <episode-num system="xmltv_ns">3.18.</episode-num>
-  </programme>
-  <programme start="20261214071500 -0500" stop="20261214074000 -0500" channel="eel-channel">
-    <title lang="en">The Kids in the Hall</title>
-    <desc lang="en">Sketches: A Place to Die / Secretaries / A Place to Die 2 / Preacher / Weston / A Place to Die 3 / Teddy Bears' Picnic.</desc>
-    <episode-num system="onscreen">S01 E09</episode-num>
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-  </programme>
-  <programme start="20261214074000 -0500" stop="20261214080500 -0500" channel="eel-channel">
-    <title lang="en">Trailer Park Boys</title>
-    <sub-title lang="en">High Definition Piss Jugs</sub-title>
-    <desc lang="en">Sunnyvale is finally going to get some publicity for their new "Convenients Store" and Bubbles "KIttyland" as a TV reporter comes to Sunnyvale. Lahey goes to the dump and finds something surprising. Randy has a new fan.</desc>
-    <episode-num system="onscreen">S06 E03</episode-num>
-    <episode-num system="xmltv_ns">5.2.</episode-num>
-  </programme>
-  <programme start="20261214080500 -0500" stop="20261214083000 -0500" channel="eel-channel">
-    <title lang="en">Everybody Hates Chris</title>
-    <sub-title lang="en">Everybody Hates Mother's Day</sub-title>
-    <desc lang="en">When Chris attempts to buy Rochelle perfume as a Mother's Day gift, he discovers he cannot afford it and buys it from Risky. However, Rochelle breaks out in hives and takes Chris to the store she believes he bought it from. Meanwhile, Drew and Julius do a spot of spring cleaning and make an expensive find.</desc>
-    <episode-num system="onscreen">S03 E21</episode-num>
-    <episode-num system="xmltv_ns">2.20.</episode-num>
-  </programme>
-  <programme start="20261214083000 -0500" stop="20261214085500 -0500" channel="eel-channel">
-    <title lang="en">Everybody Hates Chris</title>
-    <sub-title lang="en">Everybody Hates Graduation</sub-title>
-    <desc lang="en">Chris is disappointed when he finds out that Greg will be going to a different high school next year. He tries to get the necessary grant money so he can afford to go to Greg's school. Rochelle volunteers Drew to be Tanya's dance partner in Swan Lake after her ballet partner gets hurt.</desc>
-    <episode-num system="onscreen">S03 E22</episode-num>
-    <episode-num system="xmltv_ns">2.21.</episode-num>
-  </programme>
-  <programme start="20261214085500 -0500" stop="20261214092000 -0500" channel="eel-channel">
-    <title lang="en">Home Improvement</title>
-    <sub-title lang="en">I Was a Teenage Taylor</sub-title>
-    <desc lang="en">It's a battle of halloween pranks. First Tim scares Al, then Brad and Randy scare Jill, then a strange man shows up at the door asking to see the basement. Jill, Tim and Wilson tell the boys that years ago a man named Clifford Warren was accused of killing his brother, but because of his mental problems he was put in an insane hospital. Little do the boys know that it's a halloween prank. They invite Al to help them pull a prank on their own, but Al and Wilson pull a prank on the Taylors.</desc>
-    <episode-num system="onscreen">S06 E07</episode-num>
-    <episode-num system="xmltv_ns">5.6.</episode-num>
-  </programme>
-  <programme start="20261214092000 -0500" stop="20261214094500 -0500" channel="eel-channel">
-    <title lang="en">Home Improvement</title>
-    <sub-title lang="en">Jill and Her Sisters</sub-title>
-    <desc lang="en">Jill's wild sisters visit to plan their parents' 50th anniversary.</desc>
-    <episode-num system="onscreen">S06 E08</episode-num>
-    <episode-num system="xmltv_ns">5.7.</episode-num>
-  </programme>
-  <programme start="20261214094500 -0500" stop="20261214101000 -0500" channel="eel-channel">
-    <title lang="en">Starcade</title>
-    <desc lang="en">Contestants answer questions about video games and then play featured arcade games in order to earn enough points to beat the opponents.</desc>
-    <episode-num system="onscreen">S01 E81</episode-num>
-    <episode-num system="xmltv_ns">0.80.</episode-num>
-  </programme>
-  <programme start="20261214101000 -0500" stop="20261214103500 -0500" channel="eel-channel">
-    <title lang="en">Starcade</title>
-    <desc lang="en">Contestants answer questions about video games and then play featured arcade games in order to earn enough points to beat the opponents.</desc>
-    <episode-num system="onscreen">S01 E40</episode-num>
-    <episode-num system="xmltv_ns">0.39.</episode-num>
-  </programme>
-  <programme start="20261214103500 -0500" stop="20261214110000 -0500" channel="eel-channel">
-    <title lang="en">In Living Color</title>
-    <sub-title lang="en">Anton In The People's Court</sub-title>
-    <desc lang="en">Sketches include: the homeless Anton defending himself in a people's court; a parody of rapper MC Hammer; Ted Turner's "colorized classic" version of "The Kid."</desc>
-    <episode-num system="onscreen">S01 E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-  </programme>
-  <programme start="20261214110000 -0500" stop="20261214112500 -0500" channel="eel-channel">
-    <title lang="en">In Living Color</title>
-    <sub-title lang="en">The Jackson Bunch</sub-title>
-    <desc lang="en">Sketches include: Environment Guy / Ice Poe / The Jackson Bunch / D.A.R.E / Sam And Samantha Kinison.</desc>
-    <episode-num system="onscreen">S03 E07</episode-num>
-    <episode-num system="xmltv_ns">2.6.</episode-num>
-  </programme>
-  <programme start="20261214112500 -0500" stop="20261214115000 -0500" channel="eel-channel">
-    <title lang="en">Kenny vs. Spenny</title>
-    <sub-title lang="en">Who Can Live in a Van the Longest?</sub-title>
-    <desc lang="en">The guys split the van front/rear, with the first to leave the van losing. Kenny equipped the back of the van with a television, stove and other equipment, while Spenny drove and stayed in the front seat. After several days, growing tired, Spenny agreed to switch places, secretly taking the keys with him. However, Kenny had made a duplicate key, planning to drive dangerously to make Spenny leave the van. Kenny's plan backfired as his electric equipment had drained the battery and the van could not be started or boosted.</desc>
-    <episode-num system="onscreen">S01 E25</episode-num>
-    <episode-num system="xmltv_ns">0.24.</episode-num>
-  </programme>
-  <programme start="20261214115000 -0500" stop="20261214121500 -0500" channel="eel-channel">
-    <title lang="en">Kenny vs. Spenny</title>
-    <sub-title lang="en">Who Can Lift More Weight with Their Genitals?</sub-title>
-    <desc lang="en">Qigong is the ancient contest of genital weightlifting. Spenny and Kenny stretch their genitals to the extreme. But, unfortunately, both guys have more to worry about than hernias.</desc>
-    <episode-num system="onscreen">S03 E06</episode-num>
-    <episode-num system="xmltv_ns">2.5.</episode-num>
-  </programme>
-  <programme start="20261214121500 -0500" stop="20261214141000 -0500" channel="eel-channel">
-    <title lang="en">Dumb and Dumber (1994)</title>
-    <desc lang="en">Lloyd and Harry are two men whose stupidity is really indescribable. When Mary, a beautiful woman, loses an important suitcase with money before she leaves for Aspen, the two friends (who have found the suitcase) decide to return it to her. After some "adventures" they finally get to Aspen where, using the lost money they live it up and fight for Mary's heart.</desc>
-  </programme>
-  <programme start="20261214141000 -0500" stop="20261214150000 -0500" channel="eel-channel">
-    <title lang="en">The Break Room</title>
-    <desc lang="en">Your midday jolt, no talk, no ads.
-
-Back-to-back music videos: fresh, forgotten, and gloriously scuffed — enough to carry you clean through to clock-out.
-
-Pull up a folding chair.</desc>
-  </programme>
-  <programme start="20261214150000 -0500" stop="20261214152500 -0500" channel="eel-channel">
-    <title lang="en">Reno 911!</title>
-    <sub-title lang="en">Wiegel's Dad Returns</sub-title>
-    <desc lang="en">Wiegel's estranged father gets out of prison and hopes to spend time with his daughter — and go to strip clubs with her coworkers.</desc>
-    <episode-num system="onscreen">S05 E13</episode-num>
-    <episode-num system="xmltv_ns">4.12.</episode-num>
-  </programme>
-  <programme start="20261214152500 -0500" stop="20261214155000 -0500" channel="eel-channel">
-    <title lang="en">Reno 911!</title>
-    <sub-title lang="en">Junior Runs for Office</sub-title>
-    <desc lang="en">Junior decides he wants to be the Commissioner for Animal Carcass Removal.</desc>
-    <episode-num system="onscreen">S05 E14</episode-num>
-    <episode-num system="xmltv_ns">4.13.</episode-num>
-  </programme>
-  <programme start="20261214155000 -0500" stop="20261214161500 -0500" channel="eel-channel">
-    <title lang="en">Workaholics</title>
-    <sub-title lang="en">Tactona 420</sub-title>
-    <desc lang="en">The guys race their coworkers for the rights to sell a line of remote control cars.</desc>
-    <episode-num system="onscreen">S07 E07</episode-num>
-    <episode-num system="xmltv_ns">6.6.</episode-num>
-  </programme>
-  <programme start="20261214161500 -0500" stop="20261214164000 -0500" channel="eel-channel">
-    <title lang="en">Workaholics</title>
-    <sub-title lang="en">Termidate</sub-title>
-    <desc lang="en">The guys recall competing together on a reality dating show.</desc>
-    <episode-num system="onscreen">S07 E08</episode-num>
-    <episode-num system="xmltv_ns">6.7.</episode-num>
-  </programme>
-  <programme start="20261214164000 -0500" stop="20261214170500 -0500" channel="eel-channel">
-    <title lang="en">MXC</title>
-    <sub-title lang="en">Chick Magnets vs. Famous Felons</sub-title>
-    <desc lang="en">This MXC episode pits the hottest men in the world against celebrity jail bait.</desc>
-    <episode-num system="onscreen">S05 E06</episode-num>
-    <episode-num system="xmltv_ns">4.5.</episode-num>
-  </programme>
-  <programme start="20261214170500 -0500" stop="20261214173000 -0500" channel="eel-channel">
-    <title lang="en">MXC</title>
-    <sub-title lang="en">Jack@$$ vs. Stand-up Comics</sub-title>
-    <desc lang="en">Stuntmen take on funnymen on this MXC showdown.</desc>
-    <episode-num system="onscreen">S05 E07</episode-num>
-    <episode-num system="xmltv_ns">4.6.</episode-num>
-  </programme>
-  <programme start="20261214173000 -0500" stop="20261214175500 -0500" channel="eel-channel">
-    <title lang="en">Malcolm in the Middle</title>
-    <sub-title lang="en">Chad's Sleepover</sub-title>
-    <desc lang="en">After Hal forbids Dewey from inviting his peculiar classmate Chad over for a sleepover, Dewey quickly finds out that his father had good reason to warm him. Meanwhile, Malcolm and Reese find out that they are not as popular as they once thought, then plot "revenge" on their classmates.</desc>
-    <episode-num system="onscreen">S06 E15</episode-num>
-    <episode-num system="xmltv_ns">5.14.</episode-num>
-  </programme>
-  <programme start="20261214175500 -0500" stop="20261214182000 -0500" channel="eel-channel">
-    <title lang="en">Malcolm in the Middle</title>
-    <sub-title lang="en">No Motorcycles</sub-title>
-    <desc lang="en">When Francis and Piama choose to celebrate Francis' 21st birthday at the house, Hal is reminded of a promise he made to his son as a young child, involving a motorcycle trip that Lois quickly forbids. Hal and Francis have no choice but to sneak off for their wild adventure, leaving their women behind. Meanwhile Malcolm, Dewey and Reese are held captive in their own home by a bully.</desc>
-    <episode-num system="onscreen">S06 E16</episode-num>
-    <episode-num system="xmltv_ns">5.15.</episode-num>
-  </programme>
-  <programme start="20261214182000 -0500" stop="20261214184000 -0500" channel="eel-channel">
-    <title lang="en">Viva La Bam</title>
-    <sub-title lang="en">Uncivil War</sub-title>
-    <desc lang="en">After finding a cannonball in the back yard, Bam arranges for a Civil War re-enactment to take place complete with two hundred soldiers.</desc>
-    <episode-num system="onscreen">S03 E02</episode-num>
-    <episode-num system="xmltv_ns">2.1.</episode-num>
-  </programme>
-  <programme start="20261214184000 -0500" stop="20261214190500 -0500" channel="eel-channel">
-    <title lang="en">Wildboyz</title>
-    <sub-title lang="en">India III</sub-title>
-    <desc lang="en">India... From its alpine peaks to barren deserts, this country's vast geographical range supports an abundance of wildlife, including the largest population of tigers in the world. This week, Chris and Steve-O travel to India. Here they let their "Black Mamba" interact with a mongoose, let an Indian professional stuntman show his skills, get some hands-on techniques of Kama-Sutra, meet a Bengal tiger, ride a water buffalo and meet a man who pulls a car with his genitalia.</desc>
-    <episode-num system="onscreen">S03 E06</episode-num>
-    <episode-num system="xmltv_ns">2.5.</episode-num>
-  </programme>
-  <programme start="20261214190500 -0500" stop="20261214200500 -0500" channel="eel-channel">
-    <title lang="en">Classic Wrestling</title>
-    <desc lang="en">Old-school grappling, larger-than-life legends and matches from wrestling's golden era when every week felt like a pay-per-view.</desc>
-  </programme>
-  <programme start="20261214200500 -0500" stop="20261214212000 -0500" channel="eel-channel">
-    <title lang="en">Fantastic Planet (1973)</title>
-    <desc lang="en">On the planet Ygam, the Draags, extremely technologically and spiritually advanced blue humanoids, consider the tiny Oms, human beings descendants of Terra's inhabitants, as ignorant animals. Those who live in slavery are treated as simple pets and used to entertain Draag children; those who live hidden in the hostile wilderness of the planet are periodically hunted and ruthlessly slaughtered as if they were vermin.</desc>
-  </programme>
-  <programme start="20261214212000 -0500" stop="20261214214500 -0500" channel="eel-channel">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">The Gang Tends Bar</sub-title>
-    <desc lang="en">It’s Valentine’s Day and Paddy’s is packed with customers. Dennis implores the gang to do one day of actual work but everyone else is distracted by a mystery crate Cricket spotted in the alley. Eventually, the gang becomes convinced Dennis really wants them to work on their relationships and everyone shares their grievances without much resolution.</desc>
-    <episode-num system="onscreen">S12 E08</episode-num>
-    <episode-num system="xmltv_ns">11.7.</episode-num>
-  </programme>
-  <programme start="20261214214500 -0500" stop="20261214221000 -0500" channel="eel-channel">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">The Gang Gets Racist</sub-title>
-    <desc lang="en">The guys hire Dee's friend, Terrell to promote the bar. Meanwhile, Charlie tries to prove that he is not a racist.</desc>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261214221000 -0500" stop="20261214223500 -0500" channel="eel-channel">
-    <title lang="en">Mr. Bean</title>
-    <sub-title lang="en">The Trouble with Mr. Bean</sub-title>
-    <desc lang="en">Mr. Bean, late for his dental appointment, tries to get dressed and clean his teeth whilst on the way. After arriving just in time for the appointment, he ends up administering an anesthetic to the hapless dentist. After visiting the dentist, Bean has a picnic in the park, where he tangles with a pesky fly and a remote-control toy boat.</desc>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261214223500 -0500" stop="20261214230000 -0500" channel="eel-channel">
-    <title lang="en">The Ben Stiller Show</title>
-    <sub-title lang="en">With Colin Quinn</sub-title>
-    <desc lang="en">Special guest star Colin Quinn joins the cast to introduce several comedy sketches, from a train station: Annoying Guy Bothers Casey Kasem in A Restaurant / Melrose Heights 90210-2402,Part 1 / Anti-Drug Lecture to SchoolKids / Melrose Heights 90210-2402,Part 2 / Information 411 with Adam West.</desc>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261214230000 -0500" stop="20261214232500 -0500" channel="eel-channel">
-    <title lang="en">The Tom Green Show (1999)</title>
-    <sub-title lang="en">Glenn's Red Carpet Treatment</sub-title>
-    <desc lang="en">Glenn gets the red-carpet treatment / Tom makes an adult movie / Tom gets drunk / Glenn via satellite.</desc>
-    <episode-num system="onscreen">S01 E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
   <programme start="20261214232500 -0500" stop="20261214235000 -0500" channel="eel-channel">
     <title lang="en">The Whitest Kids U'Know</title>
     <sub-title lang="en">We Gon' Make Love, Motorcycle Mama, Mountain of Chairs</sub-title>
@@ -8167,401 +7808,357 @@ The next day, Phil and Don Vito go to a singing instructor. The instructor puts 
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
-  <programme start="20261213232500 -0500" stop="20261213235000 -0500" channel="fizz">
-    <title lang="en">Ed, Edd n Eddy</title>
-    <sub-title lang="en">Who's Minding the Ed?</sub-title>
-    <desc lang="en">Ed convinces Edd and Eddy to take care of Rolf's animals.</desc>
-    <episode-num system="onscreen">S05 E10</episode-num>
-    <episode-num system="xmltv_ns">4.9.</episode-num>
+  <programme start="20261216233000 -0500" stop="20261216235500 -0500" channel="eel-channel">
+    <title lang="en">The Whitest Kids U'Know</title>
+    <sub-title lang="en">Sam's Nut, Neil &amp; Buzz, Air Dry</sub-title>
+    <desc lang="en">Sketches: Sam's Nut I / The Dinosaur Rap / Neil &amp; Buzz / Sam's Nut II / Racist Show Pitches / Air Dry / Sam's Nut III / Happier with your Mouth Open / Fart Dinner / Blind Not Blind.</desc>
+    <episode-num system="onscreen">S02 E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
-  <programme start="20261213235000 -0500" stop="20261214001500 -0500" channel="fizz">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">Krusty Towers</sub-title>
-    <desc lang="en">After Mr. Krab's gets a huge hotel bill he decides that he can make a profit from opening his own. When Patrick decides to visit the hotel Mr. Krabs demands Squidward to never deny a guest even the most ridiculous request, but after Patrick frustrates Squidward so badly he quits his job. Then he decides to check into the Krusty Towers.</desc>
-    <episode-num system="onscreen">S04 E15</episode-num>
-    <episode-num system="xmltv_ns">3.14.</episode-num>
+  <programme start="20261216235500 -0500" stop="20261217002000 -0500" channel="eel-channel">
+    <title lang="en">Modern Toss</title>
+    <desc lang="en">The Flies discuss Jeremy Irons and Paula Radcliffe; the Drive-by Abuser hurls some vitriol across the channel.</desc>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
-  <programme start="20261214001500 -0500" stop="20261214004000 -0500" channel="fizz">
-    <title lang="en">Gargoyles</title>
-    <sub-title lang="en">Avalon: Part 2</sub-title>
-    <desc lang="en">Goliath and Elisa meet with Princess Katherine and the Magus. They're under attack from the Archmage, Demona, MacBeth, and the Weird Sisters. Elisa knows they'll need more allies in the up coming fight: She goes to awake King Arthur.</desc>
-    <episode-num system="onscreen">S02 E22</episode-num>
-    <episode-num system="xmltv_ns">1.21.</episode-num>
+  <programme start="20261217002000 -0500" stop="20261217004500 -0500" channel="eel-channel">
+    <title lang="en">South Park</title>
+    <sub-title lang="en">Imaginationland</sub-title>
+    <desc lang="en">When the entire contents of the world's imagination lay open before them, Stan and Kyle step right in. Back in South Park, Cartman swears he's seen a leprechaun.</desc>
+    <episode-num system="onscreen">S11 E10</episode-num>
+    <episode-num system="xmltv_ns">10.9.</episode-num>
   </programme>
-  <programme start="20261214004000 -0500" stop="20261214010500 -0500" channel="fizz">
-    <title lang="en">Superman: The Animated Series</title>
-    <sub-title lang="en">Fun and Games</sub-title>
-    <desc lang="en">Superman rescues Metropolis thug Bruno Mannheim — and Lois — from the vengeful Toyman.</desc>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
+  <programme start="20261217004500 -0500" stop="20261217011000 -0500" channel="eel-channel">
+    <title lang="en">South Park</title>
+    <sub-title lang="en">Imaginationland Episode II</sub-title>
+    <desc lang="en">Stan and Kyle are being held captive at the Pentagon until they tell the government exactly how they got into Imaginationland. Elsewhere, Cartman will not give up his quest to make Kyle follow through on their bet to suck his balls.</desc>
+    <episode-num system="onscreen">S11 E11</episode-num>
+    <episode-num system="xmltv_ns">10.10.</episode-num>
   </programme>
-  <programme start="20261214010500 -0500" stop="20261214013000 -0500" channel="fizz">
-    <title lang="en">X-Men: The Animated Series</title>
-    <sub-title lang="en">Savage Land, Strange Heart: Part 2</sub-title>
-    <desc lang="en">Storm's unfettered weather-fury continues setting the stage for the rise of Garokk. Even if Storm can be brought back under control, the Sun God's geothermal rejuvenation will spell an end to the Antarctic paradise known as the Savage Land.</desc>
-    <episode-num system="onscreen">S01 E35</episode-num>
-    <episode-num system="xmltv_ns">0.34.</episode-num>
+  <programme start="20261217011000 -0500" stop="20261217013500 -0500" channel="eel-channel">
+    <title lang="en">The Boondocks</title>
+    <sub-title lang="en">The Uncle Ruckus Reality Show</sub-title>
+    <desc lang="en">In the wake of Huey's failed protest against the network, BET's Harvard-educated programming chief, Weggie Rudlin, is moving ahead with his promise to create The Uncle Ruckus Reality Show.</desc>
+    <episode-num system="onscreen">S02 E15</episode-num>
+    <episode-num system="xmltv_ns">1.14.</episode-num>
   </programme>
-  <programme start="20261214013000 -0500" stop="20261214015500 -0500" channel="fizz">
-    <title lang="en">Spider-Man: The Animated Series</title>
-    <sub-title lang="en">Sins of the Fathers Chapter 8: The Ultimate Slayer</sub-title>
-    <desc lang="en">Alistair Smyth is planning on betraying the Kingpin. But when Kingpin finds out, he hires Landon to inject his mutation formula into Smythe. Now Smythe has become the Ultimate Spider Slayer.</desc>
-    <episode-num system="onscreen">S03 E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.</episode-num>
+  <programme start="20261217013500 -0500" stop="20261217015000 -0500" channel="eel-channel">
+    <title lang="en">Beavis and Butt-Head</title>
+    <sub-title lang="en">Top o' the Mountain</sub-title>
+    <desc lang="en">Beavis and Butt-Head get their hair done at a salon in hopes that the hairdresser will press her cleavage in their faces.</desc>
+    <episode-num system="onscreen">S05 E17</episode-num>
+    <episode-num system="xmltv_ns">4.16.</episode-num>
   </programme>
-  <programme start="20261214015500 -0500" stop="20261214022000 -0500" channel="fizz">
-    <title lang="en">Super Robot Monkey Team Hyperforce Go!</title>
-    <sub-title lang="en">Meet the Wigglenog</sub-title>
-    <desc lang="en">While playing laser quest inside the super robot, a strange creature called the Wigglenog appears before the team promising to grant their hearts with three wishes. Gibson accidentally wishes that Otto was smarter and finds he has a gigantic brain. Then the Hyperforce soon discover that with dealing with the Wigglenog, they should be careful what they wish for as when the Wigglenog grants his third wish, he is freed from his cosmic prison to conquer the cosmos! Can The Hyperforce defeat this seemly all powerful trickster?
-
-Guest appearance: John Kassir as the Wigglenog.</desc>
-    <episode-num system="onscreen">S03 E09</episode-num>
-    <episode-num system="xmltv_ns">2.8.</episode-num>
+  <programme start="20261217015000 -0500" stop="20261217021000 -0500" channel="eel-channel">
+    <title lang="en">Beavis and Butt-Head</title>
+    <sub-title lang="en">Nothing Happening / Take a Lap</sub-title>
+    <desc lang="en">Mayhem and madness erupt on a beautiful day in Highland, but Beavis and Butt-head miss out on it. / After seeing an infomercial with a bodybuilder, Beavis and Butt-head attempt to get into muscle man shape themselves.</desc>
+    <episode-num system="onscreen">S07 E17+E18</episode-num>
+    <episode-num system="xmltv_ns">6.16.</episode-num>
   </programme>
-  <programme start="20261214022000 -0500" stop="20261214024500 -0500" channel="fizz">
-    <title lang="en">Storm Hawks</title>
-    <sub-title lang="en">Terra Deep</sub-title>
-    <desc lang="en">Jagged rocks and thick clouds surround them, villainous Murk Raiders are on their tail and an entire Cyclonian fleet waits for them beyond. The Storm Hawks have to fly silent and fly quick if they're going to survive Terra Deep.</desc>
-    <episode-num system="onscreen">S01 E12</episode-num>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
+  <programme start="20261217021000 -0500" stop="20261217022500 -0500" channel="eel-channel">
+    <title lang="en">Aqua Teen Hunger Force</title>
+    <sub-title lang="en">Lasagna</sub-title>
+    <desc lang="en">Shake's lasagna tempts Carl.</desc>
+    <episode-num system="onscreen">S08 E09</episode-num>
+    <episode-num system="xmltv_ns">7.8.</episode-num>
   </programme>
-  <programme start="20261214024500 -0500" stop="20261214031000 -0500" channel="fizz">
-    <title lang="en">Darkwing Duck</title>
-    <sub-title lang="en">Just Us Justice Ducks: Part 2</sub-title>
-    <desc lang="en">The Justice Ducks are each defeated and captured by the Fearsome Five. Darkwing rushes to the rescue, and the five heroes join in battle against the five villains, with the ultimate victors deciding the fate of the whole city.</desc>
-    <episode-num system="onscreen">S01 E21</episode-num>
-    <episode-num system="xmltv_ns">0.20.</episode-num>
+  <programme start="20261217022500 -0500" stop="20261217024000 -0500" channel="eel-channel">
+    <title lang="en">Aqua Teen Hunger Force</title>
+    <sub-title lang="en">Last Dance For Napkin Lad</sub-title>
+    <desc lang="en">It's all cloaks and daggers until somebody gets hurt. And someone will!</desc>
+    <episode-num system="onscreen">S08 E10</episode-num>
+    <episode-num system="xmltv_ns">7.9.</episode-num>
   </programme>
-  <programme start="20261214031000 -0500" stop="20261214040000 -0500" channel="fizz">
-    <title lang="en">Fizz Vidz</title>
-    <desc lang="en">Three decades of rock and pop on tap, with music videos from the 80s to the 00s, fizzing you through the small hours.</desc>
+  <programme start="20261217024000 -0500" stop="20261217025500 -0500" channel="eel-channel">
+    <title lang="en">Squidbillies</title>
+    <sub-title lang="en">Ink Is Thicker Than Blood, Which Is Thicker Than Water</sub-title>
+    <desc lang="en">Rusty commits a felony offense to prove he's a good dad.</desc>
+    <episode-num system="onscreen">S09 E04</episode-num>
+    <episode-num system="xmltv_ns">8.3.</episode-num>
   </programme>
-  <programme start="20261214040000 -0500" stop="20261214042500 -0500" channel="fizz">
-    <title lang="en">Goof Troop</title>
-    <sub-title lang="en">O, R-V, I N-V U</sub-title>
-    <desc lang="en">RVs are on Pete's mind when he gets Max to create one for him.</desc>
-    <episode-num system="onscreen">S01 E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
+  <programme start="20261217025500 -0500" stop="20261217031000 -0500" channel="eel-channel">
+    <title lang="en">Squidbillies</title>
+    <sub-title lang="en">Bunker Down, You Hairy Dawg!</sub-title>
+    <desc lang="en">Early acquires a doomsday bunker when he triggers the collapse of society.</desc>
+    <episode-num system="onscreen">S09 E05</episode-num>
+    <episode-num system="xmltv_ns">8.4.</episode-num>
   </programme>
-  <programme start="20261214042500 -0500" stop="20261214045000 -0500" channel="fizz">
-    <title lang="en">Timon &amp; Pumbaa</title>
-    <sub-title lang="en">Don't Break the China / The Laughing Hyenas: Can't Take A Yolk / Song: Stand by Me</sub-title>
-    <desc lang="en">Timon and Pumbaa attempt to reunite a lost baby panda with its parents by trekking all over China. / When morning comes, Shenzi, Banzai, and Ed try to steal an ostrich egg away from its mother, but keep failing until they disguised themselves as birds. / Song: Stand by Me.</desc>
-    <episode-num system="onscreen">S01 E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
+  <programme start="20261217031000 -0500" stop="20261217032500 -0500" channel="eel-channel">
+    <title lang="en">Space Ghost Coast to Coast</title>
+    <sub-title lang="en">Sequel</sub-title>
+    <desc lang="en">After Space Ghost has been sent to the slammer for years of mistreating Jan and Jace, Birdman is called upon to guest host the show, but spends most of his time lamenting an impending divorce from his wife Galaxy Girl, a.k.a. Sylvia.</desc>
+    <episode-num system="onscreen">S06 E04</episode-num>
+    <episode-num system="xmltv_ns">5.3.</episode-num>
   </programme>
-  <programme start="20261214045000 -0500" stop="20261214051500 -0500" channel="fizz">
-    <title lang="en">Pepper Ann</title>
-    <sub-title lang="en">GreenSleeves</sub-title>
-    <desc lang="en">Pepper Ann wants to learn to play the piano but it's too hard. Luckily she finds a light-up keyboard that does all the work for her.</desc>
-    <episode-num system="onscreen">S02 E08</episode-num>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
+  <programme start="20261217032500 -0500" stop="20261217034000 -0500" channel="eel-channel">
+    <title lang="en">Space Ghost Coast to Coast</title>
+    <sub-title lang="en">Banjo</sub-title>
+    <desc lang="en">While Zorak is trying to use hypnotic powers on Space Ghost, the pet sea monkey Banjo is steadily growing out of control.</desc>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
-  <programme start="20261214051500 -0500" stop="20261214060000 -0500" channel="fizz">
-    <title lang="en">Late Night Mix</title>
-    <desc lang="en">Your hand-picked midnight refill of Walt Disney Cartoon Classics, Looney Tunes, Tom and Jerry, Woody Woodpecker, Droopy, and animated shorts from Hubley Studio, NFB Canada and Zagreb Film, with pop and rock music videos fizzing away while the rest of the world sleeps.</desc>
-  </programme>
-  <programme start="20261214060000 -0500" stop="20261214062500 -0500" channel="fizz">
-    <title lang="en">Pee-Wee's Playhouse</title>
-    <sub-title lang="en">Fun, Fun, Fun</sub-title>
-    <desc lang="en">Miss Yvonne teaches the gang how to make cheese balls, and Pee-wee makes a mobile. The fun goes "on" and on!</desc>
-    <episode-num system="onscreen">S05 E07</episode-num>
-    <episode-num system="xmltv_ns">4.6.</episode-num>
-  </programme>
-  <programme start="20261214062500 -0500" stop="20261214065000 -0500" channel="fizz">
-    <title lang="en">Bill Nye the Science Guy</title>
-    <sub-title lang="en">Garbage</sub-title>
-    <desc lang="en">Garbage is a look at two different kinds of garbage — biodegradable and non-biodegradable. Nye emphasizes the importance of recycling and cutting down on the amount of the waste that cannot break down. The music video "Recycle" has a familiar melody, taken from "Respect," the Aretha Franklin hit.</desc>
-    <episode-num system="onscreen">S01 E13</episode-num>
-    <episode-num system="xmltv_ns">0.12.</episode-num>
-  </programme>
-  <programme start="20261214065000 -0500" stop="20261214071500 -0500" channel="fizz">
-    <title lang="en">Bill Nye the Science Guy</title>
-    <sub-title lang="en">NTV Top 11 Video Countdown</sub-title>
-    <desc lang="en">Join Bill Nye as he counts down the hits from the Soundtracks of Science. Along with the music, Bill does a few new experiments on the lab bench. You’ll see the grunge band Nyevana’s classic “Air Pressure,” Momentisey’s “The Faster You Push Me,” and divas En Lobe’s “Whatta Brain.” There’s even a special appearance by Mudhoney, a real band from Seattle. But if you want to know who’s the number one artist from Not That Bad Records, you’ll have to tune in.</desc>
-    <episode-num system="onscreen">S04 E05</episode-num>
-    <episode-num system="xmltv_ns">3.4.</episode-num>
-  </programme>
-  <programme start="20261214071500 -0500" stop="20261214074000 -0500" channel="fizz">
-    <title lang="en">Saved by the Bell</title>
-    <sub-title lang="en">Aloha Slater</sub-title>
-    <desc lang="en">After the school's drama teacher falls ill, a handsome substitute arrives, and quickly captivates the girls, much to the chagrin of the boys.</desc>
+  <programme start="20261217034000 -0500" stop="20261217035500 -0500" channel="eel-channel">
+    <title lang="en">Xavier Renegade Angel</title>
+    <sub-title lang="en">Bloodcorn</sub-title>
+    <desc lang="en">When a factory mix-up turns a town to dust, Xavier must pray for rain.</desc>
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
-  <programme start="20261214074000 -0500" stop="20261214075000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
-    <sub-title lang="en">Big Top Timmy</sub-title>
-    <desc lang="en">Little Lamb Timmy joins the circus tonight, but will he make it in show business?</desc>
-    <episode-num system="onscreen">S01 E16</episode-num>
-    <episode-num system="xmltv_ns">0.15.</episode-num>
+  <programme start="20261217035500 -0500" stop="20261217041000 -0500" channel="eel-channel">
+    <title lang="en">Xavier Renegade Angel</title>
+    <sub-title lang="en">Escape From Squatopian Freedom</sub-title>
+    <desc lang="en">When Xavier's significant crystal is stolen, he is forced to venture forth into a freedom-mad place named Squatopia where he meets a man who plans to escape from Squatopian freedom with Xavier.</desc>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
   </programme>
-  <programme start="20261214075000 -0500" stop="20261214080000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
-    <sub-title lang="en">Ping-Pong Poacher</sub-title>
-    <desc lang="en">Calm in the barn is disturbed when a pair of ducks set up a nest on the roof of Bitzer's kennel. The ducks don't take kindly to efforts to encourage them to move on.</desc>
-    <episode-num system="onscreen">S04 E24</episode-num>
-    <episode-num system="xmltv_ns">3.23.</episode-num>
-  </programme>
-  <programme start="20261214080000 -0500" stop="20261214081000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
-    <sub-title lang="en">The Intruder</sub-title>
-    <desc lang="en">The Farmer becomes annoyed when a crow begins to create mayhem across the farm. Bitzer disguises himself as a scarecrow, but needs help from Shaun to make the problem disappear.</desc>
-    <episode-num system="onscreen">S04 E21</episode-num>
-    <episode-num system="xmltv_ns">3.20.</episode-num>
-  </programme>
-  <programme start="20261214081000 -0500" stop="20261214083500 -0500" channel="fizz">
-    <title lang="en">Fish Hooks</title>
-    <sub-title lang="en">Milo's Pony</sub-title>
-    <desc lang="en">Milo befriends an adorable pony fish but worries that his manly friends won't understand.</desc>
+  <programme start="20261217041000 -0500" stop="20261217043500 -0500" channel="eel-channel">
+    <title lang="en">Malcolm in the Middle</title>
+    <sub-title lang="en">Cynthia's Back</sub-title>
+    <desc lang="en">The return of the smart and sassy Cynthia rattles Malcolm, who's astonished by her physical maturation. And so is drooling Reese.</desc>
     <episode-num system="onscreen">S03 E14</episode-num>
     <episode-num system="xmltv_ns">2.13.</episode-num>
   </programme>
-  <programme start="20261214083500 -0500" stop="20261214090000 -0500" channel="fizz">
-    <title lang="en">American Dragon Jake Long</title>
-    <sub-title lang="en">Fool's Gold</sub-title>
-    <desc lang="en">Jake gets sucked into the bling-bling lifestyle when he starts working for a semi-shady leprechaun clan.</desc>
-    <episode-num system="onscreen">S02 E11</episode-num>
-    <episode-num system="xmltv_ns">1.10.</episode-num>
+  <programme start="20261217043500 -0500" stop="20261217050000 -0500" channel="eel-channel">
+    <title lang="en">It's Always Sunny in Philadelphia</title>
+    <sub-title lang="en">Charlie Catches a Leprechaun</sub-title>
+    <desc lang="en">Dennis tries to create an innovative mobile Paddy's pub experience but runs into trouble when customers refuse to cooperate, while Charlie and Mac attempt to catch a thieving leprechaun.</desc>
+    <episode-num system="onscreen">S11 E08</episode-num>
+    <episode-num system="xmltv_ns">10.7.</episode-num>
   </programme>
-  <programme start="20261214090000 -0500" stop="20261214092500 -0500" channel="fizz">
-    <title lang="en">Pucca</title>
-    <sub-title lang="en">Ghost of a Kiss</sub-title>
-    <desc lang="en">A haunted picture with a ghost version of Pucca starts haunting Garu.</desc>
-    <episode-num system="onscreen">S01 E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
+  <programme start="20261217050000 -0500" stop="20261217052500 -0500" channel="eel-channel">
+    <title lang="en">South Park</title>
+    <sub-title lang="en">Miss Teacher Bangs a Boy</sub-title>
+    <desc lang="en">Cartman, South Park Elementary’s new hallway monitor, takes it personally when he finds out that a teacher has been kissing a student in his jurisdiction. He helps Kyle stop his little brother’s affair with his “Nice” hot teacher.</desc>
+    <episode-num system="onscreen">S10 E10</episode-num>
+    <episode-num system="xmltv_ns">9.9.</episode-num>
   </programme>
-  <programme start="20261214092500 -0500" stop="20261214095000 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
-    <sub-title lang="en">Attack of the Rock Bit Beast</sub-title>
-    <desc lang="en">The search for the missing rock and the mysterious Dr. Zagart goes on. Unfortunately the BladeBreakers are at a loss as to where they should look. When Foxy challenges Ray to a match, the team unknowingly moves a step closer to solving the mystery, but first they have to defeat Foxy. Will they succeed?</desc>
-    <episode-num system="onscreen">S02 E31</episode-num>
-    <episode-num system="xmltv_ns">1.30.</episode-num>
-  </programme>
-  <programme start="20261214095000 -0500" stop="20261214101500 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
-    <sub-title lang="en">Lots of Questions... Few Answers</sub-title>
-    <desc lang="en">After Foxy's attack, the team has many questions, but few answers. Who was behind the attack and how is the rock involved?</desc>
-    <episode-num system="onscreen">S02 E32</episode-num>
-    <episode-num system="xmltv_ns">1.31.</episode-num>
-  </programme>
-  <programme start="20261214101500 -0500" stop="20261214103511 -0500" channel="fizz">
-    <title lang="en">Digimon Adventure 02</title>
-    <sub-title lang="en">The Insect Master's Trap</sub-title>
-    <desc lang="en">The DigiDestined arrive at the giant Giga House, where Arukenimon lies in wait. As they draw closer to her, the group is attacked by different kinds of insect digimon. When they find the spider woman, however, she uses her flute to take control of Stingmon and Digmon as well.</desc>
-    <episode-num system="onscreen">S01 E28</episode-num>
-    <episode-num system="xmltv_ns">0.27.</episode-num>
-  </programme>
-  <programme start="20261214103511 -0500" stop="20261214110000 -0500" channel="fizz">
-    <title lang="en">Digimon Adventure 02</title>
-    <sub-title lang="en">Arukenimon's Tangled Web</sub-title>
-    <desc lang="en">Yolei creates a counter to Arukenimon's music. She transforms into a Digimon and a fight breaks. As the gang is about to defeat her, another digimon, Mummymon, sweeps in to save her.</desc>
-    <episode-num system="onscreen">S01 E29</episode-num>
-    <episode-num system="xmltv_ns">0.28.</episode-num>
-  </programme>
-  <programme start="20261214110000 -0500" stop="20261214112500 -0500" channel="fizz">
-    <title lang="en">Radio Free Roscoe</title>
-    <sub-title lang="en">Unbreak My Heart</sub-title>
-    <desc lang="en">While Ray discovers that finding love is sometimes as easy as asking for it, Lily, Travis and Robbie each come to terms with their aching hearts.</desc>
-    <episode-num system="onscreen">S02 E14</episode-num>
-    <episode-num system="xmltv_ns">1.13.</episode-num>
-  </programme>
-  <programme start="20261214112500 -0500" stop="20261214115000 -0500" channel="fizz">
-    <title lang="en">Static Shock</title>
-    <sub-title lang="en">Power Outage</sub-title>
-    <desc lang="en">all the Bang Babies — Static and Gear included — begin to lose their powers, thanks to Dr. Donald Todd.</desc>
-    <episode-num system="onscreen">S04 E13</episode-num>
-    <episode-num system="xmltv_ns">3.12.</episode-num>
-  </programme>
-  <programme start="20261214115000 -0500" stop="20261214121500 -0500" channel="fizz">
-    <title lang="en">Jackie Chan Adventures</title>
-    <sub-title lang="en">The Mother of All Battles</sub-title>
-    <desc lang="en">Tohru's mother comes to visit him and clashes with Uncle. Meanwhile, Tohru is almost seduced by a rival gang, the Black Hand to return to crime and help them steal the statue of the Golden Octopus.</desc>
-    <episode-num system="onscreen">S02 E04</episode-num>
-    <episode-num system="xmltv_ns">1.3.</episode-num>
-  </programme>
-  <programme start="20261214121500 -0500" stop="20261214124000 -0500" channel="fizz">
-    <title lang="en">Nickelodeon GUTS</title>
-    <sub-title lang="en">Chucky - Sean - J.P.</sub-title>
-    <desc lang="en">Three kids donning the different colors blue, red, and purple compete in relatively cool-looking olympic-style games to achieve as many points as they can.</desc>
-    <episode-num system="onscreen">S01 E40</episode-num>
-    <episode-num system="xmltv_ns">0.39.</episode-num>
-  </programme>
-  <programme start="20261214124000 -0500" stop="20261214130500 -0500" channel="fizz">
-    <title lang="en">Nickelodeon GUTS</title>
-    <sub-title lang="en">Mike - Jamie - Ancel</sub-title>
-    <desc lang="en">Three kids donning the different colors blue, red, and purple compete in relatively cool-looking olympic-style games to achieve as many points as they can.</desc>
-    <episode-num system="onscreen">S01 E42</episode-num>
-    <episode-num system="xmltv_ns">0.41.</episode-num>
-  </programme>
-  <programme start="20261214130500 -0500" stop="20261214133000 -0500" channel="fizz">
-    <title lang="en">The Amanda Show</title>
-    <desc lang="en">Amanda and Drake leave their costumes in their dressing rooms, but luckily Nancy has an invention called the Costumatic 5000. The Amanda Show comes off with a bad start when they geta fly in the studio. We stop at a commercial for Sumo and Judge Trudy is giving out more unfair punishments. Also: Cindy Extreme recieves her report card, there's a hillbilly moment featuring a computer moniter, Penelope's therapest turns into an Amanda fanatic, "Sally Poofendoff" calls Mr. Oldman, there's another hillbilly moment featuring a cactus branch, Kyle talks about his grandpa, and Amanda gives Drake a football but is chased by a football team.</desc>
-    <episode-num system="onscreen">S03 E03</episode-num>
-    <episode-num system="xmltv_ns">2.2.</episode-num>
-  </programme>
-  <programme start="20261214133000 -0500" stop="20261214135500 -0500" channel="fizz">
-    <title lang="en">W.I.T.C.H.</title>
-    <sub-title lang="en">The Final Battle</sub-title>
-    <desc lang="en">In Meridian, Elyon is at the apogee of her powers and excitedly prepares for tomorrow’s Coronation. But Phobos and Cedric talk out of her earshot: there’s something afoot that Phobos isn’t telling his sister. Meanwhile in Heatherfield, Caleb has finally figured out with the Guardians’ help a way to get his men across the Meridian Plains unseen. The final battle is about to begin.</desc>
-    <episode-num system="onscreen">S01 E26</episode-num>
-    <episode-num system="xmltv_ns">0.25.</episode-num>
-  </programme>
-  <programme start="20261214135500 -0500" stop="20261214142000 -0500" channel="fizz">
-    <title lang="en">The Secret World of Alex Mack</title>
-    <sub-title lang="en">Double Bogey</sub-title>
-    <desc lang="en">Alex shows Dad the meaning of "good golf" when they enter the plant's father-daughter golf tournament.</desc>
-    <episode-num system="onscreen">S02 E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-  </programme>
-  <programme start="20261214142000 -0500" stop="20261214144500 -0500" channel="fizz">
-    <title lang="en">So Weird</title>
-    <sub-title lang="en">Destiny</sub-title>
-    <desc lang="en">The Will o' the Wisp that once possessed Jack, returns and this time jumps into Molly and once again plays with Fi's mind and reveals a secret to her.</desc>
-    <episode-num system="onscreen">S02 E15</episode-num>
-    <episode-num system="xmltv_ns">1.14.</episode-num>
-  </programme>
-  <programme start="20261214144500 -0500" stop="20261214151000 -0500" channel="fizz">
-    <title lang="en">Totally Spies! (2001)</title>
-    <sub-title lang="en">Alex Quits</sub-title>
-    <desc lang="en">When Alex screws up on several WOOHP missions, she begins to seriously doubt her spying abilities. Then, when Jerry introduces the girls to Britney — a pretty, smart, sweet, spy-in-training who's been assigned to help them on their next mission — Alex only feels worse. In fact, she thinks she's on the verge of being replaced. When she screws up again and lets a villain (who's invented a device that literally slows people down) escape, she decides to quit WOOHP altogether. In a b-story, Alex does an extra credit project for science class (about molecules) that helps her stop the bad guy, save her girlfriends and gain her confidence back.</desc>
-    <episode-num system="onscreen">S02 E18</episode-num>
-    <episode-num system="xmltv_ns">1.17.</episode-num>
-  </programme>
-  <programme start="20261214151000 -0500" stop="20261214153500 -0500" channel="fizz">
-    <title lang="en">Totally Spies! (2001)</title>
-    <sub-title lang="en">Totally Switched</sub-title>
-    <desc lang="en">The spies are sent to England to investigate abrupt (and very strange) changes in important people's personalities. What they discover is that an evil psychiatrist, Dr. Gray, is "switching" the personalities of his patients so that they can stop complaining and learn to "walk in each others" shoes.' Can they stop him before he "switches" the personality of the President of the United States with that of a rodeo clown? In a b-story, Clover wins a guest VJ spot on the Z-Channel alongside teen hearthrob Anson Carter... and Jerry finds out he's going to be knighted by the Queen of England. Of course, their personalities are "switched" by the evil doctor, making their shining moments a little... awkward.</desc>
-    <episode-num system="onscreen">S02 E19</episode-num>
-    <episode-num system="xmltv_ns">1.18.</episode-num>
-  </programme>
-  <programme start="20261214153500 -0500" stop="20261214160000 -0500" channel="fizz">
-    <title lang="en">Sabrina the Teenage Witch</title>
-    <sub-title lang="en">The Great Mistake</sub-title>
-    <desc lang="en">Sabrina finds herself in a "little" trouble when she sneaks out of the house after being grounded.</desc>
-    <episode-num system="onscreen">S01 E22</episode-num>
-    <episode-num system="xmltv_ns">0.21.</episode-num>
-  </programme>
-  <programme start="20261214160000 -0500" stop="20261214162500 -0500" channel="fizz">
-    <title lang="en">Sabrina the Teenage Witch</title>
-    <sub-title lang="en">The Crucible</sub-title>
-    <desc lang="en">Sabrina is put on trial for witchcraft when her class visits historical Salem, Massachusetts.</desc>
-    <episode-num system="onscreen">S01 E23</episode-num>
-    <episode-num system="xmltv_ns">0.22.</episode-num>
-  </programme>
-  <programme start="20261214162500 -0500" stop="20261214165000 -0500" channel="fizz">
-    <title lang="en">Kick Buttowski Suburban Daredevil</title>
-    <sub-title lang="en">Shh!</sub-title>
-    <desc lang="en">Kick must research a strange creature called a Nuzzlet given to him to make a school report, but here's the rub the book he needs, and the only place quiet enough for him to do his report are both in the... Library.</desc>
-    <episode-num system="onscreen">S02 E29</episode-num>
-    <episode-num system="xmltv_ns">1.28.</episode-num>
-  </programme>
-  <programme start="20261214165000 -0500" stop="20261214171500 -0500" channel="fizz">
-    <title lang="en">Dude, What Would Happen</title>
-    <sub-title lang="en">Snowmen and the Scarecrows Battle the Elements / Head Butt Showdown / Travel</sub-title>
-    <desc lang="en">Three teens, C.J., Jackson and Ali, wonder what would happen if some wild event, scheme or experiment were to occur, then set out to create it themselves, consulting experts when needed.</desc>
-    <episode-num system="onscreen">S01 E39</episode-num>
-    <episode-num system="xmltv_ns">0.38.</episode-num>
-  </programme>
-  <programme start="20261214171500 -0500" stop="20261214174000 -0500" channel="fizz">
-    <title lang="en">The Adventures of Pete &amp; Pete</title>
-    <sub-title lang="en">35 Hours</sub-title>
-    <desc lang="en">Dad gives the Petes the ultimate test of responsibility — a weekend with the house all to themselves. But when Little Pete sells the house to another family, it's up to Big Pete to set things right before Mom and Dad return home.</desc>
-    <episode-num system="onscreen">S03 E01</episode-num>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
-  </programme>
-  <programme start="20261214174000 -0500" stop="20261214180500 -0500" channel="fizz">
-    <title lang="en">Teen Titans</title>
-    <sub-title lang="en">Betrayal</sub-title>
-    <desc lang="en">Terra takes Beast Boy on a date just as Slade launches an attack on the Titans. Terra's loyalties are revealed.</desc>
-    <episode-num system="onscreen">S02 E10</episode-num>
-    <episode-num system="xmltv_ns">1.9.</episode-num>
-  </programme>
-  <programme start="20261214180500 -0500" stop="20261214183000 -0500" channel="fizz">
-    <title lang="en">Ned's Declassified School Survival Guide</title>
-    <sub-title lang="en">Guide to: Spirit Week &amp; Clothes</sub-title>
-    <desc lang="en">Spirit Week: The King and Queen of Spirit are destined to go out; always! And Suzie wins the girls side with ease, to continue the family tradition of being spirit week queen. Knowing this, Ned gets in a battle with Martin Qwerly for Spirit Week King. Cookie and Moze get stuck with the spirit stick and can't let it touch the ground or cause the school to have bad luck.
+  <programme start="20261217052500 -0500" stop="20261217060000 -0500" channel="eel-channel">
+    <title lang="en">Nightwave</title>
+    <desc lang="en">The city's asleep and the signal goes molten.
 
-Clothes: Ned and Moze get tickets from Missy’s newly formed fashion police. Cookie creates a school uniform.</desc>
-    <episode-num system="onscreen">S02 E15</episode-num>
-    <episode-num system="xmltv_ns">1.14.</episode-num>
+A neon loop of music videos: new drops, deep cuts, and signal-bent classics bleeding one into the next, strobing through the dark like a jukebox nobody can unplug.
+
+Lights low, voltage high.</desc>
   </programme>
-  <programme start="20261214183000 -0500" stop="20261214185500 -0500" channel="fizz">
-    <title lang="en">Boy Meets World</title>
-    <sub-title lang="en">The Fugitive</sub-title>
-    <desc lang="en">Fearing his parents' wrath, Shawn hides out in Cory's bedroom after a prank goes awry.</desc>
-    <episode-num system="onscreen">S01 E17</episode-num>
-    <episode-num system="xmltv_ns">0.16.</episode-num>
+  <programme start="20261217060000 -0500" stop="20261217062500 -0500" channel="eel-channel">
+    <title lang="en">1000 Ways to Die</title>
+    <sub-title lang="en">Cure for the Common Death Pt. II</sub-title>
+    <desc lang="en">A low rider gets crushed; nun chucks take out a dummy; Big Foot gets the boot; a case of spy vs. die; bikini girl swallows the wrong thing; a jockey gets thrown; an adult clown gets deep throated.</desc>
+    <episode-num system="onscreen">S03 E11</episode-num>
+    <episode-num system="xmltv_ns">2.10.</episode-num>
   </programme>
-  <programme start="20261214185500 -0500" stop="20261214192000 -0500" channel="fizz">
-    <title lang="en">Boy Meets World</title>
-    <sub-title lang="en">It's a Wonderful Night</sub-title>
-    <desc lang="en">Cory and Shawn find their plans thwarted when Mr. Feeny subs for their baby sitter.</desc>
-    <episode-num system="onscreen">S01 E18</episode-num>
-    <episode-num system="xmltv_ns">0.17.</episode-num>
+  <programme start="20261217062500 -0500" stop="20261217065000 -0500" channel="eel-channel">
+    <title lang="en">1000 Ways to Die</title>
+    <sub-title lang="en">Deadliest Kitsch</sub-title>
+    <desc lang="en">A dictator gets stuck; a security guard gets hosed; a cyclist runs out of breath; a rock climber falls; and a circus clown meets an insane posse.</desc>
+    <episode-num system="onscreen">S05 E02</episode-num>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
   </programme>
-  <programme start="20261214192000 -0500" stop="20261214194500 -0500" channel="fizz">
-    <title lang="en">Batman: The Animated Series</title>
-    <sub-title lang="en">Joker's Favor</sub-title>
-    <desc lang="en">After a chance encounter leaves an ordinary man owing the Joker a favor, the debt is called in years later, drawing Batman into a deadly scheme targeting Gotham's police commissioner.</desc>
+  <programme start="20261217065000 -0500" stop="20261217071500 -0500" channel="eel-channel">
+    <title lang="en">The Kids in the Hall</title>
+    <desc lang="en">Sketches: God is Dead / New Boots / Hookers: Porno / Rockey / Hookers: Price List / Montreal 2 / Hookers: Clock / Dessert.</desc>
+    <episode-num system="onscreen">S05 E04</episode-num>
+    <episode-num system="xmltv_ns">4.3.</episode-num>
+  </programme>
+  <programme start="20261217071500 -0500" stop="20261217074000 -0500" channel="eel-channel">
+    <title lang="en">The Kids in the Hall</title>
+    <desc lang="en">Sketches: Cops: Old Lady / The Gift / Babysitter / M. Piedlourde Met ses Pantalons / Paris / Street Singers / M. Piedlourde: Deteste Le Film / Macaroni.</desc>
+    <episode-num system="onscreen">S03 E09</episode-num>
+    <episode-num system="xmltv_ns">2.8.</episode-num>
+  </programme>
+  <programme start="20261217074000 -0500" stop="20261217080500 -0500" channel="eel-channel">
+    <title lang="en">Trailer Park Boys</title>
+    <sub-title lang="en">Gimme My Fucking Money or Randy's Dead</sub-title>
+    <desc lang="en">Lahey appears before the police board. Julian prepares a surprise for Ricky. Ray becomes Assistant Trailer Park Supervisor.</desc>
+    <episode-num system="onscreen">S06 E06</episode-num>
+    <episode-num system="xmltv_ns">5.5.</episode-num>
+  </programme>
+  <programme start="20261217080500 -0500" stop="20261217083000 -0500" channel="eel-channel">
+    <title lang="en">Everybody Hates Chris</title>
+    <sub-title lang="en">Everybody Hates My Man</sub-title>
+    <desc lang="en">Although warned by Greg that it's a bad idea, Chris starts to help the football team with their homework as a means to socialize with the cool kids. As a result, Chris ends up failing his own exams. Meanwhile, Julius begins a new job collecting dead bodies for Mr. Omar's funeral home and soon finds himself appreciating life more. He begins to buy numerous gifts for his friends and relatives, but then ends up with financial troubles.</desc>
+    <episode-num system="onscreen">S04 E05</episode-num>
+    <episode-num system="xmltv_ns">3.4.</episode-num>
+  </programme>
+  <programme start="20261217083000 -0500" stop="20261217085500 -0500" channel="eel-channel">
+    <title lang="en">Everybody Hates Chris</title>
+    <sub-title lang="en">Everybody Hates Doc's</sub-title>
+    <desc lang="en">Doc has a new girlfriend who is making life hard for Chris so he decides it's time to get her to move on. Rochelle is not happy when she finds a bra in Julius' sock draw, but what she doesn't know is that Tonya is the one that hid it there.</desc>
+    <episode-num system="onscreen">S04 E06</episode-num>
+    <episode-num system="xmltv_ns">3.5.</episode-num>
+  </programme>
+  <programme start="20261217085500 -0500" stop="20261217092000 -0500" channel="eel-channel">
+    <title lang="en">Home Improvement</title>
+    <sub-title lang="en">The Flirting Game</sub-title>
+    <desc lang="en">Jill wonders if flirting with a possible boss will get her employed.</desc>
+    <episode-num system="onscreen">S06 E13</episode-num>
+    <episode-num system="xmltv_ns">5.12.</episode-num>
+  </programme>
+  <programme start="20261217092000 -0500" stop="20261217094500 -0500" channel="eel-channel">
+    <title lang="en">Home Improvement</title>
+    <sub-title lang="en">The Karate Kid Returns</sub-title>
+    <desc lang="en">Everything goes well when Mark uses karate to save Randy from a bully, until the school newspaper gets hold of it. Wilson's cousins, the Beach Boys, come to visit.</desc>
+    <episode-num system="onscreen">S06 E14</episode-num>
+    <episode-num system="xmltv_ns">5.13.</episode-num>
+  </programme>
+  <programme start="20261217094500 -0500" stop="20261217101000 -0500" channel="eel-channel">
+    <title lang="en">Starcade</title>
+    <desc lang="en">Contestants answer questions about video games and then play featured arcade games in order to earn enough points to beat the opponents.</desc>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261217101000 -0500" stop="20261217103500 -0500" channel="eel-channel">
+    <title lang="en">Starcade</title>
+    <desc lang="en">Contestants answer questions about video games and then play featured arcade games in order to earn enough points to beat the opponents.</desc>
+    <episode-num system="onscreen">S01 E59</episode-num>
+    <episode-num system="xmltv_ns">0.58.</episode-num>
+  </programme>
+  <programme start="20261217103500 -0500" stop="20261217110000 -0500" channel="eel-channel">
+    <title lang="en">In Living Color</title>
+    <sub-title lang="en">Thighmaster</sub-title>
+    <desc lang="en">Sketches include: Joe Jackson: Lock You in the Closet / Suzanne Sommers for Thighmaster / Calhoun Tubbs: Prison Performance / Little Richard in: Dirty Little Dick / Geraldo Rivera: The Black Child Star Mill / Rodney Dangerfield Gets Pulled Over (with guest star Dangerfield as himself) / Mr. &amp; Mrs. Brooks: Garage Sale / Close featuring Shawn Wayans as Chris Rock and Jamie Foxx as Garrett Morris.</desc>
+    <episode-num system="onscreen">S04 E18</episode-num>
+    <episode-num system="xmltv_ns">3.17.</episode-num>
+  </programme>
+  <programme start="20261217110000 -0500" stop="20261217112500 -0500" channel="eel-channel">
+    <title lang="en">In Living Color</title>
+    <sub-title lang="en">Vera DeMilo</sub-title>
+    <desc lang="en">An ad for a new celebrity toy; a forgetful Don Cornelius hosting "Old Train"; a female bodybuilding contest.</desc>
+    <episode-num system="onscreen">S01 E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261217112500 -0500" stop="20261217115000 -0500" channel="eel-channel">
+    <title lang="en">Kenny vs. Spenny</title>
+    <sub-title lang="en">Who’s the Better Jew?</sub-title>
+    <desc lang="en">Get your bagels, lox and cream cheese as Kenny and Spenny compete to see who the better Jew is. Kenny, who speaks Hebrew, thinks the competition will be a kosher cake-walk as Spenny, who was raised in a secular home, uses an orthodox rabbi to cram his Jewishness and make up for lost time.</desc>
+    <episode-num system="onscreen">S05 E08</episode-num>
+    <episode-num system="xmltv_ns">4.7.</episode-num>
+  </programme>
+  <programme start="20261217115000 -0500" stop="20261217121500 -0500" channel="eel-channel">
+    <title lang="en">Kenny vs. Spenny</title>
+    <sub-title lang="en">Who Can Survive in the Woods the Longest?</sub-title>
+    <desc lang="en">It’s a city boy’s worst nightmare, as Kenny and Spenny have to fend for themselves in the unforgiving wilderness. This fish-out-of-water competition has the boys pathetically attempting to make fire, hunt, forage, build shelter while driving each other crazy.</desc>
     <episode-num system="onscreen">S01 E22</episode-num>
     <episode-num system="xmltv_ns">0.21.</episode-num>
   </programme>
-  <programme start="20261214194500 -0500" stop="20261214201000 -0500" channel="fizz">
-    <title lang="en">Batman: The Animated Series</title>
-    <sub-title lang="en">Vendetta</sub-title>
-    <desc lang="en">When two police informants disappear and evidence points to Detective Bullock, Batman must look past their mutual distrust to determine whether the cop is guilty or being framed.</desc>
-    <episode-num system="onscreen">S01 E23</episode-num>
-    <episode-num system="xmltv_ns">0.22.</episode-num>
+  <programme start="20261217121500 -0500" stop="20261217134000 -0500" channel="eel-channel">
+    <title lang="en">RENO 911! Miami (2007)</title>
+    <desc lang="en">A rag-tag team of Reno cops are called in to save the day after a terrorist attack disrupts a national police convention in Miami Beach during spring break. Based on the Comedy Central series.</desc>
   </programme>
-  <programme start="20261214201000 -0500" stop="20261214203500 -0500" channel="fizz">
-    <title lang="en">Goosebumps</title>
-    <sub-title lang="en">Let's Get Invisible</sub-title>
-    <desc lang="en">On Max's birthday, he finds a sort of magic mirror in the attic. It can make him become invisible. So Max and his friends start playing now you see me, now you don't. Until Max realizes that he's losing control. Staying invisible a little too long. Having a harder and harder time coming back. Getting invisible is turning into a very dangerous game. The next time Max gets invisible, will it be... forever?</desc>
-    <episode-num system="onscreen">S02 E13</episode-num>
-    <episode-num system="xmltv_ns">1.12.</episode-num>
+  <programme start="20261217134000 -0500" stop="20261217150000 -0500" channel="eel-channel">
+    <title lang="en">The Break Room</title>
+    <desc lang="en">Your midday jolt, no talk, no ads.
+
+Back-to-back music videos: fresh, forgotten, and gloriously scuffed — enough to carry you clean through to clock-out.
+
+Pull up a folding chair.</desc>
   </programme>
-  <programme start="20261214203500 -0500" stop="20261214210000 -0500" channel="fizz">
-    <title lang="en">Sabrina the Teenage Witch</title>
-    <sub-title lang="en">Its A Hot, Hot, Hot, Hot Christmas</sub-title>
-    <desc lang="en">The girls visit Miami for Christmas and have a run-in with Roxie's mom who gets accused of robbing their timeshare.</desc>
-    <episode-num system="onscreen">S07 E09</episode-num>
-    <episode-num system="xmltv_ns">6.8.</episode-num>
+  <programme start="20261217150000 -0500" stop="20261217152500 -0500" channel="eel-channel">
+    <title lang="en">Reno 911!</title>
+    <sub-title lang="en">Digging with the Murderer</sub-title>
+    <desc lang="en">Raineesha and Jim attempt to get a convicted serial killer to tell them the location of his victims' burials.</desc>
+    <episode-num system="onscreen">S06 E03</episode-num>
+    <episode-num system="xmltv_ns">5.2.</episode-num>
   </programme>
-  <programme start="20261214210000 -0500" stop="20261214212500 -0500" channel="fizz">
-    <title lang="en">Sabrina the Teenage Witch</title>
-    <sub-title lang="en">Sabrina, Nipping at Your Nose</sub-title>
-    <desc lang="en">A Jamaica-bound Sabrina must spend the holidays with Mr. Kraft after she fools with Mother Nature and her snowy forecast.</desc>
-    <episode-num system="onscreen">S04 E12</episode-num>
-    <episode-num system="xmltv_ns">3.11.</episode-num>
+  <programme start="20261217152500 -0500" stop="20261217155000 -0500" channel="eel-channel">
+    <title lang="en">Reno 911!</title>
+    <sub-title lang="en">Dangle's Murder Mystery: Part 1</sub-title>
+    <desc lang="en">Jim holds a murder-mystery dinner. The guest list includes his ex-wife, her ex-fiancé, and her new fiancé.</desc>
+    <episode-num system="onscreen">S06 E04</episode-num>
+    <episode-num system="xmltv_ns">5.3.</episode-num>
   </programme>
-  <programme start="20261214212500 -0500" stop="20261214215000 -0500" channel="fizz">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">Hall Monitor</sub-title>
-    <desc lang="en">SpongeBob is finally given the chance to be a hall monitor at his boating school, but he wastes the school day giving a speech and doesn't get to do anything. That doesn't mean he can't be a Hall Monitor outside of school, right?</desc>
-    <episode-num system="onscreen">S01 E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
+  <programme start="20261217155000 -0500" stop="20261217161500 -0500" channel="eel-channel">
+    <title lang="en">Workaholics</title>
+    <sub-title lang="en">Office Campout</sub-title>
+    <desc lang="en">The guys camp out at the office while their house is fumigated, but the giddiness of their drug-fueled slumber party turns into paranoia when they think the company is being burglarized.</desc>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
   </programme>
-  <programme start="20261214215000 -0500" stop="20261214221500 -0500" channel="fizz">
-    <title lang="en">The Grim Adventures of Billy &amp; Mandy</title>
-    <sub-title lang="en">Prank Call of Cthulu</sub-title>
-    <desc lang="en">Billy and Irwin get jobs making prank calls for an evil entity beyond space and time.</desc>
-    <episode-num system="onscreen">S05 E10</episode-num>
-    <episode-num system="xmltv_ns">4.9.</episode-num>
+  <programme start="20261217161500 -0500" stop="20261217164000 -0500" channel="eel-channel">
+    <title lang="en">Workaholics</title>
+    <sub-title lang="en">The Promotion</sub-title>
+    <desc lang="en">The guys' loyalties to each other are put to the test when they compete for a rumored promotion at work.</desc>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
-  <programme start="20261214221500 -0500" stop="20261214224000 -0500" channel="fizz">
-    <title lang="en">Rocko's Modern Life</title>
-    <sub-title lang="en">Cruisin'</sub-title>
-    <desc lang="en">Rocko and Heffer get stuck on a senior-singles cruise with Grandpa Wolfe which takes them into the Bermuda Triangle.</desc>
-    <episode-num system="onscreen">S02 E13</episode-num>
-    <episode-num system="xmltv_ns">1.12.</episode-num>
+  <programme start="20261217164000 -0500" stop="20261217170500 -0500" channel="eel-channel">
+    <title lang="en">MXC</title>
+    <sub-title lang="en">People Who P!$$ Us Off vs. Worst Jobs</sub-title>
+    <desc lang="en">The famous people who you dislike take on the folks with the world's worst occupations. Need we say more about this MXC attraction?</desc>
+    <episode-num system="onscreen">S05 E12</episode-num>
+    <episode-num system="xmltv_ns">4.11.</episode-num>
   </programme>
-  <programme start="20261214224000 -0500" stop="20261214230500 -0500" channel="fizz">
-    <title lang="en">Ed, Edd n Eddy</title>
-    <sub-title lang="en">Pick an Ed</sub-title>
-    <desc lang="en">Eddy poses as a new student.</desc>
-    <episode-num system="onscreen">S05 E11</episode-num>
-    <episode-num system="xmltv_ns">4.10.</episode-num>
+  <programme start="20261217170500 -0500" stop="20261217173000 -0500" channel="eel-channel">
+    <title lang="en">MXC</title>
+    <sub-title lang="en">College Sports vs. Mall of Baghdad</sub-title>
+    <desc lang="en">It's sis-boom-bah versus Babagannosh on MXC!</desc>
+    <episode-num system="onscreen">S05 E13</episode-num>
+    <episode-num system="xmltv_ns">4.12.</episode-num>
+  </programme>
+  <programme start="20261217173000 -0500" stop="20261217175500 -0500" channel="eel-channel">
+    <title lang="en">Malcolm in the Middle</title>
+    <sub-title lang="en">Buseys Take a Hostage</sub-title>
+    <desc lang="en">When Hal decides to attend his first annual Neighborhood Association meeting with Malcolm, he is strongly encouraged to take on the role of President. Being his dad's right-hand man, Malcolm sees a perfect opportunity to add some excitement to the community, while Hal's agenda is a little bit different. Meanwhile, Francis takes on a new job as a camp activities coordinator and turns to Dewey for his input on some creative new games. While Dewey revels in his afternoon of fun, his fed-up classmates take their teacher, principal and janitor hostage.</desc>
+    <episode-num system="onscreen">S06 E21</episode-num>
+    <episode-num system="xmltv_ns">5.20.</episode-num>
+  </programme>
+  <programme start="20261217175500 -0500" stop="20261217182000 -0500" channel="eel-channel">
+    <title lang="en">Malcolm in the Middle</title>
+    <sub-title lang="en">Mrs. Tri-County</sub-title>
+    <desc lang="en">Unbeknownst to Lois, the boys enter her in the Mrs. Tri-County Pageant as a joke. When they overhear the other contestants remarking that Lois doesn't have a chance of winning, they plot to help their mother take the crown. Meanwhile, Malcolm is blackmailed into delivering love notes to a contestant for Herkabe, and Reese discovers that, according to the Mrs. Tri-County Pageant manual's scientific formula, he is beautiful.</desc>
+    <episode-num system="onscreen">S06 E22</episode-num>
+    <episode-num system="xmltv_ns">5.21.</episode-num>
+  </programme>
+  <programme start="20261217182000 -0500" stop="20261217184500 -0500" channel="eel-channel">
+    <title lang="en">Viva La Bam</title>
+    <sub-title lang="en">Mutiny on the Bam</sub-title>
+    <desc lang="en">To make it up to April, for all the stuff he has pulled, Bam promises to bring April on a cruise. After giving her his word they'd stay docked on a rented ship, Ape falls asleep and they set sail without Phil or April knowing. Meanwhile, Don Vito is the lazy captain.</desc>
+    <episode-num system="onscreen">S03 E05</episode-num>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+  </programme>
+  <programme start="20261217184500 -0500" stop="20261217191000 -0500" channel="eel-channel">
+    <title lang="en">Wildboyz</title>
+    <sub-title lang="en">Argentina</sub-title>
+    <desc lang="en">Argentina... From the cosmopolitan streets of Buenos Aries to the dramatic landscapes of Patagonia, this country is writhe with breathtaking extremes. In the first episode of the series, the Wildboyz along with Johnny Knoxville find out if they have what it takes to be gauchos (Argentinian cowboys), view an orca feeding frenzy, and try to keep goals against the Boca Juniors soccer team. Other activities include the boys having a duel with cow-prods, eating bulls testicles and Steve-O taking a pack of dogs for a 'walk'.</desc>
+    <episode-num system="onscreen">S04 E01</episode-num>
+    <episode-num system="xmltv_ns">3.0.</episode-num>
+  </programme>
+  <programme start="20261217191000 -0500" stop="20261217201000 -0500" channel="eel-channel">
+    <title lang="en">Classic Wrestling</title>
+    <desc lang="en">Old-school grappling, larger-than-life legends and matches from wrestling's golden era when every week felt like a pay-per-view.</desc>
+  </programme>
+  <programme start="20261217201000 -0500" stop="20261217214500 -0500" channel="eel-channel">
+    <title lang="en">Trailer Park Boys</title>
+    <sub-title lang="en">The Movie (2006)</sub-title>
+    <desc lang="en">The boys get arrested for robbing an ATM machine and spend 18 months in jail, upon release they decide to pull off "The Big Dirty", a plan to steal a large amount of coins because they are untraceable and quit their life of crime forever.</desc>
+  </programme>
+  <programme start="20261217214500 -0500" stop="20261217221000 -0500" channel="eel-channel">
+    <title lang="en">It's Always Sunny in Philadelphia</title>
+    <sub-title lang="en">The Gang Finds a Dead Guy</sub-title>
+    <desc lang="en">Mac and Dennis befriend a patron found dead at their bar in order to win the affection of his granddaughter.</desc>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261217221000 -0500" stop="20261217223000 -0500" channel="eel-channel">
+    <title lang="en">It's Always Sunny in Philadelphia</title>
+    <sub-title lang="en">Charlie Got Molested</sub-title>
+    <desc lang="en">Charlie and Mac's old high school gym teacher is accused of molestation.</desc>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261217223000 -0500" stop="20261217230000 -0500" channel="eel-channel">
+    <title lang="en">15 Storeys High</title>
+    <sub-title lang="en">Dead Swan</sub-title>
+    <desc lang="en">Vince is accused of a crime that could have him facing jail, but an archaic legal loophole means he might get off. Errol is suffering from a bout of vertigo.</desc>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261217230000 -0500" stop="20261217232500 -0500" channel="eel-channel">
+    <title lang="en">The State (1994)</title>
+    <desc lang="en">Features the sketches: "Microchip", "Bookworm", "Down the Pants", "Relationship Line", "People Really Live This Way", "Elevator", "State Intro", "Phone Line: Carrie", "Lois &amp; Clark", "Barry &amp; Levon", and "Phone Line: Plant".</desc>
+    <episode-num system="onscreen">S02 E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
   </programme>
   <programme start="20261214230500 -0500" stop="20261214233500 -0500" channel="fizz">
     <title lang="en">Looney Tunes</title>
@@ -9373,310 +8970,399 @@ Class Clown: When the Class Clown moves to Cleveland, Ned, Cookie, and Moze do a
     <episode-num system="onscreen">S01 E13</episode-num>
     <episode-num system="xmltv_ns">0.12.</episode-num>
   </programme>
-  <programme start="20261213234500 -0500" stop="20261214001000 -0500" channel="toon-diggity">
-    <title lang="en">Berserk</title>
-    <sub-title lang="en">Band of the Hawk</sub-title>
-    <desc lang="en">There is a great battle taking place at a fort. The attackers are doing well, except one thing stands in their way — a grey knight and he states that none shall pass him.</desc>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261214001000 -0500" stop="20261214003500 -0500" channel="toon-diggity">
-    <title lang="en">Home Movies</title>
-    <sub-title lang="en">Psycho-Delicate</sub-title>
-    <desc lang="en">Brendon, Jason and Melissa try their hand at a Hitchcock-style thriller. They want to get into a film festival run by a local video store clerk. Coach McGuirk spends all his time at a diner, trying to woo a roller-skating waitress/actress named Fred. Meanwhile, Paula tries to get a refund from her hairdresser.</desc>
-    <episode-num system="onscreen">S04 E06</episode-num>
-    <episode-num system="xmltv_ns">3.5.</episode-num>
-  </programme>
-  <programme start="20261214003500 -0500" stop="20261214010000 -0500" channel="toon-diggity">
-    <title lang="en">Dragon Ball (1986) - Red Ribbon Army Saga</title>
-    <sub-title lang="en">Ninja Murasaki is Coming!</sub-title>
-    <desc lang="en">Goku ascends to the fourth floor of Muscle Tower, entering a forested arena. There, he faces Ninja Murasaki, a cunning adversary who employs deceptive tactics and surprise attacks to thwart Goku's rescue mission.</desc>
-    <episode-num system="onscreen">S01 E37</episode-num>
-    <episode-num system="xmltv_ns">0.36.</episode-num>
-  </programme>
-  <programme start="20261214010000 -0500" stop="20261214012500 -0500" channel="toon-diggity">
-    <title lang="en">Dragon Ball (1986) - Red Ribbon Army Saga</title>
-    <sub-title lang="en">Five Murasakis</sub-title>
-    <desc lang="en">Goku faces off against Ninja Murasaki inside Muscle Tower, but the fight takes a strange turn when four more identical Murasakis appear, forcing Goku into a bizarre five-on-one ninja battle.</desc>
-    <episode-num system="onscreen">S01 E38</episode-num>
-    <episode-num system="xmltv_ns">0.37.</episode-num>
-  </programme>
-  <programme start="20261214012500 -0500" stop="20261214015000 -0500" channel="toon-diggity">
-    <title lang="en">3-South</title>
-    <sub-title lang="en">Coke Addicts</sub-title>
-    <desc lang="en">Joe is desperate to transfer out of Barder while Del and Sanford are desperate for Coke (a-Cola that is).</desc>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-  </programme>
-  <programme start="20261214015000 -0500" stop="20261214021500 -0500" channel="toon-diggity">
-    <title lang="en">Dilbert</title>
-    <sub-title lang="en">Testing</sub-title>
-    <desc lang="en">The Gruntmaster 6000 prototype is put to the test by an evil masked test engineer named Bob Bastard.</desc>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261214021500 -0500" stop="20261214024500 -0500" channel="toon-diggity">
-    <title lang="en">The Ricky Gervais Show</title>
-    <sub-title lang="en">Cobblers</sub-title>
-    <desc lang="en">After receiving a fan letter asking what body part he could live without, Karl recalls when he tried to wash the dishes without using his thumbs. Other fan mail questions: If Karl could be anyone in the world, who would he be? What does he think of the philosopher Descartes? What does he make of the saying “a stitch in time saves nine”? In “Monkey News,” a builder complains when he discovers a chimp working at a new construction site, only to be told the chimp is a good worker.</desc>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-  </programme>
-  <programme start="20261214024500 -0500" stop="20261214031000 -0500" channel="toon-diggity">
-    <title lang="en">The Sifl &amp; Olly Show</title>
-    <sub-title lang="en">Interview with Mars</sub-title>
-    <desc lang="en">Intro: Surprise / Interview: Mars / Calls: Show Fan, Mrs. Olly (Slouching) / Rock Fact: Which Canadian rocker unraveled the mysteries from within the candy corn? / Song: "Cooties" / Chat: Party Bus / Precious Roy: Edible Sandals / News: Psychic Traffic Report / Calls: Saint Peter, Mayor of Transylvania, Goth Girl / Chester: Cody's Van / Rock Fact: How are the Great Pyramids linked to Rock n' Roll? / Chat: Sports Scores / Interview: Death / Almost The End: "(Don't Fear) The Reaper"</desc>
-    <episode-num system="onscreen">S01 E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-  </programme>
-  <programme start="20261214031000 -0500" stop="20261214033500 -0500" channel="toon-diggity">
-    <title lang="en">Dr. Katz, Professional Therapist</title>
-    <sub-title lang="en">Walk for Hunger</sub-title>
-    <desc lang="en">Wanda Sykes-Hall and Jon Stewart visit the doctor; Ben joins a walk for hunger in an attempt to impress Laura.</desc>
-    <episode-num system="onscreen">S06 E06</episode-num>
-    <episode-num system="xmltv_ns">5.5.</episode-num>
-  </programme>
-  <programme start="20261214033500 -0500" stop="20261214040000 -0500" channel="toon-diggity">
-    <title lang="en">The PJs</title>
-    <sub-title lang="en">U Go Kart</sub-title>
-    <desc lang="en">After building a go-cart for Calvin and Juicy, Thurgood accidentally destroys it and buries the evidence, so it appears to have been stolen. Then he's put in charge of the investigation.</desc>
-    <episode-num system="onscreen">S01 E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-  </programme>
-  <programme start="20261214040000 -0500" stop="20261214042500 -0500" channel="toon-diggity">
-    <title lang="en">Kevin Spencer</title>
-    <sub-title lang="en">Beach Blanket Bloodbath</sub-title>
-    <desc lang="en">The Spencer's are the "Rabid Dog Cigarettes Contest Winners" and they win a vacation at the Tiki-Wana Beach Resort. Anastasia forces Percy to enter a surfing contest in order to prove his honour for her. Now he's up against Moondog, a world class surfing champ. Kevin on the other hand is wandering through the beaches with the word "lozer" inscribed on his forehead. Kevin is also forced to enter the contest in order to prove his worth to become a Losers gang member. Next thing you know there's a tidal wave. Stay tuned, this is the Spencer's grooviest episode yet baby!</desc>
-    <episode-num system="onscreen">S04 E18</episode-num>
-    <episode-num system="xmltv_ns">3.17.</episode-num>
-  </programme>
-  <programme start="20261214042500 -0500" stop="20261214045000 -0500" channel="toon-diggity">
-    <title lang="en">Duckman</title>
-    <sub-title lang="en">Coolio Runnings</sub-title>
-    <desc lang="en">With the Father &amp; Son Games coming up, Duckman looks for an alternative to competing with Ajax. He spots a more than adequate replacement in recording artist Coolio, who's returned to school to replace his high school diploma. Coolio does not compete with Duckman. Ajax competes with Duckman and even tho they don't win, it has made Duckman and Ajax's bond stronger.</desc>
-    <episode-num system="onscreen">S04 E02</episode-num>
-    <episode-num system="xmltv_ns">3.1.</episode-num>
-  </programme>
-  <programme start="20261214045000 -0500" stop="20261214051500 -0500" channel="toon-diggity">
-    <title lang="en">OH! Super Milk Chan</title>
-    <sub-title lang="en">Gross Encounters of the Worst Kind</sub-title>
-    <desc lang="en">Aliens, seeking new sources of food, have kidnapped the President. Milk goes out to find him but doesn't know where to start.</desc>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261214051500 -0500" stop="20261214060000 -0500" channel="toon-diggity">
-    <title lang="en">Secret Stash</title>
-    <desc lang="en">The dark corner of the animation shelf. Magnus Carlsson's Robin, Joe Cartoon's Flash-era weirdness, trippy experiments and surreal shorts, all handpicked for the hours nobody's watching.
+  <programme start="20261216230500 -0500" stop="20261216233500 -0500" channel="fizz">
+    <title lang="en">Looney Tunes</title>
+    <desc lang="en">A fizzy nightcap from the Warner Bros. cellar.
 
-Don't tell the kids.</desc>
+Starring Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Yosemite Sam, Sylvester and Tweety, Foghorn Leghorn, Wile E. Coyote and the Road Runner in full Technicolor chaos.
+
+Stay up, it's worth it.</desc>
   </programme>
-  <programme start="20261214060000 -0500" stop="20261214063000 -0500" channel="toon-diggity">
-    <title lang="en">Terrytoons</title>
-    <desc lang="en">Sign-on, straight out of New Rochelle.
-
-Paul Terry's barnyard opens the day: Farmer Al Falfa, Gandy Goose and Sourpuss, Kiko the Kangaroo, Puddy the Pup, those magpie troublemakers Heckle and Jeckle, and a pint-sized Mighty Mouse flying in before the coffee's done.
-
-First reel of the morning.</desc>
-  </programme>
-  <programme start="20261214063000 -0500" stop="20261214070000 -0500" channel="toon-diggity">
-    <title lang="en">Columbia Cavalcade</title>
-    <desc lang="en">Columbia's cartoon cabinet swings open.
-
-Charles Mintz's Krazy Kat and Scrappy, the Technicolor Color Rhapsodies, The Fox and the Crow trading wisecracks, and UPA's Jolly Frolics with Gerald McBoing-Boing and a nearsighted Mr. Magoo squinting his way through it all.
-
-The lady with the torch says good morning.</desc>
-  </programme>
-  <programme start="20261214070000 -0500" stop="20261214080000 -0500" channel="toon-diggity">
-    <title lang="en">Universal Union</title>
-    <desc lang="en">Rise and peck.
-
-Woody Woodpecker leads the morning crew with Andy Panda, Chilly Willy, Homer Pigeon, Inspector Willoughby and Oswald the Lucky Rabbit, plus Cartune Classics and Oscar-nominated shorts from the Lantz studio.
-
-The union never strikes.</desc>
-  </programme>
-  <programme start="20261214080000 -0500" stop="20261214090000 -0500" channel="toon-diggity">
+  <programme start="20261216233500 -0500" stop="20261217000500 -0500" channel="fizz">
     <title lang="en">Disney Cartoons</title>
     <desc lang="en">Timeless theatrical animated shorts from Disney's golden age.</desc>
   </programme>
-  <programme start="20261214090000 -0500" stop="20261214100000 -0500" channel="toon-diggity">
-    <title lang="en">Breakfast Shorts</title>
-    <desc lang="en">Pour the cereal, the projector's already running.
+  <programme start="20261217000500 -0500" stop="20261217003000 -0500" channel="fizz">
+    <title lang="en">Gargoyles</title>
+    <sub-title lang="en">Heritage</sub-title>
+    <desc lang="en">The world tour continues on Queen Florence Island off the west coast of Canada where the group encounters a sea monster that separates them. Goliath and Angela encounter some Gargoyles, and Elisa meets with the locals.</desc>
+    <episode-num system="onscreen">S02 E25</episode-num>
+    <episode-num system="xmltv_ns">1.24.</episode-num>
+  </programme>
+  <programme start="20261217003000 -0500" stop="20261217005500 -0500" channel="fizz">
+    <title lang="en">Superman: The Animated Series</title>
+    <sub-title lang="en">The Way of All Flesh</sub-title>
+    <desc lang="en">Thanks to the orchestrations of Lex Luthor, terrorist John Corben becomes Metallo, a skin-covered cyborg with a Krytonite heart. Luthor then sets the supervillain on a quest to kill Superman.</desc>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261217005500 -0500" stop="20261217012000 -0500" channel="fizz">
+    <title lang="en">X-Men: The Animated Series</title>
+    <sub-title lang="en">The Dark Phoenix: The Inner Circle: Part 2</sub-title>
+    <desc lang="en">The Circle Club makes the Phoenix-controlled Jean Grey their new Queen, but finds two factors opposing it: her mental bond with Cyclops, and the presumed-dead Wolverine stalking after them.</desc>
+    <episode-num system="onscreen">S01 E38</episode-num>
+    <episode-num system="xmltv_ns">0.37.</episode-num>
+  </programme>
+  <programme start="20261217012000 -0500" stop="20261217014500 -0500" channel="fizz">
+    <title lang="en">Spider-Man: The Animated Series</title>
+    <sub-title lang="en">Sins of the Fathers Chapter 11: Carnage</sub-title>
+    <desc lang="en">Spider-Man and Venom must put aside their differences and help Iron Man stop Carnage and Baron Mordo from releasing Dormammu.</desc>
+    <episode-num system="onscreen">S03 E11</episode-num>
+    <episode-num system="xmltv_ns">2.10.</episode-num>
+  </programme>
+  <programme start="20261217014500 -0500" stop="20261217021000 -0500" channel="fizz">
+    <title lang="en">Super Robot Monkey Team Hyperforce Go!</title>
+    <sub-title lang="en">Wormhole</sub-title>
+    <desc lang="en">The time has finally come — the final showdown with the Skeleton King Worm. Armed with explosives and a plan, the Hyperforce readies to face what could be their last battle. But the plan falls apart when the team loses Nova to the Worm...and is dragged through a wormhole to what seems to be a whole other dimension. Can the remaining members of the Hyperforce gets back to normal and defeat the Worm...without Nova?
 
-Disney Cartoons, Tom and Jerry, Bugs Bunny and the Looney Tunes gang, MGM and UPA shorts, with Terrytoons, George Pal's Puppetoons and Zagreb Film rolling out of the vault.
-
-Spoon in one hand, remote in the other.</desc>
+Guest appearance: Jim Cummings as The Being.</desc>
+    <episode-num system="onscreen">S03 E12</episode-num>
+    <episode-num system="xmltv_ns">2.11.</episode-num>
   </programme>
-  <programme start="20261214100000 -0500" stop="20261214103000 -0500" channel="toon-diggity">
-    <title lang="en">You're Not Elected, Charlie Brown (1972)</title>
-    <desc lang="en">With the school election looming, Linus is talked into running for school president. With Lucy and Charlie Brown as his campaign manager and Snoopy and Woodstock assisting, he stands a decent chance of victory. Soon however, he makes unrealistic promises and learns the hard way that preaching about the Great Pumpkin can not be considered a sound campaign strategy.</desc>
+  <programme start="20261217021000 -0500" stop="20261217023500 -0500" channel="fizz">
+    <title lang="en">Storm Hawks</title>
+    <sub-title lang="en">Thunder Run</sub-title>
+    <desc lang="en">It's a race against the clock for the Storm Hawks! If they can't bring back a mysterious treasure from the other end of Atmos by sundown, a gangster known as The Colonel is going to have Junko for lunch! To give the Condor an extra burst of speed, Finn nabs a Velocity crystal off of a couple of Raptors. But will it be enough now that Repton's on their tail too?</desc>
+    <episode-num system="onscreen">S01 E15</episode-num>
+    <episode-num system="xmltv_ns">0.14.</episode-num>
   </programme>
-  <programme start="20261214103000 -0500" stop="20261214105500 -0500" channel="toon-diggity">
-    <title lang="en">Garfield and Friends</title>
-    <sub-title lang="en">The Legend of Cactus Jupiter / Birthday Boy Roy / Jukebox Jon</sub-title>
-    <desc lang="en">On a camping trip, Jon, Odie, Garfield and Cactus Jake dream of being pioneers in outer space. / Roy gets a watch for his birthday, but it turns up missing and Roys suspects everyone. / Jon's attempt to break a habit by listening to a record n his sleep backfires when Garfield changes the music.</desc>
-    <episode-num system="onscreen">S04 E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.</episode-num>
+  <programme start="20261217023500 -0500" stop="20261217030000 -0500" channel="fizz">
+    <title lang="en">Darkwing Duck</title>
+    <sub-title lang="en">When Aliens Collide</sub-title>
+    <desc lang="en">Gosalyn comes upon a space ship that has crashed in the park. A cute alien emerges, wearing a rather restrictive collar which he doesn’t seem to be fond of.</desc>
+    <episode-num system="onscreen">S01 E24</episode-num>
+    <episode-num system="xmltv_ns">0.23.</episode-num>
   </programme>
-  <programme start="20261214105500 -0500" stop="20261214112000 -0500" channel="toon-diggity">
-    <title lang="en">Garfield and Friends</title>
-    <sub-title lang="en">Speed Trap / Flights of Fantasy / Castaway Cat</sub-title>
-    <desc lang="en">Jon gets a speeding ticket from a phony cop and decides to protest in court. Orson teaches Wade how by using one's imagination anything is possible. Garfield is reliving Robinson Crusoe while Jon persuades a repairman to fix the cable.</desc>
+  <programme start="20261217030000 -0500" stop="20261217040000 -0500" channel="fizz">
+    <title lang="en">Fizz Vidz</title>
+    <desc lang="en">Three decades of rock and pop on tap, with music videos from the 80s to the 00s, fizzing you through the small hours.</desc>
+  </programme>
+  <programme start="20261217040000 -0500" stop="20261217042500 -0500" channel="fizz">
+    <title lang="en">Goof Troop</title>
+    <sub-title lang="en">Buddy Building</sub-title>
+    <desc lang="en">A new kid in town threatens Max and P.J.'s friendship with each other.</desc>
+    <episode-num system="onscreen">S01 E55</episode-num>
+    <episode-num system="xmltv_ns">0.54.</episode-num>
+  </programme>
+  <programme start="20261217042500 -0500" stop="20261217045000 -0500" channel="fizz">
+    <title lang="en">Timon &amp; Pumbaa</title>
+    <sub-title lang="en">Escape From Newark / Truth Be Told</sub-title>
+    <desc lang="en">Timon and Pumbaa are trapped in a 5 stars pet shop. Now they want to escape from their "golden cage". / Timon and Pumbaa is going to tell everyone their secret of their long and everlasting friendship, but then Rafiki sends out a bee to stick them which makes them unable to lie. Then the truth will be told.</desc>
+    <episode-num system="onscreen">S03 E07</episode-num>
+    <episode-num system="xmltv_ns">2.6.</episode-num>
+  </programme>
+  <programme start="20261217045000 -0500" stop="20261217051500 -0500" channel="fizz">
+    <title lang="en">Pepper Ann</title>
+    <sub-title lang="en">A 'Tween Halloween</sub-title>
+    <desc lang="en">Everyone is afraid to go trick-or-treating this year because of how old they are.</desc>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
+  </programme>
+  <programme start="20261217051500 -0500" stop="20261217060000 -0500" channel="fizz">
+    <title lang="en">Late Night Mix</title>
+    <desc lang="en">Your hand-picked midnight refill of Walt Disney Cartoon Classics, Looney Tunes, Tom and Jerry, Woody Woodpecker, Droopy, and animated shorts from Hubley Studio, NFB Canada and Zagreb Film, with pop and rock music videos fizzing away while the rest of the world sleeps.</desc>
+  </programme>
+  <programme start="20261217060000 -0500" stop="20261217062500 -0500" channel="fizz">
+    <title lang="en">Pee-Wee's Playhouse</title>
+    <sub-title lang="en">Chairry-Tee Drive</sub-title>
+    <desc lang="en">Pee-wee has lost the Cowntess' pencil sharpener! While he searches to find it, he and the rest of the gang collect things from the Playhouse that they don't use anymore so that he can give them to charity. "Wait" until you see what the secret word is!</desc>
     <episode-num system="onscreen">S04 E08</episode-num>
     <episode-num system="xmltv_ns">3.7.</episode-num>
   </programme>
-  <programme start="20261214112000 -0500" stop="20261214114500 -0500" channel="toon-diggity">
-    <title lang="en">Adventures of Sonic the Hedgehog</title>
-    <sub-title lang="en">Honey, I Shrunk the Hedgehog</sub-title>
-    <desc lang="en">Sonic, Tails and a group of mole miners are hit by Robotnik's shrink ray and must work together to reverse the effects.</desc>
-    <episode-num system="onscreen">S01 E54</episode-num>
-    <episode-num system="xmltv_ns">0.53.</episode-num>
+  <programme start="20261217062500 -0500" stop="20261217065000 -0500" channel="fizz">
+    <title lang="en">Bill Nye the Science Guy</title>
+    <sub-title lang="en">Momentum</sub-title>
+    <desc lang="en">The momentum of a moving thing, like you riding your bike, depends on how much mass you and your bike have and how fast you’re speeding down that hill. An elephant on a bike has more momentum than a mouse on a bike moving at the same speed. A mouse on a fast bike has more momentum than a mouse on a slow bike. If there’s an elephant on a fast bike, you’d better get out of the way.</desc>
+    <episode-num system="onscreen">S02 E17</episode-num>
+    <episode-num system="xmltv_ns">1.16.</episode-num>
   </programme>
-  <programme start="20261214114500 -0500" stop="20261214121000 -0500" channel="toon-diggity">
-    <title lang="en">KaBlam!</title>
-    <sub-title lang="en">Year Round Fun</sub-title>
-    <desc lang="en">Sniz &amp; Fondue The Great Chili Cookoff: Sniz and Fondue wish to cooperate in a hottest chili contest, but are forced to compete against each other. Action League Now Mad Dogs and Englishmen: Stinky Diver is very depressed and he meets a new friend that's a dog named Smelly and they become best friends until The Mayor is called for his huge trick again.
-
-Prometheus &amp; Bob Bed: Prometheus attempts to teach Bob sleeping in a bed.
-
-Life with Loopy Sweet Dreams: Loopy puts an end to Larry's nightmares.
-
-Henry and June Theme The Writer's Strike: The writers quit, and Henry and June try to run the show on their own.</desc>
+  <programme start="20261217065000 -0500" stop="20261217071500 -0500" channel="fizz">
+    <title lang="en">Bill Nye the Science Guy</title>
+    <sub-title lang="en">Ocean Life</sub-title>
+    <desc lang="en">There’s an amazing amount of living things in the ocean. There are fish, sharks, flowers, whales, squid, sea plants, sea anemones, sea otters, and all sorts of other things living in the water. But most of the living things in the ocean are so small we can’t even see them. These tiny plants and animals are called plankton — the “drifters”.</desc>
+    <episode-num system="onscreen">S03 E12</episode-num>
+    <episode-num system="xmltv_ns">2.11.</episode-num>
+  </programme>
+  <programme start="20261217071500 -0500" stop="20261217074000 -0500" channel="fizz">
+    <title lang="en">Saved by the Bell</title>
+    <sub-title lang="en">Pinned to the Mat</sub-title>
+    <desc lang="en">Zack enlists Screech to tutor Kelly, when he finds out that she needs to pass an upcoming science test in order to go to a concert with him. When Screech and Kelly begin spending more time together than he'd expected, it makes him uncomfortable.</desc>
+    <episode-num system="onscreen">S01 E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261217074000 -0500" stop="20261217075000 -0500" channel="fizz">
+    <title lang="en">Shaun The Sheep</title>
+    <sub-title lang="en">Duck!</sub-title>
+    <desc lang="en">Shaun discovers that being in charge while Bitzer is busy with the Farmer, is not just a case of being the bossy dog.</desc>
+    <episode-num system="onscreen">S04 E28</episode-num>
+    <episode-num system="xmltv_ns">3.27.</episode-num>
+  </programme>
+  <programme start="20261217075000 -0500" stop="20261217080000 -0500" channel="fizz">
+    <title lang="en">Shaun The Sheep</title>
+    <sub-title lang="en">The Snapshot</sub-title>
+    <desc lang="en">Shaun is accidentally cut out of the Farmer's family photo.</desc>
+    <episode-num system="onscreen">S03 E16</episode-num>
+    <episode-num system="xmltv_ns">2.15.</episode-num>
+  </programme>
+  <programme start="20261217080000 -0500" stop="20261217081000 -0500" channel="fizz">
+    <title lang="en">Shaun The Sheep</title>
+    <sub-title lang="en">Pig Trouble</sub-title>
+    <desc lang="en">When Bitzer injures his foot and can't work, the Farmer chooses the pigs to take over his role. The power crazy pigs take the opportunity to turn the farm into a porky paradise — at the sheep's expense. Bitzer tries in vain to warn his master what is going on behind his back, but it's Shaun who steps in and restores the status quo ante.</desc>
+    <episode-num system="onscreen">S02 E26</episode-num>
+    <episode-num system="xmltv_ns">1.25.</episode-num>
+  </programme>
+  <programme start="20261217081000 -0500" stop="20261217083500 -0500" channel="fizz">
+    <title lang="en">Fish Hooks</title>
+    <sub-title lang="en">Little Fish Sunshine</sub-title>
+    <desc lang="en">Bea and the girls enter the Little Fish Sunshine pageant so they can meet pop sensation Brandon Bubbler, Milo puts his baby pageant experience to good use to help Bea win the night.</desc>
+    <episode-num system="onscreen">S02 E22</episode-num>
+    <episode-num system="xmltv_ns">1.21.</episode-num>
+  </programme>
+  <programme start="20261217083500 -0500" stop="20261217090000 -0500" channel="fizz">
+    <title lang="en">American Dragon Jake Long</title>
+    <sub-title lang="en">Supernatural Tuesday</sub-title>
+    <desc lang="en">Jake's bid for student body president takes an unexpected turn when he uses a magical helmet to read the minds of his constituents.</desc>
+    <episode-num system="onscreen">S02 E14</episode-num>
+    <episode-num system="xmltv_ns">1.13.</episode-num>
+  </programme>
+  <programme start="20261217090000 -0500" stop="20261217092500 -0500" channel="fizz">
+    <title lang="en">Pucca</title>
+    <sub-title lang="en">Janitaurus</sub-title>
+    <desc lang="en">Dada quits his job as a janitor and becomes a wrestler.</desc>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
+  </programme>
+  <programme start="20261217092500 -0500" stop="20261217095000 -0500" channel="fizz">
+    <title lang="en">Beyblade</title>
+    <sub-title lang="en">Beybattle at the Bit Beast Corral</sub-title>
+    <desc lang="en">With the goal of acquiring the BladeBreakers Bit Beasts and sealing them in a rock, The Saint Shields challenge them to a match at an abandoned amusement park. The first match is Miriam versus Max, but will Max manage to win, or is Draciel done for?</desc>
+    <episode-num system="onscreen">S02 E37</episode-num>
+    <episode-num system="xmltv_ns">1.36.</episode-num>
+  </programme>
+  <programme start="20261217095000 -0500" stop="20261217101500 -0500" channel="fizz">
+    <title lang="en">Beyblade</title>
+    <sub-title lang="en">The Fate Of The Spark Battle</sub-title>
+    <desc lang="en">The Saint Shields have already captured Ray's Bit Beast, Driger, and now they've set their sights on capturing Kai's Dranzer. Dunga goes into battle against Kai and the fight intensifies as the blades race along the rails of an abandoned roller coaster to what looks like their doom. Can any of them survive?</desc>
+    <episode-num system="onscreen">S02 E38</episode-num>
+    <episode-num system="xmltv_ns">1.37.</episode-num>
+  </programme>
+  <programme start="20261217101500 -0500" stop="20261217103506 -0500" channel="fizz">
+    <title lang="en">Digimon Adventure 02</title>
+    <sub-title lang="en">Destiny in Doubt</sub-title>
+    <desc lang="en">When BlackWarGreymon destroy the third stone, a digimon briefly appears and BlackWarGreymon becomes convinced that this is his worthy opponent. At the next site, despite Angemon digivolving to MagnaAngemon after he touches the Stone, the Destined lose the battle. Gabumon tells the children about Agumon's discussion with their foe.</desc>
+    <episode-num system="onscreen">S01 E34</episode-num>
+    <episode-num system="xmltv_ns">0.33.</episode-num>
+  </programme>
+  <programme start="20261217103506 -0500" stop="20261217110000 -0500" channel="fizz">
+    <title lang="en">Digimon Adventure 02</title>
+    <sub-title lang="en">Cody Takes a Stand</sub-title>
+    <desc lang="en">Cody, worried about T.K., goes to see Matt, who tells him about how T.K. still carries the scars from the battle against Devimon. BlackWarGreymon destroys one of the final two destiny stones.</desc>
+    <episode-num system="onscreen">S01 E35</episode-num>
+    <episode-num system="xmltv_ns">0.34.</episode-num>
+  </programme>
+  <programme start="20261217110000 -0500" stop="20261217112500 -0500" channel="fizz">
+    <title lang="en">Radio Free Roscoe</title>
+    <sub-title lang="en">Rah, Rah Revenge</sub-title>
+    <desc lang="en">After the Roscoe cheerleaders insult Lily and Parker, they team up with Travis to write a scathing song.</desc>
+    <episode-num system="onscreen">S02 E17</episode-num>
+    <episode-num system="xmltv_ns">1.16.</episode-num>
+  </programme>
+  <programme start="20261217112500 -0500" stop="20261217115000 -0500" channel="fizz">
+    <title lang="en">Static Shock</title>
+    <sub-title lang="en">The Breed</sub-title>
+    <desc lang="en">A track athlete Virgil's tutoring mutates into a metahuman and joins Ebon's criminal gang known as the "Metabreed."</desc>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261217115000 -0500" stop="20261217121500 -0500" channel="fizz">
+    <title lang="en">Jackie Chan Adventures</title>
+    <sub-title lang="en">Jade Times Jade</sub-title>
+    <desc lang="en">Shendu and the Dark Hand find a clue to the first gate that will enable him to release his sister, the Mountain Demon. Jackie goes to Japan to stop them, while Uncle begins to train his new apprentice, Tohru. Meanwhile Jade causes havoc with a duplication spell.</desc>
+    <episode-num system="onscreen">S02 E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
+  </programme>
+  <programme start="20261217121500 -0500" stop="20261217124000 -0500" channel="fizz">
+    <title lang="en">Nickelodeon GUTS</title>
+    <sub-title lang="en">Debbie - Jimmy - Breanne</sub-title>
+    <desc lang="en">Three kids donning the different colors blue, red, and purple compete in relatively cool-looking olympic-style games to achieve as many points as they can.</desc>
+    <episode-num system="onscreen">S02 E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
+  </programme>
+  <programme start="20261217124000 -0500" stop="20261217130500 -0500" channel="fizz">
+    <title lang="en">Nickelodeon GUTS</title>
+    <sub-title lang="en">LaShann - James - Nina</sub-title>
+    <desc lang="en">Three kids donning the different colors blue, red, and purple compete in relatively cool-looking olympic-style games to achieve as many points as they can.</desc>
+    <episode-num system="onscreen">S02 E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+  </programme>
+  <programme start="20261217130500 -0500" stop="20261217133000 -0500" channel="fizz">
+    <title lang="en">The Amanda Show</title>
+    <desc lang="en">Penelope makes this instant message machine for a chance to meet Amanda. Amanda's opening turns into a game show because two blokes think the show is a game show. We stop at a commercial for Super Red Hots, a fun candy. There's time for another edition of The Dare Show. Someone from Boston, Illinois wants Sharon to eat some of Toby's hair. Someone from San Francisco, Tennesee played by Josh wants Toby to wear a bra and stuff it with macaroni and cheese. Someone from Nashville, Ireland wants Sharon to slack peanut butter and marshmallows all over her hair. And finally, someone from Minneapolis, Massachusetts wants Sharon and Toby's mom to lick the camera lenses. There's a Hillbilly Moment featuring a cement block. The Queen of England gets interviewed at Amanda's Jacuzzi and Kyle talks about getting gum on his shoe. The show ends with the cast members crowding around the camera trying to get a speck off the lenses.</desc>
     <episode-num system="onscreen">S03 E06</episode-num>
     <episode-num system="xmltv_ns">2.5.</episode-num>
   </programme>
-  <programme start="20261214121000 -0500" stop="20261214131000 -0500" channel="toon-diggity">
-    <title lang="en">Paramount Potluck</title>
-    <desc lang="en">Paramount's cooking!
+  <programme start="20261217133000 -0500" stop="20261217135500 -0500" channel="fizz">
+    <title lang="en">W.I.T.C.H.</title>
+    <sub-title lang="en">C is for Changes</sub-title>
+    <desc lang="en">While the Guardians are going through some changes, Nerissa sends Miranda and Sandpit to Heatherfield to make W.I.T.C.H. miserable.</desc>
+    <episode-num system="onscreen">S02 E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+  </programme>
+  <programme start="20261217135500 -0500" stop="20261217142000 -0500" channel="fizz">
+    <title lang="en">The Secret World of Alex Mack</title>
+    <sub-title lang="en">Suspect</sub-title>
+    <desc lang="en">Short on cash, Alex baby-sits Kelly's little sister and is accused of stealing.</desc>
+    <episode-num system="onscreen">S02 E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+  </programme>
+  <programme start="20261217142000 -0500" stop="20261217144500 -0500" channel="fizz">
+    <title lang="en">So Weird</title>
+    <sub-title lang="en">James Garr</sub-title>
+    <desc lang="en">Fi discovers that Carey's hospital roommate was revived after being cryogenically frozen in an experiment.</desc>
+    <episode-num system="onscreen">S02 E18</episode-num>
+    <episode-num system="xmltv_ns">1.17.</episode-num>
+  </programme>
+  <programme start="20261217144500 -0500" stop="20261217151000 -0500" channel="fizz">
+    <title lang="en">Totally Spies! (2001)</title>
+    <sub-title lang="en">Fashion Faux Pas</sub-title>
+    <desc lang="en">Fashion designer Helga Von Guggen (from "Wild Style") is back — and this time she wants revenge. With "Mystique," her new line of hip clothing, she plans on "squeezing" her way back to the top of the fashion industry heap — literally. You see, her form-fitting duds are rigged to "suck the life" out of anyone who dares to wear them — including Alex, Sam and Clover. Can they free themselves from their "killer outfits" and stop Helga before she takes out fashion victims around the world? In a b-story, Sam becomes dependant on her mall psychic buddy, Tiresias.</desc>
+    <episode-num system="onscreen">S02 E24</episode-num>
+    <episode-num system="xmltv_ns">1.23.</episode-num>
+  </programme>
+  <programme start="20261217151000 -0500" stop="20261217153500 -0500" channel="fizz">
+    <title lang="en">Totally Spies! (2001)</title>
+    <sub-title lang="en">Toying Around</sub-title>
+    <desc lang="en">A high-tech toy manufacturer uses military microchips to make his action figure toys more realistic. Unintentionally the toys start to think for themselves and are bent on world domination. In a B-story, Clover gets a new boy toy who caters to her every whim.</desc>
+    <episode-num system="onscreen">S02 E25</episode-num>
+    <episode-num system="xmltv_ns">1.24.</episode-num>
+  </programme>
+  <programme start="20261217153500 -0500" stop="20261217160000 -0500" channel="fizz">
+    <title lang="en">Sabrina the Teenage Witch</title>
+    <sub-title lang="en">Dante's Inferno</sub-title>
+    <desc lang="en">Sabrina learns not to date outside of her realm after a bad evening with a witch boy.</desc>
+    <episode-num system="onscreen">S02 E04</episode-num>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+  </programme>
+  <programme start="20261217160000 -0500" stop="20261217162500 -0500" channel="fizz">
+    <title lang="en">Sabrina the Teenage Witch</title>
+    <sub-title lang="en">A Doll's Story</sub-title>
+    <desc lang="en">Babysitting becomes a test of ingenuity when Sabrina's bratty little cousin turns her into a doll.</desc>
+    <episode-num system="onscreen">S02 E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+  </programme>
+  <programme start="20261217162500 -0500" stop="20261217165000 -0500" channel="fizz">
+    <title lang="en">Kick Buttowski Suburban Daredevil</title>
+    <sub-title lang="en">Not Without My Cereal</sub-title>
+    <desc lang="en">Kick has to watch his sister, Brianna, while waiting in the grocery line, in order to get his favorite cereal. But when Brianna runs off with some cereal, he has to bring her back without his mom finding out or seeing him or Brianna. What's worse is that a grocery worker is watching Kick, waiting for him to mess up.</desc>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+  </programme>
+  <programme start="20261217165000 -0500" stop="20261217171500 -0500" channel="fizz">
+    <title lang="en">Dude, What Would Happen</title>
+    <sub-title lang="en">Hardcore Games / Feathers / Hard Candy</sub-title>
+    <desc lang="en">Andrew W.K. joins the Dudes for an extreme potato-sack race and a game of hot potato.</desc>
+    <episode-num system="onscreen">S03 E03</episode-num>
+    <episode-num system="xmltv_ns">2.2.</episode-num>
+  </programme>
+  <programme start="20261217171500 -0500" stop="20261217174000 -0500" channel="fizz">
+    <title lang="en">The Adventures of Pete &amp; Pete</title>
+    <sub-title lang="en">Splashdown!</sub-title>
+    <desc lang="en">Big Pete tries to obtain the coveted position of Senior Lifeguard while Little Pete fights to abolish adult swim. Big Pete is forced to choose between the power of the lifeguard chair and his friendship with his brother.</desc>
+    <episode-num system="onscreen">S03 E04</episode-num>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+  </programme>
+  <programme start="20261217174000 -0500" stop="20261217180500 -0500" channel="fizz">
+    <title lang="en">Teen Titans</title>
+    <sub-title lang="en">Aftershock: Part 2</sub-title>
+    <desc lang="en">While Terra begins to subconsciously reconsider her betrayal of the Titans and her alliance with Slade, the disillusioned team regroups to counter attack.</desc>
+    <episode-num system="onscreen">S02 E13</episode-num>
+    <episode-num system="xmltv_ns">1.12.</episode-num>
+  </programme>
+  <programme start="20261217180500 -0500" stop="20261217183000 -0500" channel="fizz">
+    <title lang="en">Ned's Declassified School Survival Guide</title>
+    <sub-title lang="en">Guide to: Failing &amp; Tutors</sub-title>
+    <desc lang="en">Failing: Ned is warned that he must ace all his final exams or he might stay back a grade. Moze gets her first "F" ever and panics, doing everything she can to plan more study time, including quitting volleyball and not wahing her hair. Cookie tries to fail tests on purpose to avoid advancing to High School.
 
-Felix the Cat from the silent days, Fleischer's Koko the Clown, Betty Boop, Popeye and Superman, Famous Studios' Casper, Little Audrey, Little Lulu, Baby Huey and Herman and Katnip, plus George Pal's Puppetoons.
-
-Come hungry, leave laughing.</desc>
+Tutors: Ned has to find a tutor in order to avoid summer school. Moze gets into some tutor trouble by having a bunch of sixth graders fall in love with her. Cookie is paired up with the nastiest "tooter" of all for his final Social Studies project.</desc>
+    <episode-num system="onscreen">S02 E18</episode-num>
+    <episode-num system="xmltv_ns">1.17.</episode-num>
   </programme>
-  <programme start="20261214131000 -0500" stop="20261214141000 -0500" channel="toon-diggity">
-    <title lang="en">MGM Gems</title>
-    <desc lang="en">Lunch break at the studio with the roaring lion.
-
-Hanna and Barbera's Tom and Jerry, Tex Avery's Droopy and Screwy Squirrel, Barney Bear, Spike and Tyke, George and Junior, The Captain and the Kids, plus Harman-Ising's Happy Harmonies and Bosko, and Ub Iwerks' Flip the Frog and Willie Whopper.
-
-Gems, every one.</desc>
+  <programme start="20261217183000 -0500" stop="20261217185500 -0500" channel="fizz">
+    <title lang="en">Boy Meets World</title>
+    <sub-title lang="en">Back 2 School</sub-title>
+    <desc lang="en">It appears that Cory has a tough school year ahead of him in junior high, when he learns that Mr. Feeny is the school's new principal, and he also gets on the bad side of the school's bully, Harley.</desc>
+    <episode-num system="onscreen">S02 E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
-  <programme start="20261214141000 -0500" stop="20261214151000 -0500" channel="toon-diggity">
-    <title lang="en">Merrie Melodies Matinee</title>
-    <desc lang="en">One hour of the funniest cartoons ever made. Argue with us later.
-
-Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Sylvester, Tweety, Yosemite Sam, Speedy Gonzales, Marvin the Martian, the Tasmanian Devil, and the Road Runner leaving Wile E. Coyote in the dust.
-
-Beep beep.</desc>
+  <programme start="20261217185500 -0500" stop="20261217192000 -0500" channel="fizz">
+    <title lang="en">Boy Meets World</title>
+    <sub-title lang="en">Pairing Off</sub-title>
+    <desc lang="en">Cory feels left out when he realizes that everyone is pairing off, and he isn't. So he follows Eric's advice to ask out a girl he doesn't even know, which may not be the best idea.</desc>
+    <episode-num system="onscreen">S02 E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
   </programme>
-  <programme start="20261214151000 -0500" stop="20261214153500 -0500" channel="toon-diggity">
-    <title lang="en">Space Goofs</title>
-    <sub-title lang="en">Musical Chairs</sub-title>
-    <desc lang="en">Five peculiar monsters from a distant galaxy crash land on Earth. Quickly, realizing that if discovered by the government they will end up as laboratory experiments, they hide in the attic of an empty house. But the house is for rent! Our alien friends have a hard and hilarious time getting rid of each new tenant, as they discover that this world of "strange earthlings" is even more bizarre than the world they left behind.</desc>
-    <episode-num system="onscreen">S02 E06</episode-num>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
+  <programme start="20261217192000 -0500" stop="20261217194500 -0500" channel="fizz">
+    <title lang="en">Batman: The Animated Series</title>
+    <sub-title lang="en">Dreams in Darkness</sub-title>
+    <desc lang="en">Batman must thwart the Scarecrow's plan to poison Gotham's water supply with a chemical that induces hallucinations.</desc>
+    <episode-num system="onscreen">S01 E28</episode-num>
+    <episode-num system="xmltv_ns">0.27.</episode-num>
   </programme>
-  <programme start="20261214153500 -0500" stop="20261214160000 -0500" channel="toon-diggity">
-    <title lang="en">Dexter's Laboratory</title>
-    <sub-title lang="en">Deedeemensional / Dial M for Monkey: Magmanamus / Maternal Combat</sub-title>
-    <desc lang="en">In "Deedeemensional", Dee Dee time-travels to save Dexter from a monster. In "Magmanamus", Monkey goes up against a lava being that dislikes human-caused noise. In "Maternal Combat", when his mother falls, Dexter creates a robot mom to substitute for her.</desc>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
+  <programme start="20261217194500 -0500" stop="20261217201000 -0500" channel="fizz">
+    <title lang="en">Batman: The Animated Series</title>
+    <sub-title lang="en">Eternal Youth</sub-title>
+    <desc lang="en">When Alfred and a friend vanish after visiting an exclusive health spa promising renewed youth, Batman investigates a sinister scheme targeting Gotham's wealthy industrialists.</desc>
+    <episode-num system="onscreen">S01 E29</episode-num>
+    <episode-num system="xmltv_ns">0.28.</episode-num>
   </programme>
-  <programme start="20261214160000 -0500" stop="20261214162500 -0500" channel="toon-diggity">
-    <title lang="en">Dexter's Laboratory</title>
-    <sub-title lang="en">Sis-Tem Error / Bad Cable Manners / Dexter's Library</sub-title>
-    <desc lang="en">Dee Dee accidentally shuts down the lab and must embody all of Dexter's lab so he doesn't find out. Dexter pirates cable for his father. Dexter becomes the stern administrator of his local library.</desc>
-    <episode-num system="onscreen">S04 E06</episode-num>
-    <episode-num system="xmltv_ns">3.5.</episode-num>
+  <programme start="20261217201000 -0500" stop="20261217203500 -0500" channel="fizz">
+    <title lang="en">Goosebumps</title>
+    <sub-title lang="en">More Monster Blood: Part 2</sub-title>
+    <desc lang="en">Evan is flying to Atlanta to meet his parents, as the family is moving due to his father's job. On the plane, Evan meets three kids. But as each of them get to know Evan more, Evan tells them about the monster blood. And all the trouble it caused. However, none of them believe him. Though, that's going to change soon. Very soon. Because the monster blood has followed Evan. And now it's going to cause a very frightening flight...</desc>
+    <episode-num system="onscreen">S02 E16</episode-num>
+    <episode-num system="xmltv_ns">1.15.</episode-num>
   </programme>
-  <programme start="20261214162500 -0500" stop="20261214165000 -0500" channel="toon-diggity">
-    <title lang="en">The Mouse and the Monster</title>
-    <sub-title lang="en">Ches Meets Mo</sub-title>
-    <desc lang="en">The heart-burning origin of how Ches and Mo meet, develop a friendship and flee the insane clutches of mad Doctor Wackerstein, the brain of Doc's late favorite pianist, Flatnoteski, and Doc's avant-garde wife, Olga.</desc>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
+  <programme start="20261217203500 -0500" stop="20261217210000 -0500" channel="fizz">
+    <title lang="en">Kick Buttowski Suburban Daredevil</title>
+    <sub-title lang="en">Garage Banned</sub-title>
+    <desc lang="en">Kick creates a band in order to beat Brad in the Battle of the Bands and get the garage back.</desc>
+    <episode-num system="onscreen">S02 E08</episode-num>
+    <episode-num system="xmltv_ns">1.7.</episode-num>
   </programme>
-  <programme start="20261214165000 -0500" stop="20261214171500 -0500" channel="toon-diggity">
-    <title lang="en">The Mouse and the Monster</title>
-    <sub-title lang="en">A Mouse, a Monster and a Baby</sub-title>
-    <desc lang="en">Ches and Mo become surrogate parents as well as living play-toys for an irritable 600-pound Baby Pookers left on their doorstep. After eating the carpets and soiling enough diapers to top off a landfill, it becomes clear what the gigantic infant's real purpose is for dropping in on our duo.</desc>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
+  <programme start="20261217210000 -0500" stop="20261217212500 -0500" channel="fizz">
+    <title lang="en">Jackie Chan Adventures</title>
+    <sub-title lang="en">A Jolly J-Team Xmas</sub-title>
+    <desc lang="en">Daolon Wong has captured Santa Claus, who possess good chi in abundance, on Christmas Eve. Jackie, Jade, Uncle prepare for Christmas, with Uncle and Capt. Black trying to convince Jade that Santa is real. An Elf comes to Uncle for help in locating the kidnapped Santa. El Toro and Viper are called into action to help. Tohru, Jade and Paco substitue for Santa in making deliverys that night while Jackie, El Toro and Viper free Santa. Jackie and company go up against Daolon and his evil animated snowmen. Tohru makes a 'nick-of-time' rescue in the sleigh, and is humbled to be sitting beside the Jolly Ol' Elf himself. It's a Merrry Christmas for our heros!</desc>
+    <episode-num system="onscreen">S03 E10</episode-num>
+    <episode-num system="xmltv_ns">2.9.</episode-num>
   </programme>
-  <programme start="20261214171500 -0500" stop="20261214173500 -0500" channel="toon-diggity">
-    <title lang="en">The Tick (1994)</title>
-    <sub-title lang="en">The Tick vs. Mr. Mental</sub-title>
-    <desc lang="en">Mr. Mental hypnotizes The Tick and sends him to steal the Thinking Cap from Pendecker Labs.</desc>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
+  <programme start="20261217212500 -0500" stop="20261217215000 -0500" channel="fizz">
+    <title lang="en">SpongeBob SquarePants</title>
+    <sub-title lang="en">Mermaid Man and Barnacle Boy IV</sub-title>
+    <desc lang="en">After Mermaid Man accidentally drops his utility belt, SpongeBob finds it and can't resist trying it on.</desc>
+    <episode-num system="onscreen">S03 E01</episode-num>
+    <episode-num system="xmltv_ns">2.0.</episode-num>
   </programme>
-  <programme start="20261214173500 -0500" stop="20261214180000 -0500" channel="toon-diggity">
-    <title lang="en">The Ren &amp; Stimpy Show</title>
-    <sub-title lang="en">Magical Golden Singing Cheeses</sub-title>
-    <desc lang="en">Ren and Stimpy are two starving peasants in a fairy-tale world, so Stimpy tries to wrangle some wheels of magic singing cheese from the village idiot by besting him in a contest of stupidity.</desc>
-    <episode-num system="onscreen">S04 E08</episode-num>
-    <episode-num system="xmltv_ns">3.7.</episode-num>
+  <programme start="20261217215000 -0500" stop="20261217221500 -0500" channel="fizz">
+    <title lang="en">The Grim Adventures of Billy &amp; Mandy</title>
+    <sub-title lang="en">Jeffy's Web</sub-title>
+    <desc lang="en">When Billy gets under his house's foundation, he encounters again his "son", Jeff the Spider, who has just laid eggs. Jeff tries to make things right with Billy so he can take care of the baby spiders, as he is going to die after the eggs hatch. Naturally terrified of seeing Jeff, Billy runs away and a wild car chase ensues. The eggs hatch, and Grim decides to refill Jeff's hourglass that represents his lifetime so he does not die and can continue to scare Billy.</desc>
+    <episode-num system="onscreen">S04 E13</episode-num>
+    <episode-num system="xmltv_ns">3.12.</episode-num>
   </programme>
-  <programme start="20261214180000 -0500" stop="20261214182500 -0500" channel="toon-diggity">
-    <title lang="en">Courage the Cowardly Dog</title>
-    <sub-title lang="en">Human Habitrail</sub-title>
-    <desc lang="en">A vacuum salesman shrinks Muriel and Eustace and sucks them up into his vacuum.</desc>
-    <episode-num system="onscreen">S02 E09</episode-num>
-    <episode-num system="xmltv_ns">1.8.</episode-num>
+  <programme start="20261217221500 -0500" stop="20261217224000 -0500" channel="fizz">
+    <title lang="en">Rocko's Modern Life</title>
+    <sub-title lang="en">Keeping Up with the Bigheads / Skid Marks</sub-title>
+    <desc lang="en">Rocko and Heffer try to makeover Rocko's house after Ed tries to tip his nephew, a city home inspector in a scheme to get rid of Rocko; After Rocko is pulled over because his gas cap is missing, he has to go back to driving school.</desc>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
   </programme>
-  <programme start="20261214182500 -0500" stop="20261214192500 -0500" channel="toon-diggity">
-    <title lang="en">Streetlight Shorts</title>
-    <desc lang="en">Last call before the night crew clocks in.
-
-An hour of classic cartoon shorts pulled at random: studio greats, forgotten treasures and a few strays that wandered in from faraway places.
-
-No requests.</desc>
-  </programme>
-  <programme start="20261214192500 -0500" stop="20261214195000 -0500" channel="toon-diggity">
-    <title lang="en">Samurai Jack</title>
-    <sub-title lang="en">XIX</sub-title>
-    <desc lang="en">Jack comes upon ruins of a village and realizes it is his home. He then reflects on the past when he was a young boy.</desc>
-    <episode-num system="onscreen">S02 E06</episode-num>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-  </programme>
-  <programme start="20261214195000 -0500" stop="20261214201500 -0500" channel="toon-diggity">
-    <title lang="en">Lupin the Third: Part II</title>
-    <sub-title lang="en">Which of the Third Generation Will Win!</sub-title>
-    <desc lang="en">Inspector Ganimard III is the grandson of Lupin I's archnemesis. He has come to Japan has the head of security for the 1972 France Fair but also intends to restore his family's honor by arresting Lupin III. Ganimard publicly baits Lupin into trying to steal the Fair's exhibits by insulting Lupin's family pride. Ganimard is convinced that reason and science will capture Lupin.</desc>
-    <episode-num system="onscreen">S01 E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-  </programme>
-  <programme start="20261214201500 -0500" stop="20261214204000 -0500" channel="toon-diggity">
-    <title lang="en">Tenchi Universe - Space Adventure</title>
-    <sub-title lang="en">No Need for Runaways!</sub-title>
-    <desc lang="en">The group's space ship is hijacked by juvenile delinquents during a rest stop.</desc>
-    <episode-num system="onscreen">S01 E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-  </programme>
-  <programme start="20261214204000 -0500" stop="20261214210500 -0500" channel="toon-diggity">
-    <title lang="en">Hajime no Ippo</title>
-    <sub-title lang="en">Hawk vs. Eagle</sub-title>
-    <desc lang="en">Miyata is worried about Takamura's eye before the match. Although David Eagle is doing better than Takamura there's no clear boxer who's on top, the world title match is very open.</desc>
-    <episode-num system="onscreen">S01 E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-  </programme>
-  <programme start="20261214210500 -0500" stop="20261214213000 -0500" channel="toon-diggity">
-    <title lang="en">Dragon Ball Z - Cell Games Saga</title>
-    <sub-title lang="en">Losers Fight First</sub-title>
-    <desc lang="en">Caroni and Pirozhki, Mr. Satan’s top students, make a spectacular entrance to the ring, but are they really ready to rumble with Cell? Don’t miss a minute of the fun, because this fight could be over fast!</desc>
-    <episode-num system="onscreen">S06 E11</episode-num>
-    <episode-num system="xmltv_ns">5.10.</episode-num>
-  </programme>
-  <programme start="20261214213000 -0500" stop="20261214215500 -0500" channel="toon-diggity">
-    <title lang="en">Dragon Ball Z - Cell Games Saga</title>
-    <sub-title lang="en">Goku vs. Cell</sub-title>
-    <desc lang="en">The main event begins! Now free of distraction, Goku steps into the ring to face Cell. The Earth shakes and the heavens tremble as these mighty super warriors collide! And that’s just the warm up!</desc>
-    <episode-num system="onscreen">S06 E12</episode-num>
-    <episode-num system="xmltv_ns">5.11.</episode-num>
-  </programme>
-  <programme start="20261214215500 -0500" stop="20261214232500 -0500" channel="toon-diggity">
-    <title lang="en">Lilo &amp; Stitch (2002)</title>
-    <desc lang="en">As Stitch, a runaway genetic experiment from a faraway planet, wreaks havoc on the Hawaiian Islands, he becomes the mischievous adopted alien "puppy" of an independent little girl named Lilo and learns about loyalty, friendship, and ʻohana, the Hawaiian tradition of family.</desc>
+  <programme start="20261217224000 -0500" stop="20261217230500 -0500" channel="fizz">
+    <title lang="en">Ed, Edd n Eddy</title>
+    <sub-title lang="en">Your Ed Here</sub-title>
+    <desc lang="en">Eddy is horrified when Kevin finds out that Eddy's middle name is Skipper.</desc>
+    <episode-num system="onscreen">S04 E13</episode-num>
+    <episode-num system="xmltv_ns">3.12.</episode-num>
   </programme>
   <programme start="20261214232500 -0500" stop="20261214235000 -0500" channel="toon-diggity">
     <title lang="en">Berserk</title>
@@ -10304,5 +9990,315 @@ No requests.</desc>
   <programme start="20261216220000 -0500" stop="20261216234000 -0500" channel="toon-diggity">
     <title lang="en">Wall-E (2008)</title>
     <desc lang="en">After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.</desc>
+  </programme>
+  <programme start="20261216234000 -0500" stop="20261217000500 -0500" channel="toon-diggity">
+    <title lang="en">Berserk</title>
+    <sub-title lang="en">Zodd the Immortal</sub-title>
+    <desc lang="en">In another raid, Guts and Griffith come across a demon known as Nosferatu Zodd.</desc>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261217000500 -0500" stop="20261217003000 -0500" channel="toon-diggity">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Honkey Magoo</sub-title>
+    <desc lang="en">Life turns upside-down for Brendon, Jason and Melissa when they find a lost puppy, which Brendon names Honkey Magoo. The hyper puppy quickly runs out of friends after wrecking Paula's house, ruining the kids' movie, chasing off Mr. Lynch's cats and turning Jason's new parakeet against him.</desc>
+    <episode-num system="onscreen">S04 E08</episode-num>
+    <episode-num system="xmltv_ns">3.7.</episode-num>
+  </programme>
+  <programme start="20261217003000 -0500" stop="20261217005500 -0500" channel="toon-diggity">
+    <title lang="en">Dragon Ball (1986) - Red Ribbon Army Saga</title>
+    <sub-title lang="en">A Trip to the City</sub-title>
+    <desc lang="en">Goku reaches West City but has no idea where to find Bulma.</desc>
+    <episode-num system="onscreen">S01 E43</episode-num>
+    <episode-num system="xmltv_ns">0.42.</episode-num>
+  </programme>
+  <programme start="20261217005500 -0500" stop="20261217012000 -0500" channel="toon-diggity">
+    <title lang="en">Dragon Ball (1986) - Red Ribbon Army Saga</title>
+    <sub-title lang="en">Master Thief, Hasky</sub-title>
+    <desc lang="en">General Black hires a master thief, Hasky, to get the balls from Goku.</desc>
+    <episode-num system="onscreen">S01 E44</episode-num>
+    <episode-num system="xmltv_ns">0.43.</episode-num>
+  </programme>
+  <programme start="20261217012000 -0500" stop="20261217014500 -0500" channel="toon-diggity">
+    <title lang="en">3-South</title>
+    <sub-title lang="en">100 Yr. Old Man</sub-title>
+    <desc lang="en">How do you top an alumni prank? Kidnap a school mascot, that's how! Unfortunately, Del and Sanford steal their own school mascot!</desc>
+    <episode-num system="onscreen">S01 E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261217014500 -0500" stop="20261217021000 -0500" channel="toon-diggity">
+    <title lang="en">Dilbert</title>
+    <sub-title lang="en">Little People</sub-title>
+    <desc lang="en">Dilbert discovers that the office is inhabited by a race of former employees who have been "downsized" (literally shrunken down to size after they've been laid off) after finding all of his belongings used, the dry-erase markers disappearing, and X-rated websites on his computer.</desc>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+  </programme>
+  <programme start="20261217021000 -0500" stop="20261217024000 -0500" channel="toon-diggity">
+    <title lang="en">The Ricky Gervais Show</title>
+    <sub-title lang="en">Noises</sub-title>
+    <desc lang="en">Stephen asks Karl questions posed to guests on "Inside the Actors Studio, leading to a discussion of organ donation. From Karl's diary: A news report from India about an elephant who had a giant pair of slippers, and Karl's belief that scientists should give up trying to kill germs because it will only make them stronger and bigger.</desc>
+    <episode-num system="onscreen">S01 E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+  </programme>
+  <programme start="20261217024000 -0500" stop="20261217030500 -0500" channel="toon-diggity">
+    <title lang="en">The Sifl &amp; Olly Show</title>
+    <sub-title lang="en">Naked Girl</sub-title>
+    <desc lang="en">Calls: Olly's Mom (Fafoo's Recital), Madame Dominique / Chester: Naked Girl / Song: "Remember" / Precious Roy's Disaster Suit / Interview: Olly, Sifl &amp; Chester Read Their Diaries / Kickin' It Old School: "Rock and Roll Friends" / Interview: Peto &amp; Flek (Lost Episodes) / Letters to Chester: How To Break In Jeans / Song: "Empty Zippo Blues (Olly's Dylan Song)"</desc>
+    <episode-num system="onscreen">S02 E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+  </programme>
+  <programme start="20261217030500 -0500" stop="20261217033000 -0500" channel="toon-diggity">
+    <title lang="en">Dr. Katz, Professional Therapist</title>
+    <sub-title lang="en">Ben Treats</sub-title>
+    <desc lang="en">Ben wins $500 in the Sir Pay-a-Lot scratch-off lottery and takes Katz and Laura out to dinner. Soon enough, Ben and Laura both get drunk and start to act goofy.</desc>
+    <episode-num system="onscreen">S04 E01</episode-num>
+    <episode-num system="xmltv_ns">3.0.</episode-num>
+  </programme>
+  <programme start="20261217033000 -0500" stop="20261217035500 -0500" channel="toon-diggity">
+    <title lang="en">The PJs</title>
+    <sub-title lang="en">Scarthroat</sub-title>
+    <desc lang="en">Sanchez lords over the distribution of victuals after New Year's Eve brings a power outage and food shortage to the Hilton-Jacobs Projects...from TV Guide.</desc>
+    <episode-num system="onscreen">S03 E02</episode-num>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+  </programme>
+  <programme start="20261217035500 -0500" stop="20261217042000 -0500" channel="toon-diggity">
+    <title lang="en">Kevin Spencer</title>
+    <sub-title lang="en">Plastic Percy</sub-title>
+    <desc lang="en">Percy can't stop dictating into a voice recorder for his autobiography and blackmails two surgeons in exchange for plastic surgery.</desc>
+    <episode-num system="onscreen">S05 E10</episode-num>
+    <episode-num system="xmltv_ns">4.9.</episode-num>
+  </programme>
+  <programme start="20261217042000 -0500" stop="20261217044500 -0500" channel="toon-diggity">
+    <title lang="en">Duckman</title>
+    <sub-title lang="en">American Dicks</sub-title>
+    <desc lang="en">The Duckman detective agency, the only agency not affected by the nationwide detective strike, becomes the focus of TV show American Dicks who are looking to solve their 100th case. Eventually, Duckman gets a case; the mission is to find the mayor.</desc>
+    <episode-num system="onscreen">S01 E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+  </programme>
+  <programme start="20261217044500 -0500" stop="20261217051000 -0500" channel="toon-diggity">
+    <title lang="en">bro'Town</title>
+    <sub-title lang="en">Zeelander</sub-title>
+    <desc lang="en">It's Morningside Fashion Week, and one of the world's top fashion designers discovers Jeff da Maori and catapults him to international catwalk fame.</desc>
+    <episode-num system="onscreen">S02 E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
+  </programme>
+  <programme start="20261217051000 -0500" stop="20261217060000 -0500" channel="toon-diggity">
+    <title lang="en">Secret Stash</title>
+    <desc lang="en">The dark corner of the animation shelf. Magnus Carlsson's Robin, Joe Cartoon's Flash-era weirdness, trippy experiments and surreal shorts, all handpicked for the hours nobody's watching.
+
+Don't tell the kids.</desc>
+  </programme>
+  <programme start="20261217060000 -0500" stop="20261217063000 -0500" channel="toon-diggity">
+    <title lang="en">Terrytoons</title>
+    <desc lang="en">Sign-on, straight out of New Rochelle.
+
+Paul Terry's barnyard opens the day: Farmer Al Falfa, Gandy Goose and Sourpuss, Kiko the Kangaroo, Puddy the Pup, those magpie troublemakers Heckle and Jeckle, and a pint-sized Mighty Mouse flying in before the coffee's done.
+
+First reel of the morning.</desc>
+  </programme>
+  <programme start="20261217063000 -0500" stop="20261217070000 -0500" channel="toon-diggity">
+    <title lang="en">Columbia Cavalcade</title>
+    <desc lang="en">Columbia's cartoon cabinet swings open.
+
+Charles Mintz's Krazy Kat and Scrappy, the Technicolor Color Rhapsodies, The Fox and the Crow trading wisecracks, and UPA's Jolly Frolics with Gerald McBoing-Boing and a nearsighted Mr. Magoo squinting his way through it all.
+
+The lady with the torch says good morning.</desc>
+  </programme>
+  <programme start="20261217070000 -0500" stop="20261217080000 -0500" channel="toon-diggity">
+    <title lang="en">Universal Union</title>
+    <desc lang="en">Rise and peck.
+
+Woody Woodpecker leads the morning crew with Andy Panda, Chilly Willy, Homer Pigeon, Inspector Willoughby and Oswald the Lucky Rabbit, plus Cartune Classics and Oscar-nominated shorts from the Lantz studio.
+
+The union never strikes.</desc>
+  </programme>
+  <programme start="20261217080000 -0500" stop="20261217090000 -0500" channel="toon-diggity">
+    <title lang="en">Disney Cartoons</title>
+    <desc lang="en">Timeless theatrical animated shorts from Disney's golden age.</desc>
+  </programme>
+  <programme start="20261217090000 -0500" stop="20261217100000 -0500" channel="toon-diggity">
+    <title lang="en">Breakfast Shorts</title>
+    <desc lang="en">Pour the cereal, the projector's already running.
+
+Disney Cartoons, Tom and Jerry, Bugs Bunny and the Looney Tunes gang, MGM and UPA shorts, with Terrytoons, George Pal's Puppetoons and Zagreb Film rolling out of the vault.
+
+Spoon in one hand, remote in the other.</desc>
+  </programme>
+  <programme start="20261217100000 -0500" stop="20261217103000 -0500" channel="toon-diggity">
+    <title lang="en">The Charlie Brown and Snoopy Show</title>
+    <sub-title lang="en">Lucy vs. the World</sub-title>
+    <desc lang="en">Lucy has to put up with a lot; but she can also dish it out with the best of them whether it's playing baseball, or putting up with her brother. Other stories include Peppermint Patty staying at Charlie Brown's house and Snoopy is nominated for an award.</desc>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261217103000 -0500" stop="20261217105500 -0500" channel="toon-diggity">
+    <title lang="en">Garfield and Friends</title>
+    <sub-title lang="en">The Life and Times of the Lasagne Kid / Return of the Incredibly Stupid Swamp Monster / Unreal Estate</sub-title>
+    <desc lang="en">Sound Judgment: Garfield demonstrates the importance of sound effects. Lift Off: Coffee gets Garfield going. Gross Encounters: The wolf convinces the crew that aliens have landed. The Perils of Penelope: Penelope wants Garfield as her new beau while Garfield tries to avoid her brutish boyfriend.</desc>
+    <episode-num system="onscreen">S06 E11</episode-num>
+    <episode-num system="xmltv_ns">5.10.</episode-num>
+  </programme>
+  <programme start="20261217105500 -0500" stop="20261217112000 -0500" channel="toon-diggity">
+    <title lang="en">Garfield and Friends</title>
+    <sub-title lang="en">The Automated, Animated Adventure / It's a Wonderful Wade / Truckin' Odie</sub-title>
+    <desc lang="en">Jon's boss Mr. Sprocket decides to digitize Garfield to show them the future of how cartoons will be made. / After failing to guard the crops, Wade finds out how different things would be if he was never born. / In a homage to Wham, Garfield sings a song about Odie riding with a trucker and helping him escape a cargo thief to safely deliver the truck on time.</desc>
+    <episode-num system="onscreen">S04 E16</episode-num>
+    <episode-num system="xmltv_ns">3.15.</episode-num>
+  </programme>
+  <programme start="20261217112000 -0500" stop="20261217114500 -0500" channel="toon-diggity">
+    <title lang="en">Adventures of Sonic the Hedgehog</title>
+    <sub-title lang="en">Full Tilt Tails</sub-title>
+    <desc lang="en">Robotnik makes chewing gum that makes the consumer as fast as Sonic.</desc>
+    <episode-num system="onscreen">S01 E50</episode-num>
+    <episode-num system="xmltv_ns">0.49.</episode-num>
+  </programme>
+  <programme start="20261217114500 -0500" stop="20261217121000 -0500" channel="toon-diggity">
+    <title lang="en">KaBlam!</title>
+    <sub-title lang="en">Great for Paper Training</sub-title>
+    <desc lang="en">Action League Now Melty's Girl: Once again, Meltman gets an unlikely girlfriend.
+
+Prometheus &amp; Bob Television
+
+Life with Loopy Bull in a China Shop
+
+Race Rabbit Old Dentist
+
+Henry &amp; June Theme Pet: A stray dog that follows June to the studio becomes a "bone of contention" between Henry and June.</desc>
+    <episode-num system="onscreen">S03 E08</episode-num>
+    <episode-num system="xmltv_ns">2.7.</episode-num>
+  </programme>
+  <programme start="20261217121000 -0500" stop="20261217131000 -0500" channel="toon-diggity">
+    <title lang="en">Paramount Potluck</title>
+    <desc lang="en">Paramount's cooking!
+
+Felix the Cat from the silent days, Fleischer's Koko the Clown, Betty Boop, Popeye and Superman, Famous Studios' Casper, Little Audrey, Little Lulu, Baby Huey and Herman and Katnip, plus George Pal's Puppetoons.
+
+Come hungry, leave laughing.</desc>
+  </programme>
+  <programme start="20261217131000 -0500" stop="20261217141000 -0500" channel="toon-diggity">
+    <title lang="en">MGM Gems</title>
+    <desc lang="en">Lunch break at the studio with the roaring lion.
+
+Hanna and Barbera's Tom and Jerry, Tex Avery's Droopy and Screwy Squirrel, Barney Bear, Spike and Tyke, George and Junior, The Captain and the Kids, plus Harman-Ising's Happy Harmonies and Bosko, and Ub Iwerks' Flip the Frog and Willie Whopper.
+
+Gems, every one.</desc>
+  </programme>
+  <programme start="20261217141000 -0500" stop="20261217151000 -0500" channel="toon-diggity">
+    <title lang="en">Merrie Melodies Matinee</title>
+    <desc lang="en">One hour of the funniest cartoons ever made. Argue with us later.
+
+Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Sylvester, Tweety, Yosemite Sam, Speedy Gonzales, Marvin the Martian, the Tasmanian Devil, and the Road Runner leaving Wile E. Coyote in the dust.
+
+Beep beep.</desc>
+  </programme>
+  <programme start="20261217151000 -0500" stop="20261217153500 -0500" channel="toon-diggity">
+    <title lang="en">Space Goofs</title>
+    <sub-title lang="en">Zero Gravity</sub-title>
+    <desc lang="en">Five peculiar monsters from a distant galaxy crash land on Earth. Quickly, realizing that if discovered by the government they will end up as laboratory experiments, they hide in the attic of an empty house. But the house is for rent! Our alien friends have a hard and hilarious time getting rid of each new tenant, as they discover that this world of "strange earthlings" is even more bizarre than the world they left behind.</desc>
+    <episode-num system="onscreen">S02 E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+  </programme>
+  <programme start="20261217153500 -0500" stop="20261217160000 -0500" channel="toon-diggity">
+    <title lang="en">Dexter's Laboratory</title>
+    <sub-title lang="en">Dexter Dodgeball / Dial M for Monkey: Rasslor / Dexter's Assistant</sub-title>
+    <desc lang="en">After repeated pummeling in the Gym class dodgeball game, Dexter arrives for class ready for action encased in an Armored Cyber-Sonic Exo-Jock Jumpsuit.</desc>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261217160000 -0500" stop="20261217162500 -0500" channel="toon-diggity">
+    <title lang="en">Dexter's Laboratory</title>
+    <sub-title lang="en">Hunger Strikes / The Koos Is Loose / Morning Stretch</sub-title>
+    <desc lang="en">Dexter is denied dessert when he doesn't finish his vegetables. He decides to use gamma radiation to alter his tastebuds.</desc>
+    <episode-num system="onscreen">S02 E10</episode-num>
+    <episode-num system="xmltv_ns">1.9.</episode-num>
+  </programme>
+  <programme start="20261217162500 -0500" stop="20261217165000 -0500" channel="toon-diggity">
+    <title lang="en">The Mouse and the Monster</title>
+    <sub-title lang="en">Bottles Away</sub-title>
+    <desc lang="en">Ches and Mo take the sewer route to a high-seas adventure that finds them hired as pirates by an old familiar friend, while Doc, Olga and The Brain give chase aboard a luxury cruise ship. Anchors aweigh!</desc>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261217165000 -0500" stop="20261217171500 -0500" channel="toon-diggity">
+    <title lang="en">The Mouse and the Monster</title>
+    <sub-title lang="en">Old Friends</sub-title>
+    <desc lang="en">Ches naps in the park and dreams about himself, Mo, Doc and Olga under the same roof in an old-folks' home. Strained gumballs, anyone?</desc>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+  </programme>
+  <programme start="20261217171500 -0500" stop="20261217174000 -0500" channel="toon-diggity">
+    <title lang="en">The Tick (1994)</title>
+    <sub-title lang="en">The Tick Loves Santa!</sub-title>
+    <desc lang="en">A small-time bank robber in a stolen Santa Claus costume is chased into an electric billboard, gaining miraculous powers. He becomes Multiple Santa, a villain able to create electric clones of himself. The Tick, Arthur, and their superhero friends are called upon to rid The City of this Christmas menace.</desc>
+    <episode-num system="onscreen">S02 E10</episode-num>
+    <episode-num system="xmltv_ns">1.9.</episode-num>
+  </programme>
+  <programme start="20261217174000 -0500" stop="20261217180500 -0500" channel="toon-diggity">
+    <title lang="en">The Ren &amp; Stimpy Show</title>
+    <sub-title lang="en">Space Dogged</sub-title>
+    <desc lang="en">Ren and Stimpy are going to be the first dog and cat sent up to space in the Russian space program.</desc>
+    <episode-num system="onscreen">S05 E01</episode-num>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
+  </programme>
+  <programme start="20261217180500 -0500" stop="20261217183000 -0500" channel="toon-diggity">
+    <title lang="en">Courage the Cowardly Dog</title>
+    <sub-title lang="en">Night of the Weremole</sub-title>
+    <desc lang="en">Courage must find an antidote when Muriel is bitten.</desc>
+    <episode-num system="onscreen">S01 E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+  </programme>
+  <programme start="20261217183000 -0500" stop="20261217193000 -0500" channel="toon-diggity">
+    <title lang="en">Streetlight Shorts</title>
+    <desc lang="en">Last call before the night crew clocks in.
+
+An hour of classic cartoon shorts pulled at random: studio greats, forgotten treasures and a few strays that wandered in from faraway places.
+
+No requests.</desc>
+  </programme>
+  <programme start="20261217193000 -0500" stop="20261217195500 -0500" channel="toon-diggity">
+    <title lang="en">Samurai Jack</title>
+    <sub-title lang="en">XXII</sub-title>
+    <desc lang="en">Aku hires the best hunters in the galaxy to track down the most elusive of prey — Samurai Jack.</desc>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.</episode-num>
+  </programme>
+  <programme start="20261217195500 -0500" stop="20261217202000 -0500" channel="toon-diggity">
+    <title lang="en">Lupin the Third: Part II</title>
+    <sub-title lang="en">The First Move Wins Computer Operation!</sub-title>
+    <desc lang="en">Gordon, an FBI computer specialist, is in Japan to operate a computer capable of predicting crimes and determining how to stop them. The Metropolitan Police Department hopes that this will finally help them capture Lupin. Zenigata is unimpressed and warns that the machine will not be able to stop Lupin. For once, Zenigata and Lupin see eye to eye. Lupin sets out to prove that the computer is no match for his intellect.</desc>
+    <episode-num system="onscreen">S01 E22</episode-num>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
+  </programme>
+  <programme start="20261217202000 -0500" stop="20261217204500 -0500" channel="toon-diggity">
+    <title lang="en">Tenchi Universe - Space Adventure</title>
+    <sub-title lang="en">No Need for Knights!</sub-title>
+    <desc lang="en">The group inadvertently crash lands on a mysterious property within the Jurai galaxy at Grandfather Katsuhito's request. Such esoteric knowledge becomes a revelation about the Masaki family and grandfather enlists the help of fabled knights to restore the monarchy.</desc>
+    <episode-num system="onscreen">S01 E22</episode-num>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
+  </programme>
+  <programme start="20261217204500 -0500" stop="20261217211000 -0500" channel="toon-diggity">
+    <title lang="en">Hajime no Ippo</title>
+    <sub-title lang="en">Flower of Hope</sub-title>
+    <desc lang="en">A look at the life of Kamogawa and Nekota after World War 2.</desc>
+    <episode-num system="onscreen">S01 E22</episode-num>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
+  </programme>
+  <programme start="20261217211000 -0500" stop="20261217213500 -0500" channel="toon-diggity">
+    <title lang="en">Dragon Ball Z - Cell Games Saga</title>
+    <sub-title lang="en">Gohan's Desperate Plea</sub-title>
+    <desc lang="en">The fight between Gohan and Cell intensifies, but the villain’s attacks seem to have no effect on the boy! Could the young hero really have the power to defeat the evil android once and for all?</desc>
+    <episode-num system="onscreen">S06 E17</episode-num>
+    <episode-num system="xmltv_ns">5.16.</episode-num>
+  </programme>
+  <programme start="20261217213500 -0500" stop="20261217220000 -0500" channel="toon-diggity">
+    <title lang="en">Dragon Ball Z - Cell Games Saga</title>
+    <sub-title lang="en">Android Explosion</sub-title>
+    <desc lang="en">Cell is determined to unleash Gohan’s full potential, but the boy refuses to fight, prompting the android to torture Gohan’s friends instead! Next, Cell does the unthinkable by spawning miniature Cells to attack the Z-Fighters!</desc>
+    <episode-num system="onscreen">S06 E18</episode-num>
+    <episode-num system="xmltv_ns">5.17.</episode-num>
+  </programme>
+  <programme start="20261217220000 -0500" stop="20261217232000 -0500" channel="toon-diggity">
+    <title lang="en">Birth (1984)</title>
+    <desc lang="en">Aqualoid was a prosperous planet, but an attack from a mysterious life force, the Inorganics, transforms it into a post-apocalyptic shell of its former self. When Nam finds a mysterious sword, he is suddenly the object of a planet-wide chase. With the Inorganics closing in, will Nam and his friends discover the secret of the sword and save their world? Or will they destroy Aqualoid in favor of a new Birth?</desc>
   </programme>
 </tv>
