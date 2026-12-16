@@ -1751,6 +1751,10 @@
 "n": "Ajax and Ajaxer",
 "o": "Duckman and Cornfed are hired to perform surveillance on a laboratory that is performing experiments on intelligence formulas. Cornfed accidentally swallows a \"\"Get Dumb\"\" formula, that falls in with the plans of the scientist who created it. If Cornfed gets cured, will Ajax lose his first true friend?"
 },
+"126290|1|1": {
+"n": "Mini Cooper & Chevy Pick-Up",
+"o": "Derek discovers the holy grail of Austin Mini barn finds, a rare and valuable 1965 Cooper \"S\" 1275cc. The car has been hidden in a garage full of rubbish for 30 years and appears to be a worthless rusty wreck, but on auction day it generates a flood…"
+},
 "12971|1|0": {
 "n": "",
 "o": ""
@@ -2226,6 +2230,10 @@
 "12971|1|99": {
 "n": "",
 "o": ""
+},
+"13579|1|2": {
+"n": "The Deep",
+"o": "A place of mountain ranges, perpetual night, pressures extremes and cold... and the weirdest life forms on our planet. Dive into the depths of the ocean, an eerie world where predators with teeth so large they can't even close their mouths, chase bio-luminescent creatures of the deep. Discover the spectacular smoking chimneys of the hydrothermal vents. Go deeper down than you have ever been..."
 },
 "13606|1|1": {
 "n": "Night on Bald Pate / Mouse from Another House",
@@ -28619,6 +28627,10 @@
 "n": "Pauly D; Rick Springfield",
 "o": "Pauly D and Rick Springfield are interviewed. Also: Paul Wall performs."
 },
+"56590|6|3": {
+"n": "Rim the Reaper",
+"o": "Eric welcomes Jon Hamm and Blac Chyna. A priest and a rabbi walk into a confessional booth..."
+},
 "5835|1|1": {
 "n": "The Haunted Mask (1)",
 "o": "Shy, quiet Carly Beth is an easy target for everyone's teasing and practical jokes. But this Halloween she's found a wonderfully spooky mask that has her tormentors scared and running. Carly Beth refuses to take her new mask off, even though it causes strange things to happen to her and other people. One day the magic of the mask turns on Carly Beth. She's horrified to discover that she and the mask have become one."
@@ -31091,6 +31103,14 @@
 "n": "The Burger",
 "o": "Matt and Jay decide that this time, they're seeing their plan through. This time, they're not giving up. This time, they'll book a show at the Rivoli."
 },
+"70952|5|6": {
+"n": "Half of My Special Rose",
+"o": ""
+},
+"70952|5|7": {
+"n": "My Breasts are at War",
+"o": ""
+},
 "709|1|1": {
 "n": "Junk in the Trunk",
 "o": "Rachael Leigh Cook smashes more than eggs in her latest This Is Your Brain on Drugs public service announcement. Optimus Prime, leader of the Autobots, falls prey to prostate cancer. The outcome is never in doubt during \"World's Most One-Sided Fistfights Caught on Film.\" Outtakes from The Dukes of Hazzard, The X-Files, Battlestar Galactica and more come to light in \"Bloopers.\""
@@ -32721,6 +32741,21 @@
 "p": "",
 "t": 1796703332.932543
 },
+"ep|Alan Davies: As Yet Untitled|5|6": {
+"n": "Half of My Special Rose",
+"p": "",
+"t": 1797462929.4805048
+},
+"ep|Alan Davies: As Yet Untitled|5|7": {
+"n": "",
+"p": "",
+"t": 1797462929.9937005
+},
+"ep|Bangers & Cash|1|1": {
+"n": "",
+"p": "",
+"t": 1797462930.682137
+},
 "ep|Beyblade|2|1": {
 "n": "Shot Down in Flames!",
 "p": "Tyson is back home from just winning the World Beyblade Championships and he thinks he's one hot dude!! But after disrupting his homeroom at school, he's punished with a detention which makes him late for a local tournament. When ...",
@@ -33896,6 +33931,16 @@
 "p": "Andy loses his monster protection from the couch people.",
 "t": 1796184928.7847137
 },
+"ep|The Blue Planet|1|2": {
+"n": "The Deep",
+"p": "",
+"t": 1797462930.9831295
+},
+"ep|The Eric Andre Show|6|3": {
+"n": "Rim the Reaper",
+"p": "Eric welcomes Jon Hamm and Blac Chyna, a priest and a rabbi walk into a confessional booth.",
+"t": 1797462931.1515853
+},
 "ep|The Inbetweeners|1|1": {
 "n": "First Day",
 "p": "",
@@ -34060,6 +34105,11 @@
 "n": "Fort Knoxville",
 "p": "Johnny Knoxville shows up at Bam's place and him and Dunn proceed to start a prank war with Bam and the others.",
 "t": 1797135326.9453518
+},
+"ep|World Shut Your Mouth|1|1": {
+"n": "",
+"p": "",
+"t": 1797462926.4755495
 },
 "ep|World Shut Your Mouth|1|2": {
 "n": "",
@@ -37283,8 +37333,10 @@
 "adventures of the gummi bears": 1931,
 "aeon flux": 406,
 "aladdin": 2745,
+"alan davies: as yet untitled": 70952,
 "american dragon jake long": 346,
 "aqua teen hunger force": 251,
+"bangers & cash": 126290,
 "batman: the animated series": 2098,
 "batman: the animated series (1992)": 2098,
 "beavis and butt-head": 13943,
@@ -37446,6 +37498,7 @@
 "the amanda show": 376,
 "the andy milonakis show": 3377,
 "the ben stiller show": 737,
+"the blue planet": 13579,
 "the boondocks": 2604,
 "the brak show": 481,
 "the buzz on maggie": 426,
@@ -38257,6 +38310,300 @@
 "zoolander|2001|v2": {
 "o": "Clear the runway for Derek Zoolander, VH1's three-time male model of the year. His face falls when hippie-chic Hansel scooters in to steal this year's award. The evil fashion guru Mugatu seizes the opportunity to turn Derek into a killing machine. It's a well-designed conspiracy and only with the help of Hansel and a few well-chosen accessories like Matilda can Derek make the world safe for male models everywhere.",
 "y": "2001"
+}
+},
+"tmdb_namemap": {
+"419": {
+"episode 1": [
+1,
+1
+],
+"episode 2": [
+1,
+2
+],
+"episode 3": [
+1,
+3
+],
+"episode 4": [
+1,
+4
+],
+"episode 5": [
+1,
+5
+],
+"episode 6": [
+1,
+6
+],
+"episode 7": [
+1,
+7
+]
+},
+"70952": {
+"a british asian comedian can no longer afford to buy a house because of james brown": [
+2,
+4
+],
+"a clacker free zone": [
+4,
+2
+],
+"a hundred quid nothing nothing vibrator": [
+6,
+10
+],
+"a penis poking through the window": [
+4,
+3
+],
+"and then he deftly grabbed my cervix": [
+3,
+9
+],
+"captain kirk william shatner are two different people": [
+5,
+1
+],
+"carnal happy fun times": [
+4,
+8
+],
+"chin chin bitches": [
+6,
+1
+],
+"countryfile": [
+2,
+6
+],
+"cream cakes and pernod": [
+4,
+10
+],
+"cupped by a shammy hand": [
+1,
+1
+],
+"do i know him i shagged him": [
+4,
+9
+],
+"don t do a punchline when i m swallowing": [
+6,
+8
+],
+"don t know if it was the embarrassment or the narcotics but i have a nose bleed": [
+4,
+1
+],
+"fran ais champignon": [
+7,
+4
+],
+"frank bruno was the original bus driver": [
+5,
+4
+],
+"free pussy": [
+5,
+3
+],
+"full arse in the bin": [
+6,
+3
+],
+"go ahead motorboat me": [
+6,
+2
+],
+"groped the king": [
+7,
+5
+],
+"half of my special rose": [
+5,
+6
+],
+"hello can i have a bath": [
+2,
+9
+],
+"hitler jingle": [
+4,
+4
+],
+"i come from hastings": [
+7,
+6
+],
+"i like it dry": [
+7,
+7
+],
+"i m locked in with a ham and i m not coming out": [
+3,
+3
+],
+"i scribbled on the other breast": [
+6,
+5
+],
+"i ve been fingered by captain kirk": [
+3,
+1
+],
+"it must have been big to serve a lot of people": [
+3,
+4
+],
+"jaffa cake nipples": [
+4,
+6
+],
+"jarvis cocker s britpop herd": [
+1,
+5
+],
+"jokes about james joyce and ballet": [
+3,
+10
+],
+"just pop a knife near your penis": [
+4,
+5
+],
+"just the moon and my mum s tits": [
+4,
+7
+],
+"loose men with chris martin": [
+3,
+7
+],
+"magaluf and a busy nose": [
+7,
+1
+],
+"my breasts are at war": [
+5,
+7
+],
+"my father s would be assassins": [
+2,
+8
+],
+"my vagina smells of sausages": [
+6,
+6
+],
+"no smiling no laughing": [
+3,
+8
+],
+"out takes nigel farage": [
+3,
+11
+],
+"powerful exposed lips": [
+6,
+4
+],
+"roll your trousers up and do a krankie": [
+5,
+8
+],
+"sex is fun": [
+1,
+2
+],
+"simple people eating complex carbohydrates": [
+2,
+1
+],
+"that is a lie": [
+3,
+5
+],
+"the accuracy of a pigeon": [
+6,
+9
+],
+"the bringer of spiders": [
+1,
+3
+],
+"the land of happy donkeys": [
+2,
+10
+],
+"the pig knows you re frightened": [
+2,
+2
+],
+"the poxed puppies of leprous bitches": [
+5,
+5
+],
+"they burnt my arse with a chicken": [
+5,
+2
+],
+"thirty five quid for this": [
+3,
+2
+],
+"thwarted sex pests": [
+2,
+5
+],
+"two lesbians pissed on by bats": [
+2,
+3
+],
+"unseen clips season 7": [
+7,
+9
+],
+"unseen the lips and arseholes of alan davies": [
+2,
+11
+],
+"until i m married or you re dead": [
+1,
+4
+],
+"very loud and very rude": [
+6,
+7
+],
+"watch out wanky bill s about": [
+3,
+6
+],
+"well well well we seem to have caught ourselves a twat": [
+7,
+3
+],
+"were you on the south bank show last night": [
+1,
+6
+],
+"you can face time or you can face this": [
+2,
+7
+],
+"you ll knock the park out of the ball": [
+7,
+2
+],
+"your man your woman your whatever": [
+7,
+8
+]
 }
 },
 "tmdb_seasons": {
@@ -39416,6 +39763,10 @@
 },
 "78660|1|5": {
 "n": "",
+"o": ""
+},
+"78911|1|1": {
+"n": "Episode 1",
 "o": ""
 },
 "78911|1|2": {
@@ -49475,6 +49826,14 @@
 "29247|1|9": {
 "n": "",
 "o": ""
+},
+"2966|5|6": {
+"n": "Half of My Special Rose",
+"o": "Katy Brand, Ian Stone, Jack Dee and Lou Sanders pull up a chair at Alan's table to talk chocolate, stag and hen dos, bomb scares - and private parts. Witty, offhand chat."
+},
+"2966|5|7": {
+"n": "My Breasts Are at War",
+"o": "Hello, Dave. Reece Shearsmith joins Lucy Porter, Gemma Cairney, Dave Johns and Alan to see the mirth in bad super glue and weird celeb encounters. Droll, agenda-free chat."
 },
 "30096|1|1": {
 "n": "I Feel the Earth Move",
@@ -65253,6 +65612,268 @@
 30
 ]
 },
+"2966": {
+"a british asian comedian can t buy a house because of james brown": [
+2,
+4
+],
+"a clacker free zone": [
+4,
+2
+],
+"a hundred quid nothing nothing vibrator": [
+6,
+10
+],
+"a penis poking through the window": [
+4,
+3
+],
+"and then he deftly grabbed my cervix": [
+3,
+9
+],
+"captain kirk william shatner are two different people": [
+5,
+1
+],
+"carnal happy fun times": [
+4,
+8
+],
+"chin chin bitches": [
+6,
+1
+],
+"country file": [
+2,
+6
+],
+"cream cakes and pernod": [
+4,
+10
+],
+"cupped by a shammy hand": [
+1,
+1
+],
+"do i know him i shagged him": [
+4,
+9
+],
+"don t do a punchline when i m swallowing": [
+6,
+8
+],
+"fran ais champignons": [
+7,
+4
+],
+"frank bruno was the original bus driver": [
+5,
+4
+],
+"free pussy": [
+5,
+3
+],
+"full arse in the bin": [
+6,
+3
+],
+"go ahead motorboat me": [
+6,
+2
+],
+"groped the king": [
+7,
+5
+],
+"half of my special rose": [
+5,
+6
+],
+"hello can i have a bath": [
+2,
+9
+],
+"hitler and jingle": [
+4,
+4
+],
+"i come from hastings": [
+7,
+6
+],
+"i don t know if it was the embarrassment or the narcotics but i have a nose bleed": [
+4,
+1
+],
+"i like it dry": [
+7,
+7
+],
+"i m locked in with a ham and i m not coming out": [
+3,
+3
+],
+"i scribbled on the other breast": [
+6,
+5
+],
+"i ve been fingered by captain kirk": [
+3,
+1
+],
+"it must have been big to serve a lot of people": [
+3,
+4
+],
+"jaffa cake nipples": [
+4,
+6
+],
+"jarvis cocker s britpop herd": [
+1,
+5
+],
+"jokes about james joyce and ballet": [
+3,
+10
+],
+"just pop a knife near your penis": [
+4,
+5
+],
+"just the moon and my mum s tits": [
+4,
+7
+],
+"loose men with chris martin": [
+3,
+7
+],
+"magaluf and a busy nose": [
+7,
+1
+],
+"my breasts are at war": [
+5,
+7
+],
+"my father s would be assassins": [
+2,
+8
+],
+"my vagina smells of sausages": [
+6,
+6
+],
+"nigel farage": [
+3,
+11
+],
+"no smiling no laughing": [
+3,
+8
+],
+"out takes unseen": [
+7,
+9
+],
+"powerful exposed lips": [
+6,
+4
+],
+"roll your trousers up and do a krankie": [
+5,
+8
+],
+"sex is fun": [
+1,
+2
+],
+"simple people eating complex carbohydrates": [
+2,
+1
+],
+"that is a lie": [
+3,
+5
+],
+"the accuracy of a pigeon": [
+6,
+9
+],
+"the bringer of spiders": [
+1,
+3
+],
+"the land of happy donkeys": [
+2,
+10
+],
+"the lips and arseholes of alan davies": [
+2,
+11
+],
+"the pig knows you re frightened": [
+2,
+2
+],
+"the poxed puppies of leprous bitches": [
+5,
+5
+],
+"they burnt my arse with a chicken": [
+5,
+2
+],
+"thirty five quid for this": [
+3,
+2
+],
+"thwarted sex pests": [
+2,
+5
+],
+"two lesbians pissed on by bats": [
+2,
+3
+],
+"until i m married or you re dead": [
+1,
+4
+],
+"very loud and very rude": [
+6,
+7
+],
+"watch out wanky bill s about": [
+3,
+6
+],
+"well well well we seem to have caught ourselves a twat": [
+7,
+3
+],
+"were you on the south bank show last night": [
+1,
+6
+],
+"you can face time or face this": [
+2,
+7
+],
+"you ll knock the park out of the ball": [
+7,
+2
+],
+"your man your woman your whatever": [
+7,
+8
+]
+},
 "302": {
 "a dancer for money": [
 9,
@@ -65673,6 +66294,36 @@
 "you want lot fees suck them out of the tip of my cock": [
 10,
 2
+]
+},
+"31042": {
+"episode 1": [
+1,
+1
+],
+"episode 2": [
+1,
+2
+],
+"episode 3": [
+1,
+3
+],
+"episode 4": [
+1,
+4
+],
+"episode 5": [
+1,
+5
+],
+"episode 6": [
+1,
+6
+],
+"episode 7": [
+1,
+7
 ]
 },
 "55993": {
@@ -66862,6 +67513,7 @@
 "1000 ways to die": 4856,
 "aeon flux": 60607,
 "aladdin": 5307,
+"alan davies: as yet untitled": 2966,
 "aqua teen hunger force": 382,
 "bad religion": null,
 "beavis and butt-head": 910,
