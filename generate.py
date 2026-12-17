@@ -219,6 +219,9 @@ DESC_TYPOS = {
     "to to an antique": "to an antique",                           # Dragon Ball S01 E30 (IMDb)
     "Vera De Milo": "Vera DeMilo",                                  # In Living Color (feed spells it both ways)
     "What If Barbra Streisand was Black?": "What If Barbra Streisand Was Black?",   # In Living Color S04 E24
+    '"Inside the Actors Studio, leading': '"Inside the Actors Studio," leading',     # The Ricky Gervais Show S01 E12
+    "stinking out an entire village. Jack slays": "stinking out an entire village, Jack slays",   # Samurai Jack XXI
+    "to cure to source of": "to cure the source of",                                 # Samurai Jack XXI
 }
 
 FIXED_DESC = {
@@ -808,6 +811,73 @@ def _ilc_split(desc):
     return out
 
 NO_SUBTITLE = {"The State (1994)", "The Adam and Joe Show", "The Kids in the Hall"}
+
+# Eel-only blurbs for block titles another channel also uses (Fizz keeps FIXED_DESC's)
+EEL_FIXED_DESC = {
+    "Looney Tunes": ("Warner Bros. mayhem, airing in Eel prime time.\n\n"
+                     "Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Yosemite Sam, Sylvester and Tweety, the "
+                     "Tasmanian Devil, Foghorn Leghorn, Pepé Le Pew, Marvin the Martian, and Wile E. Coyote, one "
+                     "Acme delivery away from catching the Road Runner.\n\n"
+                     "That's not all, folks."),
+}
+
+# Display titles, applied after every lookup (so TMDB/IMDb still search under the feed's name)
+DISPLAY_TITLES = {
+    "Shaun The Sheep": "Shaun the Sheep",
+    "American Dragon Jake Long": "American Dragon: Jake Long",
+    "Kick Buttowski Suburban Daredevil": "Kick Buttowski: Suburban Daredevil",
+    "Clerks": "Clerks: The Animated Series",            # the 2000 cartoon, not the 1994 film
+    "RENO 911! Miami (2007)": "Reno 911!: Miami (2007)",
+    "Reno 911! Miami (2007)": "Reno 911!: Miami (2007)",
+}
+BEYBLADE_SEASONS = {2: "Beyblade - V-Force", 3: "Beyblade - G-Revolution"}   # season 1 stays "Beyblade"
+
+# Samurai Jack: every episode is numbered I-LII (seasons 1-4, 13 each) + XCII-CI (season 5, numeral
+# only). Sub-title = "XXI: Jack and the Dragon"; stories split over episodes get ": Part N".
+SAMURAI_JACK = [
+    "The Premiere Movie: Part 1", "The Premiere Movie: Part 2", "The Premiere Movie: Part 3",
+    "Jack, the Woolies and the Chritchellites", "Jack in Space", "Jack and the Warrior Woman",
+    "Jack and the Three Blind Archers", "Jack vs. Mad Jack", "Jack Under the Sea", "Jack and the Lava Monster",
+    "Jack and the Scotsman", "Jack and the Gangsters", "Aku's Fairy Tales",
+    "Jack Learns to Jump Good", "Jack Tales", "Jack and the Smackback", "Jack and the Scotsman II",
+    "Jack and the Ultra-Robots", "Jack Remembers the Past", "Jack and the Monks", "Jack and the Dragon",
+    "Jack vs. the Five Hunters", "Jack vs. Demongo, the Soul Collector", "Jack Is Naked",
+    "Jack and the Spartans", "Jack's Shoes",
+    "Chicken Jack", "Jack and the Rave", "Couple on a Train", "Jack and the Zombies", "Jack and the Scarab",
+    "Jack and the Traveling Creatures", "Jack and the Annoying Creature", "Jack and the Swamp Wizard",
+    "Jack and the Haunted House", "Jack, the Monks, and the Ancient Master's Son",
+    "The Birth of Evil: Part 1", "The Birth of Evil: Part 2", "Jack and the Labyrinth",
+    "Jack vs. the Ninja", "Robo-Samurai vs. Mondo-bot", "Samurai vs. Samurai", "The Aku Infection",
+    "The Princess and the Bounty Hunters", "The Scotsman Saves Jack: Part 1", "The Scotsman Saves Jack: Part 2",
+    "Jack and the Flying Prince and Princess", "Jack vs. Aku", "The Four Seasons of Death", "Tale of X-49",
+    "Young Jack in Africa", "Jack and the Baby",
+]
+
+def _roman(n):
+    out = ""
+    for v, r in ((100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= v:
+            out += r; n -= v
+    return out
+
+_ROMAN_VALUE = {_roman(i): i for i in range(1, 102)}
+
+def _display(title, sub, season, ep):
+    """Final title / sub-title as shown in the guide."""
+    if title == "Trailer Park Boys" and sub and re.fullmatch(r"The Movie \(2006\)", sub):
+        return "Trailer Park Boys: The Movie (2006)", None
+    if title == "Beyblade" and season in BEYBLADE_SEASONS:
+        title = BEYBLADE_SEASONS[season]
+    if title == "Samurai Jack" and season and ep:
+        num = (sub or "").strip()
+        n = _ROMAN_VALUE.get(num) if num else None        # the numeral the source gave wins
+        if n is None and 1 <= season <= 4 and 1 <= ep <= 13:
+            n = (season - 1) * 13 + ep
+        if n and n <= len(SAMURAI_JACK) and (not num or num in _ROMAN_VALUE or num == SAMURAI_JACK[n - 1]):
+            sub = f"{_roman(n)}: {SAMURAI_JACK[n - 1]}"
+        elif season == 5 and 1 <= ep <= 10 and not sub:
+            sub = _roman(91 + ep)                          # XCII-CI: the show gives no names
+    return DISPLAY_TITLES.get(title, title), sub
 
 # Eel Channel segment renames that the title-only RENAMES table can't express.
 #  - "Music Videos" airs twice under one feed title: a ~1 PM afternoon block and a
@@ -4362,6 +4432,10 @@ def build_eel(tv, root, cache):
                 desc = gentry.get("desc") or None
                 if gdef.get("renumber") and gentry.get("se_all") and all(gentry["se_all"]):
                     joint_se = gentry["se_all"]
+                    _end, _j = _joint_nums([tuple(x) for x in joint_se])
+                    if _end:                         # consecutive ("E37+E38") -> house range "E37-38"
+                        season, ep = joint_se[0][0], joint_se[0][1]
+                        ep_end, joint_se = _end, None
             elif season is None and sub:                # have episode name, no number -> match it
                 season, ep = _name_to_se(title, EP_NAME_ALIAS.get((title, sub), sub), cache)
             if gentry is None and season is not None and not pinned:
@@ -4372,6 +4446,8 @@ def build_eel(tv, root, cache):
                 desc = AD02_SYNOPSES[ep]                # IMDb synopsis; the name stays TMDB's
             if season is not None and (title, season, ep) in EPISODE_SUBS:
                 sub = EPISODE_SUBS[(title, season, ep)]
+            if desc is None and local_id == "eel-channel" and title in EEL_FIXED_DESC:   # Eel's own blurb
+                desc = EEL_FIXED_DESC[title]
             if desc is None and title in FIXED_DESC:    # fixed desc for block/filler programmes
                 desc = FIXED_DESC[title]
             if desc is None and title in EEL_SHOW_LOOKUP:   # show-level synopsis, IMDb spelling as backup
@@ -4395,6 +4471,7 @@ def build_eel(tv, root, cache):
                 sub = norm_parts(sub).lstrip(": ") or None   # bare "Part 2" sub stays "Part 2"
             if title in NO_SUBTITLE:                      # S/E + desc only, never an episode name
                 sub = None
+            title, sub = _display(title, sub, season, ep)
             np = ET.Element("programme", {k: prog.get(k) for k in prog.keys()})
             np.set("channel", local_id)
             ET.SubElement(np, "title", {"lang": "en"}).text = title
