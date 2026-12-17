@@ -812,9 +812,9 @@ def _ilc_split(desc):
 
 NO_SUBTITLE = {"The State (1994)", "The Adam and Joe Show", "The Kids in the Hall"}
 
-# Eel-only blurbs for block titles another channel also uses (Fizz keeps FIXED_DESC's)
+# Eel-only blurbs (Eel's renamed blocks; Fizz's "Looney Tunes" keeps FIXED_DESC's)
 EEL_FIXED_DESC = {
-    "Looney Tunes": ("Warner Bros. mayhem, airing in Eel prime time.\n\n"
+    "Acme After Hours": ("Warner Bros. mayhem, airing in Eel prime time.\n\n"
                      "Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Yosemite Sam, Sylvester and Tweety, the "
                      "Tasmanian Devil, Foghorn Leghorn, Pepé Le Pew, Marvin the Martian, and Wile E. Coyote, one "
                      "Acme delivery away from catching the Road Runner.\n\n"
@@ -928,6 +928,8 @@ def _eel_segment_rename(title, start, channel=None):
         return "Terrytoons"
     if channel == "toon-diggity" and title == "Looney Tunes":
         return "Merrie Melodies Matinee"
+    if channel == "eel-channel" and title == "Looney Tunes":         # Dec 2026: Eel's evening Looney Tunes block
+        return "Acme After Hours"
     if title == "Music Videos":
         try:
             hr = int((start or "")[8:10])
