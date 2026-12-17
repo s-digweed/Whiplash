@@ -6070,7 +6070,7 @@ Well, someone does a cannonball so it does get wet, then Brendon orders sandwhic
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
   <programme start="20261215235000 -0500" stop="20261216001500 -0500" channel="eel-channel">
-    <title lang="en">Clerks</title>
+    <title lang="en">Clerks: The Animated Series</title>
     <sub-title lang="en">Leonardo Leonardo Returns and Dante Has an Important Decision to Make</sub-title>
     <desc lang="en">Leonardo Leonardo opens a shop across from the Quick Stop, putting the business in danger.</desc>
     <episode-num system="onscreen">S01 E03</episode-num>
@@ -6101,7 +6101,7 @@ Well, someone does a cannonball so it does get wet, then Brendon orders sandwhic
     <title lang="en">Beavis and Butt-Head</title>
     <sub-title lang="en">Leave It to Beavis / Butt Flambe</sub-title>
     <desc lang="en">A spoof of Leave It to Beaver (1957). / In an untold incident, Beavis sets his rectum on fire and must be treated at the local hospital while Butt-head ruins a heart transplant.</desc>
-    <episode-num system="onscreen">S07 E37+E38</episode-num>
+    <episode-num system="onscreen">S07 E37-38</episode-num>
     <episode-num system="xmltv_ns">6.36.</episode-num>
   </programme>
   <programme start="20261216015000 -0500" stop="20261216020500 -0500" channel="eel-channel">
@@ -6461,7 +6461,7 @@ The next day, Phil and Don Vito go to a singing instructor. The instructor puts 
     <title lang="en">Beavis and Butt-Head</title>
     <sub-title lang="en">Nothing Happening / Take a Lap</sub-title>
     <desc lang="en">Mayhem and madness erupt on a beautiful day in Highland, but Beavis and Butt-head miss out on it. / After seeing an infomercial with a bodybuilder, Beavis and Butt-head attempt to get into muscle man shape themselves.</desc>
-    <episode-num system="onscreen">S07 E17+E18</episode-num>
+    <episode-num system="onscreen">S07 E17-18</episode-num>
     <episode-num system="xmltv_ns">6.16.</episode-num>
   </programme>
   <programme start="20261217021000 -0500" stop="20261217022500 -0500" channel="eel-channel">
@@ -6651,7 +6651,7 @@ Lights low, voltage high.</desc>
     <episode-num system="xmltv_ns">0.21.</episode-num>
   </programme>
   <programme start="20261217121500 -0500" stop="20261217134000 -0500" channel="eel-channel">
-    <title lang="en">RENO 911! Miami (2007)</title>
+    <title lang="en">Reno 911!: Miami (2007)</title>
     <desc lang="en">A rag-tag team of Reno cops are called in to save the day after a terrorist attack disrupts a national police convention in Miami Beach during spring break. Based on the Comedy Central series.</desc>
   </programme>
   <programme start="20261217134000 -0500" stop="20261217150000 -0500" channel="eel-channel">
@@ -6737,8 +6737,7 @@ Pull up a folding chair.</desc>
     <desc lang="en">Old-school grappling, larger-than-life legends and matches from wrestling's golden era when every week felt like a pay-per-view.</desc>
   </programme>
   <programme start="20261217201000 -0500" stop="20261217214500 -0500" channel="eel-channel">
-    <title lang="en">Trailer Park Boys</title>
-    <sub-title lang="en">The Movie (2006)</sub-title>
+    <title lang="en">Trailer Park Boys: The Movie (2006)</title>
     <desc lang="en">The boys get arrested for robbing an ATM machine and spend 18 months in jail, upon release they decide to pull off "The Big Dirty", a plan to steal a large amount of coins because they are untraceable and quit their life of crime forever.</desc>
   </programme>
   <programme start="20261217214500 -0500" stop="20261217221000 -0500" channel="eel-channel">
@@ -7094,11 +7093,11 @@ Games include: Mud Buttlers; Dash to Death; Rotating Surfboard of Death; Brass B
   </programme>
   <programme start="20261218200500 -0500" stop="20261218230500 -0500" channel="eel-channel">
     <title lang="en">Looney Tunes</title>
-    <desc lang="en">A fizzy nightcap from the Warner Bros. cellar.
+    <desc lang="en">Warner Bros. mayhem, airing in Eel prime time.
 
-Starring Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Yosemite Sam, Sylvester and Tweety, Foghorn Leghorn, Wile E. Coyote and the Road Runner in full Technicolor chaos.
+Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Yosemite Sam, Sylvester and Tweety, the Tasmanian Devil, Foghorn Leghorn, Pepé Le Pew, Marvin the Martian, and Wile E. Coyote, one Acme delivery away from catching the Road Runner.
 
-Stay up, it's worth it.</desc>
+That's not all, folks.</desc>
   </programme>
   <programme start="20261215230500 -0500" stop="20261215233500 -0500" channel="fizz">
     <title lang="en">Looney Tunes</title>
@@ -7221,21 +7220,21 @@ Guest appearance: Scott Menville as Slingshot/Prometheus Five.</desc>
     <episode-num system="xmltv_ns">0.8.</episode-num>
   </programme>
   <programme start="20261216074000 -0500" stop="20261216075000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">Abracadabra</sub-title>
     <desc lang="en">When Shaun dresses as the farmer he suddenly has the power to boss Bitzer around, so he decides to throw a party. All goes to plan until Shaun encounters the real farmer...</desc>
     <episode-num system="onscreen">S01 E21</episode-num>
     <episode-num system="xmltv_ns">0.20.</episode-num>
   </programme>
   <programme start="20261216075000 -0500" stop="20261216080000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">The Genie</sub-title>
     <desc lang="en">Shaun dreams of a life in the fast-lane.</desc>
     <episode-num system="onscreen">S04 E04</episode-num>
     <episode-num system="xmltv_ns">3.3.</episode-num>
   </programme>
   <programme start="20261216080000 -0500" stop="20261216081000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">Prickly Heat</sub-title>
     <desc lang="en">It's a scorching hot day on the farm and the Flock need to cool off. When Bitzer discovers the Sheep Dip is out of action the Flock have to come up with another plan. Meanwhile, the Farmer has his own ideas for cooling off, which don't impress Bitzer at all.</desc>
     <episode-num system="onscreen">S03 E17</episode-num>
@@ -7249,7 +7248,7 @@ Guest appearance: Scott Menville as Slingshot/Prometheus Five.</desc>
     <episode-num system="xmltv_ns">2.0.</episode-num>
   </programme>
   <programme start="20261216083500 -0500" stop="20261216090000 -0500" channel="fizz">
-    <title lang="en">American Dragon Jake Long</title>
+    <title lang="en">American Dragon: Jake Long</title>
     <sub-title lang="en">Haley Gone Wild</sub-title>
     <desc lang="en">Jake accidentally turns Haley on to the life of rebel wild child, with the help of a twisted magical children's show host who's much more sinister than he seems.</desc>
     <episode-num system="onscreen">S02 E13</episode-num>
@@ -7263,14 +7262,14 @@ Guest appearance: Scott Menville as Slingshot/Prometheus Five.</desc>
     <episode-num system="xmltv_ns">1.2.</episode-num>
   </programme>
   <programme start="20261216092500 -0500" stop="20261216095000 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
+    <title lang="en">Beyblade - V-Force</title>
     <sub-title lang="en">See No Bit Beast, Hear No Bit Beast</sub-title>
     <desc lang="en">There's a new Blader after Kai's Bit beast and he's ready for battle. The only problem is he's quiet as the wind and as strong as a hurricane. How can Kai possibly beat an opponent that he can't even see?</desc>
     <episode-num system="onscreen">S02 E35</episode-num>
     <episode-num system="xmltv_ns">1.34.</episode-num>
   </programme>
   <programme start="20261216095000 -0500" stop="20261216101500 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
+    <title lang="en">Beyblade - V-Force</title>
     <sub-title lang="en">Friends and Enemies</sub-title>
     <desc lang="en">After Max is ambushed, Mariam discovers that Dr. K is using Power Injection to make the Bit Beast, Tyranno stronger. When Mariam destroys much of the building, she and Max must work together to find a way out. But will Mariam capture Draciel once they escape?</desc>
     <episode-num system="onscreen">S02 E36</episode-num>
@@ -7381,7 +7380,7 @@ Guest appearance: Scott Menville as Slingshot/Prometheus Five.</desc>
     <episode-num system="xmltv_ns">1.2.</episode-num>
   </programme>
   <programme start="20261216162500 -0500" stop="20261216165000 -0500" channel="fizz">
-    <title lang="en">Kick Buttowski Suburban Daredevil</title>
+    <title lang="en">Kick Buttowski: Suburban Daredevil</title>
     <sub-title lang="en">Kickin' Genes</sub-title>
     <desc lang="en">Kick and Gunther discover that Kick's mother was once a daredevil called "Honey Splash".</desc>
     <episode-num system="onscreen">S02 E03</episode-num>
@@ -7613,21 +7612,21 @@ Guest appearance: Jim Cummings as The Being.</desc>
     <episode-num system="xmltv_ns">0.9.</episode-num>
   </programme>
   <programme start="20261217074000 -0500" stop="20261217075000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">Duck!</sub-title>
     <desc lang="en">Shaun discovers that being in charge while Bitzer is busy with the Farmer, is not just a case of being the bossy dog.</desc>
     <episode-num system="onscreen">S04 E28</episode-num>
     <episode-num system="xmltv_ns">3.27.</episode-num>
   </programme>
   <programme start="20261217075000 -0500" stop="20261217080000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">The Snapshot</sub-title>
     <desc lang="en">Shaun is accidentally cut out of the Farmer's family photo.</desc>
     <episode-num system="onscreen">S03 E16</episode-num>
     <episode-num system="xmltv_ns">2.15.</episode-num>
   </programme>
   <programme start="20261217080000 -0500" stop="20261217081000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">Pig Trouble</sub-title>
     <desc lang="en">When Bitzer injures his foot and can't work, the Farmer chooses the pigs to take over his role. The power crazy pigs take the opportunity to turn the farm into a porky paradise — at the sheep's expense. Bitzer tries in vain to warn his master what is going on behind his back, but it's Shaun who steps in and restores the status quo ante.</desc>
     <episode-num system="onscreen">S02 E26</episode-num>
@@ -7641,7 +7640,7 @@ Guest appearance: Jim Cummings as The Being.</desc>
     <episode-num system="xmltv_ns">1.21.</episode-num>
   </programme>
   <programme start="20261217083500 -0500" stop="20261217090000 -0500" channel="fizz">
-    <title lang="en">American Dragon Jake Long</title>
+    <title lang="en">American Dragon: Jake Long</title>
     <sub-title lang="en">Supernatural Tuesday</sub-title>
     <desc lang="en">Jake's bid for student body president takes an unexpected turn when he uses a magical helmet to read the minds of his constituents.</desc>
     <episode-num system="onscreen">S02 E14</episode-num>
@@ -7655,14 +7654,14 @@ Guest appearance: Jim Cummings as The Being.</desc>
     <episode-num system="xmltv_ns">1.10.</episode-num>
   </programme>
   <programme start="20261217092500 -0500" stop="20261217095000 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
+    <title lang="en">Beyblade - V-Force</title>
     <sub-title lang="en">Beybattle at the Bit Beast Corral</sub-title>
     <desc lang="en">With the goal of acquiring the BladeBreakers Bit Beasts and sealing them in a rock, The Saint Shields challenge them to a match at an abandoned amusement park. The first match is Miriam versus Max, but will Max manage to win, or is Draciel done for?</desc>
     <episode-num system="onscreen">S02 E37</episode-num>
     <episode-num system="xmltv_ns">1.36.</episode-num>
   </programme>
   <programme start="20261217095000 -0500" stop="20261217101500 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
+    <title lang="en">Beyblade - V-Force</title>
     <sub-title lang="en">The Fate Of The Spark Battle</sub-title>
     <desc lang="en">The Saint Shields have already captured Ray's Bit Beast, Driger, and now they've set their sights on capturing Kai's Dranzer. Dunga goes into battle against Kai and the fight intensifies as the blades race along the rails of an abandoned roller coaster to what looks like their doom. Can any of them survive?</desc>
     <episode-num system="onscreen">S02 E38</episode-num>
@@ -7773,7 +7772,7 @@ Guest appearance: Jim Cummings as The Being.</desc>
     <episode-num system="xmltv_ns">1.4.</episode-num>
   </programme>
   <programme start="20261217162500 -0500" stop="20261217165000 -0500" channel="fizz">
-    <title lang="en">Kick Buttowski Suburban Daredevil</title>
+    <title lang="en">Kick Buttowski: Suburban Daredevil</title>
     <sub-title lang="en">Not Without My Cereal</sub-title>
     <desc lang="en">Kick has to watch his sister, Brianna, while waiting in the grocery line, in order to get his favorite cereal. But when Brianna runs off with some cereal, he has to bring her back without his mom finding out or seeing him or Brianna. What's worse is that a grocery worker is watching Kick, waiting for him to mess up.</desc>
     <episode-num system="onscreen">S01 E08</episode-num>
@@ -7843,7 +7842,7 @@ Guest appearance: Jim Cummings as The Being.</desc>
     <episode-num system="xmltv_ns">1.15.</episode-num>
   </programme>
   <programme start="20261217203500 -0500" stop="20261217210000 -0500" channel="fizz">
-    <title lang="en">Kick Buttowski Suburban Daredevil</title>
+    <title lang="en">Kick Buttowski: Suburban Daredevil</title>
     <sub-title lang="en">Garage Banned</sub-title>
     <desc lang="en">Kick creates a band in order to beat Brad in the Battle of the Bands and get the garage back.</desc>
     <episode-num system="onscreen">S02 E08</episode-num>
@@ -8003,21 +8002,21 @@ Stay up, it's worth it.</desc>
     <episode-num system="xmltv_ns">0.10.</episode-num>
   </programme>
   <programme start="20261218074000 -0500" stop="20261218075000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">Sheep on the Loose</sub-title>
     <desc lang="en">Shaun finds himself out of his depth when newly hatched chicks believe he's their mummy, aw.</desc>
     <episode-num system="onscreen">S01 E22</episode-num>
     <episode-num system="xmltv_ns">0.21.</episode-num>
   </programme>
   <programme start="20261218075000 -0500" stop="20261218080000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">The Stand Off</sub-title>
     <desc lang="en">It's breakfast time and The Farmer discovers he has no fresh milk for his morning cup of tea. He sets off in great haste, only to become ensnared in a 'rush hour' traffic jam. Shaun and The Flock are too impatient to wait for breakfast and take matters into their own hands.</desc>
     <episode-num system="onscreen">S03 E01</episode-num>
     <episode-num system="xmltv_ns">2.0.</episode-num>
   </programme>
   <programme start="20261218080000 -0500" stop="20261218081000 -0500" channel="fizz">
-    <title lang="en">Shaun The Sheep</title>
+    <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">Save the Dump</sub-title>
     <desc lang="en">When the prospect of the Farmer's new golf course ruining their dump begins to become a reality, Shaun and the Flock have to resort to canny ways to save their prized resources.</desc>
     <episode-num system="onscreen">S04 E27</episode-num>
@@ -8031,7 +8030,7 @@ Stay up, it's worth it.</desc>
     <episode-num system="xmltv_ns">1.2.</episode-num>
   </programme>
   <programme start="20261218083500 -0500" stop="20261218090000 -0500" channel="fizz">
-    <title lang="en">American Dragon Jake Long</title>
+    <title lang="en">American Dragon: Jake Long</title>
     <sub-title lang="en">The Rotwood Files</sub-title>
     <desc lang="en">Jake accidentally gets Rotwood fired, and ends up with a Principal who's even worse, meanwhile Spud tries to "woo" Stacey with onions.</desc>
     <episode-num system="onscreen">S02 E15</episode-num>
@@ -8045,14 +8044,14 @@ Stay up, it's worth it.</desc>
     <episode-num system="xmltv_ns">0.24.</episode-num>
   </programme>
   <programme start="20261218092500 -0500" stop="20261218095000 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
+    <title lang="en">Beyblade - V-Force</title>
     <sub-title lang="en">The Bit Beast Bond</sub-title>
     <desc lang="en">Ozuma, leader of the Saint Shields gang makes a final play for the BladeBreakers four Bit Beasts. During his battle with Tyson, it is revealed that he comes from an ancient group that is sworn to capture and contain all the Bit Beasts in the world, but will this new found knowledge give the BladeBreakers the know how to defeat Ozuma, or is Dragoon done or?</desc>
     <episode-num system="onscreen">S02 E39</episode-num>
     <episode-num system="xmltv_ns">1.38.</episode-num>
   </programme>
   <programme start="20261218095000 -0500" stop="20261218101500 -0500" channel="fizz">
-    <title lang="en">Beyblade</title>
+    <title lang="en">Beyblade - V-Force</title>
     <sub-title lang="en">Squeeze Play</sub-title>
     <desc lang="en">Pleased that the Saint Shields no longer wish to seal the four Bit Beasts, Dr. K gives a new Blader, Denny, a powerful rock Bit Beast named Clarken and orders him to capture the four Sacred Bit Beasts. Meanwhile, Zeo catches up with the Bladebreakers and shows them his invitation to the upcoming World Championships, but when Denny shows up to destroy their practice, can Zeo help them win the day?</desc>
     <episode-num system="onscreen">S02 E40</episode-num>
@@ -8163,7 +8162,7 @@ Stay up, it's worth it.</desc>
     <episode-num system="xmltv_ns">1.6.</episode-num>
   </programme>
   <programme start="20261218162500 -0500" stop="20261218165000 -0500" channel="fizz">
-    <title lang="en">Kick Buttowski Suburban Daredevil</title>
+    <title lang="en">Kick Buttowski: Suburban Daredevil</title>
     <sub-title lang="en">Mow Money</sub-title>
     <desc lang="en">Rock Callahan's coming to Mellowbrook for a big concert and pyrotechnics display, Kick and Gunther's chance to meet their idol has come. Only there's one problem: there is only ONE TICKET LEFT at Wade's store (The Food 'n' Fix) and it's expensive, and neither one can yield the ticket to the other. So to pay for the ticket Kick and Gunther have formed lawn mowing services, and now Kick and Gunther's friendship is really on the line and at stake about meeting Rock Callahan. Will they reach a compromise or will their desire to meet Rock Callahan mentally strain their friendship?</desc>
     <episode-num system="onscreen">S02 E01</episode-num>
@@ -8539,8 +8538,8 @@ No requests.</desc>
   </programme>
   <programme start="20261216193000 -0500" stop="20261216195500 -0500" channel="toon-diggity">
     <title lang="en">Samurai Jack</title>
-    <sub-title lang="en">XXI</sub-title>
-    <desc lang="en">When a flatulent dragon begins stinking out an entire village. Jack slays the beast and ventures inside it to cure to source of its bellyache.</desc>
+    <sub-title lang="en">XXI: Jack and the Dragon</sub-title>
+    <desc lang="en">When a flatulent dragon begins stinking out an entire village, Jack slays the beast and ventures inside it to cure the source of its bellyache.</desc>
     <episode-num system="onscreen">S02 E08</episode-num>
     <episode-num system="xmltv_ns">1.7.</episode-num>
   </programme>
@@ -8628,7 +8627,7 @@ No requests.</desc>
   <programme start="20261217021000 -0500" stop="20261217024000 -0500" channel="toon-diggity">
     <title lang="en">The Ricky Gervais Show</title>
     <sub-title lang="en">Noises</sub-title>
-    <desc lang="en">Stephen asks Karl questions posed to guests on "Inside the Actors Studio, leading to a discussion of organ donation. From Karl's diary: A news report from India about an elephant who had a giant pair of slippers, and Karl's belief that scientists should give up trying to kill germs because it will only make them stronger and bigger.</desc>
+    <desc lang="en">Stephen asks Karl questions posed to guests on "Inside the Actors Studio," leading to a discussion of organ donation. From Karl's diary: A news report from India about an elephant who had a giant pair of slippers, and Karl's belief that scientists should give up trying to kill germs because it will only make them stronger and bigger.</desc>
     <episode-num system="onscreen">S01 E12</episode-num>
     <episode-num system="xmltv_ns">0.11.</episode-num>
   </programme>
@@ -8849,7 +8848,7 @@ No requests.</desc>
   </programme>
   <programme start="20261217193000 -0500" stop="20261217195500 -0500" channel="toon-diggity">
     <title lang="en">Samurai Jack</title>
-    <sub-title lang="en">XXII</sub-title>
+    <sub-title lang="en">XXII: Jack vs. the Five Hunters</sub-title>
     <desc lang="en">Aku hires the best hunters in the galaxy to track down the most elusive of prey — Samurai Jack.</desc>
     <episode-num system="onscreen">S02 E09</episode-num>
     <episode-num system="xmltv_ns">1.8.</episode-num>
@@ -9159,7 +9158,7 @@ No requests.</desc>
   </programme>
   <programme start="20261218193000 -0500" stop="20261218195500 -0500" channel="toon-diggity">
     <title lang="en">Samurai Jack</title>
-    <sub-title lang="en">XXIII</sub-title>
+    <sub-title lang="en">XXIII: Jack vs. Demongo, the Soul Collector</sub-title>
     <desc lang="en">Aku sends out Demongo, the soul collector, to destroy Jack. Now Jack must fight all the mighty warrior souls that Demongo has collected.</desc>
     <episode-num system="onscreen">S02 E10</episode-num>
     <episode-num system="xmltv_ns">1.9.</episode-num>
