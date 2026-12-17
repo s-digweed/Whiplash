@@ -40,39 +40,6 @@
     <display-name>Toon Diggity</display-name>
     <icon src="https://i.imgur.com/GhzJMF9.png" />
   </channel>
-  <programme start="20261217033500 -0500" stop="20261217042500 -0500" channel="whiplash">
-    <title lang="en">The X-Files</title>
-    <sub-title lang="en">Deep Throat</sub-title>
-    <desc lang="en">Mulder and Scully head to Ellens Air Force Base to investigate the mysterious case of a military test pilot who disappeared after experiencing strange psychotic behavior. While on the case, Mulder meets a mysterious man dubbed "Deep Throat" who claims to have classified information about his investigations into the paranormal.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Crime</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Science Fiction</category>
-    <category lang="en">Suspense</category>
-    <category lang="en">Thriller</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217042500 -0500" stop="20261217045000 -0500" channel="whiplash">
-    <title lang="en">Frasier</title>
-    <sub-title lang="en">I Hate Frasier Crane</sub-title>
-    <desc lang="en">After a newspaper critic prints an unflattering column about his radio show, Frasier starts a feud which culminates in a physical challenge.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
   <programme start="20261217045000 -0500" stop="20261217060000 -0500" channel="whiplash">
     <title lang="en">Frasier</title>
     <sub-title lang="en">Here's Looking at You</sub-title>
@@ -828,39 +795,6 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <episode-num system="onscreen">S12 E20</episode-num>
     <episode-num system="xmltv_ns">11.19.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217035500 -0500" stop="20261217042000 -0500" channel="whiplash2">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">The Box</sub-title>
-    <desc lang="en">Nick becomes irresponsible with the money from his late father's estate, so Jess uses some of the money to pay Nick's unpaid bills, behind his back. With Nick's improved financial situation, Winston feels its finally time to ask Nick for the money he owes him.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36688</image>
-    <episode-num system="onscreen">S03 E05</episode-num>
-    <episode-num system="xmltv_ns">2.4.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217042000 -0500" stop="20261217050500 -0500" channel="whiplash2">
-    <title lang="en">Taskmaster</title>
-    <sub-title lang="en">What Kind of Pictures?</sub-title>
-    <desc lang="en">Russell Howard charms a nice lady called Carol and Liza Tarbuck makes a puzzle for children, that should not be seen by children.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43567</image>
-    <episode-num system="onscreen">S06 E08</episode-num>
-    <episode-num system="xmltv_ns">5.7.0/1</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -2122,22 +2056,6 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261217035500 -0500" stop="20261217050000 -0500" channel="whiplashatlas">
-    <title lang="en">Rick Stein's Spain</title>
-    <sub-title lang="en">Extremadura &amp; Seville</sub-title>
-    <desc lang="en">In this two-part episode, Rick heads for the little known region of Extramadura - it’s famous for pimenton and Spain’s most celebrated ham Iberico. In his old camper he drives south to Spain’s most romantic city - Seville the home of tapas and flamenco.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4545" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4545</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4559</image>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
   <programme start="20261217050000 -0500" stop="20261217055000 -0500" channel="whiplashatlas">
     <title lang="en">The Hotel Inspector</title>
     <sub-title lang="en">Blossoms Guest House</sub-title>
@@ -2975,49 +2893,6 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
   <programme start="20261218000000 +0000" stop="20261218231000 +0000" channel="whiplashwindowtv">
     <title lang="en">Programmes Start at 5 PM GMT</title>
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
-    <previously-shown />
-  </programme>
-  <programme start="20261217041139 -0500" stop="20261217042311 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Is Your Wife Still Depressed?</sub-title>
-    <desc lang="en">Eric welcomes Quincy and Chad Johnson. Rapper Warrior Ninja guests Fat Tony, Freddie Gibbs, OG Swaggerdick and CUCO. Ranch it up guy gets a job. Felipe hovers over the guests.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S05 E09</episode-num>
-    <episode-num system="xmltv_ns">4.8.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217042311 -0500" stop="20261217044623 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Marge in Chains</sub-title>
-    <desc lang="en">Overwhelmed by her family's demands during a flu epidemic, Marge accidentally shoplifts at the Kwik-E-Mart and winds up in prison.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S04 E21</episode-num>
-    <episode-num system="xmltv_ns">3.20.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217044623 -0500" stop="20261217050914 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Joust Like a Woman</sub-title>
-    <desc lang="en">Peggy stirs up rebellion among female workers at a Renaissance Faire where Hank is trying to land a big account. When she is assigned to be a house cleaning wench, she refuses to stay in character, and behaving inferior to the men. When she tries to approach the King, he dismisses her, which starts a war that Peggy needs to win.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S06 E08</episode-num>
-    <episode-num system="xmltv_ns">5.7.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
     <previously-shown />
   </programme>
   <programme start="20261217050914 -0500" stop="20261217053130 -0500" channel="whiplashbiwi">
@@ -4251,20 +4126,6 @@ Well, someone does a cannonball so it does get wet, then Brendon orders sandwhic
   <programme start="20261219000000 +0100" stop="20261220000000 +0100" channel="whiplashzenith">
     <title>La télé qui ne fait pas télé (mais un peu quand même avec ces rediffs)</title>
   </programme>
-  <programme start="20261217041000 -0500" stop="20261217043500 -0500" channel="eel-channel">
-    <title lang="en">Malcolm in the Middle</title>
-    <sub-title lang="en">Cynthia's Back</sub-title>
-    <desc lang="en">The return of the smart and sassy Cynthia rattles Malcolm, who's astonished by her physical maturation. And so is drooling Reese.</desc>
-    <episode-num system="onscreen">S03 E14</episode-num>
-    <episode-num system="xmltv_ns">2.13.</episode-num>
-  </programme>
-  <programme start="20261217043500 -0500" stop="20261217050000 -0500" channel="eel-channel">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">Charlie Catches a Leprechaun</sub-title>
-    <desc lang="en">Dennis tries to create an innovative mobile Paddy's pub experience but runs into trouble when customers refuse to cooperate, while Charlie and Mac attempt to catch a thieving leprechaun.</desc>
-    <episode-num system="onscreen">S11 E08</episode-num>
-    <episode-num system="xmltv_ns">10.7.</episode-num>
-  </programme>
   <programme start="20261217050000 -0500" stop="20261217052500 -0500" channel="eel-channel">
     <title lang="en">South Park</title>
     <sub-title lang="en">Miss Teacher Bangs a Boy</sub-title>
@@ -4829,27 +4690,6 @@ Games include: Mud Buttlers; Dash to Death; Rotating Surfboard of Death; Brass B
 Bugs Bunny, Daffy Duck, Porky Pig, Elmer Fudd, Yosemite Sam, Sylvester and Tweety, the Tasmanian Devil, Foghorn Leghorn, Pepé Le Pew, Marvin the Martian, and Wile E. Coyote, one Acme delivery away from catching the Road Runner.
 
 That's not all, folks.</desc>
-  </programme>
-  <programme start="20261217040000 -0500" stop="20261217042500 -0500" channel="fizz">
-    <title lang="en">Goof Troop</title>
-    <sub-title lang="en">Buddy Building</sub-title>
-    <desc lang="en">A new kid in town threatens Max and P.J.'s friendship with each other.</desc>
-    <episode-num system="onscreen">S01 E55</episode-num>
-    <episode-num system="xmltv_ns">0.54.</episode-num>
-  </programme>
-  <programme start="20261217042500 -0500" stop="20261217045000 -0500" channel="fizz">
-    <title lang="en">Timon &amp; Pumbaa</title>
-    <sub-title lang="en">Escape From Newark / Truth Be Told</sub-title>
-    <desc lang="en">Timon and Pumbaa are trapped in a 5 stars pet shop. Now they want to escape from their "golden cage". / Timon and Pumbaa is going to tell everyone their secret of their long and everlasting friendship, but then Rafiki sends out a bee to stick them which makes them unable to lie. Then the truth will be told.</desc>
-    <episode-num system="onscreen">S03 E07</episode-num>
-    <episode-num system="xmltv_ns">2.6.</episode-num>
-  </programme>
-  <programme start="20261217045000 -0500" stop="20261217051500 -0500" channel="fizz">
-    <title lang="en">Pepper Ann</title>
-    <sub-title lang="en">A 'Tween Halloween</sub-title>
-    <desc lang="en">Everyone is afraid to go trick-or-treating this year because of how old they are.</desc>
-    <episode-num system="onscreen">S02 E11</episode-num>
-    <episode-num system="xmltv_ns">1.10.</episode-num>
   </programme>
   <programme start="20261217051500 -0500" stop="20261217060000 -0500" channel="fizz">
     <title lang="en">Late Night Mix</title>
@@ -5543,27 +5383,6 @@ Meanwhile, Eric's girlfriend demands too much from him.</desc>
     <desc lang="en">Eddy wants to get on with yet another summer day of scams, but Edd refuses to leave the house until he's done his chores. Eddy gets and idea and makes Ed forge some ridiculous sticky notes. Ed's a human Xerox machine, so Edd has no idea. Ed and Eddy spend the rest of the day watching Edd humiliate himself miserably. Edd begins to fear his parents, and decides to move in with Eddy. Eddy doesn't like it, but he has no choice against Edd's guilt routine, and now he's Edd's slave for life (until the next episode).</desc>
     <episode-num system="onscreen">S03 E02</episode-num>
     <episode-num system="xmltv_ns">2.1.</episode-num>
-  </programme>
-  <programme start="20261217035500 -0500" stop="20261217042000 -0500" channel="toon-diggity">
-    <title lang="en">Kevin Spencer</title>
-    <sub-title lang="en">Plastic Percy</sub-title>
-    <desc lang="en">Percy can't stop dictating into a voice recorder for his autobiography and blackmails two surgeons in exchange for plastic surgery.</desc>
-    <episode-num system="onscreen">S05 E10</episode-num>
-    <episode-num system="xmltv_ns">4.9.</episode-num>
-  </programme>
-  <programme start="20261217042000 -0500" stop="20261217044500 -0500" channel="toon-diggity">
-    <title lang="en">Duckman</title>
-    <sub-title lang="en">American Dicks</sub-title>
-    <desc lang="en">The Duckman detective agency, the only agency not affected by the nationwide detective strike, becomes the focus of TV show American Dicks who are looking to solve their 100th case. Eventually, Duckman gets a case; the mission is to find the mayor.</desc>
-    <episode-num system="onscreen">S01 E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-  </programme>
-  <programme start="20261217044500 -0500" stop="20261217051000 -0500" channel="toon-diggity">
-    <title lang="en">bro'Town</title>
-    <sub-title lang="en">Zeelander</sub-title>
-    <desc lang="en">It's Morningside Fashion Week, and one of the world's top fashion designers discovers Jeff da Maori and catapults him to international catwalk fame.</desc>
-    <episode-num system="onscreen">S02 E01</episode-num>
-    <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
   <programme start="20261217051000 -0500" stop="20261217060000 -0500" channel="toon-diggity">
     <title lang="en">Secret Stash</title>
