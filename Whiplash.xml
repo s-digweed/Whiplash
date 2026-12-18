@@ -40,128 +40,6 @@
     <display-name>Toon Diggity</display-name>
     <icon src="https://i.imgur.com/GhzJMF9.png" />
   </channel>
-  <programme start="20261217190009 -0500" stop="20261217194500 -0500" channel="whiplash">
-    <title lang="en">Kitchen Nightmares (US)</title>
-    <sub-title lang="en">Sam's Mediterranean Kabob Room</sub-title>
-    <desc lang="en">Gordon visits family-owned restaurant Sam's Mediterranean Kabob Room in Monrovia, California. Within minutes of his arrival, Gordon is caught in the crossfire of an argument between owner Sam, his wife and their children, all of whom are feeling the pressure of working in the restaurant seven days a week.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S05 E09</episode-num>
-    <episode-num system="xmltv_ns">4.8.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217194500 -0500" stop="20261217201500 -0500" channel="whiplash">
-    <title lang="en">Parks and Recreation</title>
-    <sub-title lang="en">Canvassing</sub-title>
-    <desc lang="en">Leslie decides that she and her committee need to go door-to-door to gain support for the park project as well as support for an upcoming town hall meeting, but their mission does not go as planned. Meanwhile, Tom wanders away from the canvassing group and uses his own creative recruitment tactics.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217201500 -0500" stop="20261217204500 -0500" channel="whiplash">
-    <title lang="en">Community</title>
-    <sub-title lang="en">Pilot</sub-title>
-    <desc lang="en">Fast-talking lawyer Jeff Winger enrolls at Greendale Community College after the State Bar discovered his illegitimate degree and threatened to suspend his license, and forms a study group of unlikely friends.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217204500 -0500" stop="20261217211500 -0500" channel="whiplash">
-    <title lang="en">Community</title>
-    <sub-title lang="en">Spanish 101</sub-title>
-    <desc lang="en">Jeff's attempt to become Britta's Spanish project partner fails and he ends up with Pierce. Shirley and Annie help Britta with a social justice cause.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217211500 -0500" stop="20261217220000 -0500" channel="whiplash">
-    <title lang="en">House</title>
-    <sub-title lang="en">Paternity</sub-title>
-    <desc lang="en">When a teenage lacrosse player is stricken with an unidentifiable brain disease, Dr. House and the team hustle to give his parents answers. Chase breaks the bad news, the kid has MS, but the boy's night-terror hallucinations disprove the diagnosis and send House and his team back to square one. As the boy's health deteriorates. House's side-bet on the paternity of the patient infuriates Dr. Cuddy and the teenager's parents, but may just pay off in spades.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Suspense</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217220000 -0500" stop="20261217223000 -0500" channel="whiplash">
-    <title lang="en">Two and a Half Men</title>
-    <sub-title lang="en">Most Chicks Won't Eat Veal</sub-title>
-    <desc lang="en">Charlie's life turns upside down when his brother and nephew move in; at the supermarket, Charlie discovers he can use 10-year-old Jake to attract women.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217223000 -0500" stop="20261217230000 -0500" channel="whiplash">
-    <title lang="en">Two and a Half Men</title>
-    <sub-title lang="en">Big Flappy Bastards</sub-title>
-    <desc lang="en">While spending time with Jake, Charlie finds it hard to enforce rules that Alan has set out for him. It gets to the point were Jake lures a flock of sea gulls into his room, and Charlie gets very upset. This prompts Jake to try and get Charlie to forgive him.
-Alan starts doing chores for Judith, in the hopes of them getting back together. During one of the tasks, Judith kisses Alan, leading him to believe that things will get back to the way they once were.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217230000 -0500" stop="20261217233000 -0500" channel="whiplash">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">Underage Drinking: A National Concern</sub-title>
-    <desc lang="en">After reminiscing about high school, the guys conclude that it would be a public service if they allowed teens to drink in the bar, thus providing a safe and controlled environment for teens to party. Feeling that she missed out on a lot as a teenager due to having to wear a brace for her scoliosis, Dee begins dating a high school jock.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217233000 -0500" stop="20261218000000 -0500" channel="whiplash">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">Charlie Has Cancer</sub-title>
-    <desc lang="en">After discovering that he might have cancer, Mac and Dennis attempt to find a woman who will sleep with Charlie. In the midst of their search, Mac falls in love with a transsexual he meets at the bar named Carmen. Overwhelmed by the extra workload that she had to take on since Charlie has taken a leave of absence, Dee tries to get Dennis to hire a recently out of work actress friend to help out.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
   <programme start="20261218000000 -0500" stop="20261218010500 -0500" channel="whiplash">
     <title lang="en">Top Gear</title>
     <sub-title lang="en">Episode 6</sub-title>
@@ -196,10 +74,11 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
   <programme start="20261218020000 -0500" stop="20261218023000 -0500" channel="whiplash">
     <title lang="en">World Shut Your Mouth</title>
     <sub-title lang="en">Episode 1</sub-title>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <desc lang="en">Trigger Happy TV star Dom Joly returns to our screens with this magnificent sketch show where himself and a selected team go around the world basically trying to annoy the hell out of everyone.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
       <value>TV-PG</value>
     </rating>
@@ -208,10 +87,11 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
   <programme start="20261218023000 -0500" stop="20261218030000 -0500" channel="whiplash">
     <title lang="en">World Shut Your Mouth</title>
     <sub-title lang="en">Episode 2</sub-title>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <desc lang="en">Trigger Happy TV star Dom Joly returns to our screens with this magnificent sketch show where himself and a selected team go around the world basically trying to annoy the hell out of everyone.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
       <value>TV-PG</value>
     </rating>
@@ -1131,7 +1011,7 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261219230000 -0500" stop="20261219231925 -0500" channel="whiplash">
+  <programme start="20261219230000 -0500" stop="20261219233000 -0500" channel="whiplash">
     <title lang="en">It's Always Sunny in Philadelphia</title>
     <sub-title lang="en">Charlie Got Molested</sub-title>
     <desc lang="en">Charlie and Mac's old high school gym teacher is accused of molestation.</desc>
@@ -1144,63 +1024,62 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217184510 -0500" stop="20261217191000 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Hacked by a Rose</sub-title>
-    <desc lang="en">Brooke and Kevin hack a cell phone to the limit with a hot glue gun. Then, they test user-submitted hacks to see which one will bring flowers back from the dead. Finally, Kevin and Brooke test an unexpected leaf blower hack.</desc>
+  <programme start="20261219233000 -0500" stop="20261220000000 -0500" channel="whiplash">
+    <title lang="en">It's Always Sunny in Philadelphia</title>
+    <sub-title lang="en">Charlie Gets Crippled</sub-title>
+    <desc lang="en">An accident that puts Charlie in a wheelchair opens up a window of possibilities for the gang. Meanwhile, Dennis and Dee’s estranged father reenters their life in hopes of starting anew with his children and soon discovers that he enjoys the lifestyle of their friends.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S04 E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <episode-num system="onscreen">S02 E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <rating>
-      <value>TV-14</value>
+      <value>TV-MA</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217191000 -0500" stop="20261217193500 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Hitting the Hackpot</sub-title>
-    <desc lang="en">Kevin and Brooke test the ol' banana-in-the-tailpipe hack from a wild '80s movie. Plus, Kevin hacks a fancy chandelier out of plastic spoons and he spills the tea on hacks that casinos use.</desc>
+  <programme start="20261220000000 -0500" stop="20261220003000 -0500" channel="whiplash">
+    <title lang="en">Archer (2009)</title>
+    <sub-title lang="en">Mole Hunt</sub-title>
+    <desc lang="en">Archer goes to great lengths to cover up discrepancies in his ISIS expense account as he attempts to access the agency's mainframe computer. Cyril and Lana's Friday night dinner date is interrupted by work.</desc>
     <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S04 E04</episode-num>
-    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <category lang="en">Fantasy</category>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
-      <value>TV-14</value>
+      <value>TV-MA</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217193500 -0500" stop="20261217200000 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Solar-Powered Hacks</sub-title>
-    <desc lang="en">Kevin and Brooke use the power of the sun to hack a juicy burger. Then, Brooke has some hacks to keep leftover wine from going to waste, and Kevin learns how to wrap a bicycle with our gift-wrapping Hack Master.</desc>
+  <programme start="20261220003000 -0500" stop="20261220010000 -0500" channel="whiplash">
+    <title lang="en">Archer (2009)</title>
+    <sub-title lang="en">Training Day</sub-title>
+    <desc lang="en">Lana's residual lust for Archer prompts Malory to promote Cyril to field agent. Archer then trains his new competition as only he can, whilst Malory frets over her own past and her son's future.</desc>
     <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S04 E05</episode-num>
-    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
+    <category lang="en">Fantasy</category>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
-      <value>TV-14</value>
+      <value>TV-MA</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217200000 -0500" stop="20261217204500 -0500" channel="whiplash2">
-    <title lang="en">Taskmaster</title>
-    <sub-title lang="en">He Was A Different Man</sub-title>
-    <desc lang="en">Tim Vine attempts a risky impersonation, Alex Horne receives a gift from Liza Tarbuck, and the recipient of the Taskmaster's golden bonce is revealed.</desc>
-    <category lang="en">Series</category>
+  <programme start="20261220010000 -0500" stop="20261220015650 -0500" channel="whiplash">
+    <title lang="en">Joe Pera: Slow &amp; Steady</title>
+    <desc lang="en">Something exciting for you. It's not the winning lotto numbers; it's better. Joe Pera returns to his stand-up roots.</desc>
+    <date>2023</date>
+    <category lang="en">Movie</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Game Show</category>
-    <episode-num system="onscreen">S06 E10</episode-num>
-    <episode-num system="xmltv_ns">5.9.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217204500 -0500" stop="20261217211000 -0500" channel="whiplash2">
+  <programme start="20261217204510 -0500" stop="20261217211000 -0500" channel="whiplash2">
     <title lang="en">Hot Ones</title>
     <sub-title lang="en">Alexa Chung Fears for Her Life While Eating Spicy Wings</sub-title>
     <desc lang="en">Alexa Chung is one of the Hot Ones muses. Back in the U.K., she hosted Channel 4's PopWorld, where she knocked music's biggest stars out of their PR-driven flight pattern with her hilarious segments and tongue-in-cheek questions. From there she hopped the pond to host her own MTV show, and has since become one of the fashion world's power players, launching her own clothing line, hosting a web series for Vogue, and generally killing it on both sides of the Atlantic. But how is she with hot food? Find out she takes on the wings of death in a Molly Goddard dress, explaining how she got banned from red-carpet hosting duties while entering a spice prison built out of capsaicin-laced vegan nuggets.</desc>
@@ -1209,6 +1088,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24554</image>
     <episode-num system="onscreen">S04 E20</episode-num>
     <episode-num system="xmltv_ns">3.19.0/1</episode-num>
     <rating>
@@ -1222,6 +1104,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Schmidt receives a series of recent e-mails from his favorite actor Michael Keaton, who has sent letters to Nick ever since he was a kid. However, it turns out those letters and e-mails were not from the actor but from Schmidt's mother and Nick, posing as Keaton. Cece indulges in nightly parties to get over her break up with Schmidt.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36694</image>
     <episode-num system="onscreen">S03 E06</episode-num>
     <episode-num system="xmltv_ns">2.5.0/1</episode-num>
     <rating>
@@ -1235,6 +1120,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Coach visits the apartment to spend a "guys night out" with the guys, after breaking up with his girlfriend. Nick going to a strip club with the guys, and telling her that they haven't had a conversation about whether or not they're boyfriend/girlfriend or are exclusive, upsets Jess to the point that she has "girls night out" with Cece at the bar.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36700</image>
     <episode-num system="onscreen">S03 E07</episode-num>
     <episode-num system="xmltv_ns">2.6.0/1</episode-num>
     <rating>
@@ -1248,6 +1136,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">An overabundance of Chinese food take-out menus left at the loft’s front door is the catalyst for an interconnected series of adventures for Jess and the guys.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36706</image>
     <episode-num system="onscreen">S03 E08</episode-num>
     <episode-num system="xmltv_ns">2.7.0/1</episode-num>
     <rating>
@@ -1264,6 +1155,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24556</image>
     <episode-num system="onscreen">S04 E21</episode-num>
     <episode-num system="xmltv_ns">3.20.0/1</episode-num>
     <rating>
@@ -1279,6 +1173,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31049</image>
     <episode-num system="onscreen">S02 E19</episode-num>
     <episode-num system="xmltv_ns">1.18.0/1</episode-num>
     <rating>
@@ -1292,6 +1189,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">When the neighborhood deli is forced to close to make room for a trendy smoothie place, Melissa, Barbara and Jacob team up to fight the gentrification. Meanwhile, the district asks Ava to give a presentation to fellow principals.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6453</image>
     <episode-num system="onscreen">S04 E06</episode-num>
     <episode-num system="xmltv_ns">3.5.0/1</episode-num>
     <rating>
@@ -1305,6 +1205,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Despite a few setbacks, Barbara is determined to make Abbott Elementary’s first-ever holiday show a success. Meanwhile, Jacob’s brother arrives for his visit earlier than planned.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6461</image>
     <episode-num system="onscreen">S04 E07</episode-num>
     <episode-num system="xmltv_ns">3.6.0/1</episode-num>
     <rating>
@@ -1318,6 +1221,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Melissa hosts the Schemmenti family Christmas Eve dinner and goes to great lengths to make sure everything is perfect. Meanwhile, Janine and Gregory get an unexpected guest.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6469</image>
     <episode-num system="onscreen">S04 E08</episode-num>
     <episode-num system="xmltv_ns">3.7.0/1</episode-num>
     <rating>
@@ -1333,6 +1239,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31051</image>
     <episode-num system="onscreen">S02 E20</episode-num>
     <episode-num system="xmltv_ns">1.19.0/1</episode-num>
     <rating>
@@ -1347,6 +1256,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32279</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <previously-shown />
@@ -1362,6 +1274,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7030</image>
     <episode-num system="onscreen">S03 E03</episode-num>
     <episode-num system="xmltv_ns">2.2.0/1</episode-num>
     <rating>
@@ -1380,6 +1295,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7034</image>
     <episode-num system="onscreen">S03 E04</episode-num>
     <episode-num system="xmltv_ns">2.3.0/1</episode-num>
     <rating>
@@ -1398,6 +1316,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7038</image>
     <episode-num system="onscreen">S03 E05</episode-num>
     <episode-num system="xmltv_ns">2.4.0/1</episode-num>
     <rating>
@@ -1412,6 +1333,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32282</image>
     <episode-num system="onscreen">S02 E05</episode-num>
     <episode-num system="xmltv_ns">1.4.0/1</episode-num>
     <previously-shown />
@@ -1425,6 +1349,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7165</image>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1437,6 +1364,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13484</image>
     <episode-num system="onscreen">S04 E04</episode-num>
     <episode-num system="xmltv_ns">3.3.0/1</episode-num>
     <rating>
@@ -1451,6 +1381,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13486</image>
     <episode-num system="onscreen">S04 E05</episode-num>
     <episode-num system="xmltv_ns">3.4.0/1</episode-num>
     <rating>
@@ -1465,6 +1398,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13488</image>
     <episode-num system="onscreen">S04 E06</episode-num>
     <episode-num system="xmltv_ns">3.5.0/1</episode-num>
     <rating>
@@ -1481,6 +1417,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7167</image>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1492,6 +1431,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">The laptop-loving comic casts a wry eye over the role of family in modern life.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17383</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <previously-shown />
@@ -1503,6 +1445,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28044</image>
     <episode-num system="onscreen">S03 E10</episode-num>
     <episode-num system="xmltv_ns">2.9.0/1</episode-num>
     <rating>
@@ -1517,6 +1462,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28049</image>
     <episode-num system="onscreen">S03 E11</episode-num>
     <episode-num system="xmltv_ns">2.10.0/1</episode-num>
     <rating>
@@ -1531,6 +1479,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28054</image>
     <episode-num system="onscreen">S03 E12</episode-num>
     <episode-num system="xmltv_ns">2.11.0/1</episode-num>
     <rating>
@@ -1544,6 +1495,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Dave looks at the footprint we leave behind when surfing the web.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17385</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <previously-shown />
@@ -1555,6 +1509,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43572</image>
     <episode-num system="onscreen">S07 E01</episode-num>
     <episode-num system="xmltv_ns">6.0.0/1</episode-num>
     <rating>
@@ -1568,6 +1525,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">When a drag queen's song makes Hawthorne Wipes an iconic gay product, Pierce embraces it, until his homophobic dad shows up to squelch the idea.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16155</image>
     <episode-num system="onscreen">S03 E06</episode-num>
     <episode-num system="xmltv_ns">2.5.0/1</episode-num>
     <rating>
@@ -1581,6 +1541,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Annie has second thoughts about moving in with Troy and Abed once she realizes that they expect her to live in a blanket fort.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16165</image>
     <episode-num system="onscreen">S03 E07</episode-num>
     <episode-num system="xmltv_ns">2.6.0/1</episode-num>
     <rating>
@@ -1594,6 +1557,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">As Dean Pelton films a new commercial for Greendale, the production takes a wild turn once he discovers that a famous alum has agreed to appear in it.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16175</image>
     <episode-num system="onscreen">S03 E08</episode-num>
     <episode-num system="xmltv_ns">2.7.0/1</episode-num>
     <rating>
@@ -1608,6 +1574,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43573</image>
     <episode-num system="onscreen">S07 E02</episode-num>
     <episode-num system="xmltv_ns">6.1.0/1</episode-num>
     <rating>
@@ -1624,6 +1593,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24558</image>
     <episode-num system="onscreen">S04 E22</episode-num>
     <episode-num system="xmltv_ns">3.21.0/1</episode-num>
     <rating>
@@ -1638,6 +1610,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23552</image>
     <episode-num system="onscreen">S04 E06</episode-num>
     <episode-num system="xmltv_ns">3.5.0/1</episode-num>
     <rating>
@@ -1652,6 +1627,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23555</image>
     <episode-num system="onscreen">S04 E07</episode-num>
     <episode-num system="xmltv_ns">3.6.0/1</episode-num>
     <rating>
@@ -1666,6 +1644,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23558</image>
     <episode-num system="onscreen">S04 E08</episode-num>
     <episode-num system="xmltv_ns">3.7.0/1</episode-num>
     <rating>
@@ -1682,6 +1663,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24560</image>
     <episode-num system="onscreen">S04 E23</episode-num>
     <episode-num system="xmltv_ns">3.22.0/1</episode-num>
     <rating>
@@ -1697,6 +1681,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31053</image>
     <episode-num system="onscreen">S02 E21</episode-num>
     <episode-num system="xmltv_ns">1.20.0/1</episode-num>
     <rating>
@@ -1710,6 +1697,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Jess must occupy Schmidt while Cece goes on a date with Coach; Nick and Winston search for Ferguson.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36712</image>
     <episode-num system="onscreen">S03 E09</episode-num>
     <episode-num system="xmltv_ns">2.8.0/1</episode-num>
     <rating>
@@ -1723,6 +1713,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Nick and Jess take the gang camping for Thanksgiving; Coach and Schmidt compete to prove who is the best woodsman; Cece and Winston bond over a shared dislike for the outdoors.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36718</image>
     <episode-num system="onscreen">S03 E10</episode-num>
     <episode-num system="xmltv_ns">2.9.0/1</episode-num>
     <rating>
@@ -1736,6 +1729,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">When Jess has to make a quick decision about her career, her friends all recall how they ended up at their jobs.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36724</image>
     <episode-num system="onscreen">S03 E11</episode-num>
     <episode-num system="xmltv_ns">2.10.0/1</episode-num>
     <rating>
@@ -1751,6 +1747,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31055</image>
     <episode-num system="onscreen">S02 E22</episode-num>
     <episode-num system="xmltv_ns">1.21.0/1</episode-num>
     <rating>
@@ -1765,6 +1764,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32285</image>
     <episode-num system="onscreen">S02 E06</episode-num>
     <episode-num system="xmltv_ns">1.5.0/1</episode-num>
     <previously-shown />
@@ -1775,6 +1777,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Ava announces the school district is sending a group of volunteers to help out at Abbott. However, when they arrive, things don’t go as planned.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6477</image>
     <episode-num system="onscreen">S04 E09</episode-num>
     <episode-num system="xmltv_ns">3.8.0/1</episode-num>
     <rating>
@@ -1788,6 +1793,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Janine must rethink her lesson plans after her class performs poorly on a practice test, while Jacob struggles to engage a disinterested student. The district sends a new custodian to train under Mr. Johnson.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6485</image>
     <episode-num system="onscreen">S04 E10</episode-num>
     <episode-num system="xmltv_ns">3.9.0/1</episode-num>
     <rating>
@@ -1801,6 +1809,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">City buses have stopped running due to a strike, resulting in many students being absent from school. The teachers at Abbott try to find creative solutions and adapt to hybrid learning. Meanwhile, Gregory and O’Shon strike up a friendship.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6493</image>
     <episode-num system="onscreen">S04 E11</episode-num>
     <episode-num system="xmltv_ns">3.10.0/1</episode-num>
     <rating>
@@ -1815,6 +1826,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32288</image>
     <episode-num system="onscreen">S02 E07</episode-num>
     <episode-num system="xmltv_ns">1.6.0/1</episode-num>
     <previously-shown />
@@ -1826,6 +1840,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7169</image>
     <episode-num system="onscreen">S05 E08</episode-num>
     <episode-num system="xmltv_ns">4.7.0/1</episode-num>
     <rating>
@@ -1844,6 +1861,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7042</image>
     <episode-num system="onscreen">S03 E06</episode-num>
     <episode-num system="xmltv_ns">2.5.0/1</episode-num>
     <rating>
@@ -1862,6 +1882,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7046</image>
     <episode-num system="onscreen">S03 E07</episode-num>
     <episode-num system="xmltv_ns">2.6.0/1</episode-num>
     <rating>
@@ -1880,6 +1903,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7050</image>
     <episode-num system="onscreen">S03 E08</episode-num>
     <episode-num system="xmltv_ns">2.7.0/1</episode-num>
     <rating>
@@ -1894,6 +1920,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7173</image>
     <episode-num system="onscreen">S06 E01</episode-num>
     <episode-num system="xmltv_ns">5.0.0/1</episode-num>
     <rating>
@@ -1907,6 +1936,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Mr Gorman brings the curtain down on his cheeky comedy series about the world we live in, examining the role of faith in modern life.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17387</image>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <previously-shown />
@@ -1918,6 +1950,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13490</image>
     <episode-num system="onscreen">S04 E07</episode-num>
     <episode-num system="xmltv_ns">3.6.0/1</episode-num>
     <rating>
@@ -1932,6 +1967,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13492</image>
     <episode-num system="onscreen">S04 E08</episode-num>
     <episode-num system="xmltv_ns">3.7.0/1</episode-num>
     <rating>
@@ -1946,6 +1984,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13494</image>
     <episode-num system="onscreen">S04 E09</episode-num>
     <episode-num system="xmltv_ns">3.8.0/1</episode-num>
     <rating>
@@ -1959,6 +2000,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">In the first episode, Dave gets involved in shredding some naughty magazines, helps a gerbil to fulfill its destiny, and is surprised by what develops when he finds an old-fashioned camera and hands the film in.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17390</image>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <previously-shown />
@@ -1970,6 +2014,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43574</image>
     <episode-num system="onscreen">S07 E03</episode-num>
     <episode-num system="xmltv_ns">6.2.0/1</episode-num>
     <rating>
@@ -1984,6 +2031,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28059</image>
     <episode-num system="onscreen">S03 E13</episode-num>
     <episode-num system="xmltv_ns">2.12.0/1</episode-num>
     <rating>
@@ -1998,6 +2048,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28064</image>
     <episode-num system="onscreen">S03 E14</episode-num>
     <episode-num system="xmltv_ns">2.13.0/1</episode-num>
     <rating>
@@ -2012,6 +2065,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28069</image>
     <episode-num system="onscreen">S03 E15</episode-num>
     <episode-num system="xmltv_ns">2.14.0/1</episode-num>
     <rating>
@@ -2026,6 +2082,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43575</image>
     <episode-num system="onscreen">S07 E04</episode-num>
     <episode-num system="xmltv_ns">6.3.0/1</episode-num>
     <rating>
@@ -2042,6 +2101,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24563</image>
     <episode-num system="onscreen">S05 E01</episode-num>
     <episode-num system="xmltv_ns">4.0.0/1</episode-num>
     <rating>
@@ -2055,6 +2117,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">When Shirley agrees to coach Jeff in foosball, they realize that she bullied him mercilessly when they were kids.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16185</image>
     <episode-num system="onscreen">S03 E09</episode-num>
     <episode-num system="xmltv_ns">2.8.0/1</episode-num>
     <rating>
@@ -2068,6 +2133,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">The study group is slowly convinced to fill in for the Glee Club at Greendale's Christmas pageant.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16195</image>
     <episode-num system="onscreen">S03 E10</episode-num>
     <episode-num system="xmltv_ns">2.9.0/1</episode-num>
     <rating>
@@ -2081,6 +2149,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">When Shirley's remarriage to Andre threatens to put her dreams of starting a business with Pierce on hold, Britta steps in.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16205</image>
     <episode-num system="onscreen">S03 E11</episode-num>
     <episode-num system="xmltv_ns">2.10.0/1</episode-num>
     <rating>
@@ -2097,6 +2168,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24565</image>
     <episode-num system="onscreen">S05 E02</episode-num>
     <episode-num system="xmltv_ns">4.1.0/1</episode-num>
     <rating>
@@ -2112,6 +2186,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31057</image>
     <episode-num system="onscreen">S02 E23</episode-num>
     <episode-num system="xmltv_ns">1.22.0/1</episode-num>
     <rating>
@@ -2126,6 +2203,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23561</image>
     <episode-num system="onscreen">S04 E09</episode-num>
     <episode-num system="xmltv_ns">3.8.0/1</episode-num>
     <rating>
@@ -2142,6 +2222,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23564</image>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -2154,6 +2237,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23381</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -2169,6 +2255,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31059</image>
     <episode-num system="onscreen">S02 E24</episode-num>
     <episode-num system="xmltv_ns">1.23.0/1</episode-num>
     <rating>
@@ -2183,6 +2272,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32291</image>
     <episode-num system="onscreen">S02 E08</episode-num>
     <episode-num system="xmltv_ns">1.7.0/1</episode-num>
     <previously-shown />
@@ -2193,6 +2285,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Jess tries to become good friends with Coach by watching Detroit Pistons games with him and becoming a Pistons "fan". However Jess' "fandom" starts to interfere with her relationship with Nick, who is a lifelong Chicago Bulls fan. Winston agrees to shadow Schmidt at his marketing job, where Schmidt is later asked to guide Ed, a sixty-something intern, to avoid a company lawsuit over age discrimination.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36730</image>
     <episode-num system="onscreen">S03 E12</episode-num>
     <episode-num system="xmltv_ns">2.11.0/1</episode-num>
     <rating>
@@ -2206,6 +2301,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Nick struggles to throw Jess the perfect birthday party, while Schmidt works overtime to help out Cece in her new job as bartender and Winston and Coach engage in a bake-off.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36736</image>
     <episode-num system="onscreen">S03 E13</episode-num>
     <episode-num system="xmltv_ns">2.12.0/1</episode-num>
     <rating>
@@ -2219,6 +2317,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Jess is ready to paint the town purple when a chance encounter finds her and best friend Cece invited to a once-in-a-lifetime mansion party thrown by music legend Prince. Not wanting to miss out on the fun, Nick, Schmidt, Winston and Coach are determined to crash the festivities, building toward an Unforgettable ending.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36742</image>
     <episode-num system="onscreen">S03 E14</episode-num>
     <episode-num system="xmltv_ns">2.13.0/1</episode-num>
     <rating>
@@ -2233,6 +2334,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32295</image>
     <episode-num system="onscreen">S03 E01</episode-num>
     <episode-num system="xmltv_ns">2.0.0/1</episode-num>
     <previously-shown />
@@ -2244,6 +2348,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7175</image>
     <episode-num system="onscreen">S06 E02</episode-num>
     <episode-num system="xmltv_ns">5.1.0/1</episode-num>
     <rating>
@@ -2257,6 +2364,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">The Abbott Elementary students and staff are invited to a special grand opening preview of the Girard Creek Golf Club.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6501</image>
     <episode-num system="onscreen">S04 E12</episode-num>
     <episode-num system="xmltv_ns">3.11.0/1</episode-num>
     <rating>
@@ -2270,6 +2380,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">While supervising the kids making their science fair projects, the teachers' competitive sides come out.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6509</image>
     <episode-num system="onscreen">S04 E13</episode-num>
     <episode-num system="xmltv_ns">3.12.0/1</episode-num>
     <rating>
@@ -2283,6 +2396,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">Ava and the Abbott teachers plan for the annual school district budget meeting. Janine and Gregory prepare for Valentine's Day as a couple.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6517</image>
     <episode-num system="onscreen">S04 E14</episode-num>
     <episode-num system="xmltv_ns">3.13.0/1</episode-num>
     <rating>
@@ -2297,6 +2413,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7177</image>
     <episode-num system="onscreen">S06 E03</episode-num>
     <episode-num system="xmltv_ns">5.2.0/1</episode-num>
     <rating>
@@ -2310,6 +2429,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">"Fun Facts". What's fun about them? Just what is Richard Branson capable of, according to the British public? And, if Dave's right, why must David Dickinson be stopped?</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17392</image>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <previously-shown />
@@ -2325,6 +2447,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7054</image>
     <episode-num system="onscreen">S03 E09</episode-num>
     <episode-num system="xmltv_ns">2.8.0/1</episode-num>
     <rating>
@@ -2343,6 +2468,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7058</image>
     <episode-num system="onscreen">S03 E10</episode-num>
     <episode-num system="xmltv_ns">2.9.0/1</episode-num>
     <rating>
@@ -2361,6 +2489,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7062</image>
     <episode-num system="onscreen">S03 E11</episode-num>
     <episode-num system="xmltv_ns">2.10.0/1</episode-num>
     <rating>
@@ -2374,6 +2505,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">In the third episode of the series examining the quirks, contradictions, frustrations and absurdities of modern life, Dave considers celebrity endorsements, and exclusively reveals the Queen's thoughts on insoles.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17394</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <previously-shown />
@@ -2385,6 +2519,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43576</image>
     <episode-num system="onscreen">S07 E05</episode-num>
     <episode-num system="xmltv_ns">6.4.0/1</episode-num>
     <rating>
@@ -2399,6 +2536,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13496</image>
     <episode-num system="onscreen">S04 E10</episode-num>
     <episode-num system="xmltv_ns">3.9.0/1</episode-num>
     <rating>
@@ -2413,6 +2553,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13498</image>
     <episode-num system="onscreen">S04 E11</episode-num>
     <episode-num system="xmltv_ns">3.10.0/1</episode-num>
     <rating>
@@ -2427,6 +2570,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13500</image>
     <episode-num system="onscreen">S04 E12</episode-num>
     <episode-num system="xmltv_ns">3.11.0/1</episode-num>
     <rating>
@@ -2441,6 +2587,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43577</image>
     <episode-num system="onscreen">S07 E06</episode-num>
     <episode-num system="xmltv_ns">6.5.0/1</episode-num>
     <rating>
@@ -2457,6 +2606,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24567</image>
     <episode-num system="onscreen">S05 E03</episode-num>
     <episode-num system="xmltv_ns">4.2.0/1</episode-num>
     <rating>
@@ -2471,6 +2623,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28074</image>
     <episode-num system="onscreen">S03 E16</episode-num>
     <episode-num system="xmltv_ns">2.15.0/1</episode-num>
     <rating>
@@ -2485,6 +2640,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28079</image>
     <episode-num system="onscreen">S03 E17</episode-num>
     <episode-num system="xmltv_ns">2.16.0/1</episode-num>
     <rating>
@@ -2499,6 +2657,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28084</image>
     <episode-num system="onscreen">S03 E18</episode-num>
     <episode-num system="xmltv_ns">2.17.0/1</episode-num>
     <rating>
@@ -2515,6 +2676,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24569</image>
     <episode-num system="onscreen">S05 E04</episode-num>
     <episode-num system="xmltv_ns">4.3.0/1</episode-num>
     <rating>
@@ -2530,6 +2694,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31061</image>
     <episode-num system="onscreen">S02 E25</episode-num>
     <episode-num system="xmltv_ns">1.24.0/1</episode-num>
     <rating>
@@ -2543,6 +2710,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">The study group must work as celebrity impersonators at a bar mitzvah to pay off Abed's debt to a talent agency owner.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16215</image>
     <episode-num system="onscreen">S03 E12</episode-num>
     <episode-num system="xmltv_ns">2.11.0/1</episode-num>
     <rating>
@@ -2556,6 +2726,9 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     <desc lang="en">When Britta falls for the human embodiment of the Subway sandwich chain, Shirley and Pierce hope to use the situation to their advantage.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16225</image>
     <episode-num system="onscreen">S03 E13</episode-num>
     <episode-num system="xmltv_ns">2.12.0/1</episode-num>
     <rating>
@@ -2563,12 +2736,15 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261219230000 -0500" stop="20261219232132 -0500" channel="whiplash2">
+  <programme start="20261219230000 -0500" stop="20261219232500 -0500" channel="whiplash2">
     <title lang="en">Community</title>
     <sub-title lang="en">Pillows and Blankets: Part 2</sub-title>
     <desc lang="en">The students of Greendale are drawn into an epic pillow fight as Troy and Abed start a war that threatens to destroy their unique friendship.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16235</image>
     <episode-num system="onscreen">S03 E14</episode-num>
     <episode-num system="xmltv_ns">2.13.0/1</episode-num>
     <rating>
@@ -2576,13 +2752,56 @@ Alan starts doing chores for Judith, in the hopes of them getting back together.
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217235843 +0000" stop="20261218000000 +0000" channel="whiplashcinema">
-    <title lang="en">Channel Off-Air</title>
-    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
-
-We hope to return in a hopefully much improved state soon.</desc>
+  <programme start="20261219232500 -0500" stop="20261219235500 -0500" channel="whiplash2">
+    <title lang="en">Last Week Tonight with John Oliver</title>
+    <sub-title lang="en">LGBT Discrimination</sub-title>
+    <desc lang="en">This year’s gay marriage ruling was a milestone, but LGBT discrimination is still surprisingly legal. John Oliver explains why we need a federal anti-discrimination law. Plus, the rising tensions on the border between North and South Korea, and why Vladimir Putin has started a war on food.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31063</image>
+    <episode-num system="onscreen">S02 E26</episode-num>
+    <episode-num system="xmltv_ns">1.25.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218120000 +0000" channel="whiplashcinema">
+  <programme start="20261219235500 -0500" stop="20261220004000 -0500" channel="whiplash2">
+    <title lang="en">Mel Giedroyc: Unforgivable</title>
+    <desc lang="en">Mel and Lou are joined by Thaniya Moore, Joel Dommett and Craig Revel Horwood. Joel Dommett lifts the lid on a shocking act with a kettle, Craig Revel Horwood reveals how he ruined a bride's big day, and Thanyia Moore bares all on getting revenge on a teacher.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32298</image>
+    <episode-num system="onscreen">S03 E02</episode-num>
+    <episode-num system="xmltv_ns">2.1.0/1</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261220004000 -0500" stop="20261220010110 -0500" channel="whiplash2">
+    <title lang="en">Hack My Life</title>
+    <sub-title lang="en">Slacker vs. Hacker</sub-title>
+    <desc lang="en">Brooke and Kevin determine which hacks work best for combatting spicy foods, peeling potatoes, camping, and keeping the mirror from fogging up after a shower. Plus, they'll see if a fork made from a pencil really does the trick.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23384</image>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261218015846 +0000" stop="20261218120000 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
@@ -2606,60 +2825,21 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220040306 +0000" channel="whiplashcinema">
+  <programme start="20261220000000 +0000" stop="20261220060310 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261217183015 -0500" stop="20261217191500 -0500" channel="whiplashatlas">
-    <title lang="en">Wheeler Dealers</title>
-    <sub-title lang="en">Syrena</sub-title>
-    <desc lang="en">Mike heads to Poland to sample the FSO Syrena - one of the rarest motors we've tackled and one of the most quirky. The Syrena looks and feels like a 50s car although it was built decades later.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S10 E10</episode-num>
-    <episode-num system="xmltv_ns">9.9.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217191500 -0500" stop="20261217200000 -0500" channel="whiplashatlas">
-    <title lang="en">Wheeler Dealers</title>
-    <sub-title lang="en">Lotus Elise</sub-title>
-    <desc lang="en">The Lotus Elise is a drivers' dream. It's good looking, quick, and handles like a racing car. Mike wants to buy one but soon realises that he can't add value to a car that's already excellent. But then he hits on the idea of making an Elise that can perform not only on the road, but the track too.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S10 E11</episode-num>
-    <episode-num system="xmltv_ns">9.10.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217200000 -0500" stop="20261217204500 -0500" channel="whiplashatlas">
-    <title lang="en">Wheeler Dealers</title>
-    <sub-title lang="en">Cadillac Coupe de Ville</sub-title>
-    <desc lang="en">Mike's desire to own a classic Cadillac with fins leads him to an early 60s car that is on sale at the equivalent of only £3000. It's a one owner, matching numbers vehicle, with minimal rust and loads of lovely chrome. The bad news is that the wrecked interior, huge dents and mottled green/grey paint make this car look like it belongs in a horror film.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S10 E12</episode-num>
-    <episode-num system="xmltv_ns">9.11.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217204500 -0500" stop="20261217213500 -0500" channel="whiplashatlas">
+  <programme start="20261217204515 -0500" stop="20261217213500 -0500" channel="whiplashatlas">
     <title lang="en">Ramsay's Costa del Nightmares</title>
     <sub-title lang="en">Le Deck</sub-title>
     <desc lang="en">Gordon heads for Capbreton, a popular coastal town in south west France, where Tim and Debbie are struggling with their three-year-old restaurant Le Deck.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4201" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4201</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4208</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -2673,6 +2853,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Gordon travels to the stunning whitewashed mountain village of Gaucin, half an hour from the Costa del Sol, and a brand new up-market restaurant that's already heading for disaster.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4201" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4201</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4210</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -2686,6 +2869,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">During a cold snap Robbie gets iced in on the Grand Union Canal. Later, his parents pay a visit and help him through Marsworth Locks.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/950" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/950</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/973</image>
     <episode-num system="onscreen">S05 E10</episode-num>
     <episode-num system="xmltv_ns">4.9.0/1</episode-num>
     <previously-shown />
@@ -2696,6 +2882,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Robbie Cumming navigates the scenic Oxford Canal onboard Naughty Lass, explores its twists and turns, and helps tow a stranded broken-down boater.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/950" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/950</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/975</image>
     <episode-num system="onscreen">S06 E01</episode-num>
     <episode-num system="xmltv_ns">5.0.0/1</episode-num>
     <previously-shown />
@@ -2706,6 +2895,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Robbie navigates the Oxford Canal, bumps into a hire boat and a hedge and tackles large river locks on the scenic Upper River Thames.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/950" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/950</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/977</image>
     <episode-num system="onscreen">S06 E02</episode-num>
     <episode-num system="xmltv_ns">5.1.0/1</episode-num>
     <previously-shown />
@@ -2716,6 +2908,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Gordon visits a family run restaurant on the Costa Blanca that's losing 3000 euros a week and won't make it through another summer, unless Gordon can help.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4201" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4201</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4212</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -2730,6 +2925,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4183" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4183</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4189</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -2745,6 +2943,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/303</image>
     <episode-num system="onscreen">S04 E03</episode-num>
     <episode-num system="xmltv_ns">3.2.0/1</episode-num>
     <rating>
@@ -2760,6 +2961,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/304</image>
     <episode-num system="onscreen">S04 E04</episode-num>
     <episode-num system="xmltv_ns">3.3.0/1</episode-num>
     <rating>
@@ -2773,6 +2977,9 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">It's the final day in the competition and the B&amp;Bers face the music, as they meet to discover what they've been paid and confront their critics over their feedback.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2630</image>
     <episode-num system="onscreen">S06 E15</episode-num>
     <episode-num system="xmltv_ns">5.14.0/1</episode-num>
     <rating>
@@ -2792,6 +2999,9 @@ The following morning, it's Gaynor's turn in the spotlight and she's left fuming
 At feedback, host Gaynor is delighted by some comments, but left disgruntled by Julia and Graham's mixed reviews.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2631</image>
     <episode-num system="onscreen">S06 E21</episode-num>
     <episode-num system="xmltv_ns">5.20.0/1</episode-num>
     <rating>
@@ -2809,6 +3019,9 @@ The hosts treat their guests to an adrenaline-fuelled afternoon at an indoor sky
 The guests wake up the next day having had a faultlessly good night's sleep and looking forward to breakfast. Julia ordered two breakfasts at Gaynor Walker's B&amp;B, so she isn't surprised when Gaynor orders off menu.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2632</image>
     <episode-num system="onscreen">S06 E22</episode-num>
     <episode-num system="xmltv_ns">5.21.0/1</episode-num>
     <rating>
@@ -2828,6 +3041,9 @@ Bob's impromptu art class gets mixed reviews and an appraisal from art critic Pe
 The next morning, the artist-in-residence is a no show and the DIY breakfast seems to have almost everyone getting into the communal vibe. Unfortunately for Bob, at feedback, his guests' feelings don't make for works of art.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2633</image>
     <episode-num system="onscreen">S06 E23</episode-num>
     <episode-num system="xmltv_ns">5.22.0/1</episode-num>
     <rating>
@@ -2849,6 +3065,9 @@ In the morning, breakfast is a lively affair with host Andrew kept on his toes b
 Having read their feedback, Andrew and Clare have some questions to ask on payment day.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2634</image>
     <episode-num system="onscreen">S06 E24</episode-num>
     <episode-num system="xmltv_ns">5.23.0/1</episode-num>
     <rating>
@@ -2863,6 +3082,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4183" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4183</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4191</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -2877,6 +3099,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4183" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4183</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4193</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -2890,6 +3115,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <desc lang="en">Remember when looking your best meant risking life and limb? From dentures that could explode at the dinner table and stiff shirt collars that strangled us to death, the pursuit of the perfect look once pushed us to surprisingly dangerous lengths.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2902" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2902</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2934</image>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <rating>
@@ -2903,6 +3131,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <desc lang="en">It's a mind-blowing, bone-rattling trip through the toys of yesteryear that remind us of a time when childhood was wilder, freer, and far more hazardous.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2902" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2902</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2936</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
@@ -2916,6 +3147,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <desc lang="en">Henry Winkler explores the era when travel was a death trap. From exploding steam engines to seatbelt-free cars, find out how your commute used to be a high-stakes gamble with your life.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2902" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2902</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2938</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <rating>
@@ -2930,6 +3164,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4183" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4183</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4195</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -2944,6 +3181,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4183" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4183</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4197</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
@@ -2957,6 +3197,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <desc lang="en">With the deaths of the Big Valley crew, this Opilio crab season has been a rough one. On every boat, crew members are reaching their limit, but are spurred on by the pressure to catch a year's wages in the next 24 hours. As the last hours of the season tick down, a new race begins: the race back to port. Since off-loading is done on a first-come-first-serve basis, captains must decide when and where to unload their catch, competing for the best spot in line at the processor. Crab can't last forever in a boat, so a few days waiting could mean tens of thousands of dollars.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/1244" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/1244</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/1319</image>
     <episode-num system="onscreen">S01 E10</episode-num>
     <episode-num system="xmltv_ns">0.9.0/1</episode-num>
     <rating>
@@ -2970,6 +3213,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <desc lang="en">Back out on the Bering Sea, the crews set sail for this round of crab fishing. With new rules and more time to fish, the stakes are still high.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/1244" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/1244</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/1326</image>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <rating>
@@ -2983,6 +3229,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <desc lang="en">With the weather calm on the Bering Sea the fleet takes full advantage. With a storm brewing out at sea, the decision to stay or run needs to be made.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/1244" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/1244</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/1331</image>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <rating>
@@ -2997,6 +3246,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4183" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4183</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4199</image>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <rating>
@@ -3010,6 +3262,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <desc lang="en">What happens when your brain is deprived of stimulation? What effect does being cut off from interaction with the outside world have on a person? What effect does it have on Michael, when he is locked in a windowless, soundproof isolation chamber for three days? This episode of Mind Field is both an objective and a very intimate look at Isolation.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3329</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -3025,6 +3280,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/305</image>
     <episode-num system="onscreen">S04 E05</episode-num>
     <episode-num system="xmltv_ns">3.4.0/1</episode-num>
     <rating>
@@ -3040,6 +3298,9 @@ Having read their feedback, Andrew and Clare have some questions to ask on payme
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/306</image>
     <episode-num system="onscreen">S04 E06</episode-num>
     <episode-num system="xmltv_ns">3.5.0/1</episode-num>
     <rating>
@@ -3059,6 +3320,9 @@ Next, conversation becomes heated when Outfields Farm owners Graham and Julia ta
 Artist Bob Osborne has a list of grievances he wants to address, and Julia is left cringing when her comments come back to haunt her. Tension runs high as everyone finds out what they've been paid, but who will be crowned best value B&amp;B of the week? It's a close call.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2635</image>
     <episode-num system="onscreen">S06 E25</episode-num>
     <episode-num system="xmltv_ns">5.24.0/1</episode-num>
     <rating>
@@ -3072,6 +3336,9 @@ Artist Bob Osborne has a list of grievances he wants to address, and Julia is le
     <desc lang="en">A new competition kicks off at Abbey House in Penrith, Cumbria, where Ian Sugden and his wife Sam treat their guests to an afternoon on the firing range and fancy bacon for breakfast.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2636</image>
     <episode-num system="onscreen">S06 E26</episode-num>
     <episode-num system="xmltv_ns">5.25.0/1</episode-num>
     <rating>
@@ -3087,6 +3354,9 @@ Artist Bob Osborne has a list of grievances he wants to address, and Julia is le
 Next morning at breakfast, retired teachers Ed and Jane Mitchell are heard openly criticising the haddock.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2637</image>
     <episode-num system="onscreen">S06 E27</episode-num>
     <episode-num system="xmltv_ns">5.26.0/1</episode-num>
     <rating>
@@ -3102,6 +3372,9 @@ Next morning at breakfast, retired teachers Ed and Jane Mitchell are heard openl
 But what do they make of Dave's revelations at dinner concerning his 'big one', let alone 'tomatogate' at breakfast the next morning?</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2638</image>
     <episode-num system="onscreen">S06 E28</episode-num>
     <episode-num system="xmltv_ns">5.27.0/1</episode-num>
     <rating>
@@ -3117,6 +3390,9 @@ But what do they make of Dave's revelations at dinner concerning his 'big one', 
 But that's nothing compared to Sam and Ian Sugden's reaction to what they find lurking beneath their bed.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2639</image>
     <episode-num system="onscreen">S06 E29</episode-num>
     <episode-num system="xmltv_ns">5.28.0/1</episode-num>
     <rating>
@@ -3130,6 +3406,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">We are all unique individuals. We follow the beat of our own drum. We wouldn’t throw our own beliefs out the window just to fit in...or would we? In this episode of Mind Field, I demonstrate the strong, human urge to conform, and just how far people will go to fall in with the crowd.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3331</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -3143,6 +3422,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">We humans love to build, create, and organize. So why do we also love to destroy things? Can violently breaking stuff really help to calm us down, or does it just make us more angry? In this episode of Mind Field, I take a hard look at our urge to destroy.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3333</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -3156,6 +3438,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">Gus and Will are on a trip down memory lane as they track down a 1980s Austin Metro. It's cheap, it's clean, and the guys suspect there is strong money to be made.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2388" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2388</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2423</image>
     <episode-num system="onscreen">S01 E10</episode-num>
     <episode-num system="xmltv_ns">0.9.0/1</episode-num>
     <rating>
@@ -3169,6 +3454,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">Gus and Will want to buy an MGB roadster but the cheaper GT version is the one they find. It's got a few rust patches, and back in the workshop they realise beauty really is skin deep..</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2388" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2388</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2428</image>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <rating>
@@ -3182,6 +3470,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">The guys want to buy a BMW, and Will says he likes the 'feminine' Z3. There's a trade-in up the road which might fit the bill but it's a high price. Can they get the deal they want?</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2388" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2388</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2431</image>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <rating>
@@ -3195,6 +3486,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">So you say you love your computer or smartphone...but can it love you back? As we become more dependent on technology, and our technology becomes more lifelike, where does the line between human and computer lie? And what happens when our relationships become romantic? In this episode of Mind Field, I look into Artificial Intelligence.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3335</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -3208,6 +3502,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">We may value having Freedom of Choice, but are we actually happier when we have limited choices...or even no choice at all? Do we truly have control over our decisions, or are they really predetermined by other forces? My fellow YouTubers and I have our minds read by a “box” that reveals who - or what - is really calling the shots.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3337</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
@@ -3221,6 +3518,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">Ramsay revisits the Walnut Tree Inn, set in beautiful Welsh countryside. Last time it was struggling to survive and Gordon gave the owner, Francesco, his best advice, but did he take it?</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4213" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4213</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4246</image>
     <episode-num system="onscreen">S02 E06</episode-num>
     <episode-num system="xmltv_ns">1.5.0/1</episode-num>
     <rating>
@@ -3234,6 +3534,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">Gordon revisits Moore Place to see if his fast-track guide to restaurant success helped Nick and Richard transform their failing ex-Berni Inn.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4213" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4213</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4248</image>
     <episode-num system="onscreen">S02 E07</episode-num>
     <episode-num system="xmltv_ns">1.6.0/1</episode-num>
     <rating>
@@ -3247,6 +3550,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">Gordon revisits Bonapartes in Silsden to see if his potent recipe of passion, perfectionism and inspirational leadership continues.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4213" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4213</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4250</image>
     <episode-num system="onscreen">S02 E08</episode-num>
     <episode-num system="xmltv_ns">1.7.0/1</episode-num>
     <rating>
@@ -3260,6 +3566,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">How much of the sensations we feel is determined by our physical bodies? Maybe our minds play a bigger role than we know. I’ll see if people can be tricked into feeling intense physical pain, even though it’s all in their heads. I’ll also look at a machine that makes it possible for you to tickle yourself, and I’ll show you a weird physical illusion you can do at home.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3339</image>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <rating>
@@ -3273,6 +3582,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">How much do we communicate through facial expressions? Are our expressions affected by our moods, or is it the other way around? And what happens to your ability to relate to others when your facial muscles are frozen by Botox? In this episode of Mind Field, I take a look at what’s In Your Face.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3341</image>
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.0/1</episode-num>
     <rating>
@@ -3288,6 +3600,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/308</image>
     <episode-num system="onscreen">S05 E01</episode-num>
     <episode-num system="xmltv_ns">4.0.0/1</episode-num>
     <rating>
@@ -3303,6 +3618,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/309</image>
     <episode-num system="onscreen">S05 E02</episode-num>
     <episode-num system="xmltv_ns">4.1.0/1</episode-num>
     <rating>
@@ -3316,6 +3634,9 @@ But that's nothing compared to Sam and Ian Sugden's reaction to what they find l
     <desc lang="en">The B&amp;Bers gather for one last time to find out who has won and to thrash out their differences. And a heated exchange about cleaning leads to tears.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2640</image>
     <episode-num system="onscreen">S06 E30</episode-num>
     <episode-num system="xmltv_ns">5.29.0/1</episode-num>
     <rating>
@@ -3333,6 +3654,9 @@ During an afternoon of laser mayhem, the Isle of Man residents battle the mainla
 The next day, after breakfast, Fiona introduces some farmyard fun as the guests head out for some hands-on animal antics.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2641</image>
     <episode-num system="onscreen">S06 E31</episode-num>
     <episode-num system="xmltv_ns">5.30.0/1</episode-num>
     <rating>
@@ -3350,6 +3674,9 @@ On arrival, his guests are blown away by the views, and fellow Isle of Man resid
 Phil wins over his guests after an afternoon of scuba diving in the Arches' own pool, and in the morning, Phil's wife Jill takes charge in the kitchen where some 'perfect' eggs Benedict puts the pressure on the mainlanders who are hosting next.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2642</image>
     <episode-num system="onscreen">S06 E32</episode-num>
     <episode-num system="xmltv_ns">5.31.0/1</episode-num>
     <rating>
@@ -3367,6 +3694,9 @@ The hosts want to sweeten the deal with an afternoon learning the art of making 
 Next morning, Robbie and John present Fiona and John with a full English made entirely of Blackpool rock but it's not enough to distract Fiona from commenting on the mass market ingredients in the real breakfast. At check-out, the hosts are left wondering why Phil says he won't return again.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2643</image>
     <episode-num system="onscreen">S06 E33</episode-num>
     <episode-num system="xmltv_ns">5.32.0/1</episode-num>
     <rating>
@@ -3386,6 +3716,9 @@ With rain stopping play outside, Julie decides on some old fashioned parlour gam
 In the morning, Julie's forced to cook the dreaded poached eggs, and, as she panics, some of the guests think that she's too apologetic. Come check-out, some glowing feedback leaves Julie in tears but she believes the competition is too close to call.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2644</image>
     <episode-num system="onscreen">S06 E34</episode-num>
     <episode-num system="xmltv_ns">5.33.0/1</episode-num>
     <rating>
@@ -3399,6 +3732,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <desc lang="en">What makes you, you? If even the most basic parts of you, like your memories or your past, can be forgotten or manipulated, how can you know ever really know who “you” are? In this episode of Mind Field I look at how well Do You Know Yourself?</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3315" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3315</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3343</image>
     <episode-num system="onscreen">S01 E08</episode-num>
     <episode-num system="xmltv_ns">0.7.0/1</episode-num>
     <rating>
@@ -3413,6 +3749,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/767" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/767</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/773</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -3426,6 +3765,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <desc lang="en">Is the myth of the stinky car true? Is the "raccoon in the drain" myth true? Will our MythBusters become human cannonballs?</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3473" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3473</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3560</image>
     <episode-num system="onscreen">S01 E10</episode-num>
     <episode-num system="xmltv_ns">0.9.0/1</episode-num>
     <rating>
@@ -3439,6 +3781,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <desc lang="en">Could prisoners really have escaped Alcatraz without a trace? Does a duck's quack echo? Can a stud finder really prove if human beings have been guinea pigs in mind-control experiments.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3473" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3473</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3567</image>
     <episode-num system="onscreen">S01 E11</episode-num>
     <episode-num system="xmltv_ns">0.10.0/1</episode-num>
     <rating>
@@ -3452,6 +3797,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <desc lang="en">Can firing a bullet into the shell of an aircraft cause explosive decompression? Can a loaded .22-caliber gun cartridge be used as a replacement fuse in a car's ignition? Can a car be ripped off its rear axle?</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3473" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3473</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3575</image>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <rating>
@@ -3466,6 +3814,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/767" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/767</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/775</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -3480,6 +3831,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/767" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/767</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/777</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -3493,6 +3847,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <desc lang="en">A widow reluctantly parts with her husband's treasured collection of Rolls Royces and Bentleys, and an impulse buyer finds one of the cars a new home.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/567" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/567</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/591</image>
     <episode-num system="onscreen">S01 E10</episode-num>
     <episode-num system="xmltv_ns">0.9.0/1</episode-num>
     <rating>
@@ -3506,6 +3863,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <desc lang="en">A near-perfect ‘50s Chevy panel van and a very desirable low-mileage ‘80s Brooklands Capri tempt auctioneer Derek out of Yorkshire, but traffic chaos on the way to Wales puts him way behind schedule. "I can't be late, I've got no pyjamas" ...says a worried Derek as he realises he is going to have to overnight across the border. Safely back in Yorkshire, he evaluates the cars ahead of the auction - two of the best he has seen. The vehicles' owners have high expectations, the reserves are top end - and the auction is days away. Paul picks up a stunning Matchless Model X motorbike which attracts a lot of pre-auction attention from some vintage motorcycle fans, and Derek and grandson Charlie spend the day at Stokesley Classic Car Show. It's not a relaxing day out for the pair as they've been set a monumental task - valuing the 200 classic cars.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/567" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/567</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/594</image>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <rating>
@@ -3519,6 +3879,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <desc lang="en">The summer brings an increase in business for Yorkshire classic car auctioneers. To keep pace, the Mathewsons introduce their new "multiple classic collection plan", much to the amusement of office manager Sarah. Dave sets off to collect a Triumph TR6, a Lotus Cortina and a Mini Mayfair wedding car and bring them back to the auction house. The team heads to The Wirral for a rare survivor, a DAF 33 from the ‘70s. "It's a car that had a bit of an image issue back in the day, but it also had a gearbox ahead of its time," says Derek - as everyone tries to explain how it works before the car is auctioned off.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/567" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/567</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/596</image>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <rating>
@@ -3533,6 +3896,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/767" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/767</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/779</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -3547,6 +3913,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
     <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/767" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/767</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/781</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
@@ -3562,6 +3931,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/310</image>
     <episode-num system="onscreen">S05 E03</episode-num>
     <episode-num system="xmltv_ns">4.2.0/1</episode-num>
     <rating>
@@ -3577,6 +3949,9 @@ In the morning, Julie's forced to cook the dreaded poached eggs, and, as she pan
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/311</image>
     <episode-num system="onscreen">S05 E04</episode-num>
     <episode-num system="xmltv_ns">4.3.0/1</episode-num>
     <rating>
@@ -3600,6 +3975,9 @@ The last host, Julie Brogan from Sheepy Lodge in the Midlands, discovers that sh
 With all the payments finally revealed, the winner is announced.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2645</image>
     <episode-num system="onscreen">S06 E35</episode-num>
     <episode-num system="xmltv_ns">5.34.0/1</episode-num>
     <rating>
@@ -3617,6 +3995,9 @@ A scandal with some unwanted hair on Brock's sheets is not a good start though. 
 In the morning, Gina and Nick feel they're making an exhibition of themselves with a tea-trolley which is in full view of the neighbours.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2646</image>
     <episode-num system="onscreen">S06 E36</episode-num>
     <episode-num system="xmltv_ns">5.35.0/1</episode-num>
     <rating>
@@ -3624,7 +4005,7 @@ In the morning, Gina and Nick feel they're making an exhibition of themselves wi
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261219223500 -0500" stop="20261219230045 -0500" channel="whiplashatlas">
+  <programme start="20261219223500 -0500" stop="20261219230500 -0500" channel="whiplashatlas">
     <title lang="en">Four in a Bed</title>
     <sub-title lang="en">Lady Teal Hotel Boat</sub-title>
     <desc lang="en">The second visit is to the Lady Teal Hotel Boat on the waterways near Burnley in Lancashire, owned by Nick and Gina Mead.
@@ -3634,6 +4015,9 @@ The afternoon entertainment is some freezing competition out on the locks, and t
 In the morning, Alan reveals his night of cabin fever.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2647</image>
     <episode-num system="onscreen">S06 E37</episode-num>
     <episode-num system="xmltv_ns">5.36.0/1</episode-num>
     <rating>
@@ -3641,7 +4025,60 @@ In the morning, Alan reveals his night of cabin fever.</desc>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218000000 +0000" stop="20261219000000 +0000" channel="whiplashwindowtv">
+  <programme start="20261219230500 -0500" stop="20261219233500 -0500" channel="whiplashatlas">
+    <title lang="en">Four in a Bed</title>
+    <sub-title lang="en">York House</sub-title>
+    <desc lang="en">Brock Bergius hopes his cheeky sense of humour and perfectionist nature will help make the guests' third visit of the competition, to York House in Tetbury, Gloucestershire, the winning one.
+
+During an afternoon of sausage making, Brock is in his element making saucy jokes. But his reluctance to go 'off-menu' at breakfast leaves some guests a bit disappointed.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2648</image>
+    <episode-num system="onscreen">S06 E38</episode-num>
+    <episode-num system="xmltv_ns">5.37.0/1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261219233500 -0500" stop="20261220000500 -0500" channel="whiplashatlas">
+    <title lang="en">Four in a Bed</title>
+    <sub-title lang="en">Heyford House</sub-title>
+    <desc lang="en">The final day of the competition is at Heyford House in Lower Heyford, Oxfordshire, owned by veterans of the hospitality trade, Leo and Sonya Brooke-Little.
+
+The afternoon event is boxing, which Brock sees as a perfect opportunity to settle some scores with Dave and Alan.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2649</image>
+    <episode-num system="onscreen">S06 E39</episode-num>
+    <episode-num system="xmltv_ns">5.38.0/1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220000500 -0500" stop="20261220010302 -0500" channel="whiplashatlas">
+    <title lang="en">Blue Planet II</title>
+    <sub-title lang="en">Coasts</sub-title>
+    <desc lang="en">Coasts are the most changeable, but they offer great riches.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/767" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/767</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/783</image>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261219000000 +0000" channel="whiplashwindowtv">
     <title lang="en">Programmes Start at 5 PM GMT</title>
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
@@ -3651,99 +4088,12 @@ In the morning, Alan reveals his night of cabin fever.</desc>
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220041000 +0000" channel="whiplashwindowtv">
+  <programme start="20261220000000 +0000" stop="20261220061000 +0000" channel="whiplashwindowtv">
     <title lang="en">Programmes Start at 5 PM GMT</title>
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
   </programme>
-  <programme start="20261217185935 -0500" stop="20261217192225 -0500" channel="whiplashbiwi">
-    <title lang="en">The Marvelous Misadventures of Flapjack</title>
-    <sub-title lang="en">Come Home Cap'n / Fastest Man Alive</sub-title>
-    <desc lang="en">Bubbie kicks K'nuckles out, and Flapjack tries to reconcile the two. / When the fat police constable creates the first bicycle in Stormalong, Flapjack and K'nuckles find it difficult to get away with mischief, especially when the constable begins to abuse his authority and punish them severely for minor offensives.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <episode-num system="onscreen">S02 E24</episode-num>
-    <episode-num system="xmltv_ns">1.23.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217192225 -0500" stop="20261217194530 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">The Two Mrs. Nahasapeemapetilons</sub-title>
-    <desc lang="en">Trying to escape his arranged marriage, Apu asks Marge to pose as his wife during his mother’s visit. When the ruse fails, Homer makes a last-ditch attempt to intervene, but Apu is smitten with his new bride Manjula.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S09 E07</episode-num>
-    <episode-num system="xmltv_ns">8.6.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217194530 -0500" stop="20261217200759 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Be True to Your Fool</sub-title>
-    <desc lang="en">Hank and the guys refuse to drink beer with Bill after he passes lice on to each of them. When Hank &amp; the gang decide to shave their heads, Hank uncovers a unexpected "Bill" tattoo, and becomes irate. Meanwhile, Bill gets arrested &amp; his popularity in jail pushes him into never wanting out, so Hank decides to go in after him.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S07 E19</episode-num>
-    <episode-num system="xmltv_ns">6.18.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217200759 -0500" stop="20261217203237 -0500" channel="whiplashbiwi">
-    <title lang="en">Invader ZIM</title>
-    <sub-title lang="en">Parent Teacher Night / Walk of Doom</sub-title>
-    <desc lang="en">After another day at the Earth skool, Ms. Bitters reminds the children that it’s Parent Teacher Night and that all the parents must come to the skool at the end of the day. Zim becomes worried because his robotic parents aren’t programmed for such a task yet and he cannot permit them to blow his cover, so he attempts to help them become the parents they should be, but Gir’s carefree nature soon puts his plans in jeopardy.
- / When Zim gets annoyed by Gir’s inept nature for the last time, he finally gets around to upgrading Gir’s guidance technology and he wishes to test its capability. Initial tests look good so Zim wants to take Gir into the city to test and see if Gir can get them safely back to their headquarters. However, when Gir forgets to bring the new guidance chip with him, Zim and Gir must find a way to get back home, despite the fact that they have very little understanding of the way the city functions.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Family</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217203237 -0500" stop="20261217205605 -0500" channel="whiplashbiwi">
-    <title lang="en">The Marvelous Misadventures of Flapjack</title>
-    <sub-title lang="en">Off With His Hat / K'nuckles and His Hilarious Problem</sub-title>
-    <desc lang="en">When Flapjack helps Captain K'nuckles look for his lost hat on an island filled with chimpanzees, they end up encountering a researcher that lives among the animals. With her help, they must reach the "secret meeting place". / Flapjack tries to break Captain K'nuckles of his candy addiction after he develops candy rot. After several attempts to keep him away from sweets, Flapjack and Bubbie send K'nuckles into the sea on a raft.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <episode-num system="onscreen">S02 E07</episode-num>
-    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217205605 -0500" stop="20261217212053 -0500" channel="whiplashbiwi">
+  <programme start="20261217205620 -0500" stop="20261217212053 -0500" channel="whiplashbiwi">
     <title lang="en">SpongeBob SquarePants</title>
     <sub-title lang="en">Something Smells / Bossy Boots</sub-title>
     <desc lang="en">SpongeBob eats sea onion ice cream and his breath stinks. When people avoid him, Patrick convinces him that it's because he's ugly. / When Mr. Krabs gives his daughter Pearl a job at the Krusty krab, she starts to make some changes.</desc>
@@ -5429,10 +5779,24 @@ In the morning, Alan reveals his night of cabin fever.</desc>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261219225551 -0500" stop="20261220004639 -0500" channel="whiplashbiwi">
+  <programme start="20261219225551 -0500" stop="20261220004649 -0500" channel="whiplashbiwi">
     <title lang="en">Ratatouille (2007)</title>
     <desc lang="en">In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.</desc>
     <category lang="en">Movie</category>
+    <previously-shown />
+  </programme>
+  <programme start="20261220004649 -0500" stop="20261220010906 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">All's Fair in Oven War</sub-title>
+    <desc lang="en">Marge gets her kitchen remodeled and the dishes she makes inside it get rave reviews. The suggestion of Ned Flanders leads her to enter a cooking contest. However, Marge realizes the competition is harder than it seems. Meanwhile, Bart finds Homer's vintage Playdude magazines and decides to adopt the lifestyle he sees within the articles.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S16 E02</episode-num>
+    <episode-num system="xmltv_ns">15.1.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
   <programme start="20261024120000 +0200" stop="20261024130000 +0200" channel="whiplashzenith">
