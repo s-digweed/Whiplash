@@ -30523,6 +30523,10 @@
 "n": "Caress of Steel",
 "o": "Based in the future, a galaxy wide war results in the union of all planets under the rule of the Cheeseburger Island.  Also Bug masters the culinary arts."
 },
+"62906|4|10": {
+"n": "Reverse Hackology",
+"o": ""
+},
 "63404|6|3": {
 "n": "One Warm Prawn",
 "o": "Liza Tarbuck introduces a plastic lizard to a drill."
@@ -30530,6 +30534,14 @@
 "63404|6|8": {
 "n": "What Kind of Pictures?",
 "o": "Russell Howard charms a nice lady called Carol and Liza Tarbuck makes a puzzle for children, that should not be seen by children."
+},
+"63404|7|3": {
+"n": "Twelve Blush Majesty Two",
+"o": "Rhod Gilbert force-feeds mocha to Taskmaster Greg Davies' loyal assistant Alex Horne, Kerry Godliman boshes a ball and Phil Wang makes an odd noise."
+},
+"63404|7|6": {
+"n": "A Coquettish Fascinator",
+"o": "At the halfway stage, all contestants, with the possible exception of Phil Wang, still have high hopes of winning. Kerry Godliman and Jessica Knappett resort to soapy violence."
 },
 "657|1|1": {
 "n": "No Pain, No Gain",
@@ -33328,6 +33340,11 @@
 "p": "",
 "t": 1796357728.9494371
 },
+"ep|Hack My Life|4|10": {
+"n": "",
+"p": "",
+"t": 1797570934.7452369
+},
 "ep|Homeless in Denton|1|2": {
 "n": "",
 "p": "",
@@ -34127,6 +34144,16 @@
 "n": "What Kind of Pictures?",
 "p": "Russell Howard charms a nice lady called Carol and Liza Tarbuck makes a puzzle for children, that should not be seen by children.",
 "t": 1797347725.599717
+},
+"ep|Taskmaster|7|3": {
+"n": "Twelve Blush Majesty Two",
+"p": "Rhod Gilbert force-feeds Greg's exec sec Alex Horne a jug of mocha, Kerry Godliman boshes a cricket ball with a croquet mallet and Phil Wang makes a really strange noise.",
+"t": 1797570935.343701
+},
+"ep|Taskmaster|7|6": {
+"n": "A Coquettish Fascinator",
+"p": "It's the 50th episode and everyone is in a festive mood, but all they'll get from the Taskmaster is even more tough challenges, including the one where they have to come up with and film an intense soap opera cliffhanger ending.",
+"t": 1797570935.5237036
 },
 "ep|Tenchi in Tokyo|3|1": {
 "n": "",
@@ -37741,6 +37768,7 @@
 "golden boy": 34105,
 "goof troop": 2235,
 "goosebumps": 5835,
+"hack my life": 62906,
 "hajime no ippo": 315288,
 "hercules": 2567,
 "home improvement": 1558,
@@ -38697,6 +38725,268 @@
 "episode 7": [
 1,
 7
+]
+},
+"62906": {
+"addicted to hacks": [
+3,
+13
+],
+"an explosion of hacks": [
+1,
+3
+],
+"awww craps": [
+3,
+11
+],
+"battle of the bags": [
+2,
+4
+],
+"beard off": [
+2,
+6
+],
+"brooke kevin s hack stravaganza": [
+2,
+21
+],
+"co hackitation": [
+3,
+15
+],
+"cookin up some hacks": [
+1,
+7
+],
+"dr hack is back": [
+2,
+15
+],
+"dr hack to the rescue": [
+2,
+2
+],
+"epic hack battles": [
+2,
+22
+],
+"fill er up": [
+3,
+6
+],
+"from free parking to peeling eggs": [
+2,
+16
+],
+"game the system": [
+2,
+14
+],
+"good guys finish first": [
+3,
+2
+],
+"good hack hunting": [
+3,
+18
+],
+"graphite man": [
+2,
+9
+],
+"hack a bye baby": [
+3,
+9
+],
+"hack and cheese": [
+3,
+14
+],
+"hack hall of fame": [
+2,
+24
+],
+"hack my lawn": [
+3,
+21
+],
+"hack nanny saves the day": [
+2,
+19
+],
+"hack on a hot tin roof": [
+3,
+20
+],
+"hack or wack": [
+1,
+10
+],
+"hack paper scissors": [
+3,
+19
+],
+"hack the home and beyond": [
+2,
+13
+],
+"hack the unexpected": [
+1,
+6
+],
+"hack to the future": [
+3,
+8
+],
+"hacked by a rose": [
+4,
+3
+],
+"hackers back in action": [
+2,
+1
+],
+"hacking the brain": [
+2,
+5
+],
+"hacking your golden years": [
+2,
+7
+],
+"hacks by the poolside": [
+4,
+8
+],
+"hacks for work and play": [
+2,
+12
+],
+"hacks to set the mood": [
+3,
+4
+],
+"hacktender": [
+4,
+6
+],
+"hacky holidays": [
+3,
+1
+],
+"hitting the hackpot": [
+4,
+4
+],
+"jump the line": [
+3,
+7
+],
+"keep on hacking": [
+3,
+17
+],
+"lend me a hack": [
+2,
+3
+],
+"light up your life": [
+3,
+12
+],
+"lost and found hacks": [
+1,
+8
+],
+"most delicious hacks": [
+2,
+23
+],
+"mother hacker": [
+3,
+22
+],
+"no reservation required": [
+3,
+5
+],
+"peeling back the hacks": [
+1,
+4
+],
+"pool party of one": [
+3,
+3
+],
+"reverse hackology": [
+4,
+10
+],
+"saved by the hacks": [
+3,
+16
+],
+"shuck my life": [
+4,
+2
+],
+"slacker vs hacker": [
+1,
+2
+],
+"solar powered hacks": [
+4,
+5
+],
+"swimming in hacks": [
+1,
+9
+],
+"the doctor is in": [
+2,
+18
+],
+"the hack house": [
+2,
+20
+],
+"the hack s out the bag": [
+4,
+1
+],
+"the hack super villain": [
+2,
+8
+],
+"the hacks of life": [
+2,
+10
+],
+"the key to hacks": [
+4,
+7
+],
+"the next level of hacking": [
+2,
+11
+],
+"the secret to hacking": [
+2,
+17
+],
+"the world of hacks": [
+1,
+1
+],
+"to tell a lie": [
+3,
+10
+],
+"undercover hacks": [
+1,
+5
 ]
 },
 "70952": {
@@ -48623,6 +48913,10 @@
 "14116|3|9": {
 "n": "",
 "o": ""
+},
+"1450|4|10": {
+"n": "Reverse Hackology",
+"o": "Brooke hacks an ex's pair of jeans into a drink coaster, Kevin learns how to get a dent out of a car, and Kevin and Brooke learn at-home exercise hacks from Good Housekeeping. Plus, Kevin judges a granny vs. granny hack battle."
 },
 "14860|2|10": {
 "n": "Neat and Clean/Nothing But the Tooth",
@@ -66221,6 +66515,268 @@
 7
 ]
 },
+"1450": {
+"addicted to hacks": [
+3,
+13
+],
+"an explosion of hacks": [
+1,
+3
+],
+"awww craps": [
+3,
+11
+],
+"battle of the bags": [
+2,
+4
+],
+"beard off": [
+2,
+6
+],
+"brooke kevin s hack stravaganza": [
+2,
+21
+],
+"co hackitation": [
+3,
+15
+],
+"cookin up some hacks": [
+1,
+7
+],
+"dr hack is back": [
+2,
+15
+],
+"dr hack to the rescue": [
+2,
+2
+],
+"epic hack battles": [
+2,
+22
+],
+"fill er up": [
+3,
+6
+],
+"from free parking to peeling eggs": [
+2,
+16
+],
+"game the system": [
+2,
+14
+],
+"good guys finish first": [
+3,
+2
+],
+"good hack hunting": [
+3,
+18
+],
+"graphite man": [
+2,
+9
+],
+"hack a bye baby": [
+3,
+9
+],
+"hack and cheese": [
+3,
+14
+],
+"hack hall of fame": [
+2,
+24
+],
+"hack my lawn": [
+3,
+21
+],
+"hack nanny saves the day": [
+2,
+19
+],
+"hack on a hot tin roof": [
+3,
+20
+],
+"hack or wack": [
+1,
+10
+],
+"hack paper scissors": [
+3,
+19
+],
+"hack the home and beyond": [
+2,
+13
+],
+"hack the unexpected": [
+1,
+6
+],
+"hack to the future": [
+3,
+8
+],
+"hacked by a rose": [
+4,
+3
+],
+"hackers back in action": [
+2,
+1
+],
+"hacking the brain": [
+2,
+5
+],
+"hacking your golden years": [
+2,
+7
+],
+"hacks by the poolside": [
+4,
+8
+],
+"hacks for work and play": [
+2,
+12
+],
+"hacks to set the mood": [
+3,
+4
+],
+"hacktender": [
+4,
+6
+],
+"hacky holidays": [
+3,
+1
+],
+"hitting the hackpot": [
+4,
+4
+],
+"jump the line": [
+3,
+7
+],
+"keep on hacking": [
+3,
+17
+],
+"lend me a hack": [
+2,
+3
+],
+"light up your life": [
+3,
+12
+],
+"lost and found hacks": [
+1,
+8
+],
+"most delicious hacks": [
+2,
+23
+],
+"mother hacker": [
+3,
+22
+],
+"no reservation required": [
+3,
+5
+],
+"peeling back the hacks": [
+1,
+4
+],
+"pool party of one": [
+3,
+3
+],
+"reverse hackology": [
+4,
+10
+],
+"saved by the hacks": [
+3,
+16
+],
+"shuck my life": [
+4,
+2
+],
+"slacker vs hacker": [
+1,
+2
+],
+"solar powered hacks": [
+4,
+5
+],
+"swimming in hacks": [
+1,
+9
+],
+"the doctor is in": [
+2,
+18
+],
+"the hack house": [
+2,
+20
+],
+"the hack s out the bag": [
+4,
+1
+],
+"the hack super villain": [
+2,
+8
+],
+"the hacks of life": [
+2,
+10
+],
+"the key to hacks": [
+4,
+7
+],
+"the next level of hacking": [
+2,
+11
+],
+"the secret to hacking": [
+2,
+17
+],
+"the world of hacks": [
+1,
+1
+],
+"to tell a lie": [
+3,
+10
+],
+"undercover hacks": [
+1,
+5
+]
+},
 "19528": {
 "approach of the demon meteorite": [
 1,
@@ -68296,6 +68852,7 @@
 "funky cops": 52616,
 "goof troop": 12958,
 "goosebumps": 60343,
+"hack my life": 1450,
 "hajime no ippo": 10292,
 "homeless in denton": null,
 "in living color": 6050,
