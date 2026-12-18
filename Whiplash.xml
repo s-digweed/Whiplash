@@ -71,33 +71,43 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218020000 -0500" stop="20261218023000 -0500" channel="whiplash">
-    <title lang="en">World Shut Your Mouth</title>
-    <sub-title lang="en">Episode 1</sub-title>
-    <desc lang="en">Trigger Happy TV star Dom Joly returns to our screens with this magnificent sketch show where himself and a selected team go around the world basically trying to annoy the hell out of everyone.</desc>
+  <programme start="20261218020000 -0500" stop="20261218022500 -0500" channel="whiplash">
+    <title lang="en">Adam Ruins Everything</title>
+    <sub-title lang="en">Adam Ruins Giving</sub-title>
+    <desc lang="en">Adam exposes why shoe companies that give away free footwear do more harm than good, and explains why you should stop giving food pantries your leftover canned goods.</desc>
     <category lang="en">Series</category>
+    <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
-      <value>TV-PG</value>
+      <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218023000 -0500" stop="20261218030000 -0500" channel="whiplash">
-    <title lang="en">World Shut Your Mouth</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">Trigger Happy TV star Dom Joly returns to our screens with this magnificent sketch show where himself and a selected team go around the world basically trying to annoy the hell out of everyone.</desc>
+  <programme start="20261218022500 -0500" stop="20261218025000 -0500" channel="whiplash">
+    <title lang="en">Adam Ruins Everything</title>
+    <sub-title lang="en">Adam Ruins Security</sub-title>
+    <desc lang="en">Adam sets his sights on security, explaining that airport security wastes too much of our time and money, medicine safety seals do nothing to protect us, and your credit card number isn't remotely secure.</desc>
     <category lang="en">Series</category>
+    <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
-      <value>TV-PG</value>
+      <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218030000 -0500" stop="20261218035000 -0500" channel="whiplash">
+  <programme start="20261218025000 -0500" stop="20261218034000 -0500" channel="whiplash">
     <title lang="en">Buffy the Vampire Slayer</title>
     <sub-title lang="en">Witch</sub-title>
     <desc lang="en">When several cheerleaders are involved in strange accidents, Buffy and the gang suspect that one of the cheerleader wannabes is practicing witchcraft and is trying to eliminate her competition.</desc>
@@ -116,7 +126,7 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218035000 -0500" stop="20261218044000 -0500" channel="whiplash">
+  <programme start="20261218034000 -0500" stop="20261218043000 -0500" channel="whiplash">
     <title lang="en">Buffy the Vampire Slayer</title>
     <sub-title lang="en">Teacher's Pet</sub-title>
     <desc lang="en">While Xander and most of the male population of Sunnydale High fall for the beautiful substitute science teacher Miss French, Buffy is not so sure about her intentions.</desc>
@@ -135,7 +145,7 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218044000 -0500" stop="20261218050500 -0500" channel="whiplash">
+  <programme start="20261218043000 -0500" stop="20261218045500 -0500" channel="whiplash">
     <title lang="en">Frasier</title>
     <sub-title lang="en">Call Me Irresponsible</sub-title>
     <desc lang="en">Frasier deals with an ethical dilemma when he begins dating a woman after he advises her boyfriend to break up with her. When the boyfriend expresses a renewed interest in Catherine, Frasier does everything he can to prevent their re-acquaintance.</desc>
@@ -148,7 +158,7 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218050500 -0500" stop="20261218060000 -0500" channel="whiplash">
+  <programme start="20261218045500 -0500" stop="20261218060000 -0500" channel="whiplash">
     <title lang="en">Frasier</title>
     <sub-title lang="en">Beloved Infidel</sub-title>
     <desc lang="en">Niles and Frasier begin to suspect their father of cheating on their mother years earlier after they discover him in an apparent clandestine rendezvous with an old friend.</desc>
@@ -566,28 +576,30 @@
     <previously-shown />
   </programme>
   <programme start="20261219013000 -0500" stop="20261219015500 -0500" channel="whiplash">
-    <title lang="en">Abbott Elementary</title>
-    <sub-title lang="en">Pilot</sub-title>
-    <desc lang="en">A group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible educators may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.</desc>
+    <title lang="en">The Great North</title>
+    <sub-title lang="en">Sexi Moose Adventure</sub-title>
+    <desc lang="en">The Tobin family's plans to celebrate Judy's 16th birthday on the family fishing boat go awry after a moose breaks into the family home.</desc>
     <category lang="en">Series</category>
+    <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
-      <value>TV-PG</value>
+      <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
   <programme start="20261219015500 -0500" stop="20261219022000 -0500" channel="whiplash">
-    <title lang="en">Abbott Elementary</title>
-    <sub-title lang="en">Light Bulb</sub-title>
-    <desc lang="en">Going against everyone’s advice, Janine takes it upon herself to fix every problem when she notices a flicking light bulb in the hallway. Despite the best intentions, Janine ends up causing new issues throughout the school. Elsewhere, Gregory asks Barbara for help talking to a parent, which leads him to spend his lunch period in an unexpected way.</desc>
+    <title lang="en">The Great North</title>
+    <sub-title lang="en">Feast of Not People Adventure</sub-title>
+    <desc lang="en">Judy is worried that she and Ham are growing apart when she discovers he's been keeping a secret from her. The rest of the family participates in a town festival.</desc>
     <category lang="en">Series</category>
+    <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
-      <value>TV-PG</value>
+      <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
@@ -1071,7 +1083,7 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261220010000 -0500" stop="20261220015650 -0500" channel="whiplash">
+  <programme start="20261220010000 -0500" stop="20261220020000 -0500" channel="whiplash">
     <title lang="en">Joe Pera: Slow &amp; Steady</title>
     <desc lang="en">Something exciting for you. It's not the winning lotto numbers; it's better. Joe Pera returns to his stand-up roots.</desc>
     <date>2023</date>
@@ -1079,93 +1091,52 @@
     <category lang="en">Comedy</category>
     <previously-shown />
   </programme>
-  <programme start="20261217204510 -0500" stop="20261217211000 -0500" channel="whiplash2">
-    <title lang="en">Hot Ones</title>
-    <sub-title lang="en">Alexa Chung Fears for Her Life While Eating Spicy Wings</sub-title>
-    <desc lang="en">Alexa Chung is one of the Hot Ones muses. Back in the U.K., she hosted Channel 4's PopWorld, where she knocked music's biggest stars out of their PR-driven flight pattern with her hilarious segments and tongue-in-cheek questions. From there she hopped the pond to host her own MTV show, and has since become one of the fashion world's power players, launching her own clothing line, hosting a web series for Vogue, and generally killing it on both sides of the Atlantic. But how is she with hot food? Find out she takes on the wings of death in a Molly Goddard dress, explaining how she got banned from red-carpet hosting duties while entering a spice prison built out of capsaicin-laced vegan nuggets.</desc>
+  <programme start="20261220020000 -0500" stop="20261220022500 -0500" channel="whiplash">
+    <title lang="en">30 Rock</title>
+    <sub-title lang="en">Pilot</sub-title>
+    <desc lang="en">Comedy writer Liz Lemon is called upstairs to meet the new network exec, Jack Donaghy, who instructs her to hire movie star Tracy Jordan to draw a young male audience to "The Girlie Show."</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Food</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24554</image>
-    <episode-num system="onscreen">S04 E20</episode-num>
-    <episode-num system="xmltv_ns">3.19.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217211000 -0500" stop="20261217213500 -0500" channel="whiplash2">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Keaton</sub-title>
-    <desc lang="en">Schmidt receives a series of recent e-mails from his favorite actor Michael Keaton, who has sent letters to Nick ever since he was a kid. However, it turns out those letters and e-mails were not from the actor but from Schmidt's mother and Nick, posing as Keaton. Cece indulges in nightly parties to get over her break up with Schmidt.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36694</image>
-    <episode-num system="onscreen">S03 E06</episode-num>
-    <episode-num system="xmltv_ns">2.5.0/1</episode-num>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217213500 -0500" stop="20261217220000 -0500" channel="whiplash2">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Coach</sub-title>
-    <desc lang="en">Coach visits the apartment to spend a "guys night out" with the guys, after breaking up with his girlfriend. Nick going to a strip club with the guys, and telling her that they haven't had a conversation about whether or not they're boyfriend/girlfriend or are exclusive, upsets Jess to the point that she has "girls night out" with Cece at the bar.</desc>
+  <programme start="20261220022500 -0500" stop="20261220025000 -0500" channel="whiplash">
+    <title lang="en">30 Rock</title>
+    <sub-title lang="en">The Aftermath</sub-title>
+    <desc lang="en">Jack continues to tweak "The Girlie Show" so that eccentric Tracy Jordan can be the star. Meanwhile, Liz makes it worse when she tries to smooth things over and Tracy throws a yacht party.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36700</image>
-    <episode-num system="onscreen">S03 E07</episode-num>
-    <episode-num system="xmltv_ns">2.6.0/1</episode-num>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217220000 -0500" stop="20261217222500 -0500" channel="whiplash2">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Menus</sub-title>
-    <desc lang="en">An overabundance of Chinese food take-out menus left at the loft’s front door is the catalyst for an interconnected series of adventures for Jess and the guys.</desc>
+  <programme start="20261220025000 -0500" stop="20261220033501 -0500" channel="whiplash">
+    <title lang="en">Buffy the Vampire Slayer</title>
+    <sub-title lang="en">Never Kill a Boy on the First Date</sub-title>
+    <desc lang="en">Buffy sets her sights on the mysterious and brooding Owen, opting to go on a date rather than help Giles prevent a prophecy about an unstoppable vampire rising to help the Master.</desc>
     <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36706</image>
-    <episode-num system="onscreen">S03 E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.0/1</episode-num>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Romance</category>
+    <episode-num system="onscreen">S01 E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
-      <value>TV-14</value>
+      <value>TV-PG</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261217222500 -0500" stop="20261217225000 -0500" channel="whiplash2">
-    <title lang="en">Hot Ones</title>
-    <sub-title lang="en">Logic Solves a Rubik's Cube While Eating Spicy Wings</sub-title>
-    <desc lang="en">Rap phenom Logic spreads peace, love, and positivity wherever he goes. But how is he with hot food? Find out as the hyper-talented emcee battles through the wings of death, discussing his relationship with Neil deGrasse Tyson and challenging Vince Staples to a Playstation showdown along the way. Don't miss the fireworks at the end — in the words of Sean Evans, "Probably the most challenging wing 10 we've ever had."</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Food</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24556</image>
-    <episode-num system="onscreen">S04 E21</episode-num>
-    <episode-num system="xmltv_ns">3.20.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217225000 -0500" stop="20261217232500 -0500" channel="whiplash2">
+  <programme start="20261217225010 -0500" stop="20261217232500 -0500" channel="whiplash2">
     <title lang="en">Last Week Tonight with John Oliver</title>
     <sub-title lang="en">Transgender Rights</sub-title>
     <desc lang="en">This week’s gay rights victory was historic, but the transgender community still faces staggering challenges. John Oliver focuses on the “T” in “LGBT."</desc>
@@ -2784,7 +2755,7 @@
     <episode-num system="xmltv_ns">2.1.0/1</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261220004000 -0500" stop="20261220010110 -0500" channel="whiplash2">
+  <programme start="20261220004000 -0500" stop="20261220010500 -0500" channel="whiplash2">
     <title lang="en">Hack My Life</title>
     <sub-title lang="en">Slacker vs. Hacker</sub-title>
     <desc lang="en">Brooke and Kevin determine which hacks work best for combatting spicy foods, peeling potatoes, camping, and keeping the mirror from fogging up after a shower. Plus, they'll see if a fork made from a pencil really does the trick.</desc>
@@ -2801,7 +2772,72 @@
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218015846 +0000" stop="20261218120000 +0000" channel="whiplashcinema">
+  <programme start="20261220010500 -0500" stop="20261220013000 -0500" channel="whiplash2">
+    <title lang="en">Hack My Life</title>
+    <sub-title lang="en">An Explosion of Hacks</sub-title>
+    <desc lang="en">Brooke and Kevin find out which hacks work best for shining shoes, avoiding soda can explosions, putting wine in a blender, and housekeeping. Plus, they'll teach you hacks that will help combat any party animal.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23387</image>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220013000 -0500" stop="20261220015500 -0500" channel="whiplash2">
+    <title lang="en">Hack My Life</title>
+    <sub-title lang="en">Peeling Back the Hacks</sub-title>
+    <desc lang="en">Brooke and Kevin compete to discover the best hacks for chopping a watermelon, removing stickers from a locker. Plus, they'll prepare you for your next tailgate and for any encounter with a walking disaster.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23390</image>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220015500 -0500" stop="20261220024000 -0500" channel="whiplash2">
+    <title lang="en">Mel Giedroyc: Unforgivable</title>
+    <desc lang="en">This week Mel and her dishonourable assistant Lou Sanders are joined by Charlotte Church, Sophie Willan and Lara Ricote. Charlotte spills the beans on her wild child past, Sophie dishes out some karma and Lara reveals how she pulled off a cheese-based heist.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32301</image>
+    <episode-num system="onscreen">S03 E03</episode-num>
+    <episode-num system="xmltv_ns">2.2.0/1</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261220024000 -0500" stop="20261220032341 -0500" channel="whiplash2">
+    <title lang="en">Alan Davies: As Yet Untitled</title>
+    <sub-title lang="en">Powerful Exposed Lips</sub-title>
+    <desc lang="en">Alan Davies is joined by Catherine Bohart, Chris McCausland, Thanyia Moore and Joe Lycett. Tonight's revelations include problematic gingers, feet fetishes, and mountaineering mishaps.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7179</image>
+    <episode-num system="onscreen">S06 E04</episode-num>
+    <episode-num system="xmltv_ns">5.3.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261218035850 +0000" stop="20261218120000 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
@@ -2825,45 +2861,13 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220060310 +0000" channel="whiplashcinema">
+  <programme start="20261220000000 +0000" stop="20261220080313 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261217204515 -0500" stop="20261217213500 -0500" channel="whiplashatlas">
-    <title lang="en">Ramsay's Costa del Nightmares</title>
-    <sub-title lang="en">Le Deck</sub-title>
-    <desc lang="en">Gordon heads for Capbreton, a popular coastal town in south west France, where Tim and Debbie are struggling with their three-year-old restaurant Le Deck.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4201" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4201</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4208</image>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>15</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217213500 -0500" stop="20261217223000 -0500" channel="whiplashatlas">
-    <title lang="en">Ramsay's Costa del Nightmares</title>
-    <sub-title lang="en">La Granada Divino</sub-title>
-    <desc lang="en">Gordon travels to the stunning whitewashed mountain village of Gaucin, half an hour from the Costa del Sol, and a brand new up-market restaurant that's already heading for disaster.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4201" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4201</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4210</image>
-    <episode-num system="onscreen">S01 E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <rating>
-      <value>15</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217223000 -0500" stop="20261217231500 -0500" channel="whiplashatlas">
+  <programme start="20261217223015 -0500" stop="20261217231500 -0500" channel="whiplashatlas">
     <title lang="en">Canal Boat Diaries</title>
     <sub-title lang="en">Simpson to Little Tring</sub-title>
     <desc lang="en">During a cold snap Robbie gets iced in on the Grand Union Canal. Later, his parents pay a visit and help him through Marsworth Locks.</desc>
@@ -4061,7 +4065,7 @@ The afternoon event is boxing, which Brock sees as a perfect opportunity to sett
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261220000500 -0500" stop="20261220010302 -0500" channel="whiplashatlas">
+  <programme start="20261220000500 -0500" stop="20261220010500 -0500" channel="whiplashatlas">
     <title lang="en">Blue Planet II</title>
     <sub-title lang="en">Coasts</sub-title>
     <desc lang="en">Coasts are the most changeable, but they offer great riches.</desc>
@@ -4078,7 +4082,78 @@ The afternoon event is boxing, which Brock sees as a perfect opportunity to sett
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261218020000 +0000" stop="20261219000000 +0000" channel="whiplashwindowtv">
+  <programme start="20261220010500 -0500" stop="20261220020500 -0500" channel="whiplashatlas">
+    <title lang="en">Blue Planet II</title>
+    <sub-title lang="en">Our Blue Planet</sub-title>
+    <desc lang="en">Scientists reveal what the future holds for our oceans.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Family</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/767" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/767</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/785</image>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220020500 -0500" stop="20261220023000 -0500" channel="whiplashatlas">
+    <title lang="en">Brain Games</title>
+    <sub-title lang="en">Battle of the Sexes</sub-title>
+    <desc lang="en">From the second you're born, you're a unique individual. You'll make choices about your friends, your career, your relationships, where you live, and how you dress. But one thing you don't get to choose is whether you were born a man or a woman - and that flip of the genetic coin will play a huge role in determining how you think about...well, almost everything. In this episode, we find out once and for all which gender's hard drive is wired better...for doing what.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/786" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/786</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/825</image>
+    <episode-num system="onscreen">S02 E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220023000 -0500" stop="20261220025500 -0500" channel="whiplashatlas">
+    <title lang="en">Brain Games</title>
+    <sub-title lang="en">Seeing is Believing</sub-title>
+    <desc lang="en">Seeing is believing, right? Not necessarily. It all depends on your perspective. In this episode of Brain Games, mind-bending illusions will show you the ways in which your visual perceptions can be surprisingly off.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/786" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/786</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/827</image>
+    <episode-num system="onscreen">S02 E08</episode-num>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220025500 -0500" stop="20261220031747 -0500" channel="whiplashatlas">
+    <title lang="en">Brain Games</title>
+    <sub-title lang="en">You Decide</sub-title>
+    <desc lang="en">Every time you make a decision, your brain enters an often invisible battle between risk and reward. Through a series of addictive interactive games, surprising experiments, and relatable experts you'll learn astonishing facts about how you make decisions - and how to get better at making them.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/786" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/786</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/829</image>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261219000000 +0000" channel="whiplashwindowtv">
     <title lang="en">Programmes Start at 5 PM GMT</title>
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
@@ -4088,94 +4163,12 @@ The afternoon event is boxing, which Brock sees as a perfect opportunity to sett
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220061000 +0000" channel="whiplashwindowtv">
+  <programme start="20261220000000 +0000" stop="20261220081000 +0000" channel="whiplashwindowtv">
     <title lang="en">Programmes Start at 5 PM GMT</title>
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
     <previously-shown />
   </programme>
-  <programme start="20261217205620 -0500" stop="20261217212053 -0500" channel="whiplashbiwi">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">Something Smells / Bossy Boots</sub-title>
-    <desc lang="en">SpongeBob eats sea onion ice cream and his breath stinks. When people avoid him, Patrick convinces him that it's because he's ugly. / When Mr. Krabs gives his daughter Pearl a job at the Krusty krab, she starts to make some changes.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <episode-num system="onscreen">S02 E01</episode-num>
-    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217212053 -0500" stop="20261217214404 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Lisa vs. Malibu Stacy</sub-title>
-    <desc lang="en">Lisa's outrage over the gender stereotypes reinforced by a new talking doll prompts her to confront the dollmaker.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S05 E14</episode-num>
-    <episode-num system="xmltv_ns">4.13.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217214404 -0500" stop="20261217220850 -0500" channel="whiplashbiwi">
-    <title lang="en">Invader ZIM</title>
-    <sub-title lang="en">Door to Door / FBI Warning of Doom</sub-title>
-    <desc lang="en">The skool is holding a candy drive in order to get some finances, in which the individual who sells the most chocolate bars will get a secret mystery prize. Zim becomes interested and he attempts to find a way to sell the most chocolate bars, which causes Dib to get into the contest in order to gain a defeat over Zim. Zim soon realizes, however, that he may have to take drastic measures in order to sell more candy bars than Dib.
- / Gir has recently been watching a movie he rented from the local mall, in which Zim just happens to be in the room when the FBI Warning is displayed on screen. Just as Zim realizes this, he gets a phone call from the mall saying they need the video back, in which Zim begins to panic because he believes that there is foul play at hand. When his computer tells him that the FBI must be an alien hunting group, he grabs the movie and makes his way to the mall, despite the fact that he doesn’t know what to expect when he arrives.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Family</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S01 E25</episode-num>
-    <episode-num system="xmltv_ns">0.24.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217220850 -0500" stop="20261217223125 -0500" channel="whiplashbiwi">
-    <title lang="en">Home Movies</title>
-    <sub-title lang="en">Director's Cut</sub-title>
-    <desc lang="en">Jealousy is the order of the day when Brendon faces a creative rival and Coach McGuirk feels threatened by a likeable assistant coach.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217223125 -0500" stop="20261217225333 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Goo Goo Gai Pan</sub-title>
-    <desc lang="en">Selma decides to adopt a child from China, but when the rules say she must be married, Homer must pose as her husband for the fearsome adoption agent Madame Wu.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S16 E12</episode-num>
-    <episode-num system="xmltv_ns">15.11.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261217225333 -0500" stop="20261217231649 -0500" channel="whiplashbiwi">
+  <programme start="20261217225348 -0500" stop="20261217231649 -0500" channel="whiplashbiwi">
     <title lang="en">The Simpsons</title>
     <sub-title lang="en">The Old Man and the 'C' Student</sub-title>
     <desc lang="en">When Bart ruins Springfield's chance to host the Olympics, the kids are sentenced to community service work at the retirement home. To help the residents recapture their youth, Bart takes them on an ill-fated boat ride.</desc>
@@ -5794,6 +5787,80 @@ The afternoon event is boxing, which Brock sees as a perfect opportunity to sett
     <category lang="en">Comedy</category>
     <episode-num system="onscreen">S16 E02</episode-num>
     <episode-num system="xmltv_ns">15.1.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220010906 -0500" stop="20261220013110 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Death Buys a Timeshare</sub-title>
+    <desc lang="en">Cotton inherits $10,000 from the will of his friend Topsy, and goes to Mexico, with Bill in tow, to buy a timeshare. Feeling lonely after the death of his friend, Cotton gets suckered in by tales of the timeshare development's owner, O'Kelly, and decides to buy — even though Americans cannot own land in Mexico. Meanwhile, Peggy, Bobby and Dale search for a pool to swim in.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S09 E03</episode-num>
+    <episode-num system="xmltv_ns">8.2.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220013110 -0500" stop="20261220015610 -0500" channel="whiplashbiwi">
+    <title lang="en">SpongeBob SquarePants</title>
+    <sub-title lang="en">Your Shoe's Untied / Squid's Day Off</sub-title>
+    <desc lang="en">Patrick gets a new pair of shoes, but doesn't know how to tie his laces. / Mr. Krabs takes the day off from the Krusty Krab and puts Squidward in charge.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Children</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <episode-num system="onscreen">S02 E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220015610 -0500" stop="20261220021917 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Lisa the Iconoclast</sub-title>
+    <desc lang="en">While researching into Jebediah Springfield's past for an essay, Lisa discovers that the town founder wasn't the hero that everyone thinks he was.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S07 E16</episode-num>
+    <episode-num system="xmltv_ns">6.15.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220021917 -0500" stop="20261220024224 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Summer of 4 Ft. 2</sub-title>
+    <desc lang="en">On a family vacation, Lisa tries on a new identity to fit in with the other kids at the beach. Jealous, Bart reveals her true nerdiness to the group.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S07 E25</episode-num>
+    <episode-num system="xmltv_ns">6.24.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261220024224 -0500" stop="20261220030449 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Treehouse of Horror XVI</sub-title>
+    <desc lang="en">Bart ends up in a coma after attempting to jump from the roof to the swimming pool at Spinster Arms Apartments, while attending a hunting party at Burns Manor, Homer panics and believes the prey is the hunting party, and after losing a Halloween costume contest to Dr Hibbert as Dracula, a real witch puts a spell on the people of Springfield.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S17 E04</episode-num>
+    <episode-num system="xmltv_ns">16.3.0/1</episode-num>
     <rating>
       <value>TV-PG</value>
     </rating>
