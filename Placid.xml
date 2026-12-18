@@ -433,13 +433,107 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261219120000 +0000" stop="20261220000000 +0000" channel="Placid">
+  <programme start="20261219120000 +0000" stop="20261219220000 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220120000 +0000" channel="Placid">
+  <programme start="20261219170000 -0500" stop="20261219173000 -0500" channel="Placid">
+    <title lang="en">Girls' Last Tour</title>
+    <sub-title lang="en">House / Nap / The Sound of Rain</sub-title>
+    <desc lang="en">The girls continue to explore the ruins and they come across a house. Meanwhile, they take a nap which triggers some strange dreams.</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261219173000 -0500" stop="20261219180000 -0500" channel="Placid">
+    <title lang="en">BOCCHI THE ROCK!</title>
+    <sub-title lang="en">To Your House</sub-title>
+    <desc lang="en">It's a party at Bocchi's house when the girls come by to make T-shirt designs! But can she handle her first real friend visit?!</desc>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261219180000 -0500" stop="20261219183000 -0500" channel="Placid">
+    <title lang="en">Aria the Animation</title>
+    <sub-title lang="en">Doing That Wonderful Job...</sub-title>
+    <desc lang="en">Akari, Aika and Alice are scheduled for a full day of training with Akira, and what's more, two customers will be along for the ride. They're a couple on their honeymoon; but while the wife loves Undines and riding on gondolas, the husband thinks being an Undine is simple work, and couldn't really care less about the whole thing. It's up to Akira to teach everyone what it means to be an Undine — Undines-in-training included!</desc>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219183000 -0500" stop="20261219190000 -0500" channel="Placid">
+    <title lang="en">Ranma1/2</title>
+    <sub-title lang="en">Because There's Someone He Likes</sub-title>
+    <desc lang="en">To Ranma's horror, Kuno falls head-over-heels for Ranma's female form and starts a relentless pursuit. Meanwhile, Akane deals with unrequited feelings.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219190000 -0500" stop="20261219193000 -0500" channel="Placid">
+    <title lang="en">JUJUTSU KAISEN</title>
+    <sub-title lang="en">Evening Festival</sub-title>
+    <desc lang="en">The battle between Muta and Mahito continues and reaches its conclusion. Later, on October 31st, a veil is lowered over Shibuya and various jujutsu sorcerer teams assemble around the area.</desc>
+    <episode-num system="xmltv_ns">0.30.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219193000 -0500" stop="20261219200000 -0500" channel="Placid">
+    <title lang="en">Zom 100: Bucket List of the Dead</title>
+    <sub-title lang="en">Truck Stop of the Dead</sub-title>
+    <desc lang="en">Akira finds himself sucked right back into his old, corporate drone mindset. Seeing him in that state triggers bad memories for Shizuka.</desc>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219200000 -0500" stop="20261219203000 -0500" channel="Placid">
+    <title lang="en">Bleach</title>
+    <sub-title lang="en">The Despicable Shinigami</sub-title>
+    <desc lang="en">Uryū Ishida and Orihime Inoue are confronted by 12th Division Captain Mayuri Kurotsuchi.</desc>
+    <episode-num system="xmltv_ns">0.42.</episode-num>
+  </programme>
+  <programme start="20261219203000 -0500" stop="20261219210000 -0500" channel="Placid">
+    <title lang="en">Soul Eater</title>
+    <sub-title lang="en">Resonance Link - Play the Melody of the Souls?</sub-title>
+    <desc lang="en">With Arachnophobia on the verge of starting a war, Dr. Stein intensifies the students’ training. But before the gang can fully prepare for combat, a battle must be fought — between Maka and Black☆Star!</desc>
+    <episode-num system="xmltv_ns">0.32.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219210000 -0500" stop="20261219213000 -0500" channel="Placid">
+    <title lang="en">Eureka Seven</title>
+    <sub-title lang="en">Ill Communication</sub-title>
+    <desc lang="en">The group meets an old man named Breetani, who happens to be a digger, while they're in a mine. He reveals to them that he's been working in the mine for a long time. And Renton shows him the Nirvash, Breetani has an unexpected reaction.</desc>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219213000 -0500" stop="20261219220000 -0500" channel="Placid">
+    <title lang="en">IGPX: Immortal Grand Prix</title>
+    <sub-title lang="en">Spring has Come</sub-title>
+    <desc lang="en">Masa, the chief mechanic with Team Satomi, is being paid an unexpected visit by his father, who is bringing sad news: "Your mother has taken ill." Masa is shocked, but something is refraining him from rushing home. Meanwhile, the annual IGPX Festival is being celebrated the race track. But when Takeshi is about to start a test run to set the machine, the mech gets into trouble! Could Takeshi finish the course? What is Masa's secret? And why is Fantine suddenly approaching Takeshi?</desc>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219220000 -0500" stop="20261219223000 -0500" channel="Placid">
+    <title lang="en">The Big O</title>
+    <sub-title lang="en">The Call from the Past</sub-title>
+    <desc lang="en">Episode begins, Roger and Angel are trapped in a building buried under the sea, one of a string apparently created by the Event. Three days earlier, Roger is trying to negotiate to bring down the price of fish for the people outside the domes. He learns that the reason fish is so expensive is because the fishermen won't go out to fish because they are scared of a sea titan in the water.</desc>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219223000 -0500" stop="20261219230000 -0500" channel="Placid">
+    <title lang="en">InuYasha</title>
+    <sub-title lang="en">Tetsusaiga is Stolen! Showdown at Naraku's Castle</sub-title>
+    <desc lang="en">In the hopes of saving Kohaku, Sango steals Inuyasha's Tetsusaiga and hands it over to Naraku. However, a battle against Naraku soon ensues.</desc>
+    <episode-num system="xmltv_ns">0.29.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219230000 -0500" stop="20261219233000 -0500" channel="Placid">
+    <title lang="en">Samurai Champloo</title>
+    <sub-title lang="en">Baseball Blues</sub-title>
+    <desc lang="en">Mugen's failed attempt at a dine-and-dash restaurant caper lands him in hot water with the locals. Redemption lies with leading the town's baseball team to a victory over the arrogant and unwelcome Americans.</desc>
+    <episode-num system="xmltv_ns">0.22.</episode-num>
+    <new />
+  </programme>
+  <programme start="20261219233000 -0500" stop="20261220000000 -0500" channel="Placid">
+    <title lang="en">The Boondocks</title>
+    <sub-title lang="en">Mr. Medicinal</sub-title>
+    <desc lang="en">After a checkup, a doctor warns Granddad that he could die any day if he doesn't get his stress levels down. Not wanting to become dependent on pills, he decides to take Thugnificent's suggestion and turns to marijuana.</desc>
+    <episode-num system="xmltv_ns">2.11.</episode-num>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220120000 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
@@ -589,7 +683,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20270101120000 +0000" stop="20270101141551 +0000" channel="Placid">
+  <programme start="20270101120000 +0000" stop="20270101151540 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
