@@ -4,19 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261128173000 -0500" stop="20261128180000 -0500" channel="Placid">
-    <title lang="en">BOCCHI THE ROCK!</title>
-    <sub-title lang="en">After Dark</sub-title>
-    <desc lang="en">When Bocchi struggles with the decision of whether or not to perform at her school's culture festival, Kikuri arrives to offer inspiration.</desc>
-    <episode-num system="xmltv_ns">0.9.</episode-num>
-  </programme>
-  <programme start="20261128180000 -0500" stop="20261128183000 -0500" channel="Placid">
-    <title lang="en">Aria the Animation</title>
-    <sub-title lang="en">To That Island Which Shouldn't Exist...</sub-title>
-    <desc lang="en">When Akari was little, she was certain that Neverland was a real place. As she grew up, she understood that it was fantasy... But now, she's received a mysterious, hand-written invitation to visit Neverland for herself! What awaits her as she follows her map toward a quiet, deserted island?</desc>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <new />
-  </programme>
   <programme start="20261128183000 -0500" stop="20261128190000 -0500" channel="Placid">
     <title lang="en">Ranma1/2</title>
     <sub-title lang="en">Here's Ranma</sub-title>
@@ -689,7 +676,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20270102120000 +0000" stop="20270102221547 +0000" channel="Placid">
+  <programme start="20270102120000 +0000" stop="20270102231542 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
