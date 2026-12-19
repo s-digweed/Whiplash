@@ -4,12 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261128170000 -0500" stop="20261128173000 -0500" channel="Placid">
-    <title lang="en">Girls' Last Tour</title>
-    <sub-title lang="en">Encounter / City / Streetlights</sub-title>
-    <desc lang="en">Yuuri and Chito meet another person after he almost accidentally kills them. Will they help him with his request?</desc>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-  </programme>
   <programme start="20261128173000 -0500" stop="20261128180000 -0500" channel="Placid">
     <title lang="en">BOCCHI THE ROCK!</title>
     <sub-title lang="en">After Dark</sub-title>
@@ -695,7 +689,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20270102120000 +0000" stop="20270102211801 +0000" channel="Placid">
+  <programme start="20270102120000 +0000" stop="20270102221547 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
