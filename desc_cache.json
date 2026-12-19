@@ -32199,6 +32199,10 @@
 "n": "",
 "o": ""
 },
+"72649|5|5": {
+"n": "Hannibal Buress Freestyles While Eating Spicy Wings",
+"o": "For the momentous 100th episode of Hot Ones, we had to track down one of the most requested, most elusive guests on our wish list: the hilarious Hannibal Buress. While struggling through the wings of death, the comedian pulls back the curtain on the Eric Andre show, discusses his off-piste rap career, and explains the art of wearing a jumpsuit with your face on it. He also tries out some unconventional techniques to tame the heat, including \"weird vitamins\" and a pre-show cryotherapy session. Thanks for rocking with us through 100 episodes, Hot Ones fans! Here's to many more hot questions, and even more hotter wings..."
+},
 "7301|1|1": {
 "n": "I Feel the Earth Move",
 "o": ""
@@ -33523,6 +33527,11 @@
 "n": "",
 "p": "",
 "t": 1797394535.1185954
+},
+"ep|Hot Ones|5|5": {
+"n": "Hannibal Buress Freestyles While Eating Spicy Wings",
+"p": "Sean sits down for some great and humorous interaction with actor and comedian Hannibal Buress while eating spicy wings of increasing-intensity.",
+"t": 1797657331.2589726
 },
 "ep|Inside No. 9|1|1": {
 "n": "Sardines",
@@ -37958,6 +37967,7 @@
 "home improvement": 1558,
 "home movies": 2274,
 "homeless in denton": null,
+"hot ones": 72649,
 "house of mouse": 2467,
 "in living color": 4415,
 "inside no. 9": 61746,
