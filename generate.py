@@ -861,6 +861,8 @@ def _ilc_split(desc):
     else:
         return desc
     items = [re.sub(r'^"([^"]*)"(\s*\([^()]*\))?$', r"\1\2", x.strip()).rstrip(".") for x in items if x.strip()]
+    items = [x.strip().strip("/").strip() for x in items]                 # empty slots in any source form:
+    items = [x for x in items if re.sub(r'[\s"/]', "", x)]                 # "" , lone "/" (S02 E22)
     out = "Sketches include: " + " / ".join(items)
     if re.search(r'"$', out) and not re.search(r'[.!?…]"$', out):
         out = out[:-1] + '."'                                # American style: period inside the quote
