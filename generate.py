@@ -214,6 +214,18 @@ _LATE_NIGHT_MIX_DESC = ("Your hand-picked midnight refill of Walt Disney Cartoon
 _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden age."
 # Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
 DESC_TYPOS = {
+    "from a sority to": "from a sorority to",                      # 3-South S01 E11 (source)
+    "Joe gets jeolous": "Joe gets jealous",                        # 3-South S01 E11
+    "Del loose all their money": "Del lose all their money",       # 3-South S01 E12
+    "in piece and quiet": "in peace and quiet",                    # 3-South S01 E12
+    "A Nobel prize winner come to": "A Nobel Prize winner comes to",   # 3-South S01 E13
+    "but looses his wallet": "but loses his wallet",               # 3-South S01 E13
+    "being a nobel prize winner": "being a Nobel Prize winner",    # 3-South S01 E13
+    "Tired of anmated cat": "Tired of animated cat",               # Garfield (old IMDb text, kept in case it returns)
+    "gets seperated": "gets separated",                            # Eek! The Cat "HallowEek"
+    "got seperated": "got separated",                              # Eek! The Cat "HallowEek"
+    "get it to it's destination": "get it to its destination",     # Eek! The Cat "It's a Wonderful Nine Lives"
+    "back to the 1960's": "back to the 1960s",                     # Sabrina S02 E08
     "joumey": "journey",          # The Adam and Joe Show S01 E02 (TMDB)
     "Seinfeld - Ace And Main Man": "Seinfeld - Ace and Main Man",   # In Living Color S05 E01
     "to to an antique": "to an antique",                           # Dragon Ball S01 E30 (IMDb)
@@ -766,6 +778,50 @@ def _sketch_split(desc):
         return re.sub(r"[.:;,\s]+$", "", intro) + ": " + " / ".join(parts)
     return " / ".join(([intro] if intro else []) + parts)
 
+FINAL_TITLES = {   # Eel channels: show-name fixes applied on the way out (lookups keep the feed name)
+    "Pee-Wee's Playhouse": "Pee-wee's Playhouse",
+}
+SUB_FIXES = {      # Eel channels: episode-name fixes, (show, old) -> new; show "*" = any
+    ("Fish Hooks", "Adventues in Fish-Sitting"): "Adventures in Fish-Sitting",
+    ("In Living Color", "Hour of Power: Tag Team Evangalists"): "Hour of Power: Tag Team Evangelists",
+    ("In Living Color", "Best-of episode - Valentine's Show"): "Valentine's Show",
+    ("Pepper Ann", "Presenting Stewart Walldinger"): "Presenting Stewart Waldinger",
+    ("Pee-wee's Playhouse", "Playhouse In Outer Space"): "Playhouse in Outer Space",
+    ("Shaun the Sheep", "Hard To Swallow"): "Hard to Swallow",
+    ("Shaun the Sheep", "Bull Vs Wool"): "Bull vs Wool",               # British show: no full stop after "vs"
+    ("Shaun the Sheep", "Bitzer Puts His Foot In It"): "Bitzer Puts His Foot in It",
+    ("The Secret World of Alex Mack", "The Secret World Of Ray Alvarado"): "The Secret World of Ray Alvarado",
+    ("KaBlam!", "Won't Stick To Most Dental Work"): "Won't Stick to Most Dental Work",
+    ("Darkwing Duck", "Cleanliness is Next to Badliness"): "Cleanliness Is Next to Badliness",
+    ("Goosebumps", "My Best Friend is Invisible"): "My Best Friend Is Invisible",
+    ("*", "The Trap is Sprung"): "The Trap Is Sprung",          # Dragon Ball (1986), saga in the title varies
+}
+
+def _eel_names(title, sub):
+    """Eel channels, final names: show-name fixes, episode-name fixes, and a story name that
+    repeats in the episode name ("The Dark Phoenix: The Dark Phoenix: Part 3" -> "The Dark Phoenix: Part 3")."""
+    title = FINAL_TITLES.get(title, title)
+    if sub:
+        sub = SUB_FIXES.get((title, sub)) or SUB_FIXES.get(("*", sub)) or sub
+        m = re.match(r"^(.+?): \1(?=:|$)", sub)
+        if m:
+            sub = m.group(1) + sub[m.end():]
+    return title, sub
+
+def _eel_tidy(s, desc=False):
+    """Eel channels only: source-text glitches fixed on the way out.
+    Backtick and curly quotes -> straight ' and " (all fields). Descriptions also: trailing "Source: X" credit dropped,
+    space after a semicolon ("plugged;OCD" -> "plugged; OCD"), no space before a comma or full stop
+    ("bush , but" -> "bush, but"; not ! ? : -- ZEN!TH's French spacing lives outside build_eel anyway)."""
+    if not s:
+        return s
+    s = s.replace("`", "'").replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    if desc:
+        s = re.sub(r"\s*\bSource:\s*[^\n]*$", "", s).rstrip()
+        s = re.sub(r";(?=[A-Za-z])", "; ", s)
+        s = re.sub(r"(?<=\w) +([,.])(?=\s|$)", r"\1", s)
+    return s
+
 def _ilc_split(desc):
     """In Living Color: 'Sketches include: "A" (cut from DVD) "B" "C" in "D" Close featuring X performing "S"'
     -> 'Sketches include: A / B / "C" in "D" / Close featuring X performing "S."'
@@ -775,7 +831,9 @@ def _ilc_split(desc):
         return desc
     body = re.sub(r"\s*\((?:[^()]*?(?:repeat|cut from|dvd)[^()]*)\)", "", m.group(1), flags=re.I).strip()
     if " / " in body:
-        items = [x.strip() for x in body.split(" / ")]
+        # source lists can carry empty slots ("/ Velma II / / / Cephus ...") -> drop lone slashes
+        items = [x.strip().strip("/").strip() for x in body.split(" / ")]
+        items = [x for x in items if x]
     elif '"' in body:
         items, cur = [], ""
         for tok in re.split(r'("[^"]*")', body):
@@ -1726,19 +1784,19 @@ DUCKTALES = {  # DuckTales (1987), IMDb list keyed on the feed's (season, episod
 }
 
 CHARLIE_BROWN_SNOOPY = {  # The Charlie Brown and Snoopy Show (1983), IMDb, keyed on the feed's (season, episode)
-    (1, 1): ("Snoopy's Cat Fight", "Charlie Brown can't pitch, Sally's struggles in school, Charlie Brown and Peppermint Patty share a desk, Lucy finds new ways to annoy Schroder. Lastly Snoopy, Linus, and Woodstock fight the cat next door for Linus' blanket."),
+    (1, 1): ("Snoopy's Cat Fight", "Charlie Brown can't pitch, Sally's struggles in school, Charlie Brown and Peppermint Patty share a desk, Lucy finds new ways to annoy Schroeder. Lastly Snoopy, Linus, and Woodstock fight the cat next door for Linus' blanket."),
     (1, 2): ('Snoopy: Team Manager', "Lucy's garden, Re-Run's life, Linus loses his blanket, and Snoopy manages the baseball team."),
-    (1, 3): ('Linus and Lucy', "Sally gets Snoopy's help with a school assignment, the gang plays football and plays in the snow, Lucy fawns over Schroder, Charlie has a kite flying fiasco, and the various ways Lucy tortures Linus."),
+    (1, 3): ('Linus and Lucy', "Sally gets Snoopy's help with a school assignment, the gang plays football and plays in the snow, Lucy fawns over Schroeder, Charlie has a kite flying fiasco, and the various ways Lucy tortures Linus."),
     (1, 4): ('Lucy vs. the World', "Lucy has to put up with a lot; but she can also dish it out with the best of them whether it's playing baseball, or putting up with her brother. Other stories include Peppermint Patty staying at Charlie Brown's house and Snoopy is nominated for an award."),
     (1, 5): ("Linus' Security Blanket", 'Episode shorts include "Snoopy & Woodstock," "Sally," "Piano," "Baseball," "Sunset," "Football," "Security Blanket," "Kite," "Woodstock," and "Clinging Snoopy."'),
     (1, 6): ("Snoopy: Man's Best Friend", 'Snoopy is a complex dog. Various stories include his amorous side, his playful side, his role as a protector, a watchdog, and even a rescue dog.'),
     (1, 7): ('Snoopy the Psychiatrist', "Lucy picks on Charlie Brown driving him to seek help from Snoopy. Charlie Brown and Linus try to fly a kite. Peppermint Patty and Snoopy go to a dance. Thiebault borrows Charlie Brown's baseball mitt and then insults Peppermint Patty and Marcie."),
     (1, 8): ("You Can't Win, Charlie Brown", 'Short stories include Charlie Brown and Snoopy discussing puppy training, Rerun contributing to the baseball team, Lucy and Linus playing in the snow, and Peppermint Patty and Marcie in school among many others.'),
     (1, 9): ('The Lost Ballpark', "Charlie Brown walks funny, Marcie finds her mean streak after a boy develops a crush on her, Linus and Snoopy go truffle hunting, and Charlie Brown's team suffers setback after setback."),
-    (1, 10): ("Snoopy's Football Career", "Peppermint Patty is accused of stealing her teacher's gold stars and she enlists Snoopy's help in order to clear her name. Linus claims someone stole his blanket; the search leads to a likely culprit. Schroder's piano playing elicits many varied reactions. The gang tries to teach each other how to play football leading to hilarious moments."),
+    (1, 10): ("Snoopy's Football Career", "Peppermint Patty is accused of stealing her teacher's gold stars and she enlists Snoopy's help in order to clear her name. Linus claims someone stole his blanket; the search leads to a likely culprit. Schroeder's piano playing elicits many varied reactions. The gang tries to teach each other how to play football leading to hilarious moments."),
     (1, 11): ('Chaos in the Classroom', "Sally's interesting theories about schooling and her trouble with a kid whose ruler she borrowed. The kids play football leading to Lucy pulling the football away from Charlie Brown. Marcie and Peppermint Patty become school crossing guards. Linus' blanket has a mind of its own and begins to annoy Lucy. Charlie Brown's team goes through the predictable struggles."),
     (1, 12): ("It's That Team Spirit, Charlie Brown", "Snoopy uses various techniques to get a hold of Linus' blanket including acting like a vulture. Peppermint Patty continues to struggle in school to the point where she threatens to drop out and hang out with Snoopy all day. Re-Run goes for a ride on his mother's bicycle. Charlie Brown tries to coach up his baseball team."),
-    (1, 13): ('Lucy Loves Schroeder', "Charlie Brown tangles with the Kite-Eating Tree. Snoopy eats Sally's homework. The gang goes to summer camp where Peppermint Patty confronts the little red-haired girl. Lucy fawns over Schroder unsuccessfully. Something that goes bump in the night scares Snoopy, so he seeks help from Lucy."),
+    (1, 13): ('Lucy Loves Schroeder', "Charlie Brown tangles with the Kite-Eating Tree. Snoopy eats Sally's homework. The gang goes to summer camp where Peppermint Patty confronts the little red-haired girl. Lucy fawns over Schroeder unsuccessfully. Something that goes bump in the night scares Snoopy, so he seeks help from Lucy."),
     (2, 1): ('Snoopy and the Giant', "Snoopy breaks his foot and must wear a cast, which proves complicated when he has to play for Peppermint Patty's baseball team. Meanwhile, Woodstock grows a beanstalk to the sky, where he and Snoopy meet a cookie-hoarding giant. Finally, the youngest of the Van Pelts has to deal with various problems."),
     (2, 2): ("Snoopy's Brother Spike", "Peppermint Patty asks Charlie Brown for help with her team. Linus waits up for the Great Pumpkin while Charlie Brown and Peppermint Patty go bowling. Snoopy's older brother Spike vists."),
     (2, 3): ("Snoopy's Robot", "Snoopy drives the gang to a computer camp. Once they explore the world of computers and Snoopy plays with a robot. Linus starts a clinic for kids that have security blankets. Snoopy goes to visit Spike in the desert taking Linus' blanket with him. Charlie Brown and Peppermint Patty go on a date. Later Marcie and Peppermint Patty both develop a crush on Charlie Brown."),
@@ -4476,6 +4534,7 @@ def build_eel(tv, root, cache):
             title, sub = _display(title, sub, season, ep)
             np = ET.Element("programme", {k: prog.get(k) for k in prog.keys()})
             np.set("channel", local_id)
+            title, sub = _eel_names(_eel_tidy(title), _eel_tidy(sub))
             ET.SubElement(np, "title", {"lang": "en"}).text = title
             if sub: ET.SubElement(np, "sub-title", {"lang": "en"}).text = sub
             _kith = _kith_desc(season, ep) if title == "The Kids in the Hall" and season is not None else None
@@ -4494,6 +4553,7 @@ def build_eel(tv, root, cache):
                         desc = "Sketches: " + desc
                 elif title == "In Living Color":
                     desc = _ilc_split(desc)
+                desc = _eel_tidy(desc, desc=True)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
             if season is not None:
@@ -5894,6 +5954,8 @@ def _end_punct(t):
     if not t or re.search(r"[.!?…:;\"'”’)\]]$", t):
         return t
     last = t.rfind("\n")
+    if re.match(r"(?i)(?:guest appearances?|theme song performers?):", t[last + 1:]):
+        return t                                               # credit line (Squidbillies), not a sentence
     para = t[last + 1:]
     m = list(re.finditer(r"[.!?…][\"'”’)]*\s+(?=[A-Z])", para))
     cut_word = _looks_cut(t)                                   # every source stopped mid-sentence
