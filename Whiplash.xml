@@ -40,32 +40,6 @@
     <display-name>Toon Diggity</display-name>
     <icon src="https://i.imgur.com/GhzJMF9.png" />
   </channel>
-  <programme start="20261219201500 -0500" stop="20261219204500 -0500" channel="whiplash">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Pilot</sub-title>
-    <desc lang="en">After leaving her long-time boyfriend, Jess moves into an apartment with three men, and tries to re-enter the dating world.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261219204500 -0500" stop="20261219211500 -0500" channel="whiplash">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Kryptonite</sub-title>
-    <desc lang="en">Nick and Schmidt convince Jess to get her stuff out of her ex-boyfriend's apartment. Jess meets new roommate Winston, who has returned from playing basketball abroad.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
   <programme start="20261219211500 -0500" stop="20261219220000 -0500" channel="whiplash">
     <title lang="en">House</title>
     <sub-title lang="en">Maternity</sub-title>
@@ -633,48 +607,6 @@
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <rating>
       <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261219195500 -0500" stop="20261219202000 -0500" channel="whiplash2">
-    <title lang="en">Impractical Jokers</title>
-    <sub-title lang="en">Junk in the Trunk</sub-title>
-    <desc lang="en">The guys try to reach out and touch people at the mall with anything but their hands; the guys must quit their jobs in front of a crowd.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E16</episode-num>
-    <episode-num system="xmltv_ns">2.15.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261219202000 -0500" stop="20261219204500 -0500" channel="whiplash2">
-    <title lang="en">Impractical Jokers</title>
-    <sub-title lang="en">The Good, the Bad, and the Uncomfortable</sub-title>
-    <desc lang="en">The guys discuss ticks, tricks, and antics; the best bloopers.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E17</episode-num>
-    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261219204500 -0500" stop="20261219211000 -0500" channel="whiplash2">
-    <title lang="en">Impractical Jokers</title>
-    <sub-title lang="en">Baggage Shame</sub-title>
-    <desc lang="en">The guy's share secrets with shoppers; the guy's get creative in an art store; the big loser heads to the airport with a travel itinerary that would make anyone nauseous.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E18</episode-num>
-    <episode-num system="xmltv_ns">2.17.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
@@ -1397,21 +1329,6 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261219200000 -0500" stop="20261219205000 -0500" channel="whiplashatlas">
-    <title lang="en">24 Hours in A&amp;E</title>
-    <sub-title lang="en">Luck of the Draw</sub-title>
-    <desc lang="en">Alyce, who is 89, is brought to King's after falling near her home. Sean, who is 23, is rushed in after having a seizure that lasted most of the night.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S05 E03</episode-num>
-    <episode-num system="xmltv_ns">4.2.0/1</episode-num>
-    <rating>
-      <value>NR</value>
-    </rating>
-    <previously-shown />
-  </programme>
   <programme start="20261219205000 -0500" stop="20261219214000 -0500" channel="whiplashatlas">
     <title lang="en">24 Hours in A&amp;E</title>
     <sub-title lang="en">Wake Up Call</sub-title>
@@ -1971,38 +1888,6 @@ Feedback includes criticism of a badly positioned tea tray, a hot chocolate stor
   <programme start="20261221000000 +0000" stop="20261221041000 +0000" channel="whiplashwindowtv">
     <title lang="en">Programmes Start at 5 PM GMT</title>
     <desc lang="en">Window TV will return at 5pm GMT.</desc>
-    <previously-shown />
-  </programme>
-  <programme start="20261219201135 -0500" stop="20261219203352 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">A Bill Full of Dollars</sub-title>
-    <desc lang="en">Peggy, Minh and Dale play the stock market together, however they lose money in their initial investment. To improve their odds they decide to study the consumer habits of an "average man" and Bill becomes the subject of their study. Meanwhile, after Peggy buys the family a new flat screen TV, Hank and Bobby have difficulty figuring out all the advanced features.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S13 E06</episode-num>
-    <episode-num system="xmltv_ns">12.5.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261219203352 -0500" stop="20261219205844 -0500" channel="whiplashbiwi">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">Graveyard Shift / Krusty Love</sub-title>
-    <desc lang="en">While working the graveyard shift, Squidward tells SpongeBob a scary tale. / Mrs. Puff pays a visit to the Krusty Krab and Mr. Krabs is instantly smitten with her.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <episode-num system="onscreen">S03 E23</episode-num>
-    <episode-num system="xmltv_ns">2.22.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
     <previously-shown />
   </programme>
   <programme start="20261219205844 -0500" stop="20261219212136 -0500" channel="whiplashbiwi">
@@ -2897,10 +2782,6 @@ Feedback includes criticism of a badly positioned tea tray, a hot chocolate stor
   <programme start="20261219000000 +0100" stop="20261220000000 +0100" channel="whiplashzenith">
     <title>La télé qui ne fait pas télé (mais un peu quand même avec ces rediffs)</title>
   </programme>
-  <programme start="20261219193000 -0500" stop="20261219203000 -0500" channel="eel-channel">
-    <title lang="en">Classic Wrestling</title>
-    <desc lang="en">Old-school grappling, larger-than-life legends and matches from wrestling's golden era when every week felt like a pay-per-view.</desc>
-  </programme>
   <programme start="20261219203000 -0500" stop="20261219215500 -0500" channel="eel-channel">
     <title lang="en">Coonskin (1975)</title>
     <desc lang="en">A multi-layered satire of race relations in America. Live-action sequences of a prison break bracket the animated tale of Brother Rabbit, Brother Bear, and Preacher Fox, who rise to the top of the crime ranks in Harlem by going up against a con-man, a racist cop, and the Mafia.</desc>
@@ -3671,13 +3552,6 @@ Pull up a folding chair.</desc>
     <desc lang="en">After being arrested for arson the gang is sentenced to do community service. Frank makes an effort to connect more with Dennis. Meanwhile, Charlie is also ordered to attend AA where he makes a startling discovery that might be beneficial in his ongoing quest to hook up with the Waitress.</desc>
     <episode-num system="onscreen">S02 E06</episode-num>
     <episode-num system="xmltv_ns">1.5.</episode-num>
-  </programme>
-  <programme start="20261219201000 -0500" stop="20261219203500 -0500" channel="fizz">
-    <title lang="en">Goosebumps</title>
-    <sub-title lang="en">A Shocker on Shock Street</sub-title>
-    <desc lang="en">Erin and Marty, both huge fans of the Shocker Street horror movies, become the first kids to ride the new Shocker Studio's tour ride.</desc>
-    <episode-num system="onscreen">S03 E01</episode-num>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
   </programme>
   <programme start="20261219203500 -0500" stop="20261219222000 -0500" channel="fizz">
     <title lang="en">The Polar Express (2004)</title>
@@ -4452,27 +4326,6 @@ Pull up a folding chair.</desc>
     <desc lang="en">In order to score tickets to Dirt Bike Mike's Demo-Cross, Kick must spend time with Cousin Kyle. But there's one problem: one of Kick's ideas backfires on him when Kyle pretends that Kick doesn't exist.</desc>
     <episode-num system="onscreen">S02 E19</episode-num>
     <episode-num system="xmltv_ns">1.18.</episode-num>
-  </programme>
-  <programme start="20261219195500 -0500" stop="20261219202000 -0500" channel="toon-diggity">
-    <title lang="en">Lupin the Third: Part II</title>
-    <sub-title lang="en">The Return of Lupin the 3rd</sub-title>
-    <desc lang="en">After a long time, invitations come from Lupin III, and Jigen Daisuke, Ishikawa Goemon, and Mine Fujiko are reunited aboard the luxury liner Sirloin. But when Lupin appears afterward, he tells them that he was himself invited by Fujiko. Why have they received false invitations? Trapped aboard the ship together with their eternal rival, Inspector Zenigata, the moment of confrontation with their bitter rival Mister X (the commissioner of Scorpion) is fast approaching!</desc>
-    <episode-num system="onscreen">S01 E24</episode-num>
-    <episode-num system="xmltv_ns">0.23.</episode-num>
-  </programme>
-  <programme start="20261219202000 -0500" stop="20261219204500 -0500" channel="toon-diggity">
-    <title lang="en">Tenchi Universe - Space Adventure</title>
-    <sub-title lang="en">No Need for Ryoko!</sub-title>
-    <desc lang="en">Motivated to rescue Ayeka and stop Kagato, the group initiates an assault on the Jurai Palace. Ryoko takes the lead in a diversionary plan against Jurai forces.</desc>
-    <episode-num system="onscreen">S01 E24</episode-num>
-    <episode-num system="xmltv_ns">0.23.</episode-num>
-  </programme>
-  <programme start="20261219204500 -0500" stop="20261219211000 -0500" channel="toon-diggity">
-    <title lang="en">Hajime no Ippo</title>
-    <sub-title lang="en">Iron Fist</sub-title>
-    <desc lang="en">Nekota loses his match with the American, Kamogawa then says he'll fight the American and trains for the match. When the match starts Kamogawa keeps getting knocked down and getting back up.</desc>
-    <episode-num system="onscreen">S01 E24</episode-num>
-    <episode-num system="xmltv_ns">0.23.</episode-num>
   </programme>
   <programme start="20261219211000 -0500" stop="20261219213500 -0500" channel="toon-diggity">
     <title lang="en">Dragon Ball Z - Cell Games Saga</title>
