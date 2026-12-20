@@ -4,20 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261128193000 -0500" stop="20261128200000 -0500" channel="Placid">
-    <title lang="en">Zom 100: Bucket List of the Dead</title>
-    <sub-title lang="en">Hero of the Dead</sub-title>
-    <desc lang="en">Remembering his childhood dream, Akira goes into the aquarium to grab a certain item, only to run into a group of survivors running for their lives.</desc>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <new />
-  </programme>
-  <programme start="20261128200000 -0500" stop="20261128203000 -0500" channel="Placid">
-    <title lang="en">Bleach</title>
-    <sub-title lang="en">The Shinigami whom Ganju Met</sub-title>
-    <desc lang="en">While 11th Division Lieutenant Yachiru Kusajishi reminisces about her history with her captain, Kenpachi Zaraki, Ganju Shiba and 4th Division 7th Seat Hanatarō Yamada reach Rukia Kuchiki's cell in Senzaikyū.</desc>
-    <episode-num system="xmltv_ns">0.39.</episode-num>
-    <new />
-  </programme>
   <programme start="20261128203000 -0500" stop="20261128210000 -0500" channel="Placid">
     <title lang="en">Soul Eater</title>
     <sub-title lang="en">Drying Happiness! Whose Tears Sparkle in the Moonlight?</sub-title>
@@ -668,7 +654,7 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20270103000000 +0000" stop="20270103001544 +0000" channel="Placid">
+  <programme start="20270103000000 +0000" stop="20270103011546 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
