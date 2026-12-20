@@ -211,6 +211,9 @@ _LATE_NIGHT_MIX_DESC = ("Your hand-picked midnight refill of Walt Disney Cartoon
                         "Tom and Jerry, Woody Woodpecker, Droopy, and animated shorts from Hubley Studio, NFB Canada and "
                         "Zagreb Film, with pop and rock music videos fizzing away while the "
                         "rest of the world sleeps.")
+_FIZZ_BEFORE_MIDNIGHT_DESC = ("The last sugar rush of the evening: Looney Tunes, Tom and Jerry, Woody Woodpecker "
+                              "and Droopy share the glass with Hubley Studio, NFB Canada and Zagreb Film shorts, "
+                              "topped off with pop and rock videos.\n\nShort, sharp and fizzing.")   # our own blurb
 _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden age."
 # Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
 DESC_TYPOS = {
@@ -234,6 +237,7 @@ DESC_TYPOS = {
     '"Inside the Actors Studio, leading': '"Inside the Actors Studio," leading',     # The Ricky Gervais Show S01 E12
     "stinking out an entire village. Jack slays": "stinking out an entire village, Jack slays",   # Samurai Jack XXI
     "to cure to source of": "to cure the source of",                                 # Samurai Jack XXI
+    "unsuspecting Britiain": "unsuspecting Britain",                                 # Trigger Happy TV (show text)
 }
 
 FIXED_DESC = {
@@ -292,6 +296,7 @@ FIXED_DESC = {
                           "golden era when every week felt like a pay-per-view.",   # Eel Channel block
     "Late Night Mix":     _LATE_NIGHT_MIX_DESC,
     "Evening Mix":        _FIZZ_MIX_DESC,
+    "Fizz Before Midnight": _FIZZ_BEFORE_MIDNIGHT_DESC,   # Fizz's "Evening Mix", renamed Dec 2026
     "Toon Disney Shorts": _TOON_DISNEY_DESC,   # parked: old feed title for the block
     "Disney Cartoons":    _TOON_DISNEY_DESC,   # feed renamed "Toon Disney Cartoons/Shorts" -> "Disney Cartoons"
     "You're on Nickelodeon, Charlie Brown":
@@ -340,8 +345,8 @@ FIXED_DESC = {
         "Cartunes and Fleischer classics, mixed with international gems from the NFB/ONF, "
         "Zagreb Film and beyond.",
     "Fizz Vidz":
-        "Three decades of rock and pop on tap, with music videos from the 80s to the 00s, "
-        "fizzing you through the small hours.",
+        "Three decades of rock and pop on tap: music videos from the 80s to the 00s, "
+        "poured nonstop through the small hours.",
     # ── Toon Diggity (Cartoon Shuffle) shorts blocks ──
     "Secret Stash":                           # feed title kept (~5:20-6 AM ET)
         "The dark corner of the animation shelf. Magnus Carlsson's Robin, Joe Cartoon's "
@@ -603,6 +608,9 @@ AD02_SYNOPSES = {
 EPISODE_PINS = {
     ("Digimon Adventure 02", 1, 2): ("The Digiteam Complete", AD02_SYNOPSES[2]),   # TMDB name, IMDb synopsis
     ("Digimon Adventure 02", 1, 3): ("A New Digitude", AD02_SYNOPSES[3]),          # TMDB came back empty
+    ("Funky Cops", 1, 17): ("Christmas Blues",                                      # Taqi's pick, lightly edited
+        "Just days before Christmas, the police suspect the Italian Mafia of planning something sinister. "
+        "Meanwhile, Dick is suffering from insomnia, and every pharmacy in Frisco has been robbed."),
     ("Sealab 2021", 1, 12): ("Stimutacs",                                           # Wikipedia; lookups empty
         'Sparks starts pushing a new, "mostly kelp" energy pill that proves to be highly addictive.'),
 }
@@ -778,6 +786,29 @@ def _sketch_split(desc):
         return re.sub(r"[.:;,\s]+$", "", intro) + ": " + " / ".join(parts)
     return " / ".join(([intro] if intro else []) + parts)
 
+def _cp_split(desc):
+    """Cartoon Planet: "Opening: X / Skit / Skit." -- no "Skit N:" labels, no theme bumpers."""
+    out = []
+    for line in re.split(r"\s*\n\s*", desc.strip()):
+        x = re.sub(r"(?i)^skit\s*\d+\s*:\s*", "", line).strip().rstrip(".").strip()
+        if not x or re.search(r"(?i)\btheme(?::\s*opening)?$", x):
+            continue                                       # "Poet's Corner Theme", "Closing Theme", ...
+        x = re.sub(r":(?=[A-Za-z])", ": ", x)              # "Poet's Corner:Longfellow"
+        x = re.sub(r"#\s+(\d)", r"#\1", x)                # "Comedy Gold # 1"
+        x = re.sub(r"^Mail Bag Day\s+(?!:)", "Mail Bag Day: ", x)   # "Mail Bag Day Bottoms Up"
+        x = x.replace("Had A Little Curl", "Had a Little Curl")
+        out.append(x)
+    return " / ".join(out) + "." if out else desc
+
+def _state_split(desc):
+    """The State: 'Features the sketches: "A", "B", and "C".' -> "Featured sketches: A / B / C." """
+    m = re.match(r'(?is)^\s*feature[sd]? (?:the )?sketches\s*:\s*(.+?)\.?\s*$', desc)
+    if not m:
+        return desc
+    items = [x.strip().strip('"“”').strip() for x in re.split(r'["”]\s*,\s*(?:and\s+)?["“]|["”]\s+and\s+["“]', m.group(1))]
+    items = [x for x in items if x]
+    return "Featured sketches: " + " / ".join(items) + "." if items else desc
+
 FINAL_TITLES = {   # Eel channels: show-name fixes applied on the way out (lookups keep the feed name)
     "Pee-Wee's Playhouse": "Pee-wee's Playhouse",
 }
@@ -794,7 +825,8 @@ SUB_FIXES = {      # Eel channels: episode-name fixes, (show, old) -> new; show 
     ("KaBlam!", "Won't Stick To Most Dental Work"): "Won't Stick to Most Dental Work",
     ("Darkwing Duck", "Cleanliness is Next to Badliness"): "Cleanliness Is Next to Badliness",
     ("Goosebumps", "My Best Friend is Invisible"): "My Best Friend Is Invisible",
-    ("*", "The Trap is Sprung"): "The Trap Is Sprung",          # Dragon Ball (1986), saga in the title varies
+    ("*", "The Trap is Sprung"): "The Trap Is Sprung",
+    ("Megas XLR", "Dude, Where's My Head"): "Dude, Where's My Head?",          # Dragon Ball (1986), saga in the title varies
 }
 
 def _eel_names(title, sub):
@@ -971,6 +1003,8 @@ def _eel_segment_rename(title, start, channel=None):
     # Fizz's nightly classic-shorts block is titled just "Cartoons" in the feed.
     if channel == "fizz" and title == "Cartoons":
         return "Fizz Cartoons"
+    if channel == "fizz" and title == "Evening Mix":                # Dec 2026: Fizz-only rename (blurb in FIXED_DESC)
+        return "Fizz Before Midnight"
     # Nov 2026 grid: Eel's video blocks got their own feed titles.
     if title == "Morning Videos":
         return "The Desk Jockey"
@@ -1006,7 +1040,64 @@ DROP_YEAR = {"Batman: The Animated Series"}
 # season). Remap that season per show: {show: {feed_season: real_season}}.
 SEASON_REMAP = {
     "Tenchi Universe": {2: 1},
+    "Tenchi in Tokyo": {3: 1},        # feed "T3NN Tenchi in Tokyo" = franchise series 3, episode NN
 }
+
+# ── Tenchi in Tokyo: Wikipedia names, IMDb synopses; one season, S01 E01-E26 ─────
+TENCHI_TOKYO = [
+    ('Separation Anxiety',
+     'Tenchi leaves for Tokyo to complete his training as a priest, and the girls are none too happy about his departure! Luckily, Washu has access to an inter-dimensional tunnel that will help keep tabs on the special boy!'),
+    ("Four's a Crowd",
+     "All the girls want to control the inter-dimensional tunnel, so they can have unlimited access to Tenchi! But back in Tokyo, he's got his hands full with a pretty girl from school — and a mysterious goddess of love!"),
+    ('Long Distance Lunacy',
+     'When Tenchi locks the ladies out of the inter-dimensional tunnel, Washu uses some high tech gadgetry to keep tabs on their lover boy. See what happens when the signals get crossed!'),
+    ('The Eternal Pledge',
+     "Tenchi's day of sight-seeing with a pretty girl threatens to turn into a walk down the aisle when he and Sakuya wander into the House of the Eternal Pledge!"),
+    ('Money! Money! Money!',
+     'Money troubles force the girls to take jobs in Tokyo, but when they notice Tenchi hanging with Sakuya, paying the bills takes a back seat to spying on their man!'),
+    ('Play Date',
+     'When the rest of the girls try to steal her hard-earned money, Sasami runs to Tenchi for comfort, but their day of shopping in Tokyo turns ugly after Yugi gets involved!'),
+    ('The Day We Met',
+     'While Tenchi travels back to his hometown, a series of flashbacks reveal the unbelievable story behind how he met — and became close friends with — his special lady friends!'),
+    ('Tenchi Anniversary',
+     'The backstory of Tenchi and his gal pals wraps up with a tall tale involving battles, fragments of a crystal necklace, and a demonic monkey!'),
+    ('The Guardians of Old',
+     'A field trip threatens to turn deadly when Tenchi and the girls fall through a hole and discover an ancient tomb that once contained a feisty demon!'),
+    ("Ryoko's Big Date",
+     'Tenchi has his hands full when Ryoko crashes his date with Sakuya! Yugi and Sakuya are also watching, meaning hijinks are sure to ensue!'),
+    ('Moon Mission',
+     "A fight over a cookie leads to a broken statue, and Ryo-Ohki is left to take the blame! When no one believes she's innocent, the poor cabbit wanders off only to end up on the moon!"),
+    ('Stupid Cupid',
+     "Tenchi's father heads for Tokyo after the Masaki household rejects his cooking! Once there, he meets up with Sakuya and tries to fan the flames of young love!"),
+    ('The Eye of the Destroyer',
+     "The thrilling first half of the series draws to a close as Tenchi's bond with the girls is placed in jeopardy by Yugi's meddlesome ways!"),
+    ('Tokyo or Bust!',
+     'Ayeka and Sasami catch a ride with a leather-clad biker chick as they attempt to hitchhike to Tokyo!'),
+    ('Love Match',
+     'The girls frantically tear the house apart in search of bus fare after they discover their inter-dimensional tunnel to Tenchi has been closed!'),
+    ('Carnival!',
+     "The girls blow Mr. Masaki's savings on tickets to Tokyo, where they promptly ruin the school festival! Tenchi's not happy about their behavior, and Ryoko fears she may have lost him for good!"),
+    ('Drifting Away',
+     "Ryoko's pity party is spoiled by an unexpected attacker — and yet another encounter with the space pirate Hotsuma! Will she return to her life of piracy and wage war on the Galaxy Police?"),
+    ('Game Over',
+     'Washu locks herself away in the lab to focus on research, Kiyone and Mihoshi throw themselves into their work, and Ryoko wastes no time readjusting to a life of piracy!'),
+    ('The Lonely Princess',
+     'Ayeka is freaking out over the potential breakup of the family, but no one else seems to care. With her options dwindling, she finally places a call to Tenchi in Tokyo!'),
+    ('Old Friends',
+     'Mihoshi and Kiyone are sent undercover to bust Ryoko and her fellow space pirates. Unfortunately for them, Ryoko sees right through their disguises!'),
+    ('Real Friends?',
+     "Washu finally emerges from her laboratory with horrifying news! Yugi is somehow connected to the darkest period in Jurai's history!"),
+    ("Sakuya's Secret",
+     'Sasami is shocked to learn the truth about her friend Yugi. To protect the household, Ayeka orders Azaka and Kamidake to increase security!'),
+    ('Here, There, and Everywhere',
+     "Ryoko grows tired of the life of a space pirate, and she's surprised to discover how much she misses Earth. Meanwhile, Washu uses a spy probe to learn the truth about Tenchi's girlfriend."),
+    ("Yugi's Shadow",
+     "Yugi's evil plans near completion, and Washu and Katsuhito rush to Tokyo to warn Tenchi of the impending danger!"),
+    ('The End of Time',
+     'Yugi begins her assault on Earth, Sasami is kidnapped, and Tenchi vows to fulfill his duty as the ultimate defender of the planet!'),
+    ('Payback',
+     "As the final showdown approaches, Tenchi knows he alone must face Yugi, but first he must collect the gem fragments to create a weapon he'll need to achieve victory!"),
+]
 
 # ── Tenchi Universe (Wikipedia list of episodes) ─────────────────────────────
 # The feed codes it "T2NN Tenchi Universe" (franchise series 2, episode NN = absolute 1-26).
@@ -1800,10 +1891,14 @@ CHARLIE_BROWN_SNOOPY = {  # The Charlie Brown and Snoopy Show (1983), IMDb, keye
     (1, 12): ("It's That Team Spirit, Charlie Brown", "Snoopy uses various techniques to get a hold of Linus' blanket including acting like a vulture. Peppermint Patty continues to struggle in school to the point where she threatens to drop out and hang out with Snoopy all day. Re-Run goes for a ride on his mother's bicycle. Charlie Brown tries to coach up his baseball team."),
     (1, 13): ('Lucy Loves Schroeder', "Charlie Brown tangles with the Kite-Eating Tree. Snoopy eats Sally's homework. The gang goes to summer camp where Peppermint Patty confronts the little red-haired girl. Lucy fawns over Schroeder unsuccessfully. Something that goes bump in the night scares Snoopy, so he seeks help from Lucy."),
     (2, 1): ('Snoopy and the Giant', "Snoopy breaks his foot and must wear a cast, which proves complicated when he has to play for Peppermint Patty's baseball team. Meanwhile, Woodstock grows a beanstalk to the sky, where he and Snoopy meet a cookie-hoarding giant. Finally, the youngest of the Van Pelts has to deal with various problems."),
-    (2, 2): ("Snoopy's Brother Spike", "Peppermint Patty asks Charlie Brown for help with her team. Linus waits up for the Great Pumpkin while Charlie Brown and Peppermint Patty go bowling. Snoopy's older brother Spike vists."),
+    (2, 2): ("Snoopy's Brother Spike", "Peppermint Patty asks Charlie Brown for help with her team. Linus waits up for the Great Pumpkin while Charlie Brown and Peppermint Patty go bowling. Snoopy's older brother Spike visits."),
     (2, 3): ("Snoopy's Robot", "Snoopy drives the gang to a computer camp. Once they explore the world of computers and Snoopy plays with a robot. Linus starts a clinic for kids that have security blankets. Snoopy goes to visit Spike in the desert taking Linus' blanket with him. Charlie Brown and Peppermint Patty go on a date. Later Marcie and Peppermint Patty both develop a crush on Charlie Brown."),
-    (2, 4): ("Peppermint Patty's School Days", "Peppermint Patty's struggles in school are chronicled. Snoopy develops a cool trick after his antics begin to wear on the kids' nerves. Schroeder doesn't know how to get to piano camp. The gang flys him there on Snoopy's doghouse."),
+    (2, 4): ("Peppermint Patty's School Days", "Peppermint Patty's struggles in school are chronicled. Snoopy develops a cool trick after his antics begin to wear on the kids' nerves. Schroeder doesn't know how to get to piano camp. The gang flies him there on Snoopy's doghouse."),
     (2, 5): ("Sally's Sweet Babboo", "Charlie Brown reflects on his most memorable Christmas while Sally and Lucy prepare for Valentine's Day and Peppermint Patty writes an award-winning essay on Snoopy."),
+}
+# Feed S/E labels that point at the wrong file: (show, feed season, feed ep) -> real (season, ep)
+FEED_SE_FIX = {
+    ("The Charlie Brown and Snoopy Show", 2, 6): (2, 2),   # S2 has 5 eps; "2x06" aired "The Pelicans" (Dec 20 check)
 }
 BEYBLADE = {  # Beyblade (2001) TMDB: S1 = Beyblade, S2 = V-Force, S3 = G-Revolution; feed '1x48' / '2x01'
     (1, 1): ('The Blade Raider', 'Tyson is caught up in the sport of Beyblading, but can he balance Beyblading and martial arts?'),
@@ -4262,11 +4357,27 @@ def build_eel(tv, root, cache):
             if _jm:                              # joint slot "Dragon Ball Z 140-141" (absolute numbers)
                 title, sub, season = _jm.group(1).title().replace("Z", "Z"), None, 1
                 ep, ep_end = int(_jm.group(2)), int(_jm.group(3))
+            if season is not None and (title, season, ep) in FEED_SE_FIX:
+                season, ep = FEED_SE_FIX[(title, season, ep)]                 # Charlie Brown "2x06" -> S02 E02
+            if title == "Megas XLR" and season in (None, 1) and ep and 14 <= ep <= 26 and not ep_end:
+                season, ep = 2, ep - 13                  # feed numbers 1-26 straight through; S2 = 14-26
             pinned = False                       # title/sub/S-E/desc fully set from a built-in list
+            _skip_guide = False                  # pinned AND the fizz_guide entry must not override it
             _jse = None                          # joint-slot S/E list from a built-in list
             if title == "Tenchi Universe" and ep and 1 <= ep <= len(TENCHI_UNIVERSE):
                 _arc, season, ep, sub, _syn = TENCHI_UNIVERSE[ep - 1]
                 title, ep_end, pinned = f"Tenchi Universe - {_arc}", None, True
+            elif title == "Tenchi in Tokyo" and ep and season in (None, 1) and 1 <= ep <= len(TENCHI_TOKYO):
+                sub, _syn = TENCHI_TOKYO[ep - 1]
+                season, ep_end, pinned = 1, None, True
+            elif title == "Beavis and Butt-Head" and sub and re.match(r"(?i)a very special christmas\b", sub):
+                sub = "A Very Special Christmas with Beavis and Butt-Head"      # 1993 special, TMDB/Wikipedia S03 E26
+                season, ep, ep_end, pinned, _skip_guide = 3, 26, None, True, True   # guide has IMDb's S03 E29
+                _syn = "Beavis and Butt-Head watch the Yule Log on TV and decide that Christmas is cool."
+            elif title == "Trailer Park Boys" and sub and re.match(r"(?i)dear santa claus", sub):
+                season, ep, ep_end, pinned = 4, 9, None, True                    # 2004 Christmas special
+                _syn = ("In this holiday prequel, it's 1997 and Sunnyvale Trailer Park is getting ready "
+                        "for the holiday season.")
             elif title == "Dragon Ball Z" and ep and season in (None, 1) and 1 <= ep <= len(DRAGON_BALL_Z):
                 # absolute 1-291 -> TMDB saga S/E; a joint slot ("140-141") joins names/synopses with " / "
                 _es = [DRAGON_BALL_Z[i - 1] for i in range(ep, (ep_end or ep) + 1) if i <= len(DRAGON_BALL_Z)]
@@ -4458,7 +4569,7 @@ def build_eel(tv, root, cache):
             #   mode "absolute": index by the feed's absolute episode number (Batman).
             #   mode "se":       key by the feed's season.episode (Garfield; feed S/E == guide S/E).
             gentry = None
-            gdef = FIZZ_GUIDE.get(title)
+            gdef = None if _skip_guide else FIZZ_GUIDE.get(title)
             if gdef and ep is not None:
                 mode = gdef.get("mode")
                 if mode == "absolute":
@@ -4555,6 +4666,10 @@ def build_eel(tv, root, cache):
                         desc = "Sketches: " + desc
                 elif title == "In Living Color":
                     desc = _ilc_split(desc)
+                elif title == "Cartoon Planet":
+                    desc = _cp_split(desc)
+                elif title == "The State (1994)":
+                    desc = _state_split(desc)
                 desc = _eel_tidy(desc, desc=True)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
