@@ -40,32 +40,6 @@
     <display-name>Toon Diggity</display-name>
     <icon src="https://i.imgur.com/GhzJMF9.png" />
   </channel>
-  <programme start="20261220190000 -0500" stop="20261220194500 -0500" channel="whiplash">
-    <title lang="en">Gordon Ramsay's 24 Hours to Hell and Back</title>
-    <sub-title lang="en">Bear's Den Pizza</sub-title>
-    <desc lang="en">Gordon revamps Bear's Den Pizza.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261220194500 -0500" stop="20261220201500 -0500" channel="whiplash">
-    <title lang="en">Parks and Recreation</title>
-    <sub-title lang="en">The Banquet</sub-title>
-    <desc lang="en">During a banquet honoring her mother's public service, Leslie tries to convince a local zoning official to support her proposed park project. Meanwhile, Mark and Tom try to meet some ladies.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
   <programme start="20261220201500 -0500" stop="20261220204500 -0500" channel="whiplash">
     <title lang="en">Impractical Jokers</title>
     <sub-title lang="en">Unmotivational Speaker</sub-title>
@@ -690,48 +664,6 @@
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
       <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261220185500 -0500" stop="20261220192000 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Undercover Hacks</sub-title>
-    <desc lang="en">Brooke and Kevin go undercover as they find out which hacks work best for opening a beer bottle. Plus, they discover new hacks for cleaning, throwing a great party, and using a ballpoint pen in ways you'd never imagine.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261220192000 -0500" stop="20261220194500 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Hack the Unexpected</sub-title>
-    <desc lang="en">Brooke and Kevin put their hacking skills to the test as they find out which hacks work best for popping popcorn and polishing silverware. Plus, they'll uncover the best hacks for working out and using dental floss.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261220194500 -0500" stop="20261220201000 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Cookin' Up Some Hacks</sub-title>
-    <desc lang="en">Brooke and Kevin take hacking to the next level as they uncover the best hacks for cooking pizza and cutting cake. Plus, they'll show why bread is a true All-Star, and teach you some hacks that every parent needs to know.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
@@ -1483,20 +1415,6 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261220184000 -0500" stop="20261220193500 -0500" channel="whiplashatlas">
-    <title lang="en">Salvage Hunters</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">Drew Pritchard continues his search for valuable scrap items in Scotland, where he bargains for a Victorian canopy and examines goods in a boxer's back garden. He also hopes to make a profit from a collection of opaline lights.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
   <programme start="20261220193500 -0500" stop="20261220203000 -0500" channel="whiplashatlas">
     <title lang="en">Salvage Hunters</title>
     <sub-title lang="en">Episode 3</sub-title>
@@ -2037,38 +1955,6 @@ Beech House is a 15-bedroom hotel in Reading, owned by businessman Michael Bisse
   </programme>
   <programme start="20261222000000 +0000" stop="20261222041000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261220190924 -0500" stop="20261220193154 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Little Girl in the Big Ten</sub-title>
-    <desc lang="en">Lisa tries to fit in with two college students by lying about her age. She finds that the college atmosphere is perfect for her, but her lie is soon discovered and she is shunned by her fellow elementary school students. Meanwhile, Bart is diagnosed with a weakened immune system after getting bitten by a Chinese mosquito and must live in a plastic, germ-free bubble.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S13 E20</episode-num>
-    <episode-num system="xmltv_ns">12.19.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261220193154 -0500" stop="20261220195456 -0500" channel="whiplashbiwi">
-    <title lang="en">The Marvelous Misadventures of Flapjack</title>
-    <sub-title lang="en">Skooled / Snarked!</sub-title>
-    <desc lang="en">K'nuckles dimwittingly misleads Flapjack into the mouth of Eight-Armed Willy, not knowing his left from his right. This causes Flapjack to believe it is his fault that they could not navigate the map. He and K'nuckles, instructed by Bubbie, go to school in order to receive an a basic education in navigation. However, a more devious plan is being hatched in the schoolhouse that the adventurers are unaware of. / When they assume that Bubbie has been kidnapped by a group of foreign sailors known as the Snarks, Flapjack and K'nuckles sneak aboard their ship to locate her.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <episode-num system="onscreen">S01 E09</episode-num>
-    <episode-num system="xmltv_ns">0.8.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
     <previously-shown />
   </programme>
   <programme start="20261220195456 -0500" stop="20261220201801 -0500" channel="whiplashbiwi">
@@ -2980,10 +2866,6 @@ advances, when she decides that an affair is the answer. Debbie, who is attracte
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261220190000 -0500" stop="20261220200000 -0500" channel="eel-channel">
-    <title lang="en">Classic Wrestling</title>
-    <desc lang="en">Old-school grappling, larger-than-life legends and matches from wrestling's golden era when every week felt like a pay-per-view.</desc>
-  </programme>
   <programme start="20261220200000 -0500" stop="20261220221000 -0500" channel="eel-channel">
     <title lang="en">Dogma (1999)</title>
     <desc lang="en">An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven.</desc>
@@ -3810,27 +3692,6 @@ Pull up a folding chair.</desc>
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
-  <programme start="20261220185500 -0500" stop="20261220192000 -0500" channel="fizz">
-    <title lang="en">Boy Meets World</title>
-    <sub-title lang="en">Band on the Run</sub-title>
-    <desc lang="en">Cory and Shawn lie to impress girls, saying that they are in a band called The Exits, but they are exposed when Mr. Feeny books them to play at the school dance.</desc>
-    <episode-num system="onscreen">S02 E08</episode-num>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-  </programme>
-  <programme start="20261220192000 -0500" stop="20261220194500 -0500" channel="fizz">
-    <title lang="en">Batman: The Animated Series</title>
-    <sub-title lang="en">The Laughing Fish</sub-title>
-    <desc lang="en">The Joker becomes enraged when the Gotham copyright office rejects his demand for a copyright for his grinning Joker fish.</desc>
-    <episode-num system="onscreen">S01 E34</episode-num>
-    <episode-num system="xmltv_ns">0.33.</episode-num>
-  </programme>
-  <programme start="20261220194500 -0500" stop="20261220201000 -0500" channel="fizz">
-    <title lang="en">Batman: The Animated Series</title>
-    <sub-title lang="en">Night of the Ninja</sub-title>
-    <desc lang="en">When a ninja targets Wayne Enterprises, Bruce Wayne must confront an old martial arts rival while protecting his secret identity as Batman.</desc>
-    <episode-num system="onscreen">S01 E35</episode-num>
-    <episode-num system="xmltv_ns">0.34.</episode-num>
-  </programme>
   <programme start="20261220201000 -0500" stop="20261220203500 -0500" channel="fizz">
     <title lang="en">Goosebumps</title>
     <sub-title lang="en">My Best Friend Is Invisible</sub-title>
@@ -4641,21 +4502,6 @@ Meanwhile, Alan and Amy fight about spending too much money.</desc>
     <desc lang="en">Tired of being bullied by Brad, Kick decides to train with a former champion wrestler. But when he learns that his new mentor Papercut Peterson has bullying issues of his own, Kick must prove to his new teacher that every underdog has their day.</desc>
     <episode-num system="onscreen">S01 E17</episode-num>
     <episode-num system="xmltv_ns">0.16.</episode-num>
-  </programme>
-  <programme start="20261220183000 -0500" stop="20261220193000 -0500" channel="toon-diggity">
-    <title lang="en">Streetlight Shorts</title>
-    <desc lang="en">Last call before the night crew clocks in.
-
-An hour of classic cartoon shorts pulled at random: studio greats, forgotten treasures and a few strays that wandered in from faraway places.
-
-No requests.</desc>
-  </programme>
-  <programme start="20261220193000 -0500" stop="20261220195500 -0500" channel="toon-diggity">
-    <title lang="en">Samurai Jack</title>
-    <sub-title lang="en">XXV: Jack and the Spartans</sub-title>
-    <desc lang="en">Jack comes upon a battle where a mere 300 men are fighting a vast, unending army of robots and their evil robotic leader.</desc>
-    <episode-num system="onscreen">S02 E12</episode-num>
-    <episode-num system="xmltv_ns">1.11.</episode-num>
   </programme>
   <programme start="20261220195500 -0500" stop="20261220202000 -0500" channel="toon-diggity">
     <title lang="en">Lupin the Third: Part II</title>
