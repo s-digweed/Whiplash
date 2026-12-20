@@ -4,20 +4,6 @@
     <display-name>Placid</display-name>
     <icon src="https://i.imgur.com/0PCSYdW.png" />
   </channel>
-  <programme start="20261128183000 -0500" stop="20261128190000 -0500" channel="Placid">
-    <title lang="en">Ranma1/2</title>
-    <sub-title lang="en">Here's Ranma</sub-title>
-    <desc lang="en">Tendo Dojo master Soun eagerly awaits the arrival of his old friend Genma Saotome and Genma's son Ranma. Instead, a teen girl and a giant panda show up.</desc>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <new />
-  </programme>
-  <programme start="20261128190000 -0500" stop="20261128193000 -0500" channel="Placid">
-    <title lang="en">JUJUTSU KAISEN</title>
-    <sub-title lang="en">Premature Death</sub-title>
-    <desc lang="en">August 2007. Gojo starts to handle missions on his own, causing Geto to, as well. One day a certain individual appears before Geto. What's the conclusion that led to Gojo becoming the strongest jujutsu sorcerer, and Geto becoming the most evil curse user?</desc>
-    <episode-num system="xmltv_ns">0.28.</episode-num>
-    <new />
-  </programme>
   <programme start="20261128193000 -0500" stop="20261128200000 -0500" channel="Placid">
     <title lang="en">Zom 100: Bucket List of the Dead</title>
     <sub-title lang="en">Hero of the Dead</sub-title>
@@ -676,7 +662,13 @@ Placid is live every Saturday at 5:00 PM EST.</desc>
 
 Placid is live every Saturday at 5:00 PM EST.</desc>
   </programme>
-  <programme start="20270102120000 +0000" stop="20270102231542 +0000" channel="Placid">
+  <programme start="20270102120000 +0000" stop="20270103000000 +0000" channel="Placid">
+    <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
+    <desc lang="en">Only the best in anime(tion).
+
+Placid is live every Saturday at 5:00 PM EST.</desc>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103001544 +0000" channel="Placid">
     <title lang="en">PLACID IS OFFLINE FOR THE WEEK</title>
     <desc lang="en">Only the best in anime(tion).
 
