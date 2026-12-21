@@ -6429,7 +6429,8 @@ Pull up a folding chair.</desc>
     <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
   <programme start="20261222201000 -0500" stop="20261222205500 -0500" channel="eel-channel">
-    <title lang="en">Kenny vs. Spenny Christmas</title>
+    <title lang="en">Kenny vs. Spenny Christmas (2010)</title>
+    <desc lang="en">With the best of intentions, Spenny is determined to make a feel-good family holiday special but is blindsided by Kenny, who seizes another opportunity to make Spenny's life a living hell.</desc>
   </programme>
   <programme start="20261222205500 -0500" stop="20261222212000 -0500" channel="eel-channel">
     <title lang="en">Beavis and Butt-Head</title>
@@ -6989,7 +6990,7 @@ Pull up a folding chair.</desc>
   <programme start="20261221065000 -0500" stop="20261221071500 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Flight</sub-title>
-    <desc lang="en">Things that fly need air. Even though we walk through it, breathe it, and sneeze it, air seems to be a whole bunch of nothing. But air is there, and it's powerful. Balloons inflate because air presses on the insides and outsides of the balloon. Air pressure in tires supports the weight of bikes, buses, trucks, cars, and planes. But air doesn't need to be inside something to exert pressure. Air that moves around pushes, too. What do birds, planes, kites, Frisbees, and helicopters have in common? They fly because moving air creates lift, or a push up. Airplane wings are shaped to push air down. The momentum of the air going down pushes wings up. Air above the wing gets going faster than the air underneath. Fast-moving air zips along, without pushing as hard side to side or up and down. The slow air pushes up from below harder than the fast air pushes down from above ... and you're airborne! Every flying thing, from the tiniest flying insect to the biggest airplane, us.</desc>
+    <desc lang="en">Things that fly need air. Even though we walk through it, breathe it, and sneeze it, air seems to be a whole bunch of nothing. But air is there, and it's powerful. Balloons inflate because air presses on the insides and outsides of the balloon. Air pressure in tires supports the weight of bikes, buses, trucks, cars, and planes. But air doesn't need to be inside something to exert pressure. Air that moves around pushes, too. What do birds, planes, kites, Frisbees, and helicopters have in common? They fly because moving air creates lift, or a push up. Airplane wings are shaped to push air down. The momentum of the air going down pushes wings up. Air above the wing gets going faster than the air underneath. Fast-moving air zips along, without pushing as hard side to side or up and down. The slow air pushes up from below harder than the fast air pushes down from above ... and you're airborne! Every flying thing, from the tiniest flying insect to the biggest airplane, uses momentum and these differences in air pressure to fly.</desc>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
@@ -8009,7 +8010,7 @@ Meanwhile, Alan makes the mistake of getting Amy a trash compacter for their ann
   <programme start="20261223194500 -0500" stop="20261223201000 -0500" channel="fizz">
     <title lang="en">Home Improvement</title>
     <sub-title lang="en">Too Many Cooks</sub-title>
-    <desc lang="en">When Irma can't host her show (Cooking with Irma) for a week, she asks Al to fill-in as host and Tim to be his assistant. Tim has a hard time not being the centre of attention, but when Jill shows him that he can assistant her, he decides to continue to help Al. While Randy finds it hard to talk to a girl in his class named Beth.</desc>
+    <desc lang="en">When Irma can't host her show (Cooking with Irma) for a week, she asks Al to fill in as host and Tim to be his assistant. Tim has a hard time not being the center of attention, but when Jill shows him that he can assist her, he decides to continue to help Al. Meanwhile, Randy finds it hard to talk to a girl in his class named Beth.</desc>
     <episode-num system="onscreen">S03 E19</episode-num>
     <episode-num system="xmltv_ns">2.18.</episode-num>
   </programme>
@@ -8900,8 +8901,8 @@ Woody Woodpecker leads the morning crew with Andy Panda, Chilly Willy, Homer Pig
 The union never strikes.</desc>
   </programme>
   <programme start="20261223090000 -0500" stop="20261223093000 -0500" channel="toon-diggity">
-    <title lang="en">Charlie Brown</title>
-    <sub-title lang="en">Snoopy's Reunion (1991)</sub-title>
+    <title lang="en">Snoopy's Reunion (1991)</title>
+    <desc lang="en">A homesick Snoopy persuades Charlie Brown to help him put together a reunion for all his brothers and sisters from Daisy Hill Puppy Farm.</desc>
   </programme>
   <programme start="20261223093000 -0500" stop="20261223095500 -0500" channel="toon-diggity">
     <title lang="en">Garfield and Friends</title>
