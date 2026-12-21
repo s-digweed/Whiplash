@@ -239,8 +239,6 @@ DESC_TYPOS = {
     "stinking out an entire village. Jack slays": "stinking out an entire village, Jack slays",   # Samurai Jack XXI
     "to cure to source of": "to cure the source of",                                 # Samurai Jack XXI
     "unsuspecting Britiain": "unsuspecting Britain",                                 # Trigger Happy TV (show text)
-    "the biggest airplane, us": ("the biggest airplane, uses momentum and these differences "
-                                 "in air pressure to fly"),                          # Bill Nye "Flight" (cut off; billnye.com)
     "fill-in as host": "fill in as host",                                            # Home Improvement "Too Many Cooks"
     "being the centre of attention": "being the center of attention",               # ditto
     "he can assistant her": "he can assist her",                                     # ditto
@@ -1908,6 +1906,109 @@ CHARLIE_BROWN_SNOOPY = {  # The Charlie Brown and Snoopy Show (1983), IMDb, keye
     (2, 4): ("Peppermint Patty's School Days", "Peppermint Patty's struggles in school are chronicled. Snoopy develops a cool trick after his antics begin to wear on the kids' nerves. Schroeder doesn't know how to get to piano camp. The gang flies him there on Snoopy's doghouse."),
     (2, 5): ("Sally's Sweet Babboo", "Charlie Brown reflects on his most memorable Christmas while Sally and Lucy prepare for Valentine's Day and Peppermint Patty writes an award-winning essay on Snoopy."),
 }
+BILL_NYE = {  # Bill Nye the Science Guy: TMDB names + TMDB text shortened and tidied (Dec 2026), keyed on (season, episode)
+ (1, 1): ('Flight', "Things that fly need air. It may seem like a whole bunch of nothing, but air is there, and it's powerful. Birds, planes, kites, Frisbees and helicopters all fly because moving air creates lift, or a push up."),
+ (1, 2): ("Earth's Crust", "Don't just go with the flow. Settle down on the crust. You, and every living thing we know of, live on or in the Earth's crust. Bill Nye digs into the layers of the Earth, from the solid iron core to the gooey, hot mantle."),
+ (1, 3): ('Dinosaurs', "We can dish the real dirt about dinosaurs, thanks to fossils — traces of these astonishing animals. Dinosaurs didn't take family snapshots 65 million years ago, so the only proof scientists have of them is their fossils, especially bones."),
+ (1, 4): ('Skin', "Learning about skin science is no sweat. It's gigantic. It's gargantuan. It's your skin, your body's biggest organ. If you could lay your skin out flat, it would cover about one and a half square meters."),
+ (1, 5): ('Buoyancy', 'A hot-air balloon ride and a trip to the aquarium help Bill Nye explain why things float.'),
+ (1, 6): ('Gravity', "Next time you throw a ball in the air and it doesn't fly off into outer space, thank gravity. Right now, you and everything in the room are being pulled down by it. Push a book off your desk, and it will go plummeting toward the center of the Earth."),
+ (1, 7): ('Digestion', 'Take time to digest this show. Instead of food going in you, food goes through you. But all the energy you get to live and grow comes from your food.'),
+ (1, 8): ('Phases of Matter', "Bill Nye is going through a phase — a phase of matter. Find out about rock-solid solids, liquidy liquids and gassy gases. It's phase-tastic!"),
+ (1, 9): ('Biodiversity', "Ecosystems are areas where things live, and a healthy ecosystem is one with a lot of biodiversity — a variety of plants and animals. Imagine if humans could only eat one kind of food, say corn. We'd be in big trouble if all the corn disappeared."),
+ (1, 10): ('Simple Machines', 'Learning about science can be hard work, but simple machines can make it easier. Let Bill Nye push and pull you around ramps, levers, screws and pulleys. Simple machines simply make work easier by directing forces over distances.'),
+ (1, 11): ('The Moon', 'Let the moon master Bill Nye teach you the ancient and not-so-ancient secrets of the Moon. Wax on, wax off: the Moon grows bigger (waxes) and smaller (wanes) every 30 days or so. The word "month" comes from the word "moon."'),
+ (1, 12): ('Sound', "Listen up, scientists. Bill Nye is here to make some noise. Your vocal cords, speakers playing rock music, even a school bell — they all vibrate, and that's how sound is made."),
+ (1, 13): ('Garbage', 'A look at two different kinds of garbage — biodegradable and non-biodegradable. Bill Nye stresses the importance of recycling and cutting down on waste that cannot break down. The music video "Recycle" borrows its melody from Aretha Franklin\'s hit "Respect."'),
+ (1, 14): ('Structures', 'Are you tense? Need some structure in your life? Bill Nye explains the science of structures. All structures give support or create a shape, and you can find them everywhere.'),
+ (1, 15): ("Earth's Seasons", "It doesn't matter if it's spring, summer, winter or fall — Bill Nye is always in season. Every year, temperatures go from cold, to warm, to cold again. Find out why the Earth has seasons."),
+ (1, 16): ('Light & Color', "Lighten up. Without light, we wouldn't be able to see. We see things, and colors, when light bounces off things and into our eyes. An orange is orange because it absorbs every color of light except orange."),
+ (1, 17): ('Cells', "You can't see them, but they're everywhere, even inside Bill Nye. This is not science fiction, it's the science of cells. All living things are made from cells, including every part of your body."),
+ (1, 18): ('Electricity', "It's time for Bill Nye to shed a little light on electricity. It might seem mysterious, but once you understand the science, the light goes on (so to speak)."),
+ (1, 19): ('Outer Space', 'This show is way out there — in outer space. On a clear, dark night you can see thousands of stars, far more than you could count. And they are very, very far away.'),
+ (1, 20): ('Eyeball', 'Look no further: Bill Nye is on the ball — the eyeball. Working with your brain, your eyes can tell the difference between thousands of colors and follow a fast-moving hockey puck across the ice.'),
+ (2, 1): ('Magnetism', 'Bill Nye explores magnetic fields, how to make a compass, and why opposites attract.'),
+ (2, 2): ('Wind', 'The relationship between the Earth, the Sun, the wind and the weather. Guest: "Today" weather reporter Willard Scott.'),
+ (2, 3): ('Blood & Circulation', "It's time for a heart-to-heart talk about blood and circulation. Your blood is your bud. Without it, your skin would dry up and fall off, your organs would die, and your brain would be kaput."),
+ (2, 4): ('Chemical Reactions', 'Bill Nye and actress Candace Cameron use fire to demonstrate what chemical reactions are.'),
+ (2, 5): ('Static Electricity', 'Actress Elaine Miles and Bill Nye explain why static electricity makes clothes stick together.'),
+ (2, 6): ('Food Web', 'Feeling a little hungry? When it comes to eating, all living things depend on other living things. Take a chicken sandwich: the bread came from plants, and so did the lettuce and tomatoes. Welcome to the food web.'),
+ (2, 7): ('Light Optics', "Don't stay in the dark — Bill Nye will help you absorb the science of light optics. When light runs into something, it can bounce off, go through, or be absorbed. Often all three happen at the same time."),
+ (2, 8): ('Bones & Muscles', "Bone up on muscles. Without your bones and muscles, you can't click, surf, or even sigh. They work together, or you aren't going anywhere."),
+ (2, 9): ('Oceanography', "Surf's up! Bill Nye explains why oceans are salty and goes with the flow of ocean currents. About 71% of the Earth is covered with water, and most of that water is in oceans."),
+ (2, 10): ('Heat', "Things sure are heating up at Nye Labs. Everything is made of molecules, and they're always moving. Cold things have slow-moving molecules, while hot things have fast-moving ones. Heat moves three ways: conduction, convection and radiation."),
+ (2, 11): ('Insects', "Bill Nye's not here to bug you — he just wants to tell you about insects. All insects have six legs, three body segments, antennae and an exoskeleton, a hard shell instead of bones."),
+ (2, 12): ('Balance', "Bill Nye's going to use the force to pull you into the world of balance. A force is a push or a pull, and you don't need to be Luke Skywalker to use one."),
+ (2, 13): ('The Sun', "The Sun is huge. It's bigger than huge: 3 million Earths would fit inside a hollowed-out Sun. It's about 150 million kilometers (93 million miles) away, yet all the energy we have comes, or once came, from the Sun."),
+ (2, 14): ('Brain', 'Bill Nye looks at how the brain controls the body and stores information.'),
+ (2, 15): ('Forests', 'Bill Nye shows the levels of a forest: the canopy, the understory and the floor. Special guest Nalini Nadkarni has no qualms about going high up in the canopy to check out the wildlife there.'),
+ (2, 16): ('Communication', 'Bill Nye points out the different ways humans and animals exchange information, and how humans store it in computers, books and on videotape.'),
+ (2, 17): ('Momentum', "The momentum of a moving thing, like you riding your bike, depends on how much mass you have and how fast you're going. An elephant on a bike has more momentum than a mouse on a bike moving at the same speed."),
+ (2, 18): ('Reptiles', 'Bill Nye teaches us about reptiles.'),
+ (2, 19): ('Atmosphere', "The air that surrounds the Earth is called the atmosphere. Compared to the size of the Earth, it's very, very thin, made mainly of nitrogen, oxygen and water vapor. And it does a lot for the Earth."),
+ (2, 20): ('Respiration', 'How breathing supplies the body with the oxygen it needs.'),
+ (3, 1): ('Planets & Moons', "Each planet is different. They're all different sizes — Pluto's the smallest, and Jupiter's the biggest. Bill Nye tours the planets and their moons."),
+ (3, 2): ('Pressure', "When you push something, you're using pressure. It depends on two things — the power of the push and the area being pushed on. A push on a small area makes more pressure than the same push on a big area."),
+ (3, 3): ('Plants', "A plant's recipe for food has only three main ingredients: sunlight, carbon dioxide and water. When plants make their food, they give off what animals need — oxygen. If plants weren't here on Earth, we wouldn't be here."),
+ (3, 4): ('Rocks & Soil', "We live on top of rocks — the Earth's surface. There are three basic types: igneous, sedimentary and metamorphic, and each type is made a different way."),
+ (3, 5): ('Energy', 'Energy can change forms. Your body changes the energy in food into energy you can use, and dams turn the energy in falling water into electricity to bring power to your house.'),
+ (3, 6): ('Evolution', 'All living things have genes, which are like little sets of blueprints for the color of your eyes, the shape of your nose, and whether your hair is straight or curly. Living things pass copies of these blueprints on to their offspring.'),
+ (3, 7): ('Water Cycle', "About 70% of the Earth's surface is covered in water, and almost all of it has been around since the Earth formed billions of years ago. That means a glass of water you drink today could be water a dinosaur once sipped."),
+ (3, 8): ('Friction', 'Friction is a force that slows moving things down and turns the moving energy into heat. When two things rub together, like your bike tires and the road, friction between them slows you down.'),
+ (3, 9): ('Germs', "Don't panic, but germs are all around you — bacteria, viruses, protozoa and fungi. Your skin keeps most of them out, and if they slip inside, your body has some powerful weapons to attack and destroy them."),
+ (3, 10): ('Climates', 'There are lots of different climates all over the world. Deserts are warm and dry, and tropical rain forests are warm and wet. Animals and plants live in the climates that suit them.'),
+ (3, 11): ('Waves', "Energy, like light, heat and sound, moves in waves. You've probably seen waves in the ocean, or ripples when you throw a rock in a pond."),
+ (3, 12): ('Ocean Life', "There's an amazing amount of life in the ocean: fish, sharks, whales, squid, sea anemones, sea otters and more. But most of the living things in the ocean are so small we can't even see them."),
+ (3, 13): ('Mammals', "Mammals: they're (sometimes) big, they're hairy, and they're warm-blooded. From humans to moose and from cats to rats, Bill Nye explains what it takes to be in the mammal family."),
+ (3, 14): ('Spinning Things', 'A lot of things spin — bike wheels, footballs, computer hard disks, even the Earth. Spinning things have inertia, which means they keep spinning unless something slows them down.'),
+ (3, 15): ('Fish', 'More than 22,000 different species of fish live in the oceans, lakes and rivers of the world. Fish come in all shapes and sizes. Some eat water plants, and some eat other fish.'),
+ (3, 16): ('Human Transportation', "Transportation is all about moving people and their things. Feet, bikes, cars, trains — anything that gets you from one place to another. Humans have been on the move ever since they've been on Earth."),
+ (3, 17): ('Wetlands', "Wetlands are home to all kinds of animals and plants, but they also control flooding and help keep the Earth's water clean."),
+ (3, 18): ('Birds', "Scientists believe that birds evolved from reptiles. Birds have backbones and lay eggs, but they've developed a feature that sets them apart from all other animals — feathers."),
+ (3, 19): ('Populations', 'Populations need a couple of basic things to survive — food and a place to live. When populations are crowded into a small area, they compete for food and space, like birds and squirrels fighting over bread crumbs in a park.'),
+ (3, 20): ('Animal Locomotion', 'Some animals have wings to fly and hover. Others have legs, from two to more than 200, for walking, galloping or running. Animals also strut, stroll, slither, swim, slime, sprint and squeeze their way around.'),
+ (4, 1): ('Rivers & Streams', 'Water is massive; rivers are powerful. As rivers flow downhill, they wear away rock and soil to form canyons or winding curves in the land, called meanders. Sometimes rivers fill and overflow their banks.'),
+ (4, 2): ('Nutrition', "All food, whether it's protein, fat, carbohydrates, vitamins or minerals, is made of chemicals. Your body recombines these chemicals to make energy, measured in calories."),
+ (4, 3): ('Marine Mammals', "Whales, dolphins, otters, walruses and orcas are mammals, just like us. They breathe air, have hair, nurse their babies and are warm-blooded. Keeping the same body temperature all day in the ocean isn't easy."),
+ (4, 4): ('Earthquakes', "Earthquakes happen when pieces of the Earth's crust scrape together. The crust is made of big slabs called plates that are constantly moving, and sometimes they don't slide past each other smoothly."),
+ (4, 5): ('NTV Top 11 Video Countdown', "Bill Nye counts down the hits from the Soundtracks of Science, with a few new experiments on the lab bench along the way. There's even a special appearance by Mudhoney, a real band from Seattle."),
+ (4, 6): ('Spiders', "Be sure to get this straight: spiders are not insects, they're arachnids. Spiders have eight legs and two body parts, while insects have six legs, three body parts and antennae."),
+ (4, 7): ('Pollution Solutions', 'Dirty water, land and air are a result of pollution, and people are the only animals on Earth that make it. Bill Nye looks at the problems and the solutions.'),
+ (4, 8): ('Probability', 'Probability is a way to measure how likely it is that something will happen. Probabilities are predictions — often just very careful guesses based on data.'),
+ (4, 9): ('Pseudoscience', "People once thought the world was flat. It's not, and you can prove it. One of the big ideas in science is that ideas can be tested, and Bill Nye is on the lookout for claims that don't hold up."),
+ (4, 10): ('Flowers', 'Flowers are how many plants make other plants. When pollen from the stamen finds its way down through the pistil, the flower is pollinated, and seeds start to grow.'),
+ (4, 11): ('Archaeology', "Archaeologists are kind of like detectives. They're scientists who snoop through ancient people's things to find out what life was like thousands of years ago."),
+ (4, 12): ('Deserts', 'About 20% of the Earth is desert — places that get very little rain or snow each year. The biggest, the Sahara, stretches from North Africa to Southwest Asia and is 13 times the size of Texas.'),
+ (4, 13): ('Amphibians', "Frogs, toads, salamanders, newts and caecilians are all amphibians, animals that spend part of their lives in water and part on land. Amphibians are slimy, and they're cold-blooded — their body temperature changes with the temperature outside."),
+ (4, 14): ('Volcanoes', "Volcanoes are mountains made from molten rock. The Earth's crust is divided into big, slowly moving slabs called plates, floating on a layer of gooey hot rock that flows like maple syrup."),
+ (4, 15): ('Invertebrates', "Worms, squid, clams and flies are spineless creatures. They're not afraid, they're invertebrates — animals that don't have backbones. And they're everywhere: in the sea, in freshwater and on land."),
+ (4, 16): ('Heart', "Your heart pumps blood around your body, all hours, every day of the week, to keep you alive. It's about the size of your fist, and it's made of a special muscle called cardiac muscle."),
+ (4, 17): ('Inventions', 'Almost everything around you, from paper clips to computers, was thought of, designed and built by humans. Inventors invent to solve problems and make life easier. Anyone can be an inventor, even you.'),
+ (4, 18): ('Computers', 'Computers are in cars, calculators, televisions — just about everywhere. They take information like pictures, words, numbers and sound, and turn it into patterns of electrical pulses, ons and offs.'),
+ (4, 19): ('Fossils', 'Most dead animals and plants decompose and become part of the soil, but some turn into fossils. A fossil forms when a plant or animal dies and gets buried.'),
+ (4, 20): ('Time', 'Time affects every living thing on Earth. Trees shed their leaves, some animals only come out at night, and some insects only emerge every 17 years. Days, hours, minutes and seconds were all invented by humans.'),
+ (5, 1): ('Forensics', 'Forensic scientists try to find out the who, what, when, where and why of past events — crimes. They collect evidence from the scene of a crime and analyze it in a lab.'),
+ (5, 2): ('Space Exploration', "Space is hard to explore, because it's really, really big. Telescopes magnify far-away planets and stars, and rockets send astronauts past the Earth's atmosphere."),
+ (5, 3): ('Genes', 'The color of your eyes, the shape of your nose and the curliness of your hair depend on your genes. Not jeans the pants, but genes, the long strands of chemicals in your cells that work like a blueprint for your body.'),
+ (5, 4): ('Architecture', 'Towers, teepees, castles and condominiums — some kind of planning goes into every building, no matter how big or small. Architects are the people who design buildings and the areas around them.'),
+ (5, 5): ('Farming', "Before food gets into your kitchen, or even the store, it's on a farm. Almost everything we eat is grown on one, and farming nowadays can get pretty complicated. Farmers are scientists — agricultural scientists."),
+ (5, 6): ('Life Cycles', "My, how you've grown! Growing bigger is part of the whole cycle, or pattern, of life that began with your birth. The different stages in life are called life cycles."),
+ (5, 7): ('Do-It-Yourself Science', 'Do-it-yourself science involves a question, observations, a hypothesis and experimentation. For instance: why do your fingers get all pruny and wrinkled when you sit in the tub?'),
+ (5, 8): ('Atoms & Molecules', "Atoms are reeeeally small. You can't see them with just your eye — it takes as many as 10 million of them side by side to measure a single millimeter."),
+ (5, 9): ('Ocean Exploration', "Ocean exploration is a tricky, risky business, since humans can't naturally survive under the ocean. Ocean explorers are constantly inventing new tools to help them dive deep into the sea."),
+ (5, 10): ('Lakes & Ponds', 'What do you get when you have a big hole in the ground and some water? Lakes and ponds. They all form when a basin, or hole, fills with water.'),
+ (5, 11): ('Smell', 'How do noses work? Objects give off tiny molecules into the air. When just a few of them get up your nose, they dissolve in the mucus up there, and you smell.'),
+ (5, 12): ('Caves', 'Caves come in all different shapes and sizes depending on how they were formed. Spelunkers have plenty of names for the rocky features inside them — soda straws, fried eggs, popcorn and draperies are just a few.'),
+ (5, 13): ('Fluids', "Fluids are cool; they ooze and swoosh. Whatever container you put a fluid in, it takes the same shape: milk poured into a pitcher forms to the shape of the pitcher. You just can't do that with a boulder."),
+ (5, 14): ('Erosion', "Dirt, sand and rock from the Earth's surface get blown, sliced, torn and carried all over the world. Yesterday's hill is tomorrow's flat plain."),
+ (5, 15): ('Comets & Meteors', 'Outer space is full of stuff, not just planets and moons. Bits and pieces too small to notice most of the time float around and occasionally run into all those planets and moons.'),
+ (5, 16): ('Storms', 'Storms are big, loud, and often come with rain, snow, sleet or hail. Where do wild, dangerous and necessary tornadoes, hurricanes and thunderstorms come from? They happen when huge, different air masses collide.'),
+ (5, 17): ('Measurement', 'Did you know that the Concorde moves 300,000 times faster than a land snail? Or that a giant redwood can be as tall as a 35-story building? We can make these comparisons only because people have measured these things.'),
+ (5, 18): ('Patterns', 'Every time you see, hear, touch, smell or taste something, your brain collects a little information about the world around you. Bill Nye looks at the patterns that help make sense of it all.'),
+ (5, 19): ('Science of Music', 'Music is the art and science of expressing ideas and feelings through sound. A sad song can say more about how someone feels than most words, and a familiar song can make a whole crowd clap together.'),
+ (5, 20): ('Motion', "Things can appear to be moving when they really aren't, and an object can seem to be at rest even when it's in motion. It's all relative. Relative motion, that is."),
+}
+
 # Feed S/E labels that point at the wrong file: (show, feed season, feed ep) -> real (season, ep)
 FEED_SE_FIX = {
     ("The Charlie Brown and Snoopy Show", 2, 6): (2, 2),   # S2 has 5 eps; "2x06" aired "The Pelicans" (Dec 20 check)
@@ -4381,6 +4482,9 @@ def build_eel(tv, root, cache):
             if title == "Tenchi Universe" and ep and 1 <= ep <= len(TENCHI_UNIVERSE):
                 _arc, season, ep, sub, _syn = TENCHI_UNIVERSE[ep - 1]
                 title, ep_end, pinned = f"Tenchi Universe - {_arc}", None, True
+            elif title == "Bill Nye the Science Guy" and season and ep and (season, ep) in BILL_NYE:
+                sub, _syn = BILL_NYE[(season, ep)]                           # TMDB names
+                ep_end, pinned = None, True
             elif title == "Tenchi in Tokyo" and ep and season in (None, 1) and 1 <= ep <= len(TENCHI_TOKYO):
                 sub, _syn = TENCHI_TOKYO[ep - 1]
                 season, ep_end, pinned = 1, None, True
