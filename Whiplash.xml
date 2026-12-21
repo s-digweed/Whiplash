@@ -6983,14 +6983,14 @@ Pull up a folding chair.</desc>
   <programme start="20261221062500 -0500" stop="20261221065000 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Light &amp; Color</sub-title>
-    <desc lang="en">Lighten up. It's the "Light and Color" episode. Without light, we wouldn't be able to see. It would be like living in a room with no windows, doors, or lamps. There's an old saying, "We don't see things; we see light bouncing off of things." We see things, and colors, when light bounces off things and into our eyes. White light, like the light from the Sun, is made up of all the different colors of light blended together. When white light hits something white, almost all of the light bounces into our eyes, and we see the color white. Things are different colors because some light bounces off and other light gets absorbed. An orange is orange because it absorbs all different colors of light except orange light. Grass is green because it absorbs all different colors of light except green light. Bill Nye's lab coat is blue because it absorbs all different colors of light except blue light. All colors, including black, are made in the same way. It's just a matter of ref.</desc>
+    <desc lang="en">Lighten up. Without light, we wouldn't be able to see. We see things, and colors, when light bounces off things and into our eyes. An orange is orange because it absorbs every color of light except orange.</desc>
     <episode-num system="onscreen">S01 E16</episode-num>
     <episode-num system="xmltv_ns">0.15.</episode-num>
   </programme>
   <programme start="20261221065000 -0500" stop="20261221071500 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Flight</sub-title>
-    <desc lang="en">Things that fly need air. Even though we walk through it, breathe it, and sneeze it, air seems to be a whole bunch of nothing. But air is there, and it's powerful. Balloons inflate because air presses on the insides and outsides of the balloon. Air pressure in tires supports the weight of bikes, buses, trucks, cars, and planes. But air doesn't need to be inside something to exert pressure. Air that moves around pushes, too. What do birds, planes, kites, Frisbees, and helicopters have in common? They fly because moving air creates lift, or a push up. Airplane wings are shaped to push air down. The momentum of the air going down pushes wings up. Air above the wing gets going faster than the air underneath. Fast-moving air zips along, without pushing as hard side to side or up and down. The slow air pushes up from below harder than the fast air pushes down from above ... and you're airborne! Every flying thing, from the tiniest flying insect to the biggest airplane, uses momentum and these differences in air pressure to fly.</desc>
+    <desc lang="en">Things that fly need air. It may seem like a whole bunch of nothing, but air is there, and it's powerful. Birds, planes, kites, Frisbees and helicopters all fly because moving air creates lift, or a push up.</desc>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
@@ -7372,14 +7372,14 @@ Short, sharp and fizzing.</desc>
   <programme start="20261222062500 -0500" stop="20261222065000 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Digestion</sub-title>
-    <desc lang="en">Bill Nye explains how the body's digestive system is like a finely-tuned machine that turns food into energy.</desc>
+    <desc lang="en">Take time to digest this show. Instead of food going in you, food goes through you. But all the energy you get to live and grow comes from your food.</desc>
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
   <programme start="20261222065000 -0500" stop="20261222071500 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Volcanoes</sub-title>
-    <desc lang="en">Volcanoes are mountains made from molten rock. The Earth's crust is divided into big slabs, called plates, which are slowly moving all the time. The plates are floating on the Earth's mantle, a layer of gooey hot rock that flows like maple syrup. Some places in the mantle, the rock gets very hot and nearly liquid. It's called magma. Sometimes the magma reaches the Earth's surface and forms a volcano.</desc>
+    <desc lang="en">Volcanoes are mountains made from molten rock. The Earth's crust is divided into big, slowly moving slabs called plates, floating on a layer of gooey hot rock that flows like maple syrup.</desc>
     <episode-num system="onscreen">S04 E14</episode-num>
     <episode-num system="xmltv_ns">3.13.</episode-num>
   </programme>
@@ -7773,14 +7773,14 @@ Short, sharp and fizzing.</desc>
   <programme start="20261223062500 -0500" stop="20261223065000 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Mammals</sub-title>
-    <desc lang="en">Mammals — They're (sometimes) big, they're hairy, and they're warm-blooded. From human being to moose and from cats to rats, Bill Nye explains what it takes to be in the mammal family.</desc>
+    <desc lang="en">Mammals: they're (sometimes) big, they're hairy, and they're warm-blooded. From humans to moose and from cats to rats, Bill Nye explains what it takes to be in the mammal family.</desc>
     <episode-num system="onscreen">S03 E13</episode-num>
     <episode-num system="xmltv_ns">2.12.</episode-num>
   </programme>
   <programme start="20261223065000 -0500" stop="20261223071500 -0500" channel="fizz">
     <title lang="en">Bill Nye the Science Guy</title>
     <sub-title lang="en">Plants</sub-title>
-    <desc lang="en">A plant's recipe for food has only three main ingredients: sunlight, carbon dioxide, and water. When plants make their food, they give off what animals need — oxygen. Without oxygen, animals like us wouldn't be able to breathe. If plants weren't here on Earth, we wouldn't be here.</desc>
+    <desc lang="en">A plant's recipe for food has only three main ingredients: sunlight, carbon dioxide and water. When plants make their food, they give off what animals need — oxygen. If plants weren't here on Earth, we wouldn't be here.</desc>
     <episode-num system="onscreen">S03 E03</episode-num>
     <episode-num system="xmltv_ns">2.2.</episode-num>
   </programme>
