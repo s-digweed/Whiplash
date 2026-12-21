@@ -177,7 +177,8 @@ RENAMES = {
     "MTV's Downtown": "Downtown (1999)",
     "Ed, Edd n Eddy's Boo Haw Haw": "Ed, Edd n Eddy's Boo Haw Haw (2005)",   # Halloween special; desc in FIXED_DESC
     "Super Milk Chan USA": "The Super Milk-Chan Show",   # TMDB/Netflix name
-    "Ed, Edd n Eddy's Jingle Jingle Jangle": "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)",   # Christmas special; desc in FIXED_DESC
+    "Ed, Edd n Eddy's Jingle Jingle Jangle": "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)",
+    "Kenny vs. Spenny Christmas": "Kenny vs. Spenny Christmas (2010)",      # series-finale special; desc in FIXED_DESC   # Christmas special; desc in FIXED_DESC
     "The Tick": "The Tick (1994)",                        # Fizz/Toon Diggity air the 1994 cartoon (3x10 exists only there),
                                                           # not the 2016 live-action TMDB's plain search returns
     "Lupin The Third Part II": "Lupin the Third Part II",
@@ -238,6 +239,12 @@ DESC_TYPOS = {
     "stinking out an entire village. Jack slays": "stinking out an entire village, Jack slays",   # Samurai Jack XXI
     "to cure to source of": "to cure the source of",                                 # Samurai Jack XXI
     "unsuspecting Britiain": "unsuspecting Britain",                                 # Trigger Happy TV (show text)
+    "the biggest airplane, us": ("the biggest airplane, uses momentum and these differences "
+                                 "in air pressure to fly"),                          # Bill Nye "Flight" (cut off; billnye.com)
+    "fill-in as host": "fill in as host",                                            # Home Improvement "Too Many Cooks"
+    "being the centre of attention": "being the center of attention",               # ditto
+    "he can assistant her": "he can assist her",                                     # ditto
+    ". While Randy finds it hard": ". Meanwhile, Randy finds it hard",               # ditto (fragment)
 }
 
 FIXED_DESC = {
@@ -261,6 +268,11 @@ FIXED_DESC = {
                               "14, 1978, before a sold-out crowd at San Francisco's Winterland Ballroom at the end of "
                               "their only U.S. tour. Johnny Rotten closes the chaotic night with the infamous sign-off: "
                               "\"Ever get the feeling you've been cheated?\""),
+    "Snoopy's Reunion (1991)": ("A homesick Snoopy persuades Charlie Brown to help him put together a reunion "
+                              "for all his brothers and sisters from Daisy Hill Puppy Farm."),     # Rotten Tomatoes
+    "Kenny vs. Spenny Christmas (2010)": ("With the best of intentions, Spenny is determined to make a feel-good "
+                              "family holiday special but is blindsided by Kenny, who seizes another opportunity "
+                              "to make Spenny's life a living hell."),                               # TVDB S00E03
     "It's Spring Training, Charlie Brown (1992)": ("Charlie Brown kicks off spring training while there's still "
                               "snow on the ground. The local hardware store agrees to sponsor the struggling team "
                               "with new uniforms, but only if they win their first game, and Frieda's little "
@@ -4357,6 +4369,8 @@ def build_eel(tv, root, cache):
             if _jm:                              # joint slot "Dragon Ball Z 140-141" (absolute numbers)
                 title, sub, season = _jm.group(1).title().replace("Z", "Z"), None, 1
                 ep, ep_end = int(_jm.group(2)), int(_jm.group(3))
+            if title == "Charlie Brown" and sub and re.match(r"(?i)snoopy's reunion\b", sub):
+                title, sub, season, ep, ep_end = "Snoopy's Reunion (1991)", None, None, None, None   # desc in FIXED_DESC
             if season is not None and (title, season, ep) in FEED_SE_FIX:
                 season, ep = FEED_SE_FIX[(title, season, ep)]                 # Charlie Brown "2x06" -> S02 E02
             if title == "Megas XLR" and season in (None, 1) and ep and 14 <= ep <= 26 and not ep_end:
