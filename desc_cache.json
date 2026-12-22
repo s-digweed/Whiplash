@@ -31071,6 +31071,14 @@
 "n": "Caress of Steel",
 "o": "Based in the future, a galaxy wide war results in the union of all planets under the rule of the Cheeseburger Island.  Also Bug masters the culinary arts."
 },
+"62906|2|8": {
+"n": "The Hack Super Villain",
+"o": ""
+},
+"62906|2|9": {
+"n": "Graphite Man",
+"o": ""
+},
 "62906|4|10": {
 "n": "Reverse Hackology",
 "o": ""
@@ -33947,6 +33955,16 @@
 "n": "",
 "p": "",
 "t": 1797826534.1738243
+},
+"ep|Hack My Life|2|8": {
+"n": "",
+"p": "",
+"t": 1797916551.247097
+},
+"ep|Hack My Life|2|9": {
+"n": "",
+"p": "",
+"t": 1797916551.8394132
 },
 "ep|Hack My Life|4|10": {
 "n": "",
@@ -40373,6 +40391,10 @@
 },
 "272910|1|51": {
 "n": "",
+"o": ""
+},
+"290300|2|9": {
+"n": "Graphite Man",
 "o": ""
 },
 "302498|1|1": {
@@ -49499,6 +49521,7 @@
 "funky cops": "80227",
 "goof troop": "78250",
 "goosebumps": "78790",
+"hack my life": "290300",
 "hajime no ippo": "79685",
 "homeless in denton": null,
 "in living color": "78441",
@@ -49816,6 +49839,14 @@
 },
 "14116|3|9": {
 "n": "",
+"o": ""
+},
+"1450|2|8": {
+"n": "The Hack Super Villain",
+"o": "Brooke and Kevin discover the best hacks for stretching out shoes, stopping a leaky faucet, and removing coffee stains."
+},
+"1450|2|9": {
+"n": "Graphite Man",
 "o": ""
 },
 "1450|4|10": {
