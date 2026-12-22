@@ -239,6 +239,11 @@ DESC_TYPOS = {
     "stinking out an entire village. Jack slays": "stinking out an entire village, Jack slays",   # Samurai Jack XXI
     "to cure to source of": "to cure the source of",                                 # Samurai Jack XXI
     "unsuspecting Britiain": "unsuspecting Britain",                                 # Trigger Happy TV (show text)
+    "It's Christmas and Julius and Rochelle find it difficult in breaking the news": "It's Christmas, and Julius and Rochelle find it difficult to break the news",  # EHC S01E11
+    "can't afford presents because of broken water heater": "can't afford presents because of a broken water heater",  # ditto
+    "Chris is suprised to discover": "Chris is surprised to discover",                # ditto
+    "as 'Ted Turner's brother-in-law.'": "as \"Ted Turner's brother-in-law.\"",       # Space Ghost S04E11
+    "as \u2018Ted Turner\u2019s brother-in-law.\u2019": "as \"Ted Turner's brother-in-law.\"",  # ditto, curly source
     "fill-in as host": "fill in as host",                                            # Home Improvement "Too Many Cooks"
     "being the centre of attention": "being the center of attention",               # ditto
     "he can assistant her": "he can assist her",                                     # ditto
@@ -2007,6 +2012,14 @@ BILL_NYE = {  # Bill Nye the Science Guy: TMDB names + TMDB text shortened and t
  (5, 18): ('Patterns', 'Every time you see, hear, touch, smell or taste something, your brain collects a little information about the world around you. Bill Nye looks at the patterns that help make sense of it all.'),
  (5, 19): ('Science of Music', 'Music is the art and science of expressing ideas and feelings through sound. A sad song can say more about how someone feels than most words, and a familiar song can make a whole crowd clap together.'),
  (5, 20): ('Motion', "Things can appear to be moving when they really aren't, and an object can seem to be at rest even when it's in motion. It's all relative. Relative motion, that is."),
+}
+
+# Whole-description replacements for one episode: (final title, sub-title) -> text
+EEL_DESC_OVERRIDE = {
+    ("The Tick (1994)", "Bloomsday"): (                                   # TMDB text shortened and tidied
+        "El Seed has returned, and this time he wants to destroy the whole city by making a 400-year flower "
+        "bloom \"the bad way.\" When Professor Ichibana switches flowers with the Tick and Arthur, the heroes "
+        "are tossed in El Seed's salad once again. Only the Tick's opera singing can save the City now..."),
 }
 
 # Feed S/E labels that point at the wrong file: (show, feed season, feed ep) -> real (season, ep)
@@ -4771,6 +4784,8 @@ def build_eel(tv, root, cache):
             _kith = _kith_desc(season, ep) if title == "The Kids in the Hall" and season is not None else None
             if _kith:                                     # Wikipedia sketch lists beat TMDB's text
                 desc = _kith
+            if (title, sub) in EEL_DESC_OVERRIDE:
+                desc = EEL_DESC_OVERRIDE[(title, sub)]
             if desc:
                 for _bad, _good in DESC_TYPOS.items():              # source typos, fixed on the way out
                     desc = desc.replace(_bad, _good)
