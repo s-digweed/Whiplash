@@ -2016,6 +2016,14 @@ BILL_NYE = {  # Bill Nye the Science Guy: TMDB names + TMDB text shortened and t
 
 # Whole-description replacements for one episode: (final title, sub-title) -> text
 EEL_DESC_OVERRIDE = {
+    ("Dr. Katz, Professional Therapist", "Paranoia"): (                   # TMDB text cut off at 1,000 chars
+        "Ben wakes Katz in the middle of the night, claiming to hear a noise, and they both think they're being "
+        "burglarized. No one gets in, but Katz and Ben overreact, getting new locks and bars on the windows. "
+        "Katz tells Julie and Stan that a home is burglarized every 15 minutes."),
+    ("Reno 911!", "Execution Tickets"): (                                  # fan text, condensed (Claude)
+        "At roll call, Dangle announces he has two passes to a public execution, and the officers compete for them "
+        "in a scavenger hunt for perps with specific features. Meanwhile, Dangle and Junior try to win Amy Grant "
+        "concert tickets off the radio by naming every Stephen Sondheim musical."),
     ("The Tick (1994)", "Bloomsday"): (                                   # TMDB text shortened and tidied
         "El Seed has returned, and this time he wants to destroy the whole city by making a 400-year flower "
         "bloom \"the bad way.\" When Professor Ichibana switches flowers with the Tick and Arthur, the heroes "
@@ -4187,6 +4195,10 @@ WL_EPISODE_PINS = {
     ("Dad's Army", "The Love of Three Oranges"): (8, 8,
         "The platoon decide to help the vicar with his bazaar to raise money for comforts for the troops. "
         "Three oranges are to be auctioned, and Captain Mainwaring is determined to get one for his wife."),
+    ("Hack My Life", "Graphite Man"): (2, 9,                       # feed had no desc (Taqi's text)
+        "Brooke and Kevin learn how to get zippers unstuck with the help of Graphite Man, and find out if a lawnmower "
+        "made out of a bike is hack or wack. Plus, they'll test the best hacks for brushing your teeth when you "
+        "forget your toothbrush."),
     ("King of the Hill", "The Honeymooners"): (13, 21,
         "Hank is shocked when his mother announces she is marrying a man she has only known for a few weeks. "
         "Soon after, the newlyweds celebrate by purchasing an RV and heading to Hank's."),
@@ -4361,6 +4373,9 @@ def copy_whiplash(tv, root, cache=None):
             if resolve.get(prog.get("channel")) != src_id: continue
             np = ET.fromstring(ET.tostring(prog)); np.set("channel", local_id)
             _strip_local_images(np); _space_onscreen(np); _add_fixed_desc(np); _wl_rename(np)
+            _d = np.find("desc")
+            if _d is not None and _d.text and re.search(r"\s*\n\s*/\s*", _d.text):
+                _d.text = re.sub(r"\s*\n\s*/\s*", " / ", _d.text)        # BIWI double eps: "seg 1\n / seg 2"
             try:
                 _wl_pin(np) or _transformers_pin(np) or _wl_fill_gaps(np, cache)
             except Exception as e:                       # a lookup hiccup must never drop the channel
