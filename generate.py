@@ -271,6 +271,9 @@ FIXED_DESC = {
                               "14, 1978, before a sold-out crowd at San Francisco's Winterland Ballroom at the end of "
                               "their only U.S. tour. Johnny Rotten closes the chaotic night with the infamous sign-off: "
                               "\"Ever get the feeling you've been cheated?\""),
+    "Beavis and Butt-Head Do Christmas (1995)": ("Beavis and Butt-Head spend their Christmas watching music videos, "
+                              "reading letters from viewers and making fun of two Christmas classics, "
+                              "\"A Christmas Carol\" and \"It's a Wonderful Life.\""),                   # IMDb
     "Snoopy's Reunion (1991)": ("A homesick Snoopy persuades Charlie Brown to help him put together a reunion "
                               "for all his brothers and sisters from Daisy Hill Puppy Farm."),     # Rotten Tomatoes
     "Kenny vs. Spenny Christmas (2010)": ("With the best of intentions, Spenny is determined to make a feel-good "
@@ -2012,6 +2015,104 @@ BILL_NYE = {  # Bill Nye the Science Guy: TMDB names + TMDB text shortened and t
  (5, 18): ('Patterns', 'Every time you see, hear, touch, smell or taste something, your brain collects a little information about the world around you. Bill Nye looks at the patterns that help make sense of it all.'),
  (5, 19): ('Science of Music', 'Music is the art and science of expressing ideas and feelings through sound. A sad song can say more about how someone feels than most words, and a familiar song can make a whole crowd clap together.'),
  (5, 20): ('Motion', "Things can appear to be moving when they really aren't, and an object can seem to be at rest even when it's in motion. It's all relative. Relative motion, that is."),
+}
+
+# KaBlam!: IMDb episode summaries (as on Snick), matched on the feed's episode name; feed S/E (TMDB order) kept.
+# Segment lists use the house " / " format. Key = episode name lowercased, letters and digits only.
+KABLAM = {
+    'allpurposekablam': ('All Purpose Kablam!', 'In the "Sniz & Fondue" short "Second-Hand Sniz," Sniz refuses to learn how to tell time until it can get his friends out of trouble. In the "Action League Now!" short "Nightmare on Memory Lane," Meltman suffers amnesia. In the "Prometheus & Bob" short "Bridge," Prometheus tries to get Bob to cross a log bridge. In "Lava," a creature rides a rocket across various landscapes. In the "Life with Loopy" short "Back to Nature," Loopy\'s refusal to take a bath causes a garden to grow from her body and attract unwanted visitors.'),
+    'builtforspeed': ('Built for Speed', 'Louie the hamster and Louie the chameleon are jealous of the family dog getting all the attention.'),
+    'comicsfortomorrowtoday': ('Comics for Tomorrow Today', 'In the "Sniz & Fondue" short "Mod Stylin\'," Sniz uses a hair product that ironically causes baldness. In the "Action League Now!" short "The Wrath of Spot-Zilla (Part 1)," a giant dog attacks the Action League. In the "Prometheus & Bob" short "Music," Prometheus unsuccessfully tries to get Bob to play a wooden horn and drums. In "Lava," a Tarzan-like character swings from various ropes, including a creature\'s tail. In the "Life with Loopy" short "Egghead," Loopy becomes egg-shaped after eating too many eggs, causing a chicken to come after her.'),
+    'comicsofchampions': ('Comics of Champions', 'In the "Action League Now!" short "Sinkhole of Doom," the Action League rescues a boy trapped in a garbage disposal. In the "Sniz & Fondue" short "Rage Against the Vending Machine," Sniz and Fondue infiltrate a factory to get a toy that they didn\'t receive from a vending machine. In the "Prometheus & Bob" short "Cooking," Prometheus tries to teach Bob how to cook. In the "Angela Anaconda" short "The First Flush of Love," Angela is jealous of Nanette on Valentine\'s Day.'),
+    'itsflavorific': ("It's Flavorific", 'In the "Sniz & Fondue" short "Stuntbike Sniz," Sniz performs increasingly dangerous motorcycle stunts. In the "Action League Now!" segment "No-Fly Zone," Thunder Girl is unable to rescue two kidnapped kids because she lost her flying powers. In the "Prometheus & Bob" shorts "Clothing" and "Wheel," Prometheus tries to teach Bob how to put on clothes and move a wheel. In the "Life with Loopy" short "Trouble With Inflation," Loopy tries to prevent bills from being delivered to her dad.'),
+    'kablamgetsresults': ('Kablam! Gets Results', 'In the "Sniz & Fondue" short "Squeaky Clean," Fondue becomes a germophobe and lives in a bubble. In the "Action League Now!" short "RoboFlesh," a robot who looks like the Flesh causes mayhem. In the "Life with Loopy" segment "Goldfish Heaven," Loopy ventures into the toilet to find her dead pet goldfish. In the "Prometheus & Bob" segment "Shelter," Prometheus and Bob build a tent. Also contains a "Lava" short.'),
+    'alittledablldoya': ("A Little Dab'll Do Ya", 'Henry and June introduce interactive "Smellivision" / Fondue\'s ventriloquism / Wanted toilet rescue / Couch hideout / September\'s boredom.'),
+    'whyjunerefusestoturnpage': ('Why June Refuses to Turn Page?', 'Melting June / Pigeons / Elevator / Mystery casserole / Gummy chore.'),
+    'notjustforpeopleanymore': ('Not Just for People Anymore', "June's party / Fashion designer Fondue / Meltman conquers Spotzilla / Bob learns to fish / Loopy's science project."),
+    'resistanceisfutile': ('Resistance Is Futile', 'Kablammy Awards / Triathletes Sniz and Fondue / Witness protection / Stolen eyeglasses / Kite-flying lesson.'),
+    'whattheastronautsdrink': ('What the Astronauts Drink', 'Space field-trip / Model collection / Moon mysteries / Haunted house.'),
+    'yourrealbestfriend': ('Your Real Best Friend', "Scorpion escapes / Mayor's trashy trail / Appliances / Bob the Cro-Magnon."),
+    'youvetriedtherestnowtrythebest': ("You've Tried the Rest! Now Try the Best!", "June gets the giggles / Loan shark / Bowler Loopy / Dog's day off."),
+    'artsciencefun': ('Art+Science=Fun', 'The Danger Society comes to town / Night at the circus / August plays paddle ball.'),
+    'betterthanapokeintheeye': ('Better Than a Poke in the Eye', "Take the KaBlam! studio tour. Meet the Flesh's parents. Bob tries to trap an animal. Betty sprains her wrist and becomes popular in today's Offbeats."),
+    'crammingcartoonssince1627': ('Cramming Cartoons Since 1627', "Special KaBlam! Parents' Day. Plus: the Action League Now! Thanksgiving special, Bob eats breakfast, Kung Fu Loopy, and the world premiere of The Brothers Tiki."),
+    'epluribuskablam': ('E Pluribus Kablam', 'The KaBlam! 100th episode spectacular ends abruptly because Henry miscounted. Featuring new episodes of Sniz and Fondue, Action League Now! and Life with Loopy.'),
+    'getsamdonaldsonsmysterybag': ("Get Sam Donaldson's Mystery Bag", 'Henry and June fan club / Nuclear reactor reaches meltdown / Bob spills fertilizer.'),
+    'handcrankedforyourenjoyment': ('Hand Cranked for Your Enjoyment', 'Vikings move in the studio and destroy the set, annoying Henry and June.'),
+    'haroldsglowinthedarkbrandbutter': ("Harold's Glow-in-the-Dark Brand Butter", 'Outtakes / Archenemy accountant / Philosophy of Prometheus / Loopy at the opera / Suave-o-matic 5000.'),
+    'hurtssogood': ('Hurts So Good', 'Staple shortage / Sniz the multiplexer / Bass-free lake / Ghost goldfish / Boxer Bob.'),
+    'ijustdontgetit': ("I Just Don't Get It!", 'Mayor threatens to end taco night / Ice skating / Late-night programming.'),
+    'kablamjameskablam': ('KaBlam! James KaBlam!', 'The Action League must save rock group Kiss from a cranky baby doll. Also features a story about safety and a crazy live-action mini-golf game.'),
+    'tasteslikepaper': ('Tastes Like Paper', 'Market research / Sniz craves shrimp / Evil Hodge Podge / Bob and the canoe / Loopy and the flu bug.'),
+    'wontcrackorpeel': ("Won't Crack or Peel", '"Danger for a Dignitary" / Prehistoric Bob\'s chair / Viewpoints / Tommy sees plaid.'),
+    'wontsticktomostdentalwork': ("Won't Stick to Most Dental Work", 'Life without Henry / Sniz joins a CD club / Smelly enemy / Pottery wheel / Beauty.'),
+    'morehappinessthanallowedbylaw': ('More Happiness Than Allowed by Law', 'Birthday / Scared identity / Flippers of fury / Hammock / Cloning.'),
+    'moneytrain2': ('Money Train 2', 'Viewer of the Month / Solitaire / Surrogate mother to a spider / Play ball / Big burp.'),
+    'timeless': ('Timeless!', "Henry and June fill a time capsule that is to be opened in the year 3000 with items including Mark McGwire's 70th home run ball and Vanilla Ice's comeback CD."),
+    'yearroundfun': ('Year Round Fun', 'Hottest chili contest / Stinky Diver finds a smelly friend / Bob learns to sleep in a bed.'),
+    'yourlogohere': ('Your Logo Here', "Ed the educational beaver / Spider joins tennis match / Bob's birthday."),
+    'greatforpapertraining': ('Great for Paper Training', 'June finds a dog / Meltman finds his inner self / Loopy attends clumsiness meetings.'),
+    'holdeththepickleholdeththelettuce': ('Holdeth the Pickle, Holdeth the Lettuce', 'Colonial Williamsburg / Tod does a report on villains / Bob hurts himself in the toilet.'),
+    'itsallinthewrist': ("It's All in the Wrist", 'Water Wizard can heal the afflicted / The mayor steals art / Loopy helps a duck.'),
+    'youllloveourselection': ("You'll Love Our Selection", "In order to see what people like and don't like about KaBlam!, Henry and June introduce the Instant Response Meter."),
+    'youmayalreadybeakablammer': ('You May Already Be a... KaBlammer!', 'Sidekick / Horror / Laundry / In the doghouse / Hockey monkey.'),
+    'thenewclass': ('The New Class', 'Thunder Girl becomes a star / Bob teaches Prometheus a lesson / Larry gets a toothache.'),
+    'kafun': ('KaFun!', "Cheap / Justice / Larry's girl / Pizza rocket."),
+    'anutineverybite': ('A Nut in Every Bite!', "Mr. Stockdale's granddaughter visits / Race must find a kidnapped prince / The League is trapped on an island filled with dinosaurs / Bob learns to exercise / Loopy searches for milk."),
+    'takesaknockinandkeepsticktockin': ("Takes a Knockin' and Keeps Tick-Tockin'", "The Mayor's fan causes a freak windstorm / Bob takes an IQ test / Larry grows strong / Fuzzball must fix her father's broken trophy / Henry and June quit their jobs."),
+    'inittowinit': ('In it to Win It', 'The Mayor releases chicks / Henry and June interact with fans / Prometheus tries to teach Bob about magnetism / Loopy makes a remote / Danny makes a pet dog out of garbage.'),
+    'sasquatchercize': ('Sasquatch-ercize', "Henry and June have to pass a fitness test / The Flesh fails a test / Bob tries to learn about softball / Loopy's hamster turns into a giant / Emmett has a piece of cereal on his head."),
+    'undernewmanagement': ('Under New Management', "Mr. Stockdale wants to fire Mr. Foot / The Flesh gets infected with a virus / Prometheus creates an evolution chamber / Stewy's first day of school."),
+    'goingtheextramile': ('Going the Extra Mile', 'Henry and June choose one lucky fan to guest star on the show, only for the winner to be Ryan Malloy, their number one fan and "that weird kid from school." When the Actionmobile is rigged by Hodge-Podge, Meltman must save the League from losing their license... to live! Prometheus teaches Bob how to domesticate a pet. The Little Freaks, three mutant teenagers, must stop the evil No-Face from destroying individuality in the city. They Might Be Giants perform while a fledgling band discovers raw talent from an unlikely source.'),
+    'thekablairwitchproject': ('The KaBlair! Witch Project', 'Camping trip / Todd is turned into a moth / The Flesh becomes a genius / Loopy accidentally sells her father.'),
+    'thebestofbothworlds': ('The Best of Both Worlds', 'Henry and June find photos of the real world / The League must stop a meteor / Loopy tries to help a flightless bird / Shiz and Brutus head to the Amazon.'),
+    'nowwithmoreflava': ('Now with More Flava', "Henry and June are replaced / Race falls in love with a remote-controlled rabbit / The League reminisces about the Chief / A band stays at Loopy's house."),
+    'justchillin': ("Just Chillin'", 'Henry and June / Son of Hercules / Strawberries and microfilm / War.'),
+}
+KABLAM_ALIASES = {"youvetriedthebestnowtrytherest": "youvetriedtherestnowtrythebest"}   # feed swaps Best/Rest
+KABLAM_UNTITLED = {(1, 9): "whyjunerefusestoturnpage"}                              # feed 'Untitled' S01E09
+
+AMANDA_SHOW = {  # The Amanda Show: TMDB fan text overhauled into short descriptions (Claude, Dec 2026), keyed on (season, episode)
+ (1, 1): "Amanda arrives by helicopter, while her biggest fan Penelope is turned away at the door. Kenan Thompson and Josh Server from All That drop by with a pizza and good wishes for the new show.",
+ (1, 2): "Penelope opens the show when Amanda isn't on the guest list. Jack and Jake, the least successful bullies in school, try to cause trouble, and Mr. Oldman gets a prank call.",
+ (1, 3): "Penelope arrives by special delivery, and a wrestling-crazy family beats up the pizza guy. Plus, Amber rules the Girls' Room, and contestants sniff out the winner of the Smelling Bee.",
+ (1, 4): "Penelope disguises herself as a Dancing Lobster to get on stage. Blockblister rents out its own homemade version of Austin Powers, and the Klutz family gets some very literal new neighbors.",
+ (1, 5): "An unusual elevator nearly makes Amanda miss the show opening. Plus, remote-control underpants, the very gullible substitute teacher Mr. Gullible, and the Star-Studded Audience Awards.",
+ (1, 6): "Amanda takes extreme measures to get past the show's own tight security. Then there's a tense game of So You Wanna Win Five Dollars?, and Amanda finds a good way to deal with broccoli.",
+ (1, 7): "Penelope enters a radio contest with over 50 phones to win dinner with Amanda. Judge Trudy sentences her date's parents, and Doreen and her dad serve up some truly disgusting soups.",
+ (1, 8): "An audience member can't listen to LFO on his CD player, so Amanda brings the band on stage. LFO sing a song about Amanda, with Drake, Raquel and the Dancing Lobsters joining in.",
+ (1, 9): "The Dancing Lobsters get all the fan mail, and Amanda fumbles a magic trick. Plus, more fake commercials, and a serious documentary: When Cheerleaders Attack.",
+ (1, 10): "Penelope steals the A from the studio's AMANDA sign. Doreen and her dad open a revolting sushi shop, and a burglar makes off with Amanda's dad's new TV.",
+ (1, 11): "Penelope builds a robot to sneak into the show on Amanda's birthday, with her sandwich-obsessed brother inside. Plus, the Klutz family gets their hands on priceless museum art.",
+ (1, 12): "Amanda shows up too early for her own monologue, and Judge Trudy hands out more unfair punishments. Musical guest Vitamin C performs, and Mr. Oldman gets another prank call.",
+ (1, 13): "Penelope and her brother Preston use a toenail from the show's trash to clone Amanda, but end up with a clone of Drake. Plus, Meatloaf Crunch cereal, and a new girl at school who may be a witch.",
+ (2, 1): "Penelope tries everything to get past the security guard. Plus, commercials for Popcorn Pants, a first look at Moody's Point, and another visit to Blockblister.",
+ (2, 2): "Penelope crawls into Amanda's dressing room through an air vent, and the power goes out when Nancy and Drake cook weenies. Plus, So You Wanna Win Five Dollars? and Moody's Point.",
+ (2, 3): "Amanda has a cold, and Penelope gets caught trying to steal her germs. Plus, a commercial for the Allowance Doubler, tryouts for the Girls' Room, and a talk show from Amanda's Jacuzzi.",
+ (2, 4): "It's The Drake Show, until Amanda shows up. Plus, the Klutz restaurant, Amanda interviews Frankenstein, a Hillbilly Moment, and a lesson from Mr. Gullible.",
+ (2, 5): "Penelope's search for Amanda leads her into somebody's toilet. Plus, a commercial for Pass the Skunk, Judge Trudy on So You Wanna Win Five Dollars?, and a visit to Moody's Point.",
+ (2, 6): "Penelope takes out the security guard with apples, while Amanda makes fans' dreams come true. Plus, the Spitballer 5000, Blockblister, the Crime Fighting Cheerleaders, and 398 pretzels.",
+ (2, 7): "Drake tries to break the turkey-balancing record, and Amanda welcomes some presidential guests. Plus, Crazy Courtney learns the piano, and Santa Claus joins Amanda in her Jacuzzi.",
+ (2, 8): "A pizza delivery guy interrupts the show opening. Plus, the game My Beautiful Big Toe, Judge Trudy rules on two itchy cases, a visit to Moody's Point, and more prank calls to Mr. Oldman.",
+ (2, 9): "Amanda searches for someone to open Josh's bag of chips. Plus, the Little Crazy Hatman, a trip to Cookie Dooper, and Penelope finally meets Amanda, or does she?",
+ (2, 10): "Penelope tries a bear disguise, while Amanda helps a fan whose parents won't let him watch the show. Plus, the Crime Fighting Cheerleaders, and Elvis drops into Amanda's Jacuzzi.",
+ (2, 11): "The show gets off to a bad start when it's opened by the wrong Amanda. Plus, Mammal-Os cereal with a live mammal in every box, Crazy Courtney, Moody's Point, and someone mowing the stage.",
+ (2, 12): "Penelope falls for Trevor, the security guard's son, while Amanda pulls the audience's teeth out. Plus, Blockblister's homemade Face Ventura, and Sitting Bull in Amanda's Jacuzzi.",
+ (2, 13): "Penelope ties Noah from Noah Knows Best to a chair to show him her website, while Amanda ends up with somebody else's pager. Plus, another episode of Stranded, and Totally Kyle.",
+ (2, 14): "The Girls' Room comes from the Boys' Room by mistake, and Amanda interviews a Swiss guy. Plus, Tony Pajamas, a Hillbilly Moment, and robbers steal the camera at the end of the show.",
+ (2, 15): "Penelope's call-in chance to talk to Amanda is cut off by the emergency broadcast system. Plus, dodgeballs, Judge Trudy's first day of school, Moody's Point, and snow in the studio.",
+ (2, 16): "The world's greatest ventriloquist gives Penelope a chance to get close to Amanda. Plus, When School Mascots Attack, Moses in Amanda's Jacuzzi, and the unluckiest family alive, the Lucklesses.",
+ (2, 17): "Amanda is napping, so Josh and Drake greet the audience instead, who only want Amanda. Plus, the toy Ham, Blockblister's F Men, and The Dare Show from Roberta and Toby's basement.",
+ (3, 1): "Penelope and Trevor are about to kiss when Preston interrupts because he wants a sandwich. Plus, everyone is for sale at the People Place, where one customer trades in his little brother for a grandma.",
+ (3, 2): "Penelope plots a new scheme to meet Amanda, and a French painter interrupts the show opening. Plus, Amber's birthday in the Girls' Room, a visit to Moody's Point, and a man in a bubble bath on stage.",
+ (3, 3): "Nancy's Costumatic 5000 gets Amanda and Drake dressed, and a fly invades the studio. Plus, Judge Trudy, a report card for Cindy Extreme, and Penelope's therapist becomes an Amanda fanatic.",
+ (3, 4): "Penelope uses truth gas on Drake and Josh, but instead of revealing where Amanda is, they start telling her about their lives.",
+ (3, 5): "Amanda reads Josh's horoscope, and her lower body disappears during the show opening. Plus, the Grown-Up Remote, When Hula Girls Attack, and King Henry VIII in Amanda's Jacuzzi.",
+ (3, 6): "Penelope builds an instant-message machine, and two guys think the show is a game show. Plus, Super Red Hots, The Dare Show, the Queen of England in Amanda's Jacuzzi, and gum on Kyle's shoe.",
+ (3, 7): "Amanda accidentally presses the \"Kill Drake\" button while disarming a robot. Judge Trudy gets a new bailiff, and Penelope challenges Amanda's new karate instructor.",
+ (3, 8): "Penelope hypnotizes Drake and Josh to find Amanda, but it backfires. Plus, the unlucky Lucklesses, King Henry VIII in Amanda's Jacuzzi, and a prank call to Mr. Oldman.",
+ (3, 9): "Amanda loses the lower half of her body, so Kathy goes to find it. Plus, the Grown-Up Remote, When Hula Girls Attack, the Impostors, and a fight over a piece of shrimp.",
+ (3, 10): "Nancy's Costumatic 5000 malfunctions, and a fly interrupts the show opening. Plus, Why Not Sumo?, Judge Trudy, the Extremes, and Drake is chased by three huge football players.",
 }
 
 # Whole-description replacements for one episode: (final title, sub-title) -> text
@@ -4498,6 +4599,8 @@ def build_eel(tv, root, cache):
             if _jm:                              # joint slot "Dragon Ball Z 140-141" (absolute numbers)
                 title, sub, season = _jm.group(1).title().replace("Z", "Z"), None, 1
                 ep, ep_end = int(_jm.group(2)), int(_jm.group(3))
+            if title.lower() == "beavis and butt-head do christmas":
+                title, sub, season, ep, ep_end = "Beavis and Butt-Head Do Christmas (1995)", None, None, None, None  # desc in FIXED_DESC
             if title == "Charlie Brown" and sub and re.match(r"(?i)snoopy's reunion\b", sub):
                 title, sub, season, ep, ep_end = "Snoopy's Reunion (1991)", None, None, None, None   # desc in FIXED_DESC
             if season is not None and (title, season, ep) in FEED_SE_FIX:
@@ -4510,6 +4613,17 @@ def build_eel(tv, root, cache):
             if title == "Tenchi Universe" and ep and 1 <= ep <= len(TENCHI_UNIVERSE):
                 _arc, season, ep, sub, _syn = TENCHI_UNIVERSE[ep - 1]
                 title, ep_end, pinned = f"Tenchi Universe - {_arc}", None, True
+            elif title == "KaBlam!" and (
+                    (sub and KABLAM_ALIASES.get(re.sub(r"[^a-z0-9]", "", sub.lower()), re.sub(r"[^a-z0-9]", "", sub.lower())) in KABLAM)
+                    or (season, ep) in KABLAM_UNTITLED and (not sub or sub.lower() == "untitled")):
+                _k = re.sub(r"[^a-z0-9]", "", (sub or "").lower())
+                _k = KABLAM_UNTITLED.get((season, ep)) if (not sub or sub.lower() == "untitled") else KABLAM_ALIASES.get(_k, _k)
+                _nm, _syn = KABLAM[_k]
+                if not sub or sub.lower() == "untitled" or _k in KABLAM_ALIASES.values():
+                    sub = _nm                                               # IMDb name for "Untitled" / swapped names
+                ep_end, pinned = None, True                                 # feed S/E and name kept
+            elif title == "The Amanda Show" and season and ep and (season, ep) in AMANDA_SHOW:
+                sub, _syn, ep_end, pinned = None, AMANDA_SHOW[(season, ep)], None, True
             elif title == "Bill Nye the Science Guy" and season and ep and (season, ep) in BILL_NYE:
                 sub, _syn = BILL_NYE[(season, ep)]                           # TMDB names
                 ep_end, pinned = None, True
