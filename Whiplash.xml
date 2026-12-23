@@ -313,16 +313,13 @@
     <previously-shown />
   </programme>
   <programme start="20261222131000 -0500" stop="20261222140000 -0500" channel="whiplash">
-    <title lang="en">Bangers &amp; Cash</title>
-    <sub-title lang="en">Rover SD1s &amp; Classic Marina</sub-title>
-    <desc lang="en">Derek collects a Jaguar Mark 2 and explains why they made such poor getaway cars for 1960s bank robbers. A customer considers a Morris Marina as a Christmas present for his wife.</desc>
+    <title lang="en">The Hotel Inspector</title>
+    <sub-title lang="en">Episode 2</sub-title>
+    <desc lang="en">The Hotel Inspector is on a mission to drag struggling hotels, guest homes, and B&amp;Bs out of the doldrums and turn them into thriving businesses.</desc>
     <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <previously-shown />
   </programme>
   <programme start="20261222140000 -0500" stop="20261222144500 -0500" channel="whiplash">
@@ -829,16 +826,13 @@ Over six weeks the team follow a pride of 30 lions as they attempt to hunt eleph
     <previously-shown />
   </programme>
   <programme start="20261223131500 -0500" stop="20261223140500 -0500" channel="whiplash">
-    <title lang="en">Bangers &amp; Cash</title>
-    <sub-title lang="en">AC Cobra &amp; Love Truck</sub-title>
-    <desc lang="en">The team is under pressure with a record number of cars to auction, but Derek finds room for one more - a replica AC Cobra. A couple are reunited with their Volvo breakdown truck.</desc>
+    <title lang="en">The Hotel Inspector</title>
+    <sub-title lang="en">Episode 3</sub-title>
+    <desc lang="en">The Hotel Inspector is on a mission to drag struggling hotels, guest homes, and B&amp;Bs out of the doldrums and turn them into thriving businesses.</desc>
     <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <previously-shown />
   </programme>
   <programme start="20261223140500 -0500" stop="20261223145000 -0500" channel="whiplash">
@@ -1309,7 +1303,7 @@ Newly discovered coral reefs in Indonesia reveal head-butting pygmy seahorses, f
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261224113000 -0500" stop="20261224121407 -0500" channel="whiplash">
+  <programme start="20261224113000 -0500" stop="20261224121500 -0500" channel="whiplash">
     <title lang="en">Canal Boat Diaries</title>
     <sub-title lang="en">Great Barr to Atherstone</sub-title>
     <desc lang="en">Robbie encounters a leaky lock pound on the Perry Barr Flight and gets marooned in the mud before travelling under Spaghetti Junction in Birmingham.</desc>
@@ -1323,289 +1317,96 @@ Newly discovered coral reefs in Indonesia reveal head-butting pygmy seahorses, f
     <episode-num system="xmltv_ns">4.5.0/1</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261222070010 -0500" stop="20261222075000 -0500" channel="whiplash2">
-    <title lang="en">Taskmaster</title>
-    <sub-title lang="en">The Poet and the Egg</sub-title>
-    <desc lang="en">Celebrities leave their dignity at the door as dastardly Mr Gilbert - aka Greg Davies - sets them some truly bizarre tasks, including building an egg tower.</desc>
+  <programme start="20261224121500 -0500" stop="20261224131000 -0500" channel="whiplash">
+    <title lang="en">Ramsay's Kitchen Nightmares</title>
+    <sub-title lang="en">The Glass House Revisited</sub-title>
+    <desc lang="en">Gordon revisits the Glass House Restaurant in Ambleside where some unexpected departures have taken place. So who is in charge of the kitchen now and how are they faring?</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S02 E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224131000 -0500" stop="20261224140000 -0500" channel="whiplash">
+    <title lang="en">Bangers &amp; Cash</title>
+    <sub-title lang="en">Mini Cooper &amp; Chevy Pick-Up</sub-title>
+    <desc lang="en">Derek discovers the holy grail of Austin Mini barn finds, a rare and valuable 1965 Cooper "S" 1275cc. The car has been hidden in a garage full of rubbish for 30 years and appears to be a worthless rusty wreck, but on auction day it generates a flood…</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224140000 -0500" stop="20261224144500 -0500" channel="whiplash">
+    <title lang="en">Flipping Bangers</title>
+    <sub-title lang="en">Porsche 924</sub-title>
+    <desc lang="en">Gus and Will track down a driving legend well past its best - a brown 924 that has a torn and cracked interior, scrapyard paintwork and green carpets. But do they buy it?</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224144500 -0500" stop="20261224153500 -0500" channel="whiplash">
+    <title lang="en">Planet Earth</title>
+    <sub-title lang="en">Seasonal Forests</sub-title>
+    <desc lang="en">The Taiga forest, on the edge of the Arctic, is a silent world of stunted conifers. The trees may be small but filming from the air reveals its true scale. A third of all trees on Earth grow here and during the short summer they produce enough oxygen to change the atmosphere.
+In California General Sherman, a giant sequoia, is the largest living thing on the planet, ten times the size of a blue whale. The oldest organisms alive are bristlecone pines. At more than 4,000 years old they pre-date the pyramids. But the baobab forests of Madagascar are perhaps the strangest of all.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S01 E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224153500 -0500" stop="20261224170000 -0500" channel="whiplash">
+    <title lang="en">Brain Games</title>
+    <sub-title lang="en">You Decide</sub-title>
+    <desc lang="en">Every time you make a decision, your brain enters an often invisible battle between risk and reward. Through a series of addictive interactive games, surprising experiments, and relatable experts you'll learn astonishing facts about how you make decisions - and how to get better at making them.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Drama</category>
     <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43454</image>
-    <episode-num system="onscreen">S01 E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
     <rating>
-      <value>TV-14</value>
+      <value>TV-PG</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222075000 -0500" stop="20261222081500 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Hackers Back in Action</sub-title>
-    <desc lang="en">Brooke and Kevin return with an explosion of brand new hacks! Tonight, they cook lasagna in a dishwasher, go back in time to discover some of history's earliest hacks,</desc>
+  <programme start="20261224170000 -0500" stop="20261224173000 -0500" channel="whiplash">
+    <title lang="en">Frasier</title>
+    <sub-title lang="en">The Matchmaker</sub-title>
+    <desc lang="en">Frasier sets up a date for Daphne with the new station manager, Tom, unaware that Tom is gay and believes he's actually dating Frasier.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23411</image>
-    <episode-num system="onscreen">S02 E01</episode-num>
-    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222081500 -0500" stop="20261222084000 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Dr. Hack to the Rescue</sub-title>
-    <desc lang="en">Brooke and Kevin find out if an electrocuted hot dog is hack or wack, welcome socks to the all-star club, and learn how a bra is really a hack from history. And there's a new doctor in town with his own hacks to save the day.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23414</image>
-    <episode-num system="onscreen">S02 E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222084000 -0500" stop="20261222090500 -0500" channel="whiplash2">
-    <title lang="en">Hack My Life</title>
-    <sub-title lang="en">Lend Me a Hack</sub-title>
-    <desc lang="en">Our dynamic duo discovers how to hack vodka to taste like top shelf, explores the origin of gin and tonic with Hacks from History, and welcomes a tennis ball into the exclusive All Star club.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23417</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222090500 -0500" stop="20261222095000 -0500" channel="whiplash2">
-    <title lang="en">Taskmaster</title>
-    <sub-title lang="en">Down an Octave</sub-title>
-    <desc lang="en">Greg Davies lays down tricky tasks to a gaggle of comedians. Josh Widdicombe and Frank Skinner are two of the poor souls who have to fill an eggcup with tears.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43455</image>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222095000 -0500" stop="20261222101500 -0500" channel="whiplash2">
-    <title lang="en">Hot Ones</title>
-    <sub-title lang="en">Shawn Mendes Reveals a New Side of Himself While Eating Spicy Wings</sub-title>
-    <desc lang="en">In the span of a few short years, Shawn Mendes has gone from learning the guitar via YouTube tutorials in his bedroom to playing sold-out arenas alongside Taylor Swift. But how is he with spicy food? Find out as the 19-year-old pop phenom reps his Canadian roots while taking on the wings of death. Along the scorched road, Mendes addresses everything from Justin Bieber's hockey skills, to guitar-store etiquette, to what he can sing about on his forthcoming album that he could never sing about before. Have we seen a bigger physical transformation from a guest in the hot seat since Martin Garrix? You be the judge.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Food</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24583</image>
-    <episode-num system="onscreen">S05 E11</episode-num>
-    <episode-num system="xmltv_ns">4.10.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222101500 -0500" stop="20261222104000 -0500" channel="whiplash2">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">The Last Wedding</sub-title>
-    <desc lang="en">At the last wedding of the summer, the gang makes a pact: Each of them will get lucky by night's end. Jess sets her sights on the best man, who also has caught the eye of a beautiful scientist. Meanwhile, Schmidt and Nick get an indecent proposal. Winston recovers from his police academy training, and Coach panics when he realizes he already has hooked up with every woman at the party.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36804</image>
-    <episode-num system="onscreen">S04 E01</episode-num>
-    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222104000 -0500" stop="20261222110500 -0500" channel="whiplash2">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Dice</sub-title>
-    <desc lang="en">Schmidt tutors Jess in the not-so-fine-art of dating via mobile apps. Meanwhile, Winston is desperate to make a good impression on his fellow police cadets, which backfires when Nick, Coach and Cece show up at a party thrown by fellow officers.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36811</image>
-    <episode-num system="onscreen">S04 E02</episode-num>
-    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222110500 -0500" stop="20261222113000 -0500" channel="whiplash2">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Julie Berkman's Older Sister</sub-title>
-    <desc lang="en">Jess' dad arrives with his new girlfriend, who happened to be Jess and Cece's high-school rival. Meanwhile, Schmidt recruits the guys to be part of a focus group at work to help him land a big new account.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36818</image>
-    <episode-num system="onscreen">S04 E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222113000 -0500" stop="20261222115500 -0500" channel="whiplash2">
-    <title lang="en">Hot Ones</title>
-    <sub-title lang="en">Philip DeFranco Sets a YouTube Record While Eating Spicy Wings</sub-title>
-    <desc lang="en">Philip DeFranco is O.G. YouTube royalty, and his eponymous show is a paradigm-shifting mix of news and opinion tackling everything from politics, to celebrity gossip, to the crypto-currency boom. But what does a decade-plus on the platform mean if he can't handle his spicy wings?! By popular demand (i.e., an insane amount of comments demanding his presence at the table), Philly D finally steps into the Hot Ones terror dome to go head to head with our bald protagonist, Sean Evans. As they fend off the Scoville onslaught, the duo gets into the weeds of YouTube history, unpackages the problems with contemporary media, and reveals photographic evidence of a bygone era when Sean actually had a six pack. And that's not all — with the weight of YouTube on his back, DeFranco boldly sets out to go where no guest has gone before. Don't miss this piece of Hot Ones history.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Food</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24585</image>
-    <episode-num system="onscreen">S05 E12</episode-num>
-    <episode-num system="xmltv_ns">4.11.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222115500 -0500" stop="20261222122500 -0500" channel="whiplash2">
-    <title lang="en">Last Week Tonight with John Oliver</title>
-    <sub-title lang="en">Prisoner Re-entry</sub-title>
-    <desc lang="en">John Oliver discusses problems that prisoners face when re-entering the society after they're released from prison. A quick interview with Bilal Chatman shines a light on one such case. Plus, a law proposed in the United Kingdom advocates for a mass surveillance of citizens' online activities, how Department of Defense is paying huge sums of money to professional sports teams to honor veterans during their events, and Washington Redskins file a lawsuit to defend their poorly chosen trademark name by naming other terrible examples.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">News</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31077</image>
-    <episode-num system="onscreen">S02 E33</episode-num>
-    <episode-num system="xmltv_ns">1.32.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222122500 -0500" stop="20261222125000 -0500" channel="whiplash2">
-    <title lang="en">Abbott Elementary</title>
-    <sub-title lang="en">Cheating</sub-title>
-    <desc lang="en">Melissa tries to outsmart her students; Tariq causes chaos in Janine's class; a new guidance counselor joins the school.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6598</image>
-    <episode-num system="onscreen">S05 E02</episode-num>
-    <episode-num system="xmltv_ns">4.1.0/1</episode-num>
-    <rating>
       <value>TV-PG</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222125000 -0500" stop="20261222131500 -0500" channel="whiplash2">
-    <title lang="en">Abbott Elementary</title>
-    <sub-title lang="en">Ballgame</sub-title>
-    <desc lang="en">The Abbott crew heads to the ballpark for Teachers' Appreciation Night at the Philadelphia Phillies game.</desc>
+  <programme start="20261224173000 -0500" stop="20261224180000 -0500" channel="whiplash">
+    <title lang="en">Modern Family</title>
+    <sub-title lang="en">Fizbo</sub-title>
+    <desc lang="en">Nothing is too big when Phil and Claire decide to throw Luke the biggest and best birthday party a boy could ever want, but when Cameron shows up as Fizbo the Clown, it sets off a chain of events that ends with someone in the hospital.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6606</image>
-    <episode-num system="onscreen">S05 E03</episode-num>
-    <episode-num system="xmltv_ns">4.2.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222131500 -0500" stop="20261222134000 -0500" channel="whiplash2">
-    <title lang="en">Abbott Elementary</title>
-    <sub-title lang="en">Game Night</sub-title>
-    <desc lang="en">Gregory steps in to host game night at his apartment. Mr. Johnson, Ava, Barbara and Melissa head to the DMV to renew their licenses.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6614</image>
-    <episode-num system="onscreen">S05 E04</episode-num>
-    <episode-num system="xmltv_ns">4.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222134000 -0500" stop="20261222141500 -0500" channel="whiplash2">
-    <title lang="en">Last Week Tonight with John Oliver</title>
-    <sub-title lang="en">Daily Fantasy Sports</sub-title>
-    <desc lang="en">John talks about the recent Paris attacks, China's Singles Day, the Koh-i-Noor diamond and Daily Fantasy Sports.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">News</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31079</image>
-    <episode-num system="onscreen">S02 E34</episode-num>
-    <episode-num system="xmltv_ns">1.33.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222141500 -0500" stop="20261222150000 -0500" channel="whiplash2">
-    <title lang="en">Mel Giedroyc: Unforgivable</title>
-    <desc lang="en">This week Mel and her dishonourable assistant Lou Sanders are joined by Nish Kumar, Ruby Wax and Reuben Kaye. Nish spills the beans on his x-rated workplace behaviour, Ruby tells of her drug smuggling past and Reuben's NSFW pantomime pranks are revealed.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32323</image>
-    <episode-num system="onscreen">S04 E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261222150000 -0500" stop="20261222152500 -0500" channel="whiplash2">
-    <title lang="en">Adam Ruins Everything</title>
-    <sub-title lang="en">Adam Ruins Summer Fun</sub-title>
-    <desc lang="en">Adam reveals that extended vacation makes you dumber, and that iconic rodent Mickey Mouse has made a mess of our copyright laws.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">History</category>
-    <category lang="en">News</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6843</image>
     <episode-num system="onscreen">S01 E09</episode-num>
     <episode-num system="xmltv_ns">0.8.0/1</episode-num>
     <rating>
@@ -1613,28 +1414,75 @@ Newly discovered coral reefs in Indonesia reveal head-butting pygmy seahorses, f
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222152500 -0500" stop="20261222155000 -0500" channel="whiplash2">
-    <title lang="en">Adam Ruins Everything</title>
-    <sub-title lang="en">Adam Ruins Sex</sub-title>
-    <desc lang="en">This episode explains why circumcision is common in the United States, how Herpes isn't as scary as the media makes it seem, how most people do not truly understand the hymen, and explains the worst sexual problem of all.</desc>
+  <programme start="20261224180000 -0500" stop="20261224183000 -0500" channel="whiplash">
+    <title lang="en">Bob's Burgers</title>
+    <sub-title lang="en">P.T.A. It Ain't So</sub-title>
+    <desc lang="en">Linda attempts to become more involved with the P.T.A.; Bob tries to cheer up a hardware store owner after unknowingly making a joke about his pet parrot that recently flew away.</desc>
     <category lang="en">Series</category>
     <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">History</category>
-    <category lang="en">News</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6847</image>
-    <episode-num system="onscreen">S01 E10</episode-num>
-    <episode-num system="xmltv_ns">0.9.0/1</episode-num>
+    <episode-num system="onscreen">S09 E21</episode-num>
+    <episode-num system="xmltv_ns">8.20.0/1</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222155000 -0500" stop="20261222161500 -0500" channel="whiplash2">
+  <programme start="20261224183000 -0500" stop="20261224190000 -0500" channel="whiplash">
+    <title lang="en">Bob's Burgers</title>
+    <sub-title lang="en">Family Fracas</sub-title>
+    <desc lang="en">After the family car breaks down and ruins their plans for a movie night out, the Belchers find themselves competing on the TV game show "Family Fracas!" To the dismay of the program's host, they keep winning and coming back each night...that is until their lucky streak comes to a suspicious end.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E19</episode-num>
+    <episode-num system="xmltv_ns">2.18.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224190000 -0500" stop="20261224194500 -0500" channel="whiplash">
+    <title lang="en">Kitchen Nightmares (US)</title>
+    <sub-title lang="en">Wick 'n Ore Kitchen &amp; Tap</sub-title>
+    <desc lang="en">Wick 'n Ore is struggling to stand out with an oversized menu, and an identity crisis that’s driving away new customers. When Gordon uncovers what’s holding the restaurant back, he helps the restaurant redefine its brand and attract a new generation of diners.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S09 E11</episode-num>
+    <episode-num system="xmltv_ns">8.10.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224194500 -0500" stop="20261224201500 -0500" channel="whiplash">
+    <title lang="en">Parks and Recreation</title>
+    <sub-title lang="en">Beauty Pageant</sub-title>
+    <desc lang="en">Leslie gets to judge a beauty contest, but ends up having conflicting opinions on "the ideal woman" with the other judges. While on a date with Mark, Ann learns Andy has been living in the pit.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S02 E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224201500 -0500" stop="20261224203649 -0500" channel="whiplash">
+    <title lang="en">Impractical Jokers</title>
+    <sub-title lang="en">Drawing a Blank</sub-title>
+    <desc lang="en">The Jokers act as reporters preparing an interview, caricature artists in a mall, and oddball apartment dwellers looking for roommates, and cut in line for Broadway show tickets.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S01 E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261222155010 -0500" stop="20261222161500 -0500" channel="whiplash2">
     <title lang="en">Adam Ruins Everything</title>
     <sub-title lang="en">Adam Ruins Nutrition</sub-title>
     <desc lang="en">Adam shows why vitamin supplements don't make us any healthier, that the "balanced breakfast" we've been sold is anything but, and reveals how most of the nutritional science the media reports on isn't science at all.</desc>
@@ -3015,7 +2863,7 @@ Newly discovered coral reefs in Indonesia reveal head-butting pygmy seahorses, f
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261224110000 -0500" stop="20261224112931 -0500" channel="whiplash2">
+  <programme start="20261224110000 -0500" stop="20261224113000 -0500" channel="whiplash2">
     <title lang="en">Last Week Tonight with John Oliver</title>
     <sub-title lang="en">Special Districts</sub-title>
     <desc lang="en">Special districts spend more public money than all city governments combined. That's odd considering most of us don't know they exist.</desc>
@@ -3033,13 +2881,279 @@ Newly discovered coral reefs in Indonesia reveal head-butting pygmy seahorses, f
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222115836 +0000" stop="20261222120000 +0000" channel="whiplashcinema">
-    <title lang="en">Channel Off-Air</title>
-    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
-
-We hope to return in a hopefully much improved state soon.</desc>
+  <programme start="20261224113000 -0500" stop="20261224115500 -0500" channel="whiplash2">
+    <title lang="en">Community</title>
+    <sub-title lang="en">Herstory of Dance</sub-title>
+    <desc lang="en">Jeff sets out to embarrass Britta when she announces a dance for women's empowerment. Abed dreams of shuttling between two dates in one night.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16396</image>
+    <episode-num system="onscreen">S04 E08</episode-num>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
   </programme>
-  <programme start="20261222120000 +0000" stop="20261223000000 +0000" channel="whiplashcinema">
+  <programme start="20261224115500 -0500" stop="20261224122000 -0500" channel="whiplash2">
+    <title lang="en">Community</title>
+    <sub-title lang="en">Intro to Felt Surrogacy</sub-title>
+    <desc lang="en">Dean Pelton prompts the study group to use puppets to relive the traumatic events of a recent adventure.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16406</image>
+    <episode-num system="onscreen">S04 E09</episode-num>
+    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224122000 -0500" stop="20261224124500 -0500" channel="whiplash2">
+    <title lang="en">Community</title>
+    <sub-title lang="en">Intro to Knots</sub-title>
+    <desc lang="en">Jeff organizes a lovely holiday gathering at his apartment, but Annie secretly invites Professor Cornwallis to get in his good graces.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16416</image>
+    <episode-num system="onscreen">S04 E10</episode-num>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224124500 -0500" stop="20261224131500 -0500" channel="whiplash2">
+    <title lang="en">Last Week Tonight with John Oliver</title>
+    <sub-title lang="en">Encryption</sub-title>
+    <desc lang="en">Strong encryption poses problems for law enforcement, is weakening it worth the risks it presents? It's…complicated.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31092</image>
+    <episode-num system="onscreen">S03 E05</episode-num>
+    <episode-num system="xmltv_ns">2.4.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224131500 -0500" stop="20261224140000 -0500" channel="whiplash2">
+    <title lang="en">Mel Giedroyc: Unforgivable</title>
+    <desc lang="en">Graham Norton reveals a lie to his mother that went too far leading to him having to have his appendix removed, Alex Brooker talks about 'trying to catch a girl' in a Home Alone inspired trap and Desiree Burch admits to cheating with a friend's boyfriend at high school.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32245</image>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261224140000 -0500" stop="20261224142500 -0500" channel="whiplash2">
+    <title lang="en">Hack My Life</title>
+    <sub-title lang="en">The Hacks of Life</sub-title>
+    <desc lang="en">Learn how to get gum out of your hair and how to survive a zombie apocalypse. Plus, welcome a broomstick to the All Star Club, find out the real way to remove permanent marker, and discover a new Hack from History: the lawnmower.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23438</image>
+    <episode-num system="onscreen">S02 E10</episode-num>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224142500 -0500" stop="20261224145000 -0500" channel="whiplash2">
+    <title lang="en">Hack My Life</title>
+    <sub-title lang="en">The Next Level of Hacking</sub-title>
+    <desc lang="en">Hosts Brooke Van Poppelen and Kevin Pereira try some hacks that are supposed to ensure special treatment at restaurants; their friend Broke-Ass Bob presents hacks that can save money; a hack allows a person to become his or her own sushi chef.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23441</image>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224145000 -0500" stop="20261224151500 -0500" channel="whiplash2">
+    <title lang="en">Hack My Life</title>
+    <sub-title lang="en">Hacks for Work and Play</sub-title>
+    <desc lang="en">Brooke Van Poppelen shows how to make a fancy layered ice-cream cake using easily available ingredients; Kevin Pereira traces the history of the fanny pack to ancient Greece and notes that variations have carried everything from billfolds to babies.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23444</image>
+    <episode-num system="onscreen">S02 E12</episode-num>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224151500 -0500" stop="20261224160000 -0500" channel="whiplash2">
+    <title lang="en">Mel Giedroyc: Unforgivable</title>
+    <desc lang="en">Jimmy Carr reveals an act of erotic vandalism committed at school, Judi Love tells all about the horrific demise of her beloved pet goldfish and Richard Bacon tells a truly Unforgivable tale about rugby tackling a disabled boy.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32248</image>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261224160000 -0500" stop="20261224164500 -0500" channel="whiplash2">
+    <title lang="en">Alan Davies: As Yet Untitled</title>
+    <sub-title lang="en">"Your Man, Your Woman, Your Whatever...?"</sub-title>
+    <desc lang="en">With guests Johnny Vegas, Rachel Parris, Ellie Taylor and Josh Pugh.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7209</image>
+    <episode-num system="onscreen">S07 E08</episode-num>
+    <episode-num system="xmltv_ns">6.7.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224164500 -0500" stop="20261224171000 -0500" channel="whiplash2">
+    <title lang="en">New Girl</title>
+    <sub-title lang="en">Girl Fight</sub-title>
+    <desc lang="en">Schmidt quickly regrets trying to understand the politics of a girl fight when one breaks out between Jess and Cece. Meanwhile, Nick goes on a date with Tran's granddaughter, whom Winston believes is hiding a secret.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36867</image>
+    <episode-num system="onscreen">S04 E10</episode-num>
+    <episode-num system="xmltv_ns">3.9.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224171000 -0500" stop="20261224173500 -0500" channel="whiplash2">
+    <title lang="en">New Girl</title>
+    <sub-title lang="en">LAXmas</sub-title>
+    <desc lang="en">As the gang prepares to depart for the holidays, they quickly find they may be home alone when they are all trapped at the airport.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36874</image>
+    <episode-num system="onscreen">S04 E11</episode-num>
+    <episode-num system="xmltv_ns">3.10.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224173500 -0500" stop="20261224180000 -0500" channel="whiplash2">
+    <title lang="en">New Girl</title>
+    <sub-title lang="en">Shark</sub-title>
+    <desc lang="en">Nick and Coach become concerned when they meet Winston's new training officer; Jess uses Schmidt in hope of influencing a councilwoman to stop the night construction taking place outside the loft.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36881</image>
+    <episode-num system="onscreen">S04 E12</episode-num>
+    <episode-num system="xmltv_ns">3.11.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224180000 -0500" stop="20261224184500 -0500" channel="whiplash2">
+    <title lang="en">Alan Davies: As Yet Untitled</title>
+    <sub-title lang="en">Cupped By A Shammy Hand</sub-title>
+    <desc lang="en">No agenda or script, just rib-tickling improvised chat and amusing anecdotes with Alan Davies and his comic chums Noel Fielding, Jon Ronson, Andrew Maxwell and Kerry Godliman.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7077</image>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224184500 -0500" stop="20261224193500 -0500" channel="whiplash2">
+    <title lang="en">Dave Gorman: Modern Life is Goodish</title>
+    <sub-title lang="en">If You Put a Sausage in It, It's Not a Viennetta</sub-title>
+    <desc lang="en">Mirthful musings on modern life. Dave explores the perils of stock photography modelling and experiments with a celebrity.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17426</image>
+    <episode-num system="onscreen">S04 E02</episode-num>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261224193500 -0500" stop="20261224200000 -0500" channel="whiplash2">
+    <title lang="en">Abbott Elementary</title>
+    <sub-title lang="en">Mall (3): Heroes</sub-title>
+    <desc lang="en">After the faculty finds surprising success operating the school in the mall, they quickly realize they are being taken advantage of. Meanwhile, a new custodian arrives to join Mr. Johnson.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6670</image>
+    <episode-num system="onscreen">S05 E11</episode-num>
+    <episode-num system="xmltv_ns">4.10.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224200000 -0500" stop="20261224202143 -0500" channel="whiplash2">
+    <title lang="en">Abbott Elementary</title>
+    <sub-title lang="en">Picture Day</sub-title>
+    <desc lang="en">When picture day catches the teachers at Abbott by surprise, chaos ensues.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6678</image>
+    <episode-num system="onscreen">S05 E12</episode-num>
+    <episode-num system="xmltv_ns">4.11.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261222205850 +0000" stop="20261223000000 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
@@ -3063,206 +3177,19 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261224120000 +0000" stop="20261224160259 +0000" channel="whiplashcinema">
+  <programme start="20261224120000 +0000" stop="20261225000000 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261222063015 -0500" stop="20261222071500 -0500" channel="whiplashatlas">
-    <title lang="en">Canal Boat Diaries</title>
-    <sub-title lang="en">Windsor to Godalming</sub-title>
-    <desc lang="en">While exploring the Wey and Godalming Navigations, Robbie gets caught in a storm and falls off his narrowboat. He also uncovers rock history in Guildford.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/950" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/950</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/983</image>
-    <episode-num system="onscreen">S06 E05</episode-num>
-    <episode-num system="xmltv_ns">5.4.0/1</episode-num>
-    <previously-shown />
+  <programme start="20261225000000 +0000" stop="20261225010313 +0000" channel="whiplashcinema">
+    <title lang="en">Channel Off-Air</title>
+    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
+
+We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261222071500 -0500" stop="20261222081000 -0500" channel="whiplashatlas">
-    <title lang="en">The Blue Planet</title>
-    <sub-title lang="en">Open Ocean</sub-title>
-    <desc lang="en">In the immense space of the open ocean the sea bed is a staggering five miles below the surface and the nearest island is over 300 miles away. Yet here live many of the most spectacular predators in the ocean. Marvel as you experience ruthless and beautiful battles between hunter and prey.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/746" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/746</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/756</image>
-    <episode-num system="onscreen">S01 E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <rating>
-      <value>0+</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222081000 -0500" stop="20261222090500 -0500" channel="whiplashatlas">
-    <title lang="en">The Blue Planet</title>
-    <sub-title lang="en">Frozen Seas</sub-title>
-    <desc lang="en">An environment where only the toughest survive, the Arctic and Antarctic are unrelenting habitats. Only in spring does life begin again. Plankton blooms and feeds fast hordes of migrating fish, walruses rake the seabed for clams, and minke and humpback whales gorge themselves on gigantic swarms of krill. But it is a brief spring feast - the ice soon returns and pushes life back into the ocean.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/746" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/746</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/758</image>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>0+</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222090500 -0500" stop="20261222095000 -0500" channel="whiplashatlas">
-    <title lang="en">Hazardous History with Henry Winkler</title>
-    <sub-title lang="en">Domestic Dangers</sub-title>
-    <desc lang="en">Henry dives into the hidden hazards found in and around the home. From backyard trash fires and the flood risks of waterbed mishaps to finger-pinching fans and toxic garden hoses, the risky domestic conveniences of the past that are now unthinkable today.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2902" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2902</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2940</image>
-    <episode-num system="onscreen">S02 E05</episode-num>
-    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222095000 -0500" stop="20261222103500 -0500" channel="whiplashatlas">
-    <title lang="en">Hazardous History with Henry Winkler</title>
-    <sub-title lang="en">Thrills &amp; Spills</sub-title>
-    <desc lang="en">Henry Winkler revisits the bone-breaking fun of vintage amusement parks and fairs. From rickety wooden coasters to zero-safety carnival rides, see how our quest for a cheap thrill used to be a one-way ticket to the ER.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2902" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2902</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2942</image>
-    <episode-num system="onscreen">S02 E06</episode-num>
-    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222103500 -0500" stop="20261222112000 -0500" channel="whiplashatlas">
-    <title lang="en">Hazardous History with Henry Winkler</title>
-    <sub-title lang="en">Hobbies Gone Haywire</sub-title>
-    <desc lang="en">Remember when hobbies were more than just a way to pass the time - they were a chance to push the limits? From making model planes with glue that gets you high, to cooking up explosive rocket fuel in the backyard, to strapping ourselves to homemade kites and launching into the unknown, these hands-on pursuits often came with a dangerous edge. It's a thrilling, hair-raising trip back to the crafty obsessions that prove our hazardous history was never just a hobby.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2902" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2902</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2944</image>
-    <episode-num system="onscreen">S02 E07</episode-num>
-    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222112000 -0500" stop="20261222121500 -0500" channel="whiplashatlas">
-    <title lang="en">The Blue Planet</title>
-    <sub-title lang="en">Seasonal Seas</sub-title>
-    <desc lang="en">As the days grow longer, billions of microscopic plankton bloom under the blazing sun. Here in the temperate seas, three-ton basking sharks graze among forests of giant kelp - the fastest growing plant in the world. The forests harbor thousands of other animals, including sea otters, brilliantly colored anemones, squid, and exquisite leafy dragons. But as the year wears on, storms rage in the icy sea... a desperate challenge for the animals that remain.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/746" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/746</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/760</image>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <rating>
-      <value>0+</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222121500 -0500" stop="20261222131000 -0500" channel="whiplashatlas">
-    <title lang="en">The Blue Planet</title>
-    <sub-title lang="en">Coral Seas</sub-title>
-    <desc lang="en">Bathed in bright sunlight and warm clear water, the coral reef is a rich oasis of life - the rainforest of the sea. Bizarrely adorned harlequin shrimp carry off a starfish several times their size, while haunting songs reverberate around the reef, heralding the arrival of humpback whales. Shimmering schools of brightly colored fish battle for territory in this competitive world where you have to stand out to survive.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/746" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/746</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/762</image>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>0+</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222131000 -0500" stop="20261222140000 -0500" channel="whiplashatlas">
-    <title lang="en">24 Hours in A&amp;E</title>
-    <sub-title lang="en">Throw of the Dice</sub-title>
-    <desc lang="en">Linden, 15, is at King's after cutting his leg backflipping off a shed onto a trampoline. And Antony - who has smoked for 40 years - has lost all feeling in his left leg.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/321</image>
-    <episode-num system="onscreen">S06 E05</episode-num>
-    <episode-num system="xmltv_ns">5.4.0/1</episode-num>
-    <rating>
-      <value>NR</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222140000 -0500" stop="20261222145000 -0500" channel="whiplashatlas">
-    <title lang="en">24 Hours in A&amp;E</title>
-    <sub-title lang="en">Family Matters</sub-title>
-    <desc lang="en">Builder Jamie is rushed in to A&amp;E after falling from the roof of a three-storey building. 80-year-old Daphne has dislocated her replacement hip while putting on her socks. 4-month-old Weston has been brought to paediatric A&amp;E after suffering from diarrhoea and vomiting for over 24 hours.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/322</image>
-    <episode-num system="onscreen">S06 E06</episode-num>
-    <episode-num system="xmltv_ns">5.5.0/1</episode-num>
-    <rating>
-      <value>NR</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222145000 -0500" stop="20261222151500 -0500" channel="whiplashatlas">
-    <title lang="en">Four in a Bed</title>
-    <sub-title lang="en">Payment Day</sub-title>
-    <desc lang="en">With all the visits over, the B&amp;B owners come together to confront their rivals and discover what they've been paid.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2670</image>
-    <episode-num system="onscreen">S08 E20</episode-num>
-    <episode-num system="xmltv_ns">7.19.0/1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222151500 -0500" stop="20261222154000 -0500" channel="whiplashatlas">
-    <title lang="en">Four in a Bed</title>
-    <sub-title lang="en">Anstey Hall</sub-title>
-    <desc lang="en">Four proud B&amp;B owners do battle to be named the best value for money. The competition starts at Anstey Hall, where father and son combo John and John de Bruyne aim to win over their guests.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2671</image>
-    <episode-num system="onscreen">S09 E06</episode-num>
-    <episode-num system="xmltv_ns">8.5.0/1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222154000 -0500" stop="20261222160500 -0500" channel="whiplashatlas">
+  <programme start="20261222154015 -0500" stop="20261222160500 -0500" channel="whiplashatlas">
     <title lang="en">Four in a Bed</title>
     <sub-title lang="en">Clover Spa</sub-title>
     <desc lang="en">The second visit of the week is to the clothes free Clover Spa and Hotel in Birmingham, where owner Tim Higgs plans to convert his rivals to the joys of naturism.</desc>
@@ -4240,7 +4167,7 @@ We hope to return in a hopefully much improved state soon.</desc>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261224105000 -0500" stop="20261224115150 -0500" channel="whiplashatlas">
+  <programme start="20261224105000 -0500" stop="20261224115500 -0500" channel="whiplashatlas">
     <title lang="en">Rick Stein's Mediterranean Escapes</title>
     <sub-title lang="en">Morocco and Turkey</sub-title>
     <desc lang="en">In Morocco, Rick enjoyed couscous, and tucked into the tagines and mint tea found in the bazaars. Rick cooked the Moroccan dish of Kefta mkaouara, a simple dish of onions, tomatoes, cumin, and paprika baked with spicy meatballs and eggs. His Mediterranean travels ended in south-eastern Turkey where he feasted on kebabs. Rick made the Turkish-style fast food lahmacun, a flatbread that is topped with minced lamb, then rolled up to eat.</desc>
@@ -4256,7 +4183,169 @@ We hope to return in a hopefully much improved state soon.</desc>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222120000 +0000" stop="20261223000000 +0000" channel="whiplashwindowtv">
+  <programme start="20261224115500 -0500" stop="20261224125500 -0500" channel="whiplashatlas">
+    <title lang="en">Rivers with Griff Rhys Jones</title>
+    <sub-title lang="en">Scotland</sub-title>
+    <desc lang="en">Griff travels upstream from Kinlochleven into one of the most remote areas of Scotland.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4565</image>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224125500 -0500" stop="20261224140500 -0500" channel="whiplashatlas">
+    <title lang="en">The Great British Bake Off</title>
+    <sub-title lang="en">Bread Week</sub-title>
+    <desc lang="en">It's Bread Week, and the remaining bakers have a lot to prove in a sweet and savoury signature, a technical that honours the NHS, and an ambitious, artistic showstopper.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2785" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2785</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2808</image>
+    <episode-num system="onscreen">S11 E03</episode-num>
+    <episode-num system="xmltv_ns">10.2.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224140500 -0500" stop="20261224150500 -0500" channel="whiplashatlas">
+    <title lang="en">The Great British Bake Off</title>
+    <sub-title lang="en">Chocolate Week</sub-title>
+    <desc lang="en">It's Chocolate Week and the bakers tackle a deceptively simple traybake signature, a technical packed full of chocolate and nuts, and a white chocolate celebration showstopper.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2785" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2785</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2809</image>
+    <episode-num system="onscreen">S11 E04</episode-num>
+    <episode-num system="xmltv_ns">10.3.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224150500 -0500" stop="20261224160500 -0500" channel="whiplashatlas">
+    <title lang="en">The Great British Bake Off</title>
+    <sub-title lang="en">Pastry Week</sub-title>
+    <desc lang="en">It's Pastry Week and the bakers put their stamp on a Cornish classic in the signature, go retro in the technical, and make a showstopping classic tart hidden within a cage.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2785" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2785</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2810</image>
+    <episode-num system="onscreen">S11 E05</episode-num>
+    <episode-num system="xmltv_ns">10.4.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224160500 -0500" stop="20261224170500 -0500" channel="whiplashatlas">
+    <title lang="en">Rivers with Griff Rhys Jones</title>
+    <sub-title lang="en">North</sub-title>
+    <desc lang="en">The actor and comedian explores waterways in the north of England, beginning in Liverpool where he tries to swim across a mile-wide stretch of the River Mersey, before going underground to help clean up the UK's network of hidden rivers. He then heads to Manchester, follows the Derwent across the Pennines, and makes his way to the port of Hull using what was once one of Britain's most important shortcuts.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4567</image>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224170500 -0500" stop="20261224180500 -0500" channel="whiplashatlas">
+    <title lang="en">Rivers with Griff Rhys Jones</title>
+    <sub-title lang="en">West</sub-title>
+    <desc lang="en">The actor and comedian explores the waterways of the west of Great Britain. He follows the Severn from its source in the Welsh hills to its estuary 200 miles away, and also travels along its neighbour the Wye. Griff examines how rivers have nurtured and provided for mankind for thousands of years, supplying drinking water as well as the iron ore used in the Industrial Revolution, and also bog snorkels, meets Druids and sleeps in a hermit's cave.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4569</image>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224180500 -0500" stop="20261224183000 -0500" channel="whiplashatlas">
+    <title lang="en">How It's Made</title>
+    <sub-title lang="en">Coconut Shell Charcoal, Dial Indicators, Wet Downdraft Tables, Bassoon Reeds</sub-title>
+    <desc lang="en">Discarded coconut shells are carbonized, ground and formed into clean-burning charcoal. Precision gears, springs and calibrated faces are assembled into dial indicators; ventilated worktables draw dust and sparks downward into water-based collection systems; and selected cane is split, shaped, bound and carefully scraped into responsive bassoon reeds.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3144" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3144</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3179</image>
+    <episode-num system="onscreen">S27 E13</episode-num>
+    <episode-num system="xmltv_ns">26.12.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224183000 -0500" stop="20261224185500 -0500" channel="whiplashatlas">
+    <title lang="en">How It's Made</title>
+    <sub-title lang="en">Classic Car Gauges, Chocolate Marble Cake, Ghillie Kettles, Condoms</sub-title>
+    <desc lang="en">Ceramic forms are repeatedly dipped in liquid latex before the finished condoms are cured, removed, tested and packaged. Precision mechanisms, numbered faces and pointers are assembled and calibrated into gauges for classic cars; contrasting cake batters are swirled, baked and decorated to create chocolate marble truffle cakes; and formed metal sections are joined into chimney-style ghillie kettles that rapidly boil water over a small fire.
+
+NOTE: The US version contains a late regional editorial decision to use the S21 E01 segment on Rubber Gloves in place of the Canadian original segment on Condoms due to "content sensitivity."</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3144" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3144</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3182</image>
+    <episode-num system="onscreen">S28 E01</episode-num>
+    <episode-num system="xmltv_ns">27.0.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224185500 -0500" stop="20261224192000 -0500" channel="whiplashatlas">
+    <title lang="en">How It's Made</title>
+    <sub-title lang="en">Pasta Dies, Blueberries, Composting Toilets, Surge Arresters</sub-title>
+    <desc lang="en">Metal blanks are precision-machined with shaped openings and inserts to create dies that extrude pasta into different forms. Blueberries are cultivated, harvested, graded and prepared for distribution; waste chambers, ventilation systems and supporting components are assembled into composting toilets; and voltage-sensitive elements are enclosed in insulated housings to produce surge arresters that protect electrical equipment.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3144" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3144</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3184</image>
+    <episode-num system="onscreen">S28 E02</episode-num>
+    <episode-num system="xmltv_ns">27.1.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224192000 -0500" stop="20261224201912 -0500" channel="whiplashatlas">
+    <title lang="en">Rivers with Griff Rhys Jones</title>
+    <sub-title lang="en">The Lea</sub-title>
+    <desc lang="en">The actor explores the relationship between cities and rivers when he travels to London, examining how the Lea has played a vital role in its history, and discovering the balance between waste leaving a town and the water coming in. Griff also meets the community in Essex that grows Sicilian cucumbers, sails a gunpowder boat and trains with a team of veteran rowers.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
+    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
+    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4571</image>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <previously-shown />
   </programme>
@@ -4264,337 +4353,15 @@ We hope to return in a hopefully much improved state soon.</desc>
     <title lang="en">Window TV is currently offline...</title>
     <previously-shown />
   </programme>
-  <programme start="20261224000000 +0000" stop="20261224161000 +0000" channel="whiplashwindowtv">
+  <programme start="20261224000000 +0000" stop="20261225000000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <previously-shown />
   </programme>
-  <programme start="20261222065234 -0500" stop="20261222071708 -0500" channel="whiplashbiwi">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">The Secret Box / Band Geeks</sub-title>
-    <desc lang="en">Patrick has a box and won't show SpongeBob what's inside. SpongeBob's curiousity gets the best of him. / Squidward's old rival brags to Squid about his famous marching band. Feeling outdone, Squid says he has a band too.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <episode-num system="onscreen">S02 E25</episode-num>
-    <episode-num system="xmltv_ns">1.24.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
+  <programme start="20261225000000 +0000" stop="20261225011000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
     <previously-shown />
   </programme>
-  <programme start="20261222071708 -0500" stop="20261222074055 -0500" channel="whiplashbiwi">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">Jellyfishing / Plankton!</sub-title>
-    <desc lang="en">While Squidward recovers from a bicycle accident, SpongeBob and Patrick takes him jellyfishing. / SpongeBob falls victim to a scheme by the evil Plankton.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222074055 -0500" stop="20261222080409 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Treehouse of Horror IX</sub-title>
-    <desc lang="en">In "Hell Toupée," Snake is sent to the electric chair, and his hair is transplanted onto Homer. In "The Terror of Tiny Toon," Bart and Lisa become cartoon characters in an episode of Itchy &amp; Scratchy. In "Starship Poopers," a growth spurt casts doubt on Maggie's paternity, and the family goes on the Jerry Springer show.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S10 E04</episode-num>
-    <episode-num system="xmltv_ns">9.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222080409 -0500" stop="20261222082724 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Treehouse of Horror II</sub-title>
-    <desc lang="en">Maggie uses one of three wishes; a mind-reading Bart rules Springfield; Homer donates his brain to Mr. Burns' science project.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S03 E07</episode-num>
-    <episode-num system="xmltv_ns">2.6.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222082724 -0500" stop="20261222085203 -0500" channel="whiplashbiwi">
-    <title lang="en">Invader ZIM</title>
-    <sub-title lang="en">GIR Goes Crazy and Stuff / Dib's Wonderful Life of Doom</sub-title>
-    <desc lang="en">When Zim attempts to taint the Earth’s cow-meat supply with sewer water is ruined because of Gir’s antics, he decides to increase the power on Gir’s behavioral modifier, which will permit him to stay in serious mode all the time. However, when the serious Gir starts to consider Zim a threat to the mission and runs off to learn things on his own accord, it’s up to Zim and Squidman to find Gir and turn down the power on his behavioral modifier before too many individuals see them and jeopardize their mission. / While at school one day, Zim throws another fit about the lunch food so Dib throws a muffin at him, which causes Zim to run away in anger. The next day, a pair of Meekrob come to Dib in his sleep and grant him marvelous super powers, in which Dib decides to use to put an end to Zim once and for all. When Dib manages to suppress Zim quite easily, he decides to use his power for the greater good and he lives out the wonderful life he always wanted to have; though perhaps it’s too wonderful.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Family</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S01 E33</episode-num>
-    <episode-num system="xmltv_ns">0.32.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222085203 -0500" stop="20261222091533 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Like Father, Like Clown</sub-title>
-    <desc lang="en">Bart and Lisa use theological arguments to try to reunite Krusty the Clown and his rabbi father, who disowned Krusty when he turned from rabbi to clown.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S03 E06</episode-num>
-    <episode-num system="xmltv_ns">2.5.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222091533 -0500" stop="20261222092700 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Don't You Say a Word</sub-title>
-    <desc lang="en">Eric welcomes Chet Hanks, Natasha Lyonne, and Diplo. A realtor gets caught cheating on his wife but makes the sale nonetheless.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S06 E06</episode-num>
-    <episode-num system="xmltv_ns">5.5.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222092700 -0500" stop="20261222093831 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Sinbad</sub-title>
-    <desc lang="en">Hannibal performs the opening monologue in Eric's temporary absence.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222093831 -0500" stop="20261222095008 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Bird Up!</sub-title>
-    <desc lang="en">The worst show on television. Also: Stephen Colletti; Chris Rock.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S03 E10</episode-num>
-    <episode-num system="xmltv_ns">2.9.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222095008 -0500" stop="20261222101248 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">I'm With Cupid</sub-title>
-    <desc lang="en">Bobby adjusts to his breakup with Connie, until an afternoon talking to Bill sends him right back into a depression. Not knowing where to go with this issue, Hank sends him to ladies' man Boomhauer, for a lesson in picking up on women. When Bobby sees him in action, he loses the respect for the "magic" he has, when he sees him strike out time after time.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S06 E06</episode-num>
-    <episode-num system="xmltv_ns">5.5.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222101248 -0500" stop="20261222103504 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Simpsons Christmas Stories</sub-title>
-    <desc lang="en">The Simpsons re-enact the Nativity; a World War II tale stars Grampa, Mr. Burns and Santa; a musical features "The Nutcracker Suite."</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S17 E09</episode-num>
-    <episode-num system="xmltv_ns">16.8.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222103504 -0500" stop="20261222105705 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">The Man Who Shot Cane Skretteburg</sub-title>
-    <desc lang="en">When Hank and his friends get trounced by four teenagers in a game of paintball, they fear that they're growing old. They decide that to beat the teenagers in a rematch, they'll have to learn to understand the mind of a teenager, while defending their OWN egos in the process.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S02 E07</episode-num>
-    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222105705 -0500" stop="20261222112009 -0500" channel="whiplashbiwi">
-    <title lang="en">Trailer Park Boys</title>
-    <sub-title lang="en">The Shit Puppets</sub-title>
-    <desc lang="en">Cory and Trevor start to work for Julian. The boys steal drugs from Cyrus and hatch a plan to hide it all until they can find a buyer.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Crime</category>
-    <episode-num system="onscreen">S05 E02</episode-num>
-    <episode-num system="xmltv_ns">4.1.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222112009 -0500" stop="20261222114253 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Goodbye Normal Jeans</sub-title>
-    <desc lang="en">Hank is discouraged when Bobby takes a home economics course, until he starts to reap the benefits. Bobby learns to cook, clean and sew better than Peggy, causing a jealous streak that leaves Peggy a bit unstable during the holidays. After she takes off with the raw Thanksgiving turkey on Bobby's bike, Hank realizes that he needs to make ammends.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S07 E04</episode-num>
-    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222114253 -0500" stop="20261222120619 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Brush with Greatness</sub-title>
-    <desc lang="en">Marge rediscovers her interest in art and takes up painting. When Mr. Burns hires her to paint his official portrait, Marge tries but fails to find his "inner beauty."</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S02 E18</episode-num>
-    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222120619 -0500" stop="20261222121744 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Rim the Reaper</sub-title>
-    <desc lang="en">Eric welcomes Jon Hamm and Blac Chyna, a priest and a rabbi walk into a confessional booth.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S06 E03</episode-num>
-    <episode-num system="xmltv_ns">5.2.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222121744 -0500" stop="20261222123938 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Kidney Boy and Hamster Girl: A Love Story</sub-title>
-    <desc lang="en">Bobby passes himself off as a high school student (explaining his height by claiming that he suffers from a kidney condition), and gets caught up in the school's attempt to get the band No Doubt to play at their prom. Meanwhile, Dale creates the perfect outhouse, the Port-a-Gribble the envy of all the neighbors.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S05 E20</episode-num>
-    <episode-num system="xmltv_ns">4.19.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222123938 -0500" stop="20261222130434 -0500" channel="whiplashbiwi">
-    <title lang="en">Invader ZIM</title>
-    <sub-title lang="en">Door to Door / FBI Warning of Doom</sub-title>
-    <desc lang="en">The skool is holding a candy drive in order to get some finances, in which the individual who sells the most chocolate bars will get a secret mystery prize. Zim becomes interested and he attempts to find a way to sell the most chocolate bars, which causes Dib to get into the contest in order to gain a defeat over Zim. Zim soon realizes, however, that he may have to take drastic measures in order to sell more candy bars than Dib. / Gir has recently been watching a movie he rented from the local mall, in which Zim just happens to be in the room when the FBI Warning is displayed on screen. Just as Zim realizes this, he gets a phone call from the mall saying they need the video back, in which Zim begins to panic because he believes that there is foul play at hand. When his computer tells him that the FBI must be an alien hunting group, he grabs the movie and makes his way to the mall, despite the fact that he doesn’t know what to expect when he arrives.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Family</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S01 E25</episode-num>
-    <episode-num system="xmltv_ns">0.24.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222130434 -0500" stop="20261222132643 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Lost in MySpace</sub-title>
-    <desc lang="en">Hank has bad feelings when Mr. Strickland decides to create a MySpace page for Strickland Propane. Hank's fears come true when Donna posts personal videos and information to the web site.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S13 E04</episode-num>
-    <episode-num system="xmltv_ns">12.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222132643 -0500" stop="20261222134944 -0500" channel="whiplashbiwi">
-    <title lang="en">Trailer Park Boys</title>
-    <sub-title lang="en">The Winds of Shit</sub-title>
-    <desc lang="en">Julian devises a clever plan to sell part of their driveway in order to earn extra cash. Ricky gets a job as a janitor at a local vocational school.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Crime</category>
-    <episode-num system="onscreen">S05 E07</episode-num>
-    <episode-num system="xmltv_ns">4.6.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222134944 -0500" stop="20261222153508 -0500" channel="whiplashbiwi">
-    <title lang="en">Asteroid City (2023)</title>
-    <desc lang="en">In an American desert town circa 1955, the itinerary of a Junior Stargazer/Space Cadet convention is spectacularly disrupted by world-changing events.</desc>
-    <category lang="en">Movie</category>
-    <previously-shown />
-  </programme>
-  <programme start="20261222153508 -0500" stop="20261222155730 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">To Sirloin with Love</sub-title>
-    <desc lang="en">In the series finale, Bobby's new found passion for judging the quality of meat brings the Hill men closer as they bond as father and son for the first time. Jeff Boomhaeur's job as a Texas Ranger is finally revealed.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S13 E20</episode-num>
-    <episode-num system="xmltv_ns">12.19.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222155730 -0500" stop="20261222162025 -0500" channel="whiplashbiwi">
+  <programme start="20261222155735 -0500" stop="20261222162025 -0500" channel="whiplashbiwi">
     <title lang="en">The Simpsons</title>
     <sub-title lang="en">The City of New York vs. Homer Simpson</sub-title>
     <desc lang="en">Designated driver Barney absconds to Manhattan in Homer's car and leaves it there. But when the family journeys to the Big Apple to retrieve their property, Homer discovers his car has been booted.</desc>
@@ -6065,6 +5832,313 @@ When Cotton hears of the new "softer" side of the camp, he declares mutiny &amp;
     <rating>
       <value>TV-PG</value>
     </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224110107 -0500" stop="20261224125206 -0500" channel="whiplashbiwi">
+    <title lang="en">Ratatouille (2007)</title>
+    <desc lang="en">In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down.</desc>
+    <category lang="en">Movie</category>
+    <previously-shown />
+  </programme>
+  <programme start="20261224125206 -0500" stop="20261224131455 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">HOMЯ</sub-title>
+    <desc lang="en">While working as a human guinea pig (to pay off the family's lost savings after making a bad investment), Homer discovers the root cause of his subnormal intelligence: a crayon that was lodged in his brain ever since he was a boy. He decides to have it removed to increase his IQ, but discovers that being smart does not necessarily equal being happy.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S12 E09</episode-num>
+    <episode-num system="xmltv_ns">11.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224131455 -0500" stop="20261224133723 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">I Never Promised You an Organic Garden</sub-title>
+    <desc lang="en">Peggy takes over the organic garden at Bobby's school, and talks the principal into letting the un-athletic kids (including Bobby) grow fresh vegetables for the football team. When insects start to ruin the vegetables, Peggy secretly uses pesticides to get rid of them. She is banished from the garden, and things fall apart for the farmers.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S07 E18</episode-num>
+    <episode-num system="xmltv_ns">6.17.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224133723 -0500" stop="20261224140023 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Alone Again, Natura-Diddily</sub-title>
+    <desc lang="en">Ned's wife Maude is inadvertently killed by a T-shirt accident at an auto race. Homer and his family try to help Ned cope.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S11 E14</episode-num>
+    <episode-num system="xmltv_ns">10.13.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224140023 -0500" stop="20261224142329 -0500" channel="whiplashbiwi">
+    <title lang="en">The Marvelous Misadventures of Flapjack</title>
+    <sub-title lang="en">Fancy Pants / Cuddle Trouble</sub-title>
+    <desc lang="en">K'nuckles longs to enter the VIP area of the Candy Barrel. / Flapjack may have a problem with cuddling to much.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Horror</category>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224142329 -0500" stop="20261224144619 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Sweets and Sour Marge</sub-title>
+    <desc lang="en">Springfield is officially declared the World's Fattest Town after an attempt to break a world record lands everyone on top of a truck scale. Out of embarrassment and disgust, Marge goes on a crusade against the local sugar corporation. However, when sugar is banned, Homer, Bart, Mr. Burns and Apu start bootlegging sugar.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S13 E08</episode-num>
+    <episode-num system="xmltv_ns">12.7.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224144619 -0500" stop="20261224145755 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">Reese Witherspoon</sub-title>
+    <desc lang="en">Hannibal advises Eric to start a noise band. Eric spreads a petition to have whales killed.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224145755 -0500" stop="20261224151940 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">The Unbearable Blindness of Laying</sub-title>
+    <desc lang="en">Hank's mother comes to visit for Christmas with her new boyfriend, Garry. When Hank walks in on his mother and Garry having sex, he goes blind. Garry figures out the problem, and tries to help regain his sight, and they end up at a Faith Healing Church for answers.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224151940 -0500" stop="20261224154404 -0500" channel="whiplashbiwi">
+    <title lang="en">SpongeBob SquarePants</title>
+    <sub-title lang="en">The Algae's Always Greener / SpongeGuard on Duty</sub-title>
+    <desc lang="en">Plankton has a new invention that allows him to switch lives with Mr. Krabs. / When Larry the Lobster is short one man for lifeguard duty, SpongeBob volunteers.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Children</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <episode-num system="onscreen">S03 E13</episode-num>
+    <episode-num system="xmltv_ns">2.12.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224154404 -0500" stop="20261224160726 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Homer the Vigilante</sub-title>
+    <desc lang="en">Homer leads a vigilante group to catch the Springfield Cat Burglar, who then robs the museum.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S05 E11</episode-num>
+    <episode-num system="xmltv_ns">4.10.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224160726 -0500" stop="20261224163031 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Homer's Enemy</sub-title>
+    <desc lang="en">A hardworking new employee at the power plant is consumed with resentment at Homer's undeserved success.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S08 E23</episode-num>
+    <episode-num system="xmltv_ns">7.22.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224163031 -0500" stop="20261224165322 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Of Mice and Little Green Men</sub-title>
+    <desc lang="en">When Hank and Dale find more interest in the activities of the other's son, they switch roles, Hank helps Joseph with sports, and Dale reads lines for a play with Bobby. After thinking about their differences, Dale comes to the conclusion, that he is not Josephs biological father — an alien is.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S06 E14</episode-num>
+    <episode-num system="xmltv_ns">5.13.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224165322 -0500" stop="20261224171547 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">It Ain't Over 'til the Fat Neighbor Sings</sub-title>
+    <desc lang="en">Desperate to be needed, Bill searches for a new hobby. He joins an all-male chorus, the Harmonaholics, and the guys are taken by surprise but vow to be supportive. When Bill goes AWOL to tour with the Harmonaholics, the guys go after him. Meanwhile, Peggy and Bobby undertake a Pong tournament at home.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S09 E15</episode-num>
+    <episode-num system="xmltv_ns">8.14.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224171547 -0500" stop="20261224174038 -0500" channel="whiplashbiwi">
+    <title lang="en">The Inbetweeners</title>
+    <sub-title lang="en">The Trip to Warwick</sub-title>
+    <desc lang="en">Simon and Tara visit pay her sister a visit at university and his friends decide to tag along. Will wants to take a look at the university. Jay decides to offer sex advice to Simon.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E04</episode-num>
+    <episode-num system="xmltv_ns">2.3.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224174038 -0500" stop="20261224180323 -0500" channel="whiplashbiwi">
+    <title lang="en">Trailer Park Boys</title>
+    <sub-title lang="en">High Definition Piss Jugs</sub-title>
+    <desc lang="en">Sunnyvale is finally going to get some publicity for their new "Convenients Store" and Bubbles "KIttyland" as a TV reporter comes to Sunnyvale. Lahey goes to the dump and finds something surprising. Randy has a new fan.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <episode-num system="onscreen">S06 E03</episode-num>
+    <episode-num system="xmltv_ns">5.2.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224180323 -0500" stop="20261224181437 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">Evangelos</sub-title>
+    <desc lang="en">Eric starts the show typing into a laptop (Sex and the City style), where pop-up images of Hannibal in drag causes him to wreck the set.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224181437 -0500" stop="20261224183655 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Bill's House</sub-title>
+    <desc lang="en">After Bill nurses Hank, Peggy and Bobby through the flu, he starts to feel lonely when there is no one else to take care of. Hank gets Bill to volunteer at a halfway house for alcoholics, and Bill invites the residents to stay with him. As more and more houseguests show up, Hank becomes determined to find them a permanent residence. Meanwhile, Peggy makes a promise to God that if she gets over the flu, she'll learn to ride a bike, and Bobby makes her keep her promise.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S10 E03</episode-num>
+    <episode-num system="xmltv_ns">9.2.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224183655 -0500" stop="20261224184827 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">Named After My Dad's Penis</sub-title>
+    <desc lang="en">Eric welcomes Luis Guzmán and Tia Carrere. Felipe Esparza hangs out. Mike Penis returns with a guest list of his own! JPEGMAFIA, Lil Yachty, MURS, Trippie Redd and Zack Fox on a new Rapper Warrior Ninja.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S05 E07</episode-num>
+    <episode-num system="xmltv_ns">4.6.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224184827 -0500" stop="20261224191133 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">El Viaje Misterioso de Nuestro Jomer (The Mysterious Voyage of Homer)</sub-title>
+    <desc lang="en">After eating a dish laced with potent peppers during the chili cookoff, Homer has hallucinations where a mystical coyote urges him to find his soulmate.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S08 E09</episode-num>
+    <episode-num system="xmltv_ns">7.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224191133 -0500" stop="20261224193348 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Gone With the Windstorm</sub-title>
+    <desc lang="en">When Channel 84 hires gung-ho meteorologist Irv Bennett, Nancy and her less-than-accurate weather reports are left out in the cold. Determined to remain an integral member of the news team, Nancy drives a stolen news van into a raging wildfire, aiming to scoop the competition. Meanwhile, Bobby is terrorized at school by a boy who keeps jumping out and startling him. Hank takes matters into his own hands, and is shocked to see that the bully's father is a victim as well.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S09 E13</episode-num>
+    <episode-num system="xmltv_ns">8.12.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224193348 -0500" stop="20261224195817 -0500" channel="whiplashbiwi">
+    <title lang="en">SpongeBob SquarePants</title>
+    <sub-title lang="en">SB-129 / Karate Choppers</sub-title>
+    <desc lang="en">Fleeing from SpongeBob and Patrick's consistent noise, Squidward winds up frozen. / SpongeBob and Sandy's incessant Karate sparring is starting to wreak havoc in the Krusty Krab.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Children</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <episode-num system="onscreen">S01 E28</episode-num>
+    <episode-num system="xmltv_ns">0.27.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224195817 -0500" stop="20261224214335 -0500" channel="whiplashbiwi">
+    <title lang="en">Edward Scissorhands (1990)</title>
+    <desc lang="en">A small suburban town receives a visit from a castaway unfinished science experiment named Edward.</desc>
+    <category lang="en">Movie</category>
     <previously-shown />
   </programme>
   <programme start="20261024120000 +0200" stop="20261024130000 +0200" channel="whiplashzenith">
