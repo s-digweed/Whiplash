@@ -40,388 +40,7 @@
     <display-name>Toon Diggity</display-name>
     <icon src="https://i.imgur.com/GhzJMF9.png" />
   </channel>
-  <programme start="20261222000000 -0500" stop="20261222010500 -0500" channel="whiplash">
-    <title lang="en">Top Gear</title>
-    <sub-title lang="en">Reliant Robin Space Shuttle Challenge</sub-title>
-    <desc lang="en">Jeremy tries out a Porsche 911 Turbo, and Richard and James try to build a space shuttle out of a Reliant Robin.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Talk Show</category>
-    <category lang="en">Travel</category>
-    <episode-num system="onscreen">S09 E04</episode-num>
-    <episode-num system="xmltv_ns">8.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222010500 -0500" stop="20261222015000 -0500" channel="whiplash">
-    <title lang="en">Alan Davies: As Yet Untitled</title>
-    <sub-title lang="en">Sex Is Fun</sub-title>
-    <desc lang="en">Laugh-out-loud comedy chat show in which Alan Davies joins comedians Jason Byrne, Richard Herring, Phill Jupitus and Jessica Hynes for an unscripted, agenda-free conversation.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222015000 -0500" stop="20261222021500 -0500" channel="whiplash">
-    <title lang="en">The Big Bang Theory</title>
-    <sub-title lang="en">Pilot</sub-title>
-    <desc lang="en">Brilliant physicist roommates Leonard and Sheldon meet their new neighbor Penny, who begins showing them that as much as they know about science, they know little about actual living.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222021500 -0500" stop="20261222024000 -0500" channel="whiplash">
-    <title lang="en">The Big Bang Theory</title>
-    <sub-title lang="en">The Big Bran Hypothesis</sub-title>
-    <desc lang="en">Leonard volunteers to sign for a package in an attempt to make a good impression on Penny, but when he enlists Sheldon for help, his attempt at chivalry goes terribly awry.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222024000 -0500" stop="20261222033000 -0500" channel="whiplash">
-    <title lang="en">Buffy the Vampire Slayer</title>
-    <sub-title lang="en">Angel</sub-title>
-    <desc lang="en">Buffy finds herself drawn to the mysterious Angel after he saves her from a gang of vampire warriors, but must ask herself - can a vampire really be a good person or must she do her sworn duty and destroy him?</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222033000 -0500" stop="20261222042000 -0500" channel="whiplash">
-    <title lang="en">Buffy the Vampire Slayer</title>
-    <sub-title lang="en">I Robot, You Jane</sub-title>
-    <desc lang="en">Feeling lonely, Willow turns to a chatroom and meets a charming boy online. She ignores Buffy's concerns about Internet freaks as the rest of the gang discover a new type of demon.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222042000 -0500" stop="20261222044500 -0500" channel="whiplash">
-    <title lang="en">Frasier</title>
-    <sub-title lang="en">Give Him the Chair!</sub-title>
-    <desc lang="en">Frasier gets himself into trouble when he throws out Martin's old chair, rationalizing that he would actually be helping his father. Frasier searches all over Seattle, and ultimately to a high school production of "Ten Little Indians" to retrieve the chair.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222044500 -0500" stop="20261222060000 -0500" channel="whiplash">
-    <title lang="en">Frasier</title>
-    <sub-title lang="en">Fortysomething</sub-title>
-    <desc lang="en">Frasier fears being a "mid-life crisis cliche" after he flirts with an attractive 22-year-old store clerk.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222060000 -0500" stop="20261222065500 -0500" channel="whiplash">
-    <title lang="en">MythBusters</title>
-    <sub-title lang="en">Pingpong Rescue</sub-title>
-    <desc lang="en">Is it possible to lift a sunken boat from the ocean floor using only pingpong balls? How many does it take to lift a 3-year-old child off the ground?</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E13</episode-num>
-    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222065500 -0500" stop="20261222072000 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">Thai Barbecues; Diving Masks &amp; Fins; Bassoons</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for Thai Barbecues, Diving Masks &amp; Fins, and Bassoons and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S28 E12</episode-num>
-    <episode-num system="xmltv_ns">27.11.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222072000 -0500" stop="20261222074500 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">Wooden Utensils; Transport Refrigeration Units; Moccasins; Electronic Impact Drills</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for Wooden Utensils, Transport Refrigeration Units, Moccasins, and Electronic Impact Drills and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S28 E13</episode-num>
-    <episode-num system="xmltv_ns">27.12.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222074500 -0500" stop="20261222084000 -0500" channel="whiplash">
-    <title lang="en">MythBusters</title>
-    <sub-title lang="en">Boom-Lift Catapult</sub-title>
-    <desc lang="en">Will Buster overcome the raw power of a 30,000-pound piece of machinery, or will the boom-lift turn into the ultimate medieval catapult? What is the most fuel-efficient way to keep cool in the car?</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E14</episode-num>
-    <episode-num system="xmltv_ns">1.13.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222084000 -0500" stop="20261222090500 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">Skateboard Wheels; Baklava &amp; Galactoboureko; CO2 Scrubbers; Honeycomb Candles</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for Skateboard Wheels, Baklava &amp; Galactoboureko, CO2 Scrubbers, and Honeycomb Candles and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S29 E01</episode-num>
-    <episode-num system="xmltv_ns">28.0.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222090500 -0500" stop="20261222093000 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">Nuno Felt; Drum Crushers; Kimchi; Traditional Parquet Floors</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for Nuno Felt, Drum Crushers, Kimchi, and Traditional Parquet Floors and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S29 E02</episode-num>
-    <episode-num system="xmltv_ns">28.1.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222093000 -0500" stop="20261222102000 -0500" channel="whiplash">
-    <title lang="en">Planet Earth</title>
-    <sub-title lang="en">Deserts</sub-title>
-    <desc lang="en">Around 30% of the land's surface is desert, the most varied of our ecosystems despite the lack of rain. Unravel the secrets of desert survival and experience the ephemeral nature of this dynamic environment. Watch Saharan sandstorms nearly a mile high and desert rivers that run for a single day.In the Gobi Desert, rare Bactrian camels get moisture from the snow. In the Atacama, guanacos survive by licking dew off cactus spines. In the USA, the brief blooming of Death Valley triggers a plague of locusts 65km wide and 160km long. A unique aerial voyage over the Namibian desert reveals elephants on a long trek for food and desert lions searching for wandering oryx.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222102000 -0500" stop="20261222105500 -0500" channel="whiplash">
-    <title lang="en">Mortimer &amp; Whitehouse: Gone Fishing</title>
-    <sub-title lang="en">Salmon - River Tweed, Scotland</sub-title>
-    <desc lang="en">Paul and Bob take a trip to the River Tweed in Scotland, where they continue their quest to catch a salmon.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E01</episode-num>
-    <episode-num system="xmltv_ns">2.0.0/1</episode-num>
-    <rating>
-      <value>6</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222105500 -0500" stop="20261222113000 -0500" channel="whiplash">
-    <title lang="en">Mortimer &amp; Whitehouse: Gone Fishing</title>
-    <sub-title lang="en">River Lea, Hertfordshire - Paul's Childhood River</sub-title>
-    <desc lang="en">Paul and Bob visit Paul’s teenage fishing haunt, the River Lea in Hertfordshire.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E02</episode-num>
-    <episode-num system="xmltv_ns">2.1.0/1</episode-num>
-    <rating>
-      <value>6</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222113000 -0500" stop="20261222121500 -0500" channel="whiplash">
-    <title lang="en">Canal Boat Diaries</title>
-    <sub-title lang="en">Wolverhampton to Anglesey Basin</sub-title>
-    <desc lang="en">It's Robbie's toughest trip yet as he battles through water weed on the Bradley Arm and gets stuck in silt on the Ridgacre Branch.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">History</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Travel</category>
-    <episode-num system="onscreen">S05 E05</episode-num>
-    <episode-num system="xmltv_ns">4.4.0/1</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261222121500 -0500" stop="20261222131000 -0500" channel="whiplash">
-    <title lang="en">Ramsay's Kitchen Nightmares</title>
-    <sub-title lang="en">Momma Cherri's Soul Food Shack</sub-title>
-    <desc lang="en">Gordon Ramsay turns his attention to Momma Cherri's Soul Food Shack, an intimate 40-seater a stone's throw from Brighton's sea front.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E03</episode-num>
-    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222131000 -0500" stop="20261222140000 -0500" channel="whiplash">
-    <title lang="en">The Hotel Inspector</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">The Hotel Inspector is on a mission to drag struggling hotels, guest homes, and B&amp;Bs out of the doldrums and turn them into thriving businesses.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261222140000 -0500" stop="20261222144500 -0500" channel="whiplash">
-    <title lang="en">Flipping Bangers</title>
-    <sub-title lang="en">Citroen BX</sub-title>
-    <desc lang="en">Citroen: Gus and Will track down a car that Gus used to own and still loves - the Citroen BX. But it’s been in a field for years, can’t drive or stop, and looks terrifying.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222144500 -0500" stop="20261222153500 -0500" channel="whiplash">
-    <title lang="en">Planet Earth</title>
-    <sub-title lang="en">Ice Worlds</sub-title>
-    <desc lang="en">The Arctic and Antarctic experience the most extreme seasons on Earth. Time-lapse cameras watch a colony of emperor penguins, transforming them into a single organism. The film reveals new science about the dynamics of emperor penguin behaviour.
-In the north, unique aerial images show a polar bear swimming more than 100km. Diving for up to two minutes at a time. The exhausted polar bear later attacks a herd of walrus in a true clash of the Titans.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222153500 -0500" stop="20261222170000 -0500" channel="whiplash">
-    <title lang="en">Brain Games</title>
-    <sub-title lang="en">Battle of the Sexes</sub-title>
-    <desc lang="en">From the second you're born, you're a unique individual. You'll make choices about your friends, your career, your relationships, where you live, and how you dress. But one thing you don't get to choose is whether you were born a man or a woman - and that flip of the genetic coin will play a huge role in determining how you think about...well, almost everything. In this episode, we find out once and for all which gender's hard drive is wired better...for doing what.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E07</episode-num>
-    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222170000 -0500" stop="20261222173000 -0500" channel="whiplash">
-    <title lang="en">Frasier</title>
-    <sub-title lang="en">Travels With Martin</sub-title>
-    <desc lang="en">The Cranes and Daphne set off on a road trip in a Winnebago to Mount Rushmore. Trouble ensues when Martin takes them into Canada, where Daphne, due to legal particulars, isn't allowed.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E21</episode-num>
-    <episode-num system="xmltv_ns">0.20.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222173000 -0500" stop="20261222180000 -0500" channel="whiplash">
-    <title lang="en">Modern Family</title>
-    <sub-title lang="en">En Garde</sub-title>
-    <desc lang="en">The whole family comes out to support Manny's newfound interest - fencing. It turns out he's quite masterful in the sport, but Jay's proud enthusiasm triggers an old childhood wound for Mitchell. Meanwhile Phil is determined to find where Luke's hidden talents lie.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222180000 -0500" stop="20261222183000 -0500" channel="whiplash">
-    <title lang="en">Bob's Burgers</title>
-    <sub-title lang="en">Secret Admiral-irer</sub-title>
-    <desc lang="en">Tina’s ideas of love and romance are tested when she volunteers at a nursing home to earn her next Thunder Girls badge. Meanwhile, Bob makes new friends who lead him to make some questionable choices.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S06 E18</episode-num>
-    <episode-num system="xmltv_ns">5.17.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222183000 -0500" stop="20261222190000 -0500" channel="whiplash">
-    <title lang="en">Bob's Burgers</title>
-    <sub-title lang="en">Slumber Party</sub-title>
-    <desc lang="en">In an effort to help socialize Louise, Linda invites four of her classmates over for a surprise slumber party. Meanwhile, Bob cooks a burger to catch a renegade raccoon.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S04 E09</episode-num>
-    <episode-num system="xmltv_ns">3.8.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222190000 -0500" stop="20261222194500 -0500" channel="whiplash">
+  <programme start="20261222190010 -0500" stop="20261222194500 -0500" channel="whiplash">
     <title lang="en">Hotel Hell</title>
     <sub-title lang="en">Four Seasons Inn</sub-title>
     <desc lang="en">Gordon Ramsay goes to Vermont in hope of transforming the dog-friendly Four Seasons Inn — which proves to not share any likeness to the popular luxury chain.</desc>
@@ -1468,7 +1087,7 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261224201500 -0500" stop="20261224203649 -0500" channel="whiplash">
+  <programme start="20261224201500 -0500" stop="20261224204500 -0500" channel="whiplash">
     <title lang="en">Impractical Jokers</title>
     <sub-title lang="en">Drawing a Blank</sub-title>
     <desc lang="en">The Jokers act as reporters preparing an interview, caricature artists in a mall, and oddball apartment dwellers looking for roommates, and cut in line for Broadway show tickets.</desc>
@@ -1482,119 +1101,83 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222155010 -0500" stop="20261222161500 -0500" channel="whiplash2">
-    <title lang="en">Adam Ruins Everything</title>
-    <sub-title lang="en">Adam Ruins Nutrition</sub-title>
-    <desc lang="en">Adam shows why vitamin supplements don't make us any healthier, that the "balanced breakfast" we've been sold is anything but, and reveals how most of the nutritional science the media reports on isn't science at all.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">History</category>
-    <category lang="en">News</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6851</image>
-    <episode-num system="onscreen">S01 E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222161500 -0500" stop="20261222170000 -0500" channel="whiplash2">
-    <title lang="en">Mel Giedroyc: Unforgivable</title>
-    <desc lang="en">Mel and Lou are joined by Rafe Spall, Carol Vorderman and Dan Tiernan as Rafe lifts the lid on how he evacuated a swimming pool and Carol reveals how she ruined a wedding.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32326</image>
-    <episode-num system="onscreen">S04 E04</episode-num>
-    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261222170000 -0500" stop="20261222174500 -0500" channel="whiplash2">
-    <title lang="en">Alan Davies: As Yet Untitled</title>
-    <sub-title lang="en">You'll Knock The Park Out Of The Ball</sub-title>
-    <desc lang="en">Jason Byrne, Fatiha El-Ghorri, Helen Bauer and Alex Jones join Alan to discuss everything from favours for Bono and Uncle David's funeral to the beastly one-armed bandit.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7197</image>
-    <episode-num system="onscreen">S07 E02</episode-num>
-    <episode-num system="xmltv_ns">6.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222174500 -0500" stop="20261222181000 -0500" channel="whiplash2">
-    <title lang="en">The Carbonaro Effect</title>
-    <sub-title lang="en">Popcorn Pants</sub-title>
-    <desc lang="en">Michael delivers a shock in a shipping store when packaged wine tips over and gets the bubble wrap tipsy. At a popcorn shop, Michael dons the latest kernel fashions. Later, at a theater, he stuns his helper when a trick jumps off the screen.</desc>
+  <programme start="20261224204500 -0500" stop="20261224211500 -0500" channel="whiplash">
+    <title lang="en">Impractical Jokers</title>
+    <sub-title lang="en">Panty Raid</sub-title>
+    <desc lang="en">The guys team up to teach karate classes, give interviews from Times Square, persuade shoppers at the pharmacy to not buy products, and give uncomfortable massages on the boardwalk.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13521</image>
-    <episode-num system="onscreen">S05 E06</episode-num>
-    <episode-num system="xmltv_ns">4.5.0/1</episode-num>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222181000 -0500" stop="20261222183500 -0500" channel="whiplash2">
-    <title lang="en">The Carbonaro Effect</title>
-    <sub-title lang="en">Vanishing Daycare</sub-title>
-    <desc lang="en">At a thrift store, Michael transforms a t-shirt that's suitable for all four seasons and at a daycare, his aid thinks she loses more than her mind. Plus, in a museum, Michael's helper runs scared when a sculpture starts to slither away.</desc>
+  <programme start="20261224211500 -0500" stop="20261224220000 -0500" channel="whiplash">
+    <title lang="en">House</title>
+    <sub-title lang="en">DNR</sub-title>
+    <desc lang="en">Legendary jazz musician John Henry Giles is checked into the hospital and when he's told he's dying from ALS, he signs a DNR to avoid a slow death. House disagrees with the diagnosis and goes against everyone's wishes when he violates the DNR to save Giles' life. The decision lands House in court, drives Foreman to consider taking another job, and results in Giles' paralysis worsening. But when the patient inexplicably starts getting better, the team has to figure out the mystery in reverse and find out why his condition is improving.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Suspense</category>
+    <episode-num system="onscreen">S01 E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224220000 -0500" stop="20261224223000 -0500" channel="whiplash">
+    <title lang="en">How I Met Your Mother</title>
+    <sub-title lang="en">Belly Full of Turkey</sub-title>
+    <desc lang="en">Thanksgiving with Marshall's family is stressful because Lily thinks she may be pregnant. Robin, Barney and Ted spend the holiday volunteering.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13523</image>
-    <episode-num system="onscreen">S05 E07</episode-num>
-    <episode-num system="xmltv_ns">4.6.0/1</episode-num>
+    <category lang="en">Romance</category>
+    <episode-num system="onscreen">S01 E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.0/1</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222183500 -0500" stop="20261222190000 -0500" channel="whiplash2">
-    <title lang="en">The Carbonaro Effect</title>
-    <sub-title lang="en">Puppification</sub-title>
-    <desc lang="en">At an appliance store, Michael blends juices with a sticker. Then, at a pet shop, he reverses the food chain. Plus, at a doggy spa, an old dog learns new tricks when a rejuvenation machine turns back time and Michael doesn't go unscathed.</desc>
+  <programme start="20261224223000 -0500" stop="20261224230000 -0500" channel="whiplash">
+    <title lang="en">How I Met Your Mother</title>
+    <sub-title lang="en">The Pineapple Incident</sub-title>
+    <desc lang="en">After being forced into knocking back 5 shots, so he will stop thinking, Ted goes on a partying rampage. The next morning he wakes up with a woman in his bed, but he does not know who it is. So he turns to his friends to try and piece the night together and work out who the woman is in his bed.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13525</image>
-    <episode-num system="onscreen">S05 E08</episode-num>
-    <episode-num system="xmltv_ns">4.7.0/1</episode-num>
+    <category lang="en">Romance</category>
+    <episode-num system="onscreen">S01 E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.0/1</episode-num>
     <rating>
       <value>TV-14</value>
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222190000 -0500" stop="20261222194500 -0500" channel="whiplash2">
+  <programme start="20261224230000 -0500" stop="20261224232238 -0500" channel="whiplash">
+    <title lang="en">It's Always Sunny in Philadelphia</title>
+    <sub-title lang="en">Charlie Goes America All Over Everybody's Ass</sub-title>
+    <desc lang="en">Dennis and Mac make a decision to take away all rules concerning moral and behavioral etiquette at Paddy's after an argument about the Constitution. Frank uses the decision and it's following consequences to his own gain. Meanwhile, Charlie tries to convey his love for America by protesting while Dee attempts to reaffirm her goal of being an actress.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261222190010 -0500" stop="20261222194500 -0500" channel="whiplash2">
     <title lang="en">Alan Davies: As Yet Untitled</title>
     <sub-title lang="en">Well, Well, Well, We Seem To Have Caught Ourselves A Twat</sub-title>
     <desc lang="en">Stephen Mangan, Isy Suttie, Jordan Gray and Seann Walsh join Alan Davies to discuss everything from time keeping, bathroom habits, mistaken identity, and Jesus Christ.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7199</image>
     <episode-num system="onscreen">S07 E03</episode-num>
     <episode-num system="xmltv_ns">6.2.0/1</episode-num>
     <rating>
@@ -1608,9 +1191,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Oddball observations on life with the laptop-literate Dave Gorman, who takes a sledgehammer to an irksome printer. And Christine Hamilton gets a gift!</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17413</image>
     <episode-num system="onscreen">S03 E04</episode-num>
     <episode-num system="xmltv_ns">2.3.0/1</episode-num>
     <previously-shown />
@@ -1622,9 +1202,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28134</image>
     <episode-num system="onscreen">S03 E28</episode-num>
     <episode-num system="xmltv_ns">2.27.0/1</episode-num>
     <rating>
@@ -1639,9 +1216,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28139</image>
     <episode-num system="onscreen">S03 E29</episode-num>
     <episode-num system="xmltv_ns">2.28.0/1</episode-num>
     <rating>
@@ -1656,9 +1230,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28144</image>
     <episode-num system="onscreen">S03 E30</episode-num>
     <episode-num system="xmltv_ns">2.29.0/1</episode-num>
     <rating>
@@ -1672,9 +1243,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Dave considers offensive insults and tries to find a man on Tinder.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17415</image>
     <episode-num system="onscreen">S03 E05</episode-num>
     <episode-num system="xmltv_ns">2.4.0/1</episode-num>
     <previously-shown />
@@ -1686,9 +1254,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43456</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
@@ -1702,9 +1267,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">On the way to a Halloween party, the study group must free Pierce from his panic room and slowly comes to suspect that his mansion is haunted.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16336</image>
     <episode-num system="onscreen">S04 E02</episode-num>
     <episode-num system="xmltv_ns">3.1.0/1</episode-num>
     <rating>
@@ -1718,9 +1280,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Troy worries about losing Abed to a fellow Inspector Spacetime fan at a convention for the show, while Annie fantasizes about being married to Jeff.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16346</image>
     <episode-num system="onscreen">S04 E03</episode-num>
     <episode-num system="xmltv_ns">3.2.0/1</episode-num>
     <rating>
@@ -1734,9 +1293,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">The study group contends with a group of German students who take over the study room. Chang makes his return to campus.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16356</image>
     <episode-num system="onscreen">S04 E04</episode-num>
     <episode-num system="xmltv_ns">3.3.0/1</episode-num>
     <rating>
@@ -1751,9 +1307,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43457</image>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <rating>
@@ -1770,9 +1323,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24587</image>
     <episode-num system="onscreen">S05 E13</episode-num>
     <episode-num system="xmltv_ns">4.12.0/1</episode-num>
     <rating>
@@ -1787,9 +1337,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23420</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <rating>
@@ -1804,9 +1351,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23423</image>
     <episode-num system="onscreen">S02 E05</episode-num>
     <episode-num system="xmltv_ns">1.4.0/1</episode-num>
     <rating>
@@ -1821,9 +1365,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23426</image>
     <episode-num system="onscreen">S02 E06</episode-num>
     <episode-num system="xmltv_ns">1.5.0/1</episode-num>
     <rating>
@@ -1840,9 +1381,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24589</image>
     <episode-num system="onscreen">S05 E14</episode-num>
     <episode-num system="xmltv_ns">4.13.0/1</episode-num>
     <rating>
@@ -1858,9 +1396,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31081</image>
     <episode-num system="onscreen">S02 E35</episode-num>
     <episode-num system="xmltv_ns">1.34.0/1</episode-num>
     <rating>
@@ -1874,9 +1409,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">To prove that girls aren't shallow, Jess goes out on a date with a guy whose shortcomings fall way below the belt. Meanwhile, Winston and Cece pit Schmidt and Coach against each other, while convincing them they could be male models.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36825</image>
     <episode-num system="onscreen">S04 E04</episode-num>
     <episode-num system="xmltv_ns">3.3.0/1</episode-num>
     <rating>
@@ -1890,9 +1422,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">When Coach's liaison with the school nurse gets messy, vice principal Jess must enforce a new, "no fraternization" policy among the teachers. But the tables soon get turned when she finds herself attracted to the hot new science teacher. Meanwhile, Nick is enjoying being Schmidt and Winston's secretary, after the loft gets a new home phone.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36832</image>
     <episode-num system="onscreen">S04 E05</episode-num>
     <episode-num system="xmltv_ns">3.4.0/1</episode-num>
     <rating>
@@ -1906,9 +1435,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">As part of Winston's police academy training, the loft must pass a home visit and background check, which shouldn't be a problem until Jess admits she might be hiding illegal substances in her closet.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36839</image>
     <episode-num system="onscreen">S04 E06</episode-num>
     <episode-num system="xmltv_ns">3.5.0/1</episode-num>
     <rating>
@@ -1924,9 +1450,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31084</image>
     <episode-num system="onscreen">S03 E01</episode-num>
     <episode-num system="xmltv_ns">2.0.0/1</episode-num>
     <rating>
@@ -1941,9 +1464,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32329</image>
     <episode-num system="onscreen">S04 E05</episode-num>
     <episode-num system="xmltv_ns">3.4.0/1</episode-num>
     <previously-shown />
@@ -1954,9 +1474,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Barbara organizes a Halloween camping trip for older kids.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6622</image>
     <episode-num system="onscreen">S05 E05</episode-num>
     <episode-num system="xmltv_ns">4.4.0/1</episode-num>
     <rating>
@@ -1970,9 +1487,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Abbott Elementary participates in the district’s "No Phones Day" initiative.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6630</image>
     <episode-num system="onscreen">S05 E06</episode-num>
     <episode-num system="xmltv_ns">4.5.0/1</episode-num>
     <rating>
@@ -1986,9 +1500,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">A new member joins Gregory's Garden Goofballs, and Janine pitches a new club idea to Ava.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6638</image>
     <episode-num system="onscreen">S05 E07</episode-num>
     <episode-num system="xmltv_ns">4.6.0/1</episode-num>
     <rating>
@@ -2003,9 +1514,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32332</image>
     <episode-num system="onscreen">S04 E06</episode-num>
     <episode-num system="xmltv_ns">3.5.0/1</episode-num>
     <previously-shown />
@@ -2017,9 +1525,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7201</image>
     <episode-num system="onscreen">S07 E04</episode-num>
     <episode-num system="xmltv_ns">6.3.0/1</episode-num>
     <rating>
@@ -2038,9 +1543,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6855</image>
     <episode-num system="onscreen">S01 E12</episode-num>
     <episode-num system="xmltv_ns">0.11.0/1</episode-num>
     <rating>
@@ -2059,9 +1561,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6859</image>
     <episode-num system="onscreen">S01 E13</episode-num>
     <episode-num system="xmltv_ns">0.12.0/1</episode-num>
     <rating>
@@ -2080,9 +1579,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6863</image>
     <episode-num system="onscreen">S01 E14</episode-num>
     <episode-num system="xmltv_ns">0.13.0/1</episode-num>
     <rating>
@@ -2097,9 +1593,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7203</image>
     <episode-num system="onscreen">S07 E05</episode-num>
     <episode-num system="xmltv_ns">6.4.0/1</episode-num>
     <rating>
@@ -2113,9 +1606,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Computer ads, board games and puzzle books come under Dave's gaze, along with his jigsaw habit.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17417</image>
     <episode-num system="onscreen">S03 E06</episode-num>
     <episode-num system="xmltv_ns">2.5.0/1</episode-num>
     <previously-shown />
@@ -2127,9 +1617,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13427</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -2144,9 +1631,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13429</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -2161,9 +1645,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13431</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -2177,9 +1658,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Dave suggests revamping the calendar and considers the upshot of buying Twitter followers.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17419</image>
     <episode-num system="onscreen">S03 E07</episode-num>
     <episode-num system="xmltv_ns">2.6.0/1</episode-num>
     <previously-shown />
@@ -2191,9 +1669,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43466</image>
     <episode-num system="onscreen">S02 E01</episode-num>
     <episode-num system="xmltv_ns">1.0.0/1</episode-num>
     <rating>
@@ -2208,9 +1683,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28149</image>
     <episode-num system="onscreen">S03 E31</episode-num>
     <episode-num system="xmltv_ns">2.30.0/1</episode-num>
     <rating>
@@ -2225,9 +1697,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28155</image>
     <episode-num system="onscreen">S04 E01</episode-num>
     <episode-num system="xmltv_ns">3.0.0/1</episode-num>
     <rating>
@@ -2242,9 +1711,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28160</image>
     <episode-num system="onscreen">S04 E02</episode-num>
     <episode-num system="xmltv_ns">3.1.0/1</episode-num>
     <rating>
@@ -2259,9 +1725,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43474</image>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <rating>
@@ -2278,9 +1741,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24591</image>
     <episode-num system="onscreen">S05 E15</episode-num>
     <episode-num system="xmltv_ns">4.14.0/1</episode-num>
     <rating>
@@ -2294,9 +1754,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Britta joins Jeff to see his estranged father on Thanksgiving. Shirley invites the rest of the group to spend the holiday with her judgmental in-laws.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16366</image>
     <episode-num system="onscreen">S04 E05</episode-num>
     <episode-num system="xmltv_ns">3.4.0/1</episode-num>
     <rating>
@@ -2310,9 +1767,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Greendale comes together to get to the bottom of Chang's amnesia, which Abed films as a documentary. Jeff, however, suspects Chang is faking it.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16376</image>
     <episode-num system="onscreen">S04 E06</episode-num>
     <episode-num system="xmltv_ns">3.5.0/1</episode-num>
     <rating>
@@ -2326,9 +1780,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Dean Pelton enlists the study group to beautify the campus to woo a wealthy student to Greendale. A class on teaching P.E. pits Shirley against Troy.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16386</image>
     <episode-num system="onscreen">S04 E07</episode-num>
     <episode-num system="xmltv_ns">3.6.0/1</episode-num>
     <rating>
@@ -2345,9 +1796,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24593</image>
     <episode-num system="onscreen">S05 E16</episode-num>
     <episode-num system="xmltv_ns">4.15.0/1</episode-num>
     <rating>
@@ -2363,9 +1811,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31086</image>
     <episode-num system="onscreen">S03 E02</episode-num>
     <episode-num system="xmltv_ns">2.1.0/1</episode-num>
     <rating>
@@ -2380,9 +1825,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23429</image>
     <episode-num system="onscreen">S02 E07</episode-num>
     <episode-num system="xmltv_ns">1.6.0/1</episode-num>
     <rating>
@@ -2399,9 +1841,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23432</image>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -2416,9 +1855,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23435</image>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -2432,9 +1868,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31088</image>
     <episode-num system="onscreen">S03 E03</episode-num>
     <episode-num system="xmltv_ns">2.2.0/1</episode-num>
     <rating>
@@ -2449,9 +1882,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32335</image>
     <episode-num system="onscreen">S04 E07</episode-num>
     <episode-num system="xmltv_ns">3.6.0/1</episode-num>
     <previously-shown />
@@ -2462,9 +1892,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Nick pretends to be gay to make his status as Jess' "ex" less of an issue to her new beau. To Coach's annoyance, Winston works his "Long Game" on their attractive neighbors, Michelle and Viv. Meanwhile, Schmidt panics when Cece considers having a breast reduction.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36846</image>
     <episode-num system="onscreen">S04 E07</episode-num>
     <episode-num system="xmltv_ns">3.6.0/1</episode-num>
     <rating>
@@ -2478,9 +1905,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Jess, Coach and Ryan attend a teachers' conference, led by education guru Brenda Brown. Back at the loft, Nick, Schmidt and Winston try to have a wild weekend while Jess is out of town.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36853</image>
     <episode-num system="onscreen">S04 E08</episode-num>
     <episode-num system="xmltv_ns">3.7.0/1</episode-num>
     <rating>
@@ -2494,9 +1918,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">With winter coming and everyone still single, Schmidt initiates a "Bangs-giving"-themed Thanksgiving dinner party, to which everyone must bring someone compatible for someone else.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36860</image>
     <episode-num system="onscreen">S04 E09</episode-num>
     <episode-num system="xmltv_ns">3.8.0/1</episode-num>
     <rating>
@@ -2511,9 +1932,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32338</image>
     <episode-num system="onscreen">S04 E08</episode-num>
     <episode-num system="xmltv_ns">3.7.0/1</episode-num>
     <previously-shown />
@@ -2525,9 +1943,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7205</image>
     <episode-num system="onscreen">S07 E06</episode-num>
     <episode-num system="xmltv_ns">6.5.0/1</episode-num>
     <rating>
@@ -2541,9 +1956,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Jacob takes the lead on organizing Abbott's annual winter show, and Janine celebrates her 30th birthday.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6646</image>
     <episode-num system="onscreen">S05 E08</episode-num>
     <episode-num system="xmltv_ns">4.7.0/1</episode-num>
     <rating>
@@ -2557,9 +1969,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Abbott Elementary returns from winter break at their new temporary school: an abandoned mall. The teachers deal with unique challenges that come with teaching in the new location.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6654</image>
     <episode-num system="onscreen">S05 E09</episode-num>
     <episode-num system="xmltv_ns">4.8.0/1</episode-num>
     <rating>
@@ -2573,9 +1982,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Growing pains hit Abbott Elementary as the PTA pressures Janine and Gregory for answers. Meanwhile, Jacob and Barbara become suspicious of Mr. Morton.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6662</image>
     <episode-num system="onscreen">S05 E10</episode-num>
     <episode-num system="xmltv_ns">4.9.0/1</episode-num>
     <rating>
@@ -2590,9 +1996,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7207</image>
     <episode-num system="onscreen">S07 E07</episode-num>
     <episode-num system="xmltv_ns">6.6.0/1</episode-num>
     <rating>
@@ -2606,9 +2009,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">With the help of Ant and Dec's fans, Dave ponders our fixation with customer feedback and market research.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17421</image>
     <episode-num system="onscreen">S03 E08</episode-num>
     <episode-num system="xmltv_ns">2.7.0/1</episode-num>
     <previously-shown />
@@ -2624,9 +2024,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6867</image>
     <episode-num system="onscreen">S01 E15</episode-num>
     <episode-num system="xmltv_ns">0.14.0/1</episode-num>
     <rating>
@@ -2645,9 +2042,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6871</image>
     <episode-num system="onscreen">S01 E16</episode-num>
     <episode-num system="xmltv_ns">0.15.0/1</episode-num>
     <rating>
@@ -2666,9 +2060,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">History</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6800" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6800</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6875</image>
     <episode-num system="onscreen">S01 E17</episode-num>
     <episode-num system="xmltv_ns">0.16.0/1</episode-num>
     <rating>
@@ -2682,9 +2073,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Dave irks an old pal and explains why he isn't 'a geek'.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17424</image>
     <episode-num system="onscreen">S04 E01</episode-num>
     <episode-num system="xmltv_ns">3.0.0/1</episode-num>
     <previously-shown />
@@ -2696,9 +2084,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43482</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
@@ -2713,9 +2098,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13433</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -2730,9 +2112,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13435</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
@@ -2747,9 +2126,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/13422" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/13422</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/13437</image>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <rating>
@@ -2764,9 +2140,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/43336" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/43336</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/43490</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <rating>
@@ -2783,9 +2156,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24596</image>
     <episode-num system="onscreen">S06 E01</episode-num>
     <episode-num system="xmltv_ns">5.0.0/1</episode-num>
     <rating>
@@ -2800,9 +2170,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28165</image>
     <episode-num system="onscreen">S04 E03</episode-num>
     <episode-num system="xmltv_ns">3.2.0/1</episode-num>
     <rating>
@@ -2817,9 +2184,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28170</image>
     <episode-num system="onscreen">S04 E04</episode-num>
     <episode-num system="xmltv_ns">3.3.0/1</episode-num>
     <rating>
@@ -2834,9 +2198,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/27764" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/27764</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/28175</image>
     <episode-num system="onscreen">S04 E05</episode-num>
     <episode-num system="xmltv_ns">3.4.0/1</episode-num>
     <rating>
@@ -2853,9 +2214,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Food</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/24463" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/24463</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/24598</image>
     <episode-num system="onscreen">S06 E02</episode-num>
     <episode-num system="xmltv_ns">5.1.0/1</episode-num>
     <rating>
@@ -2871,9 +2229,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31090</image>
     <episode-num system="onscreen">S03 E04</episode-num>
     <episode-num system="xmltv_ns">2.3.0/1</episode-num>
     <rating>
@@ -2887,9 +2242,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Jeff sets out to embarrass Britta when she announces a dance for women's empowerment. Abed dreams of shuttling between two dates in one night.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16396</image>
     <episode-num system="onscreen">S04 E08</episode-num>
     <episode-num system="xmltv_ns">3.7.0/1</episode-num>
     <rating>
@@ -2903,9 +2255,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Dean Pelton prompts the study group to use puppets to relive the traumatic events of a recent adventure.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16406</image>
     <episode-num system="onscreen">S04 E09</episode-num>
     <episode-num system="xmltv_ns">3.8.0/1</episode-num>
     <rating>
@@ -2919,9 +2268,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Jeff organizes a lovely holiday gathering at his apartment, but Annie secretly invites Professor Cornwallis to get in his good graces.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/15636" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/15636</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/16416</image>
     <episode-num system="onscreen">S04 E10</episode-num>
     <episode-num system="xmltv_ns">3.9.0/1</episode-num>
     <rating>
@@ -2937,9 +2283,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">News</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/30958" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/30958</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/31092</image>
     <episode-num system="onscreen">S03 E05</episode-num>
     <episode-num system="xmltv_ns">2.4.0/1</episode-num>
     <rating>
@@ -2954,9 +2297,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32245</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <previously-shown />
@@ -2968,9 +2308,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23438</image>
     <episode-num system="onscreen">S02 E10</episode-num>
     <episode-num system="xmltv_ns">1.9.0/1</episode-num>
     <rating>
@@ -2985,9 +2322,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23441</image>
     <episode-num system="onscreen">S02 E11</episode-num>
     <episode-num system="xmltv_ns">1.10.0/1</episode-num>
     <rating>
@@ -3002,9 +2336,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/23373" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/23373</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/23444</image>
     <episode-num system="onscreen">S02 E12</episode-num>
     <episode-num system="xmltv_ns">1.11.0/1</episode-num>
     <rating>
@@ -3019,9 +2350,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Comedy</category>
     <category lang="en">Game Show</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/32237" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/32237</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/32248</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <previously-shown />
@@ -3033,9 +2361,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7209</image>
     <episode-num system="onscreen">S07 E08</episode-num>
     <episode-num system="xmltv_ns">6.7.0/1</episode-num>
     <rating>
@@ -3049,9 +2374,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Schmidt quickly regrets trying to understand the politics of a girl fight when one breaks out between Jess and Cece. Meanwhile, Nick goes on a date with Tran's granddaughter, whom Winston believes is hiding a secret.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36867</image>
     <episode-num system="onscreen">S04 E10</episode-num>
     <episode-num system="xmltv_ns">3.9.0/1</episode-num>
     <rating>
@@ -3065,9 +2387,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">As the gang prepares to depart for the holidays, they quickly find they may be home alone when they are all trapped at the airport.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36874</image>
     <episode-num system="onscreen">S04 E11</episode-num>
     <episode-num system="xmltv_ns">3.10.0/1</episode-num>
     <rating>
@@ -3081,9 +2400,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Nick and Coach become concerned when they meet Winston's new training officer; Jess uses Schmidt in hope of influencing a councilwoman to stop the night construction taking place outside the loft.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/36349" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/36349</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/36881</image>
     <episode-num system="onscreen">S04 E12</episode-num>
     <episode-num system="xmltv_ns">3.11.0/1</episode-num>
     <rating>
@@ -3098,9 +2414,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <category lang="en">Talk Show</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/7067" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/7067</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/7077</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -3114,9 +2427,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">Mirthful musings on modern life. Dave explores the perils of stock photography modelling and experiments with a celebrity.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/17372" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/17372</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/17426</image>
     <episode-num system="onscreen">S04 E02</episode-num>
     <episode-num system="xmltv_ns">3.1.0/1</episode-num>
     <previously-shown />
@@ -3127,9 +2437,6 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     <desc lang="en">After the faculty finds surprising success operating the school in the mall, they quickly realize they are being taken advantage of. Meanwhile, a new custodian arrives to join Mr. Johnson.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6670</image>
     <episode-num system="onscreen">S05 E11</episode-num>
     <episode-num system="xmltv_ns">4.10.0/1</episode-num>
     <rating>
@@ -3137,15 +2444,12 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261224200000 -0500" stop="20261224202143 -0500" channel="whiplash2">
+  <programme start="20261224200000 -0500" stop="20261224202500 -0500" channel="whiplash2">
     <title lang="en">Abbott Elementary</title>
     <sub-title lang="en">Picture Day</sub-title>
     <desc lang="en">When picture day catches the teachers at Abbott by surprise, chaos ensues.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/6003" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/6003</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/6678</image>
     <episode-num system="onscreen">S05 E12</episode-num>
     <episode-num system="xmltv_ns">4.11.0/1</episode-num>
     <rating>
@@ -3153,7 +2457,80 @@ In California General Sherman, a giant sequoia, is the largest living thing on t
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222205850 +0000" stop="20261223000000 +0000" channel="whiplashcinema">
+  <programme start="20261224202500 -0500" stop="20261224205000 -0500" channel="whiplash2">
+    <title lang="en">Abbott Elementary</title>
+    <sub-title lang="en">Candygrams</sub-title>
+    <desc lang="en">It's Valentine's Day at Abbott, and the teachers find themselves meddling in students' love lives while navigating their own.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S05 E13</episode-num>
+    <episode-num system="xmltv_ns">4.12.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224205000 -0500" stop="20261224214000 -0500" channel="whiplash2">
+    <title lang="en">Dave Gorman: Modern Life is Goodish</title>
+    <sub-title lang="en">That's What Debt Actually Is, Actually</sub-title>
+    <desc lang="en">Dave Gorman's wry take on modern life, featuring a method to get rid of an unwanted gift and the reboot of a classic game show.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S04 E03</episode-num>
+    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
+    <previously-shown />
+  </programme>
+  <programme start="20261224214000 -0500" stop="20261224223000 -0500" channel="whiplash2">
+    <title lang="en">Taskmaster</title>
+    <sub-title lang="en">There’s Strength in Arches</sub-title>
+    <desc lang="en">Greg Davies sets crackpot celebrity challenges. Richard Osman does something appalling with a shopping trolley, before the series champion is crowned.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Game Show</category>
+    <episode-num system="onscreen">S02 E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224223000 -0500" stop="20261224225500 -0500" channel="whiplash2">
+    <title lang="en">Adam Ruins Everything</title>
+    <sub-title lang="en">Adam Ruins Immigration</sub-title>
+    <desc lang="en">Adam illustrates how: a border wall wouldn't keep out legal immigrants who overstay their visas, racist mass deportations have historically led to disaster, and immigration courts are a huge mess.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224225500 -0500" stop="20261224231624 -0500" channel="whiplash2">
+    <title lang="en">Adam Ruins Everything</title>
+    <sub-title lang="en">Adam Ruins Housing</sub-title>
+    <desc lang="en">Adam gets evicted from his home, and while searching for a new place, he exposes the harsh realities of real estate. Plus, Adam explains why helping the homeless is a lot simpler and more straightforward than you might think.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E19</episode-num>
+    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261222235855 +0000" stop="20261223000000 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
@@ -3183,101 +2560,18 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225010313 +0000" channel="whiplashcinema">
+  <programme start="20261225000000 +0000" stop="20261225040318 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261222154015 -0500" stop="20261222160500 -0500" channel="whiplashatlas">
-    <title lang="en">Four in a Bed</title>
-    <sub-title lang="en">Clover Spa</sub-title>
-    <desc lang="en">The second visit of the week is to the clothes free Clover Spa and Hotel in Birmingham, where owner Tim Higgs plans to convert his rivals to the joys of naturism.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2672</image>
-    <episode-num system="onscreen">S09 E07</episode-num>
-    <episode-num system="xmltv_ns">8.6.0/1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222160500 -0500" stop="20261222163000 -0500" channel="whiplashatlas">
-    <title lang="en">Four in a Bed</title>
-    <sub-title lang="en">The Angel Hotel</sub-title>
-    <desc lang="en">The third visit is to The Angel Hotel in Coleford, Gloucestershire, where managers Mark Davidson and Layla Caton are determined to deliver their best.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2673</image>
-    <episode-num system="onscreen">S09 E08</episode-num>
-    <episode-num system="xmltv_ns">8.7.0/1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222163000 -0500" stop="20261222165500 -0500" channel="whiplashatlas">
-    <title lang="en">Four in a Bed</title>
-    <sub-title lang="en">Higher Gitcombe</sub-title>
-    <desc lang="en">The final visit is to Higher Gitcombe, in Totnes, Devon, run by Lynnie and Paul Jolly. But not everyone is impressed by their efforts to spoil their guests.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2674</image>
-    <episode-num system="onscreen">S09 E09</episode-num>
-    <episode-num system="xmltv_ns">8.8.0/1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222165500 -0500" stop="20261222175000 -0500" channel="whiplashatlas">
-    <title lang="en">The Blue Planet</title>
-    <sub-title lang="en">Tidal Seas</sub-title>
-    <desc lang="en">The sun and moon move billions of tons of water with every turn of the tide. The strongest tides empty entire bays, smash trees on riverbanks, and strand sea creatures on suddenly dry land. Weaker tides control the movements of huge numbers of fish, coaxing stingrays though astounding underwater arches. And as the water recedes, the tide can create unbelievable landscapes - like a sparkling world of salt crystals inhabited only by tiny shrimp and bright pink flamingos.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/746" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/746</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/764</image>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
-    <rating>
-      <value>0+</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222175000 -0500" stop="20261222184500 -0500" channel="whiplashatlas">
-    <title lang="en">The Blue Planet</title>
-    <sub-title lang="en">Coasts</sub-title>
-    <desc lang="en">From rocky cliffs to gentle dunes, the coasts are always changing. Day in and day out, they are battered by crashing waves. Seabirds come here by the thousands to nest, while baby turtles hatch and race to the sea, pursued by hungry predators. Young sea lion pups are born and play on the sand - until a killer whale attacks, crashing in on the surf. But when breeding season is over, life returns to the sea and the shores are empty once again.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/746" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/746</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/766</image>
-    <episode-num system="onscreen">S01 E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
-    <rating>
-      <value>0+</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222184500 -0500" stop="20261222193500 -0500" channel="whiplashatlas">
+  <programme start="20261222184515 -0500" stop="20261222193500 -0500" channel="whiplashatlas">
     <title lang="en">Deadliest Catch</title>
     <sub-title lang="en">On the Crab</sub-title>
     <desc lang="en">With Mother Nature in full force, crews decide to stick it out in search of Alaskan Gold.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/1244" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/1244</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/1336</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
@@ -3291,9 +2585,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The crew of the Northwestern makes a profit at Akutan Island. They make the decision to head back out to sea in search of more King Crab.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/1244" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/1244</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/1341</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <rating>
@@ -3307,9 +2598,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The faith of the Aleutian Ballad is relived after being slammed by that 65 foot rouge wave. Meanwhile the crews of the other boats must endure the terrible weather conditions.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/1244" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/1244</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/1346</image>
     <episode-num system="onscreen">S02 E05</episode-num>
     <episode-num system="xmltv_ns">1.4.0/1</episode-num>
     <rating>
@@ -3323,9 +2611,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">A global tour examining the behaviors of animals and revealing the effects of climate change on their environments.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4161</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -3339,9 +2624,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">An exploration of the world's major mountain ranges and the habitats they create.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4163</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -3355,9 +2637,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Gus and Will go for the once-maligned Austin Maestro. The car they want to buy has already been sold but the seller has another - his own - on the driveway. Can they do a deal?</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2388" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2388</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2434</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
@@ -3371,9 +2650,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The guys wants to do a 4×4, but their dream list of cars is short as they can’t afford much on their budget. However, Will has a cunning plan, and steers them towards a friend’s Suzuki.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2388" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2388</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2437</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <rating>
@@ -3387,9 +2663,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Gus and Will want a classic Morris Minor, and they find an ex-police car in a lovely shade of blue. But the seller wants them to bid online - they cant pay and take it away.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2388" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2388</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2440</image>
     <episode-num system="onscreen">S02 E05</episode-num>
     <episode-num system="xmltv_ns">1.4.0/1</episode-num>
     <rating>
@@ -3403,9 +2676,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Although merely 3% of water on earth, fresh water plays an important part in the planet's weather and erosion. It is immensely important for all non-marine wildlife, which drinks fresh water and swims, procreates, hunts in it. Its concentrations, such as rivers, lakes and swamps, abound in aquatic and other species, often adapted to 'wet' life.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4165</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -3419,9 +2689,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Although often overlooked, caves are remarkable habitats with bizarre wildlife. Explore the structures created inside the earth as well as the adaptations animals have made to thrive in these environments.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4167</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -3437,9 +2704,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/323</image>
     <episode-num system="onscreen">S06 E07</episode-num>
     <episode-num system="xmltv_ns">5.6.0/1</episode-num>
     <rating>
@@ -3455,9 +2719,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/325</image>
     <episode-num system="onscreen">S07 E01</episode-num>
     <episode-num system="xmltv_ns">6.0.0/1</episode-num>
     <rating>
@@ -3471,9 +2732,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">It's the last day of the competition and the B&amp;B owners tackle negative feedback about an indecent find and self-service breakfast before payments are revealed and the winner is announced.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2675</image>
     <episode-num system="onscreen">S09 E10</episode-num>
     <episode-num system="xmltv_ns">8.9.0/1</episode-num>
     <rating>
@@ -3487,9 +2745,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">This week Four in a Bed becomes Four in a Camp Bed as four sets of camp site proprietors battle it out. The first visit is to Amber's Bell Tent Camping in Norfolk.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2676</image>
     <episode-num system="onscreen">S09 E11</episode-num>
     <episode-num system="xmltv_ns">8.10.0/1</episode-num>
     <rating>
@@ -3503,9 +2758,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The second visit is to Park Farm Camping and Caravan Site in Norfolk where husband and wife team Derek and Julie Nice want their back to basics, family-friendly glamping site to win.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2677</image>
     <episode-num system="onscreen">S09 E12</episode-num>
     <episode-num system="xmltv_ns">8.11.0/1</episode-num>
     <rating>
@@ -3519,9 +2771,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The third visit of the week is to 500-year-old Layer Marney Tower, where posh hosts Nick and Sheila Charrington unzip their luxury canvas lodges for scrutiny.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2678</image>
     <episode-num system="onscreen">S09 E13</episode-num>
     <episode-num system="xmltv_ns">8.12.0/1</episode-num>
     <rating>
@@ -3535,9 +2784,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The fourth day of the competition is at the Foxhunter Park in Kent, where gregarious brother and sister team Jane Stacey and Russell Saunders own a luxury caravanning site.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2679</image>
     <episode-num system="onscreen">S09 E14</episode-num>
     <episode-num system="xmltv_ns">8.13.0/1</episode-num>
     <rating>
@@ -3551,9 +2797,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Despite the lack of rain, deserts are the most varied of our ecosystems. In fact, about thirty percent of the earth's land surface is covered in desert. Explore the unique conditions present in deserts as well as the survival mechanisms developed by the animals that inhabit them.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4169</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
@@ -3567,9 +2810,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Experience life in the most hostile corners of the planet by exploring the terrain, seasons, and animals of the Arctic and Antarctic.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4171</image>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <rating>
@@ -3583,9 +2823,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Gordon pays a visit to Oscar's in Nantwich. On the surface, this place seems idyllic - an Irish family-run restaurant in the heart of beautiful countryside. Owner Maura runs the front of house and her son Lenin is head chef, but it's not happy families. With her life savings on the line, Maura is in big trouble. She constantly bickers with her son whilst the customers are forced to wait hours for their fluorescent crab stick paellas and stodgy carbonaras from Oscar's 'bit of everything' menu. The place is losing £2,000 per week, but that isn't the worst of their problems - Lenin has got a serious drinking problem and during service collapses and has to be rushed off to hospital. It's Gordon's toughest challenge yet. Can he bring the Irish heart back to Oscar's, stop mother and son fighting, and get Lenin to face up to his problems?</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4213" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4213</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4253</image>
     <episode-num system="onscreen">S03 E01</episode-num>
     <episode-num system="xmltv_ns">2.0.0/1</episode-num>
     <rating>
@@ -3599,9 +2836,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Gordon travels to the seaside in aid of hotel and restaurant, the Sandgate. This is happily married couple Lois and Peters' first venture into the catering industry. They used to enjoy eating in restaurants, so thought it might be fun to own one. A year and a half later, their dream has turned into a nightmare - they're losing £4,000 a month. In the kitchen, their head chef Stuart is on the brink of a nervous breakdown. He's forced to cook for four restaurants, including fine dining upstairs and Japanese fare in the basement. But it's when he loses his coveted AA award that he really hits rock bottom. Eccentric, overstaffed and on the point of collapse, can Gordon bring this real life Fawlty Towers back from the edge?</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4213" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4213</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4255</image>
     <episode-num system="onscreen">S03 E02</episode-num>
     <episode-num system="xmltv_ns">2.1.0/1</episode-num>
     <rating>
@@ -3615,9 +2849,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Despite being voted Restaurant of the Year by Blackpool's tourist board, Clubway 41 is in dire straits. Owners David and Dawn are breaking every rule in the book, and Gordon has his work cut out getting a demoralised team back on track.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4213" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4213</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4257</image>
     <episode-num system="onscreen">S03 E03</episode-num>
     <episode-num system="xmltv_ns">2.2.0/1</episode-num>
     <rating>
@@ -3631,9 +2862,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">This episode deals with savanna, steppe, tundra, prairie, and looks at the importance and resilience of grasses in such treeless ecosystems. Their vast expanses contain the largest concentration of animal life. Over Africa's savanna, a swarm of 1.5 billion red-billed queleas are caught on camera, the largest flock of birds ever depicted.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4173</image>
     <episode-num system="onscreen">S01 E07</episode-num>
     <episode-num system="xmltv_ns">0.6.0/1</episode-num>
     <rating>
@@ -3647,9 +2875,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Jungles cover roughly three percent of our planet yet contain fifty percent of the world's species. Experience the countless flora and fauna that inhabit these unique areas.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4175</image>
     <episode-num system="onscreen">S01 E08</episode-num>
     <episode-num system="xmltv_ns">0.7.0/1</episode-num>
     <rating>
@@ -3663,9 +2888,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Will launching a chicken at an airplane disrupt its flight, or will the bird be blown away? Is it possible for a woman to swallow an octopus egg — and then give birth to an eight-legged offspring? Could a man be fatally assaulted and killed by his dirty laundry and washing machine?</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3473" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3473</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3582</image>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.0/1</episode-num>
     <rating>
@@ -3679,9 +2901,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Will a college rowing team be able to pull Jamie up on water skis? Can the rhythm of soldiers marching together cause a bridge to collapse? Does the bacteria from a toilet settle in your toothbrush?</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3473" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3473</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3589</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
@@ -3695,9 +2914,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Will a sinking ship suck you down as it goes under? Are goldfish bored or just plain stupid? Will throwing a lit firecracker down the neck of a trombone make your music sweeter?</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3473" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3473</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3596</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <rating>
@@ -3711,9 +2927,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">A look at the shallow seas of the earth, from coral reefs to kelp forests and beyond.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4177</image>
     <episode-num system="onscreen">S01 E09</episode-num>
     <episode-num system="xmltv_ns">0.8.0/1</episode-num>
     <rating>
@@ -3727,9 +2940,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Trees are Earth's largest organisms and are also one of the planet's oldest inhabitants. Seasonal forests (unlike tropical rain-forest) are the largest land habitats. A third of all trees grow in the endless taiga of the Arctic north. Northern America has forests that include California's sequoias, the Earth's largest trees. There and elsewhere, their vast production of photosynthesis and shade presides over a seasonal cycle of life and involves countless plant and animal species.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4179</image>
     <episode-num system="onscreen">S01 E10</episode-num>
     <episode-num system="xmltv_ns">0.9.0/1</episode-num>
     <rating>
@@ -3745,9 +2955,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/326</image>
     <episode-num system="onscreen">S07 E02</episode-num>
     <episode-num system="xmltv_ns">6.1.0/1</episode-num>
     <rating>
@@ -3763,9 +2970,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/327</image>
     <episode-num system="onscreen">S07 E03</episode-num>
     <episode-num system="xmltv_ns">6.2.0/1</episode-num>
     <rating>
@@ -3779,9 +2983,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">This week Four in a Bed becomes Four in a Camp Bed as camp site proprietors battle it out to be named best value. It's the last day and there are a few scores that need settling.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2680</image>
     <episode-num system="onscreen">S09 E15</episode-num>
     <episode-num system="xmltv_ns">8.14.0/1</episode-num>
     <rating>
@@ -3795,9 +2996,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The competition starts at Swallows Rest in Weymouth, Dorset, where owners Jane and Keith Smith are pulling out all the stops to win, but some of the feedback leaves Jane white as a sheet.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2681</image>
     <episode-num system="onscreen">S09 E21</episode-num>
     <episode-num system="xmltv_ns">8.20.0/1</episode-num>
     <rating>
@@ -3811,9 +3009,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The second visit of the week is to The Burley Inn in The New Forest where newlyweds Darren and James host and guests Jane and Keith disagree over a toilet roll.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2682</image>
     <episode-num system="onscreen">S09 E22</episode-num>
     <episode-num system="xmltv_ns">8.21.0/1</episode-num>
     <rating>
@@ -3827,9 +3022,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The third visit this week is to Hotel Montville in Redditch, Worcestershire, where host Ray Chowdhury hopes to win over his rival B&amp;B owners with his unique style and décor.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2683</image>
     <episode-num system="onscreen">S09 E23</episode-num>
     <episode-num system="xmltv_ns">8.22.0/1</episode-num>
     <rating>
@@ -3843,9 +3035,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The last visit of the week is to The Silverton in Shrewsbury where business partners Donna and David offer complimentary earplugs, but some guests are concerned about road noise.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2684</image>
     <episode-num system="onscreen">S09 E24</episode-num>
     <episode-num system="xmltv_ns">8.23.0/1</episode-num>
     <rating>
@@ -3859,9 +3048,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">An exploration of the deepest, darkest realms of the ocean, spanning countless species to a depth of 2,000 meters.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4155" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4155</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4181</image>
     <episode-num system="onscreen">S01 E11</episode-num>
     <episode-num system="xmltv_ns">0.10.0/1</episode-num>
     <rating>
@@ -3875,9 +3061,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Rick Stein's Mediterranean escape started in Marseille where his last series ended. He caught the ferry to Bastia, the ancient capital of Corsica, where he was invited to a typical Corsican feast. Here pulenda, a kind of polenta made with chestnut flour, took pride of place along with figatellu, a strong-tasting local sausage made with offal and cheek from the Corsican black pig. At Bonifacio, Rick sailed across the rough straits to Sardinia, where he sampled an especially good spaghetti with cuttlefish ink and a rich tomato sauce.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4528" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4528</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4533</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -3891,9 +3074,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Anglophile Derek struggles to get his message across on a rare trip abroad to pick up a Bentley, while a well-restored Ford XR2 sets the auction alight.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/567" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/567</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/598</image>
     <episode-num system="onscreen">S02 E03</episode-num>
     <episode-num system="xmltv_ns">1.2.0/1</episode-num>
     <rating>
@@ -3907,9 +3087,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Dave finds a very rare 70s Sunbeam Lotus that has been rotting away in a farmyard for 29 years, while a Morris Minor convertible goes under the hammer.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/567" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/567</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/600</image>
     <episode-num system="onscreen">S02 E04</episode-num>
     <episode-num system="xmltv_ns">1.3.0/1</episode-num>
     <rating>
@@ -3923,9 +3100,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">A delightful collection of British classics comes up for auction, including an Austin A35 and a Hillman Avenger Estate in stunning condition. An E-Type Jaguar also hits the auction.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/567" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/567</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/602</image>
     <episode-num system="onscreen">S02 E05</episode-num>
     <episode-num system="xmltv_ns">1.4.0/1</episode-num>
     <rating>
@@ -3939,9 +3113,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">In Sardinia, Rick watched as the local fishermen caught mullet using methods that date back to ancient Roman times. He then boarded a ferry for Sicily and in Palermo he found one of the best pasta dishes he has ever tasted. Rick treated us to the simple vegetarian Pasta with tomatoes, capers and mint using capers from the island of Pantelleria, and Pasta alla norma with aubergines, tomatoes, chilli and ricotta salata cheese from Catania on the east coast of Sicily.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4528" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4528</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4535</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -3955,9 +3126,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Rick continued his travels in Sicily and enjoyed the colours and ambience of Catania's busy fish market. He then travelled to Puglia on Italy's mainland where the local dishes have been influenced by centuries of poverty. Rick cooked Peas with onions, parma ham and olive oil, then gave his take on a fennel sausage recipe he had tasted at a local restaurant.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4528" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4528</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4537</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -3973,9 +3141,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/786" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/786</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/831</image>
     <episode-num system="onscreen">S02 E10</episode-num>
     <episode-num system="xmltv_ns">1.9.0/1</episode-num>
     <rating>
@@ -3991,9 +3156,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/786" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/786</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/833</image>
     <episode-num system="onscreen">S02 E11</episode-num>
     <episode-num system="xmltv_ns">1.10.0/1</episode-num>
     <rating>
@@ -4009,9 +3171,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Comedy</category>
     <category lang="en">Documentary</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/786" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/786</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/835</image>
     <episode-num system="onscreen">S02 E12</episode-num>
     <episode-num system="xmltv_ns">1.11.0/1</episode-num>
     <rating>
@@ -4025,9 +3184,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Rick left Italy and made his way to the Greek island of Corfu where he attended a family feast. He visited kitchens in restaurants all over the island and learned how to make authentic Greek dishes such as a Greek salad with good quality feta and olives; Pastitsio, a beef and macaroni pie with cinnamon, red wine and kefalotiri cheese; and Baked Greek omelette with wild greens and herbs (horta), leeks and feta.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4528" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4528</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4539</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -4041,9 +3197,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">From Corfu, Rick headed to the Spanish island of Mallorca where he ate what he described as the most succulent lamb he has ever tasted. He interpreted Mallorcan-style cooking with his Chicken with sobrasada, a soft and spreadable Mallorcan sausage made with pork loin and fat, paprika, salt and cayenne pepper. Rick then travelled to Barcelona's La Boqueria market, which he says is the best place to eat Catalonian food. With Catalonia in mind, he cooked the local food of salt cod fritters with allioli (a punchy garlic sauce from Catalonia).</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4528" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4528</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4541</image>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.0/1</episode-num>
     <rating>
@@ -4059,9 +3212,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/328</image>
     <episode-num system="onscreen">S07 E04</episode-num>
     <episode-num system="xmltv_ns">6.3.0/1</episode-num>
     <rating>
@@ -4077,9 +3227,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <category lang="en">Documentary</category>
     <category lang="en">Drama</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/245" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/245</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/329</image>
     <episode-num system="onscreen">S07 E05</episode-num>
     <episode-num system="xmltv_ns">6.4.0/1</episode-num>
     <rating>
@@ -4093,9 +3240,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">It's the last day of the competition and tensions are running high. Donna and David take umbrage with Jane and Keith and accusations fly around the table before the winner is announced.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2685</image>
     <episode-num system="onscreen">S09 E25</episode-num>
     <episode-num system="xmltv_ns">8.24.0/1</episode-num>
     <rating>
@@ -4109,9 +3253,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The competition starts at Lilly's Pad in Lincolnshire, where Sue and Louise aim to win over their guests with their personalities, but there are mixed reactions to the themed teddy bears.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2686</image>
     <episode-num system="onscreen">S09 E26</episode-num>
     <episode-num system="xmltv_ns">8.25.0/1</episode-num>
     <rating>
@@ -4125,9 +3266,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The second visit of the competition is to The Clifton in Tyne &amp; Wear, where Scott &amp; Liz's hospitality skills fail to impress everyone. And one guest has to sleep on towels.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2687</image>
     <episode-num system="onscreen">S09 E27</episode-num>
     <episode-num system="xmltv_ns">8.26.0/1</episode-num>
     <rating>
@@ -4141,9 +3279,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The third visit of the week is to Melody House in Great Ryburgh, Norfolk, owned by entrepreneur Audrey Buxton; her guests take part in a sing-along, some more willingly than others.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2688</image>
     <episode-num system="onscreen">S09 E28</episode-num>
     <episode-num system="xmltv_ns">8.27.0/1</episode-num>
     <rating>
@@ -4157,9 +3292,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The week's final visit is to The Castle Hotel in Kent where gregarious landlords Gordon and Sharon Thomson aim to charm their guests, but perfectionists Sue and Louise find fault.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2502" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2502</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2689</image>
     <episode-num system="onscreen">S09 E29</episode-num>
     <episode-num system="xmltv_ns">8.28.0/1</episode-num>
     <rating>
@@ -4173,9 +3305,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">In Morocco, Rick enjoyed couscous, and tucked into the tagines and mint tea found in the bazaars. Rick cooked the Moroccan dish of Kefta mkaouara, a simple dish of onions, tomatoes, cumin, and paprika baked with spicy meatballs and eggs. His Mediterranean travels ended in south-eastern Turkey where he feasted on kebabs. Rick made the Turkish-style fast food lahmacun, a flatbread that is topped with minced lamb, then rolled up to eat.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4528" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4528</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4543</image>
     <episode-num system="onscreen">S01 E06</episode-num>
     <episode-num system="xmltv_ns">0.5.0/1</episode-num>
     <rating>
@@ -4189,9 +3318,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Griff travels upstream from Kinlochleven into one of the most remote areas of Scotland.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4565</image>
     <episode-num system="onscreen">S01 E01</episode-num>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <rating>
@@ -4205,9 +3331,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">It's Bread Week, and the remaining bakers have a lot to prove in a sweet and savoury signature, a technical that honours the NHS, and an ambitious, artistic showstopper.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2785" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2785</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2808</image>
     <episode-num system="onscreen">S11 E03</episode-num>
     <episode-num system="xmltv_ns">10.2.0/1</episode-num>
     <rating>
@@ -4221,9 +3344,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">It's Chocolate Week and the bakers tackle a deceptively simple traybake signature, a technical packed full of chocolate and nuts, and a white chocolate celebration showstopper.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2785" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2785</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2809</image>
     <episode-num system="onscreen">S11 E04</episode-num>
     <episode-num system="xmltv_ns">10.3.0/1</episode-num>
     <rating>
@@ -4237,9 +3357,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">It's Pastry Week and the bakers put their stamp on a Cornish classic in the signature, go retro in the technical, and make a showstopping classic tart hidden within a cage.</desc>
     <category lang="en">Series</category>
     <category lang="en">Reality</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/2785" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/2785</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/2810</image>
     <episode-num system="onscreen">S11 E05</episode-num>
     <episode-num system="xmltv_ns">10.4.0/1</episode-num>
     <rating>
@@ -4253,9 +3370,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The actor and comedian explores waterways in the north of England, beginning in Liverpool where he tries to swim across a mile-wide stretch of the River Mersey, before going underground to help clean up the UK's network of hidden rivers. He then heads to Manchester, follows the Derwent across the Pennines, and makes his way to the port of Hull using what was once one of Britain's most important shortcuts.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4567</image>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.0/1</episode-num>
     <rating>
@@ -4269,9 +3383,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">The actor and comedian explores the waterways of the west of Great Britain. He follows the Severn from its source in the Welsh hills to its estuary 200 miles away, and also travels along its neighbour the Wye. Griff examines how rivers have nurtured and provided for mankind for thousands of years, supplying drinking water as well as the iron ore used in the Industrial Revolution, and also bog snorkels, meets Druids and sleeps in a hermit's cave.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4569</image>
     <episode-num system="onscreen">S01 E03</episode-num>
     <episode-num system="xmltv_ns">0.2.0/1</episode-num>
     <rating>
@@ -4285,9 +3396,6 @@ We hope to return in a hopefully much improved state soon.</desc>
     <desc lang="en">Discarded coconut shells are carbonized, ground and formed into clean-burning charcoal. Precision gears, springs and calibrated faces are assembled into dial indicators; ventilated worktables draw dust and sparks downward into water-based collection systems; and selected cane is split, shaped, bound and carefully scraped into responsive bassoon reeds.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3144" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3144</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3179</image>
     <episode-num system="onscreen">S27 E13</episode-num>
     <episode-num system="xmltv_ns">26.12.0/1</episode-num>
     <rating>
@@ -4303,9 +3411,6 @@ We hope to return in a hopefully much improved state soon.</desc>
 NOTE: The US version contains a late regional editorial decision to use the S21 E01 segment on Rubber Gloves in place of the Canadian original segment on Condoms due to "content sensitivity."</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3144" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3144</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3182</image>
     <episode-num system="onscreen">S28 E01</episode-num>
     <episode-num system="xmltv_ns">27.0.0/1</episode-num>
     <rating>
@@ -4319,9 +3424,6 @@ NOTE: The US version contains a late regional editorial decision to use the S21 
     <desc lang="en">Metal blanks are precision-machined with shaped openings and inserts to create dies that extrude pasta into different forms. Blueberries are cultivated, harvested, graded and prepared for distribution; waste chambers, ventilation systems and supporting components are assembled into composting toilets; and voltage-sensitive elements are enclosed in insulated housings to produce surge arresters that protect electrical equipment.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/3144" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/3144</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/3184</image>
     <episode-num system="onscreen">S28 E02</episode-num>
     <episode-num system="xmltv_ns">27.1.0/1</episode-num>
     <rating>
@@ -4329,15 +3431,12 @@ NOTE: The US version contains a late regional editorial decision to use the S21 
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261224192000 -0500" stop="20261224201912 -0500" channel="whiplashatlas">
+  <programme start="20261224192000 -0500" stop="20261224202000 -0500" channel="whiplashatlas">
     <title lang="en">Rivers with Griff Rhys Jones</title>
     <sub-title lang="en">The Lea</sub-title>
     <desc lang="en">The actor explores the relationship between cities and rivers when he travels to London, examining how the Lea has played a vital role in its history, and discovering the balance between waste leaving a town and the water coming in. Griff also meets the community in Essex that grows Sicilian cucumbers, sails a gunpowder boat and trains with a team of veteran rowers.</desc>
     <category lang="en">Series</category>
     <category lang="en">Documentary</category>
-    <icon src="http://localhost:8409/iptv/artwork/posters/jellyfin/4560" />
-    <image type="poster" size="3">http://localhost:8409/iptv/artwork/posters/jellyfin/4560</image>
-    <image type="still" orient="L" size="3">http://localhost:8409/iptv/artwork/thumbnails/jellyfin/4571</image>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <rating>
@@ -4345,8 +3444,60 @@ NOTE: The US version contains a late regional editorial decision to use the S21 
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="whiplashwindowtv">
-    <title lang="en">Window TV is currently offline...</title>
+  <programme start="20261224202000 -0500" stop="20261224212000 -0500" channel="whiplashatlas">
+    <title lang="en">Rivers with Griff Rhys Jones</title>
+    <sub-title lang="en">East</sub-title>
+    <desc lang="en">The actor journeys along the waterways of East Anglia, where he experiences a traditional way of living that survives in the man-made ditches of the Fens. He also revisits the romantic sailing boats of his childhood on the Norfolk Broads, before travelling along the Stour. Finally, he examines how the conflicting interests of farmers, anglers, canoeists, naturalists and industries can be reconciled to ensure the future of the nation's rivers.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S01 E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224212000 -0500" stop="20261224221000 -0500" channel="whiplashatlas">
+    <title lang="en">24 Hours in A&amp;E</title>
+    <sub-title lang="en">Strong Medicine</sub-title>
+    <desc lang="en">82-year-old Rusty has been hit by a car and has a broken ankle. Mihhail, who is 29, has crashed his motorcycle into a bollard.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S07 E06</episode-num>
+    <episode-num system="xmltv_ns">6.5.0/1</episode-num>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224221000 -0500" stop="20261224230000 -0500" channel="whiplashatlas">
+    <title lang="en">24 Hours in A&amp;E</title>
+    <sub-title lang="en">Chip off the Block</sub-title>
+    <desc lang="en">7-year-old Freddie is brought to St George's after falling several metres from a tree in his garden. Martin, 66, has collapsed at home and is suffering from poor eyesight and dizziness.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S07 E07</episode-num>
+    <episode-num system="xmltv_ns">6.6.0/1</episode-num>
+    <rating>
+      <value>NR</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224230000 -0500" stop="20261224232422 -0500" channel="whiplashatlas">
+    <title lang="en">Four in a Bed</title>
+    <sub-title lang="en">Payment Day</sub-title>
+    <desc lang="en">It's the final day of the competition and the B&amp;B owners meet for the last time. Tensions mount as Gordon and Sharon delve in to their noise and lack of privacy issues at The Castle Hotel.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S09 E30</episode-num>
+    <episode-num system="xmltv_ns">8.29.0/1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
     <previously-shown />
   </programme>
   <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="whiplashwindowtv">
@@ -4357,129 +3508,11 @@ NOTE: The US version contains a late regional editorial decision to use the S21 
     <title lang="en">Window TV is currently offline...</title>
     <previously-shown />
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225011000 +0000" channel="whiplashwindowtv">
+  <programme start="20261225000000 +0000" stop="20261225041000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <previously-shown />
   </programme>
-  <programme start="20261222155735 -0500" stop="20261222162025 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">The City of New York vs. Homer Simpson</sub-title>
-    <desc lang="en">Designated driver Barney absconds to Manhattan in Homer's car and leaves it there. But when the family journeys to the Big Apple to retrieve their property, Homer discovers his car has been booted.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S09 E01</episode-num>
-    <episode-num system="xmltv_ns">8.0.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222162025 -0500" stop="20261222164213 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Texas City Twister</sub-title>
-    <desc lang="en">When Hank discovers that the trailer Luanne grew up in is still available, he wants Luanne to move out of the house and back into the trailer. Hank and Peggy have a fight where Peggy accuses Hank of being cold and repressed, and Hank sort of tells Peggy to go to hell. After Peggy goes with Luanne to help her move, Hank learns that a tornado is heading for the trailer park. It's up to him to save his wife and niece, and to prove that he's not so repressed after all.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S02 E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222164213 -0500" stop="20261222165335 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Is Your Wife Still Depressed?</sub-title>
-    <desc lang="en">Eric welcomes Quincy and Chad Johnson. Rapper Warrior Ninja guests Fat Tony, Freddie Gibbs, OG Swaggerdick and CUCO. Ranch it up guy gets a job. Felipe hovers over the guests.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S05 E09</episode-num>
-    <episode-num system="xmltv_ns">4.8.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222165335 -0500" stop="20261222171639 -0500" channel="whiplashbiwi">
-    <title lang="en">Trailer Park Boys</title>
-    <sub-title lang="en">A Man's Gotta Eat</sub-title>
-    <desc lang="en">Broke, trailerless and without rum, Julian decides to leave the park and ends up living in his car in an alley. Meanwhile, Randy will do anything for a store-bought cheeseburger.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Crime</category>
-    <episode-num system="onscreen">S04 E02</episode-num>
-    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222171639 -0500" stop="20261222174007 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Bart vs. Thanksgiving</sub-title>
-    <desc lang="en">Lisa makes a table centerpiece for the Thanksgiving dinner, which Bart accidentally destroys. After he is sent to his room by his parents, Bart angrily runs away from home and experiences a very different kind of Thanksgiving holiday.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S02 E07</episode-num>
-    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222174007 -0500" stop="20261222180228 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">24-Hour Propane People</sub-title>
-    <desc lang="en">When Buck gets banned from his favorite strip club, he refocuses on making Strickland Propane a "fun" place to work. He makes his employees dress in costumes, have sleepovers in the office and use hip catchphrases. It's up to Hank to get everyone focused on selling propane again.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S10 E12</episode-num>
-    <episode-num system="xmltv_ns">9.11.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222180228 -0500" stop="20261222182423 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Naked Ambition</sub-title>
-    <desc lang="en">Bobby accidentally sees Luanne naked, Joseph becomes obsessed with getting a peek as well. When Connie catches Bobby and Joseph standing outside holding binoculars, she accuses them of peeping at her. Meanwhile, Boomhauer accidentally gets committed to a mental institution, and when Dale and Bill try to get him out, they get committed too.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S04 E15</episode-num>
-    <episode-num system="xmltv_ns">3.14.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222182423 -0500" stop="20261222184836 -0500" channel="whiplashbiwi">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">Bubblestand / Ripped Pants</sub-title>
-    <desc lang="en">SpongeBob introduces his unique talent of bubble blowing. / When SpongeBob tries to impress Sandy Cheeks at Mussel Beach, he ends up ripping his pants.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261222184836 -0500" stop="20261222191029 -0500" channel="whiplashbiwi">
+  <programme start="20261222184851 -0500" stop="20261222191029 -0500" channel="whiplashbiwi">
     <title lang="en">King of the Hill</title>
     <sub-title lang="en">Happy Hank's Giving</sub-title>
     <desc lang="en">Hank and his family plan to visit Peggy's family in Montana for Thanksgiving. But their plane is delayed, and when they finally get on the plane, the flight is cancelled when Hank's Thanksgiving turkey is mistaken for a bomb.</desc>
@@ -6135,10 +5168,67 @@ When Cotton hears of the new "softer" side of the camp, he declares mutiny &amp;
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261224195817 -0500" stop="20261224214335 -0500" channel="whiplashbiwi">
+  <programme start="20261224195817 -0500" stop="20261224214345 -0500" channel="whiplashbiwi">
     <title lang="en">Edward Scissorhands (1990)</title>
     <desc lang="en">A small suburban town receives a visit from a castaway unfinished science experiment named Edward.</desc>
     <category lang="en">Movie</category>
+    <previously-shown />
+  </programme>
+  <programme start="20261224214345 -0500" stop="20261224220557 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">The Wandering Juvie</sub-title>
+    <desc lang="en">Bart gets sent to juvenile hall after fooling everyone that there was a marriage concerning him. He encounters a dangerous girl there... He flees with Gina, but then the two are caught by Wiggum.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S15 E16</episode-num>
+    <episode-num system="xmltv_ns">14.15.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224220557 -0500" stop="20261224222838 -0500" channel="whiplashbiwi">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">I Don't Do Well in Parent-Teacher Conferences</sub-title>
+    <desc lang="en">When Paula discovers that Brendon hasn't done any homework during the year, she is less than eager to attend a parent-teacher conference.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S01 E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224222838 -0500" stop="20261224225155 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Lisa's Rival</sub-title>
+    <desc lang="en">Lisa feels threatened when a new girl moves to Springfield: Allison is smart, pretty, a great saxophone player and a crack diorama builder. Lisa tries to befriend her new rival, but she's consumed with envy and competitiveness.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S06 E02</episode-num>
+    <episode-num system="xmltv_ns">5.1.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261224225155 -0500" stop="20261224231459 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">All Singing, All Dancing</sub-title>
+    <desc lang="en">Homer rents a Clint Eastwood movie and is dismayed to find it's a musical. Using clips from past episodes, the rest of the family reminds him about the many times he and other members of the family and town have broken into song and dance.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S09 E11</episode-num>
+    <episode-num system="xmltv_ns">8.10.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
   <programme start="20261024120000 +0200" stop="20261024130000 +0200" channel="whiplashzenith">
