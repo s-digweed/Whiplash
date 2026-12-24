@@ -713,10 +713,10 @@
     <category lang="fr">News</category>
     <category lang="fr">Talk</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/b6f788fe-a100-482a-8e4d-5828885bd9f0" />
-    <episode-num system="xmltv_ns">2025.351.</episode-num>
-    <episode-num system="onscreen">S2026E352</episode-num>
-    <previously-shown start="20261223230000 +0100" />
+    <icon src="https://znth.tv/xmltv/icon/814072c6-016b-49da-ac1b-9ed9d521d915" />
+    <episode-num system="xmltv_ns">2025.357.</episode-num>
+    <episode-num system="onscreen">S2026E358</episode-num>
+    <new />
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
     </star-rating>
