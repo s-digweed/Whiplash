@@ -6448,6 +6448,8 @@ DUMMY_CHANNELS = [
      "Optiradio TV", 12),
     ("DIJIT", "DIJIT", "https://i.imgur.com/7h0QRo9.png", "DIJIT / Joy.Rebel",
      "Accept no imitation.", 12),
+    ("DIJI2", "DIJI2", "https://i.imgur.com/GgMfPl5.png", "DIJI2",
+     "Watch it.", 24),
     ("Dotwave", "Dotwave", "https://i.imgur.com/GpmmAxf.png", "Dotwave",
      "Canada's spot for comedy. From sitcoms like Fresh Prince to reality comedies like Kenny vs. Spenny.\n\nWe're comedy on the dot.", 12),
     ("NICAPlus", "NICA+", "https://i.imgur.com/05LqN3Q.png", "NICA+",
@@ -6500,6 +6502,8 @@ DUMMY_CHANNELS = [
      "Canal parte de la familia EnerGeek, donde podrás explorar un poco de la cultura chilena mientras te deleitas con las mejores melodías de K-Pop, J-Pop y J-Rock. Además, no te pierdas la oportunidad de disfrutar de la producción de algunos de nuestros programas originales. ¡Una experiencia única que combina lo mejor de la música y la diversidad cultural!", 12),
     ("EnerGeekFan", "EnerGeek Fan", "https://i.imgur.com/spdqBo8.png", "EnerGeek Fan",
      "Este canal, parte de la familia EnerGeek, ofrece una programación diversa las 24 horas del día. Desde emocionantes caricaturas hasta cautivadoras series de animación japonesa, pasando por vibrantes series live-action y divertidas sitcoms, es el destino perfecto para todos los amantes del entretenimiento.", 12),
+    ("TertiaryHolidays", "Tertiary Holidays", "https://i.imgur.com/91C9iez.png", "Tertiary Holidays",
+     "Celebrate the holidays with Tertiary!", 12),
 ]
 DUMMY_DAYS = 14
 
