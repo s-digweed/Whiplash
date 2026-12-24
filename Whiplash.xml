@@ -570,7 +570,25 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/483145c7-fe11-49b4-ad22-bdc74db2bcf3" />
   </programme>
-  <programme start="20261224180157 +0100" stop="20261224190153 +0100" channel="whiplashzenith">
+  <programme start="20261224180157 +0100" stop="20261224181411 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">3 clips</sub-title>
+    <desc lang="fr">Tracklist : MiliSen - Tale of the Snow Queen ft. Eleanor Forte &amp; Kasane Teto · ROCKET K - Can't I Kiss Dear Mr.Santa · Raimu - Kami's Gift.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">J-Pop</category>
+    <category lang="fr">Lo-Fi</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/bc7705a9-f43f-43dd-8a68-04881734c93e" />
+  </programme>
+  <programme start="20261224181411 +0100" stop="20261224182946 +0100" channel="whiplashzenith">
+    <title lang="fr">Robert Heros ： Qui a volé Noël ？</title>
+    <category lang="fr">Court métrage</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/16bac224-d5c0-4df9-827e-b8522bc51209" />
+    <new />
+  </programme>
+  <programme start="20261224182946 +0100" stop="20261224192942 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 1</sub-title>
     <credits>
@@ -585,12 +603,12 @@
     <icon src="https://znth.tv/xmltv/icon/5e764fad-4314-4cca-bdad-be6c96cf1577" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261223062844 +0100" />
+    <previously-shown start="20261224180157 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261224190153 +0100" stop="20261224193853 +0100" channel="whiplashzenith">
+  <programme start="20261224192942 +0100" stop="20261224203131 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 2</sub-title>
     <credits>
@@ -605,82 +623,12 @@
     <icon src="https://znth.tv/xmltv/icon/c5e66c73-3dd9-4b8c-a2fe-bec24a66a5cc" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20261223072840 +0100" />
+    <previously-shown start="20261224190153 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261224193853 +0100" stop="20261224195356 +0100" channel="whiplashzenith">
-    <title lang="fr">Pixel Perfect</title>
-    <sub-title lang="fr">Épisode 3</sub-title>
-    <credits>
-      <actor>Bert Monroy</actor>
-    </credits>
-    <date>2006</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Documentaire</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/1d715e88-1703-4900-8536-4c155dddbaa9" />
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20261223080540 +0100" />
-    <rating system="FR">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261224195356 +0100" stop="20261224201015 +0100" channel="whiplashzenith">
-    <title lang="fr">Pixel Perfect</title>
-    <sub-title lang="fr">Épisode 4</sub-title>
-    <credits>
-      <actor>Bert Monroy</actor>
-    </credits>
-    <date>2006</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Documentaire</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/a37c6213-39f1-4109-930e-dad33ad81fcb" />
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <previously-shown start="20261220110113 +0100" />
-    <rating system="FR">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261224201015 +0100" stop="20261224203131 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : MARETU - うみたがり ft. 初音ミク.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/be97375a-7401-4616-9eda-ec567b73878d" />
-  </programme>
-  <programme start="20261224203131 +0100" stop="20261224212719 +0100" channel="whiplashzenith">
-    <title lang="fr">Le Live Très Particulier</title>
-    <sub-title lang="fr">03/05/2026</sub-title>
-    <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
-    <credits>
-      <actor>Yann Lancelin</actor>
-      <actor>Hugo Labatut</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Direct</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/5f49ca2f-1fd9-4f15-83f9-ef82a7524277" />
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <previously-shown start="20261223130043 +0100" />
-    <rating system="FR">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261224212719 +0100" stop="20261224230000 +0100" channel="whiplashzenith">
+  <programme start="20261224203131 +0100" stop="20261224213201 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -699,6 +647,40 @@
     <rating system="FR">
       <value>10</value>
     </rating>
+  </programme>
+  <programme start="20261224213201 +0100" stop="20261224230000 +0100" channel="whiplashzenith">
+    <title lang="fr">Le père noël contre les martiens</title>
+    <desc lang="fr">Les enfants de Mars sont déprimés : ils passent tout leur temps à regarder des émissions de télévision terrestres et ont perdu tout entrain. Le roi des Martiens décide d'enlever le Père Noël pour apporter la joie à sa planète. Deux enfants de la Terre, embarqués accidentellement dans le vaisseau spatial, vont aider le Père Noël à se sortir de cette situation pour le moins insolite.</desc>
+    <credits>
+      <actor>John Call</actor>
+      <actor>Leonard Hicks</actor>
+      <actor>Vincent Beck</actor>
+      <actor>Bill McCutcheon</actor>
+      <actor>Victor Stiles</actor>
+      <actor>Donna Conforti</actor>
+      <actor>Chris Month</actor>
+      <actor>Pia Zadora</actor>
+      <actor>Lelia Martin</actor>
+      <actor>Charles Renn</actor>
+      <director>Nicholas Webster</director>
+      <writer>Glenville Mareth</writer>
+      <producer>Paul L. Jacobson</producer>
+    </credits>
+    <date>1964</date>
+    <category lang="fr">Film</category>
+    <category lang="fr">Comédie</category>
+    <category lang="fr">Fantaisie</category>
+    <category lang="fr">Science-fiction</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/9a433e3c-d50d-40d5-80cf-808c196c351d" />
+    <country>United States of America</country>
+    <new />
+    <rating system="FR">
+      <value>Tous publics</value>
+    </rating>
+    <star-rating system="Jellyfin">
+      <value>3.1/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224230000 +0100" stop="20261225000000 +0100" channel="whiplashzenith">
     <title lang="fr">Democracy Now!</title>
@@ -1054,7 +1036,7 @@
     <icon src="https://znth.tv/xmltv/icon/c5e66c73-3dd9-4b8c-a2fe-bec24a66a5cc" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20261224190153 +0100" />
+    <previously-shown start="20261224192942 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -5357,7 +5339,7 @@
     <icon src="https://znth.tv/xmltv/icon/5e764fad-4314-4cca-bdad-be6c96cf1577" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261224180157 +0100" />
+    <previously-shown start="20261224182946 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
