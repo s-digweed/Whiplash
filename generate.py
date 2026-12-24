@@ -4725,9 +4725,30 @@ def _cinema_tidy(progs, cache):
             t.text = f"{name} ({year})"
     return out
 
+ZENITH_XMLTV_URL = "https://znth.tv/api/xmltv.xml"     # the channel's own XMLTV (found Dec 2026)
+
+def _zenith_own():
+    """ZÉN!TH programmes from znth.tv's own XMLTV (channel nuzenny.92), renamed to whiplashzenith and
+    otherwise passed through as-is (French text, grouped music-video blocks, episode numbers). Empty
+    list if the fetch fails, so the whiplash.cc copy is used as the fallback."""
+    root = fetch_xml_safe(ZENITH_XMLTV_URL, "znth.tv XMLTV", headers={"User-Agent": "Mozilla/5.0"}, tries=2)
+    out = []
+    for prog in root.findall("programme"):
+        np = ET.fromstring(ET.tostring(prog)); np.set("channel", "whiplashzenith")
+        out.append(np)
+    return out
+
 def copy_whiplash(tv, root, cache=None):
     resolve = _wl_resolve(root)
+    zen_own = _zenith_own()
+    if zen_own:
+        print(f"  whiplashzenith: {len(zen_own)} programmes from znth.tv (whiplash.cc copy not used)")
+        for np in zen_own: tv.append(np)
+    else:
+        print("  WARNING: znth.tv XMLTV unavailable -> ZÉN!TH falls back to the whiplash.cc copy")
     for src_id, (local_id, _) in WL_CHANNEL_MAP.items():
+        if local_id == "whiplashzenith" and zen_own:
+            continue
         progs = []
         for prog in root.findall("programme"):
             if resolve.get(prog.get("channel")) != src_id: continue
