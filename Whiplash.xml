@@ -5946,16 +5946,16 @@ Pull up a folding chair.</desc>
   <programme start="20261224192000 -0500" stop="20261224194500 -0500" channel="eel-channel">
     <title lang="en">Seinfeld</title>
     <sub-title lang="en">The Pony Remark</sub-title>
-    <desc lang="en">Jerry's parents come to town for a 50th anniversary party. Jerry bets Kramer that he won't complete his plans to renovate his apartment with levels in a month. Jerry takes Elaine to the dinner and he makes an observation about children who have ponies, this remark offends the guest of honor. When she dies soon afterwards, Jerry wonders if he should go to the funeral or go to his championship softball game. Elaine wonders about the fate of the apartment, when she hears the widower is moving to Arizona. George wonders if it will ever be possible for him to have sex again.</desc>
+    <desc lang="en">Jerry fears that an inappropriate comment he made at a dinner party caused his relative's subsequent death.</desc>
     <episode-num system="onscreen">S02 E02</episode-num>
     <episode-num system="xmltv_ns">1.1.</episode-num>
   </programme>
   <programme start="20261224194500 -0500" stop="20261224201000 -0500" channel="eel-channel">
     <title lang="en">Seinfeld</title>
     <sub-title lang="en">The Busboy</sub-title>
-    <desc lang="en">Jerry buys a real expensive new suede jacket with a colorful inner lining. George has a song from Les Miserables that he just can't get out of his mind. Kramer is supposed pickup a magician friend's doves, and needs someone to help him for two minutes; Elaine takes on the job. Kramer promises she'll get "a lift" to the hotel where Jerry and George are meeting her and her father, Alton Benes, an author cut from Hemingway cloth. Jerry and George suffer while waiting with Elaine's father. When it begins to snow, Jerry turns his new jacket inside out, to protect it, but Alton Benes doesn't want to be seen on the street with him.</desc>
-    <episode-num system="onscreen">S02 E03</episode-num>
-    <episode-num system="xmltv_ns">1.2.</episode-num>
+    <desc lang="en">George tries to apologize to a busboy after one of his comments got him fired, but he only makes things worse. Elaine tries to get one of her male friends out of her house.</desc>
+    <episode-num system="onscreen">S02 E12</episode-num>
+    <episode-num system="xmltv_ns">1.11.</episode-num>
   </programme>
   <programme start="20261224201000 -0500" stop="20261224205500 -0500" channel="eel-channel">
     <title lang="en">It's Always Sunny in Philadelphia</title>
@@ -6353,16 +6353,16 @@ Pull up a folding chair.</desc>
   <programme start="20261225192000 -0500" stop="20261225194500 -0500" channel="eel-channel">
     <title lang="en">Seinfeld</title>
     <sub-title lang="en">The Baby Shower</sub-title>
-    <desc lang="en">George blows an invitation upstairs with his latest girlfriend and then when he tries to make restitution he leaves progressively nastier messages on her answering machine. He gets the chance to prevent her from hearing her messages by having Jerry switch the tape out of her machine, while he distracts her. Jerry and his girlfriend have a disagreement about a TV commercial for Dockers, and his telling his friends about their conflict.</desc>
-    <episode-num system="onscreen">S02 E04</episode-num>
-    <episode-num system="xmltv_ns">1.3.</episode-num>
+    <desc lang="en">Kramer convinces Jerry to get illegal cable. Elaine holds a baby shower for a former girlfriend of George, on whom he wants revenge for a callous incident.</desc>
+    <episode-num system="onscreen">S02 E10</episode-num>
+    <episode-num system="xmltv_ns">1.9.</episode-num>
   </programme>
   <programme start="20261225194500 -0500" stop="20261225201000 -0500" channel="eel-channel">
     <title lang="en">Seinfeld</title>
     <sub-title lang="en">The Jacket</sub-title>
-    <desc lang="en">Kramer tries mousse in his hair. Jerry gets Elaine an opportunity to get the apartment right above him, before he realizes the possible implications. George tests the "man with a wedding band" theory of meeting women.</desc>
-    <episode-num system="onscreen">S02 E05</episode-num>
-    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <desc lang="en">Jerry wears an expensive jacket when he meets Elaine's father, but an argument ensues when Jerry is reluctant to wear it outside during a snowfall.</desc>
+    <episode-num system="onscreen">S02 E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
   </programme>
   <programme start="20261225201000 -0500" stop="20261225210000 -0500" channel="eel-channel">
     <title lang="en">Beavis and Butt-Head Do Christmas (1995)</title>
@@ -6504,11 +6504,14 @@ Guest appearance: Lucky Yates, unlisted</desc>
   <programme start="20261226040500 -0500" stop="20261226042000 -0500" channel="eel-channel">
     <title lang="en">Sealab 2021</title>
     <sub-title lang="en">In the Closet</sub-title>
+    <desc lang="en">Due to a faulty door, the Sealab crew gets locked in a tool closet. A few black eyes result as they try to get out, but then they discover that a pack of unfed killer dogs are running around Sealab.</desc>
     <episode-num system="onscreen">S01 E11</episode-num>
     <episode-num system="xmltv_ns">0.10.</episode-num>
   </programme>
   <programme start="20261226042000 -0500" stop="20261226043500 -0500" channel="eel-channel">
     <title lang="en">Sealab 2021</title>
+    <sub-title lang="en">Return to Oblivion</sub-title>
+    <desc lang="en">A network executive audits the set of the hard-hitting action drama Sealab 2021, with hopes of somehow salvaging the dwindling series.</desc>
     <episode-num system="onscreen">S02 E13</episode-num>
     <episode-num system="xmltv_ns">1.12.</episode-num>
   </programme>
@@ -6750,27 +6753,27 @@ Pull up a folding chair.</desc>
   <programme start="20261226192000 -0500" stop="20261226194500 -0500" channel="eel-channel">
     <title lang="en">Seinfeld</title>
     <sub-title lang="en">The Chinese Restaurant</sub-title>
-    <desc lang="en">Jerry has a box of stuff his grandfather left him. Inside is an interesting looking statue that could replace one George's parents had years ago, but he broke. George plans to pick the statue up later but in the meantime he tells his parents about the replacement statue. Meanwhile the boyfriend of a bitter Finnish author (whose latest work Elaine is going to edit) is going to clean Jerry's apartment. When Jerry returns to his apartment it is cleaned beyond reason. Later when Jerry and Elaine are at the author's apartment, they see the statue on her mantelpiece. Getting it back may jeopardize Elaine's chance at being an editor, but save George from his parent's wrath.</desc>
-    <episode-num system="onscreen">S02 E06</episode-num>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <desc lang="en">Jerry, George, and Elaine grow increasingly frustrated while waiting for a table at a crowded Chinese restaurant before their movie starts.</desc>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
   </programme>
   <programme start="20261226194500 -0500" stop="20261226201000 -0500" channel="eel-channel">
     <title lang="en">Seinfeld</title>
     <sub-title lang="en">The Phone Message</sub-title>
-    <desc lang="en">George quits his job in a huff after he is demoted to using the regular bathroom. Newman tells Kramer that he plans to jump off the building. Jerry suggests that George just go back into work next Monday morning and pretend like nothing happened; however, that doesn't work. Newman jumps, from the second floor. George plots revenge, and with Elaine's help, tries to slip his boss "a Mickey." Jerry suspects that his launderer is a larcenist after he discovers that $1500 he had stashed in his laundry bag is missing. Kramer helps Jerry get revenge by bringing a bag of concrete in to put into one of the wash machines.</desc>
-    <episode-num system="onscreen">S02 E07</episode-num>
-    <episode-num system="xmltv_ns">1.6.</episode-num>
+    <desc lang="en">George leaves several awkward messages on a girlfriend's answering machine, then decides to steal the tape.</desc>
+    <episode-num system="onscreen">S02 E04</episode-num>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
   </programme>
   <programme start="20261226201000 -0500" stop="20261226203500 -0500" channel="eel-channel">
     <title lang="en">Seinfeld</title>
     <sub-title lang="en">The Apartment</sub-title>
-    <desc lang="en">George thinks he's had a heart attack. The doctor tells him otherwise, but he might want to get his tonsils and adenoids removed. Elaine is interested in the doctor and he is interested in her tongue. George not wanting to deal with the cost, follows Kramer's suggestion of going to a holistic healer. The healer's cure turns George purple and the ride to the hospital is delayed over a Chuckle.</desc>
-    <episode-num system="onscreen">S02 E08</episode-num>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
+    <desc lang="en">When an apartment becomes available in Jerry's building, he helps Elaine get it, only to regret his decision to do so. George starts wearing a wedding ring because he's heard that it helps single guys pick up women.</desc>
+    <episode-num system="onscreen">S02 E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
   </programme>
   <programme start="20261226203500 -0500" stop="20261226221500 -0500" channel="eel-channel">
     <title lang="en">The Cable Guy (1996)</title>
-    <desc lang="en">When recently single Steven moves into his new apartment, cable guy Chip comes to hook him up — and doesn't let go. Initially, Chip is just overzealous in his desire to be Steven's pal, but when Steven tries to end the 'friendship', Chip shows his dark side. He begins stalking Steven, who's left to fend for himself because no one else can believe Chip's capable of such behaviour.</desc>
+    <desc lang="en">When recently single Steven moves into his new apartment, cable guy Chip comes to hook him up — and doesn't let go. Initially, Chip is just overzealous in his desire to be Steven's pal, but when Steven tries to end the "friendship," Chip shows his dark side. He begins stalking Steven, who's left to fend for himself because no one else can believe Chip's capable of such behavior.</desc>
   </programme>
   <programme start="20261226221500 -0500" stop="20261226224000 -0500" channel="eel-channel">
     <title lang="en">It's Always Sunny in Philadelphia</title>
@@ -8616,7 +8619,10 @@ Witch Tricks: Scrappy helps a sick tooth fairy, but is pursued by a wicked witch
     <desc lang="en">In this animated musical version of Charles Dickens' "A Christmas Carol", Ebenezer Scrooge — via Mr. Magoo's starring performance in a stage production of the classic — doesn't have a ghost of a chance unless he learns the true meaning of Christmas from the three spirits who haunt him one Christmas Eve.</desc>
   </programme>
   <programme start="20261225230500 -0500" stop="20261226000500 -0500" channel="toon-diggity">
-    <title lang="en">Christmas Cartoons</title>
+    <title lang="en">Christmas Toon Tree</title>
+    <desc lang="en">Santa's sleigh is loaded with vintage holiday classics — talking toys, frosty snowmen and a jolly man in red.
+
+Merry everything.</desc>
   </programme>
   <programme start="20261226000500 -0500" stop="20261226003000 -0500" channel="toon-diggity">
     <title lang="en">Home Movies</title>
@@ -8738,7 +8744,7 @@ The union never strikes.</desc>
   <programme start="20261226090000 -0500" stop="20261226093000 -0500" channel="toon-diggity">
     <title lang="en">This Is America, Charlie Brown</title>
     <sub-title lang="en">The Building of the Transcontinental Railroad</sub-title>
-    <desc lang="en">In the fifth part of This Is America Charlie Brown, Charlie Brown reads school report to his class about the building of the Transcontinental Railroad. He talks about two railroad companies the Central Pacific and the Union Pacific. Charlie Brown says that workers were needed so youngsters were employed. The two railroad companies had to lay down 10,000 miles of track. The Central Pacific stars out slow because they have the cross the Sierra Nevada mountains. Snoopy's brother Spike appears in this episode and gets a job in one of the towns that was built around the railroad. He is a harmonica player, but he is kicked out. Finally, the two companies are getting closer to the end. The last spike has to be put in. The Governor of California misses so Snoopy drives in the last spike.</desc>
+    <desc lang="en">Charlie Brown reads his class a report on the building of the Transcontinental Railroad, as the Central Pacific and Union Pacific race to lay track across the country. Snoopy's brother Spike finds work in a railroad town, and Snoopy drives in the last spike.</desc>
     <episode-num system="onscreen">S01 E05</episode-num>
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
