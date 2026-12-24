@@ -244,6 +244,8 @@ DESC_TYPOS = {
     "Chris is suprised to discover": "Chris is surprised to discover",                # ditto
     "as 'Ted Turner's brother-in-law.'": "as \"Ted Turner's brother-in-law.\"",       # Space Ghost S04E11
     "as \u2018Ted Turner\u2019s brother-in-law.\u2019": "as \"Ted Turner's brother-in-law.\"",  # ditto, curly source
+    "capable of such behaviour": "capable of such behavior",                         # The Cable Guy (1996)
+    "end the 'friendship',": "end the \"friendship,\"",                              # ditto (American comma inside)
     "fill-in as host": "fill in as host",                                            # Home Improvement "Too Many Cooks"
     "being the centre of attention": "being the center of attention",               # ditto
     "he can assistant her": "he can assist her",                                     # ditto
@@ -314,7 +316,9 @@ FIXED_DESC = {
                           "golden era when every week felt like a pay-per-view.",   # Eel Channel block
     "Late Night Mix":     _LATE_NIGHT_MIX_DESC,
     "Evening Mix":        _FIZZ_MIX_DESC,
-    "Fizz Before Midnight": _FIZZ_BEFORE_MIDNIGHT_DESC,   # Fizz's "Evening Mix", renamed Dec 2026
+    "Fizz Before Midnight": _FIZZ_BEFORE_MIDNIGHT_DESC,
+    "Christmas Toon Tree": ("Santa's sleigh is loaded with vintage holiday classics — talking toys, frosty snowmen "
+                            "and a jolly man in red.\n\nMerry everything."),           # Taqi's blurb   # Fizz's "Evening Mix", renamed Dec 2026
     "Toon Disney Shorts": _TOON_DISNEY_DESC,   # parked: old feed title for the block
     "Disney Cartoons":    _TOON_DISNEY_DESC,   # feed renamed "Toon Disney Cartoons/Shorts" -> "Disney Cartoons"
     "You're on Nickelodeon, Charlie Brown":
@@ -1021,6 +1025,8 @@ def _eel_segment_rename(title, start, channel=None):
     # Fizz's nightly classic-shorts block is titled just "Cartoons" in the feed.
     if channel == "fizz" and title == "Cartoons":
         return "Fizz Cartoons"
+    if channel == "toon-diggity" and title == "Christmas Cartoons":        # Dec 2026 rename (blurb in FIXED_DESC)
+        return "Christmas Toon Tree"
     if channel == "fizz" and title == "Evening Mix":                # Dec 2026: Fizz-only rename (blurb in FIXED_DESC)
         return "Fizz Before Midnight"
     # Nov 2026 grid: Eel's video blocks got their own feed titles.
@@ -2017,6 +2023,255 @@ BILL_NYE = {  # Bill Nye the Science Guy: TMDB names + TMDB text shortened and t
  (5, 20): ('Motion', "Things can appear to be moving when they really aren't, and an object can seem to be at rest even when it's in motion. It's all relative. Relative motion, that is."),
 }
 
+# Seinfeld: Wikipedia titles and S/E (hour-longs as ranges), IMDb plots; matched on the feed's episode name
+# (feed numbering is its own order). Value: (title, season, ep, ep_end, desc, (part1 desc, part2 desc) or None)
+SEINFELD = {
+    'theseinfeldchronicles': ('The Seinfeld Chronicles', 1, 1, None, "Jerry and George overanalyze a visiting friend's intentions when she flies to New York and asks to stay with Jerry.", None),
+    'thestakeout': ('The Stake Out', 1, 2, None, 'After meeting an intriguing woman at a party, Jerry and George stake out her office lobby in hopes of seeing her again.', None),
+    'therobbery': ('The Robbery', 1, 3, None, "When Jerry's apartment is robbed, a tempting new place creates unexpected tension among Jerry, George, and Elaine.", None),
+    'maleunbonding': ('Male Unbonding', 1, 4, None, 'Jerry tries various excuses to avoid meeting with an old friend with whom he no longer shares any interests.', None),
+    'thestocktip': ('The Stock Tip', 1, 5, None, "Jerry becomes apprehensive when he and George buy stock and the price falls while the person who suggested the stock is in the hospital and can't tell them when to sell.", None),
+    'theexgirlfriend': ('The Ex-Girlfriend', 2, 1, None, 'After George breaks up with his girlfriend, Jerry decides that he wants to date her.', None),
+    'theponyremark': ('The Pony Remark', 2, 2, None, "Jerry fears that an inappropriate comment he made at a dinner party caused his relative's subsequent death.", None),
+    'thejacket': ('The Jacket', 2, 3, None, "Jerry wears an expensive jacket when he meets Elaine's father, but an argument ensues when Jerry is reluctant to wear it outside during a snowfall.", None),
+    'thephonemessage': ('The Phone Message', 2, 4, None, "George leaves several awkward messages on a girlfriend's answering machine, then decides to steal the tape.", None),
+    'theapartment': ('The Apartment', 2, 5, None, "When an apartment becomes available in Jerry's building, he helps Elaine get it, only to regret his decision to do so. George starts wearing a wedding ring because he's heard that it helps single guys pick up women.", None),
+    'thestatue': ('The Statue', 2, 6, None, "A statue wanted by George is stolen from Jerry's apartment by the boyfriend of a writer with whom Elaine is working.", None),
+    'therevenge': ('The Revenge', 2, 7, None, 'George takes revenge on his boss for not hiring him back after he quit and was rude to him, and Jerry and Kramer take revenge on a dry cleaner after Jerry accuses him of stealing $1,500 from his laundry bag.', None),
+    'theheartattack': ('The Heart Attack', 2, 8, None, 'After suffering what he thinks is a heart attack, George discovers he has inflamed tonsils and seeks alternative medicine to heal.', None),
+    'thedeal': ('The Deal', 2, 9, None, 'Jerry and Elaine believe that they have found a foolproof way to start having sex again yet still remain just friends, but they quickly start encountering problems.', None),
+    'thebabyshower': ('The Baby Shower', 2, 10, None, 'Kramer convinces Jerry to get illegal cable. Elaine holds a baby shower for a former girlfriend of George, on whom he wants revenge for a callous incident.', None),
+    'thechineserestaurant': ('The Chinese Restaurant', 2, 11, None, 'Jerry, George, and Elaine grow increasingly frustrated while waiting for a table at a crowded Chinese restaurant before their movie starts.', None),
+    'thebusboy': ('The Busboy', 2, 12, None, 'George tries to apologize to a busboy after one of his comments got him fired, but he only makes things worse. Elaine tries to get one of her male friends out of her house.', None),
+    'thenote': ('The Note', 3, 1, None, 'Physical therapy proves painful for Jerry when his small talk with the therapist leads to a misunderstanding; Jerry uses a dentist note to cover his therapy.', None),
+    'thetruth': ('The Truth', 3, 2, None, 'A bad breakup between George and his girlfriend leads to tax troubles for Jerry.', None),
+    'thepen': ('The Pen', 3, 3, None, 'Jerry and Elaine travel to Florida for a dinner in honor of his father. Jerry gets into an argument with a neighbor of his parents over an "astronaut pen."', None),
+    'thedog': ('The Dog', 3, 4, None, 'Jerry is forced to care for the disobedient dog of a man he met on a plane.', None),
+    'thelibrary': ('The Library', 3, 5, None, 'Jerry faces a library investigator over a book overdue since 1971, while George relives an old humiliation and Kramer gets involved with a librarian.', None),
+    'theparkinggarage': ('The Parking Garage', 3, 6, None, "After a mall trip, Jerry, George, Elaine, and Kramer can't find Kramer's car in a sprawling parking garage, turning a routine ride home into an increasingly desperate search.", None),
+    'thecafe': ('The Café', 3, 7, None, 'Jerry tries to help a new immigrant restaurant owner across the street from him; afraid of embarrassment, George asks Elaine to take an IQ test for him.', None),
+    'thetape': ('The Tape', 3, 8, None, 'George orders hair growing cream from China. Jerry is mesmerized by a dirty message left on a tape recorder from his last performance. George becomes infatuated with Elaine.', None),
+    'thenosejob': ('The Nose Job', 3, 9, None, 'Jerry dates a vacuous actress and struggles with overcoming his sexual desire for her. George dates a woman with a large nose, who decides to get a nose job after a careless comment from Kramer.', None),
+    'thestranded': ('The Stranded', 3, 10, None, 'Jerry and Elaine join George for a special party, where they send signals to each other to get out of bad party conversations; George had an office romance.', None),
+    'thealternateside': ('The Alternate Side', 3, 11, None, "Jerry's car is stolen. Elaine dates an older man. Kramer gets a small role in a Woody Allen movie filmed on his and Jerry's block. George must deal with the commotion of the movie filming as he gets a job parking cars on the block.", None),
+    'thereddot': ('The Red Dot', 3, 12, None, "George gets a job at Elaine's office and gets involved with the cleaning woman. Elaine's boyfriend is a recovering alcoholic who falls off the wagon because of Jerry's carelessness. George buys Elaine a marked-down cashmere sweater.", None),
+    'thesubway': ('The Subway', 3, 13, None, 'Everyone has an uncommon experience while going their separate ways on the subway; Kramer overheard a hot tip on a horse on his way to pay a traffic violation.', None),
+    'thepezdispenser': ('The Pez Dispenser', 3, 14, None, "Jerry's Pez dispenser makes Elaine laugh during George's girlfriend's piano recital and puts their relationship in jeopardy; Kramer joins the Polar Bear Club.", None),
+    'thesuicide': ('The Suicide', 3, 15, None, "After a suicide attempt by Jerry's neighbor lands him in a coma, Jerry begins a relationship with his girlfriend. George visits a psychic who predicts trouble on his upcoming trip. Elaine agonizes over having to fast before surgery.", None),
+    'thefixup': ('The Fix-Up', 3, 16, None, "Against their better judgment, Jerry and Elaine decide to play matchmaker for the jobless, dateless and possibly hopeless George, setting him up with a single friend of Elaine's.", None),
+    'theboyfriend': ('The Boyfriend', 3, 17, 18, 'Elaine and Keith are hitting it off until he pulls out a cigarette; Keith wants Jerry to help him move, leading Jerry along with Elaine to breakup with Keith.', None),
+    'thelimo': ('The Limo', 3, 19, None, 'Jerry and George take a limo intended for another passenger, but their free ride becomes a tense and bizarre case of mistaken identity.', None),
+    'thegoodsamaritan': ('The Good Samaritan', 3, 20, None, 'Jerry dates a woman who sideswiped a car, then learns the victim is someone he wants to date. George is drawn into Robin and Michael\'s marital problems when he says "Bless you" after Robin sneezes. Kramer has mysterious seizures.', None),
+    'theletter': ('The Letter', 3, 21, None, 'Jerry learns that his new artist friend, from whom George has been forced to buy a painting, plagiarized a letter to keep him from breaking up with her. Elaine refuses to remove her Baltimore Orioles cap during a New York Yankees game.', None),
+    'theparkingspace': ('The Parking Space', 3, 22, None, 'George becomes trapped in a battle of wills over the rightful ownership of a parking space.', None),
+    'thekeys': ('The Keys', 3, 23, None, 'When Jerry takes Kramer\'s spare set of keys back, Kramer decides to leave New York City to pursue his acting career in Los Angeles; Elaine writes a "Murphy Brown" screenplay and Kramer is hired to be Murphy\'s (next) secretary.', None),
+    'thetrip': ('The Trip', 4, 1, 2, 'When Jerry is asked to appear on The Tonight Show in Los Angeles, George accompanies him to look for Kramer. Kramer is arrested when he is mistaken for a serial killer. After he is exonerated, he, Jerry, and George return to New York.', ('When Jerry is asked to appear on The Tonight Show in Los Angeles, George accompanies him to look for Kramer.', 'Kramer is arrested when he is mistaken for a serial killer. After he is exonerated, he, Jerry, and George return to New York.')),
+    'thepitch': ('The Pitch', 4, 3, None, 'NBC executives ask Jerry to come up with an idea for a TV series. George decides he can be a sitcom writer and comes up with "nothing." Kramer trades a radar detector for a helmet, and later Newman receives a speeding ticket.', None),
+    'theticket': ('The Ticket', 4, 4, None, 'Newman uses Kramer as his witness when the former refuses to pay for a speeding ticket.', None),
+    'thewallet': ('The Wallet', 4, 5, None, "Jerry is asked to explain to his parents why he does not wear the watch they gave him. Morty Seinfeld thinks his wallet has been stolen from him at his doctor's appointment.", None),
+    'thewatch': ('The Watch', 4, 6, None, "Jerry tries to buy his watch back from Uncle Leo, who found it in the garbage, having been thrown there by Jerry. George tries to resurrect the fledgling NBC deal, while Elaine plans a break up from her psychotherapist with Kramer's help.", None),
+    'thebubbleboy': ('The Bubble Boy', 4, 7, None, "On their way to Susan's family's cabin, George and Susan visit a young man who lives in a bubble; Kramer and Naomi start a fire that burns down the cabin.", None),
+    'thecheeverletters': ('The Cheever Letters', 4, 8, None, "Jerry offends Elaine's assistant. Kramer makes a contact for Cuban cigars. A box of letters from John Cheever is all that remains after Susan's father's cabin burns down.", None),
+    'theopera': ('The Opera', 4, 9, None, "Elaine doesn't realize that she's dating Crazy Joe Davola, who has just left a threatening message on Jerry's machine.", None),
+    'thevirgin': ('The Virgin', 4, 10, None, 'Jerry finds out that the girl he likes is still a virgin; George wants to end his relationship with Susan to exploit his writing profession as a pick-up line.', None),
+    'thecontest': ('The Contest', 4, 11, None, "An embarrassing incident leads George, Jerry, Elaine, and Kramer to make a wager that puts everyone's self-control to the test.", None),
+    'theairport': ('The Airport', 4, 12, None, 'Jerry and Elaine fly back to New York. Jerry travels on first class while Elaine on coach. George and Kramer run into trouble while trying to arrive on time to pick up Jerry and Elaine at the airport.', None),
+    'thepick': ('The Pick', 4, 13, None, "George regrets breaking up with Susan and asks her for another chance, then changes his mind; Jerry's girlfriend dumps him because of his itchy nose; Elaine sends everyone a too-revealing Christmas card.", None),
+    'themovie': ('The Movie', 4, 14, None, 'Jerry does a set at a comedy club, then goes to meet George, Elaine, and Kramer afterward to see a screening of Checkmate. However, a simple miscommunication causes the four to keep missing each other at two different theaters.', None),
+    'thevisa': ('The Visa', 4, 15, None, "George dates Ping's lawyer; Jerry and Elaine argue over mail while Kramer is away at baseball fantasy camp.", None),
+    'theshoes': ('The Shoes', 4, 16, None, "Elaine can't figure out why her shoes are a subject of conversation; Jerry and George pitch their pilot to NBC, but the deal is nearly jinxed when George takes a peek at the cleavage of the NBC president's daughter.", None),
+    'theouting': ('The Outing', 4, 17, None, "Elaine's prank leads a reporter to mistake Jerry and George for a couple; George struggles to end an unwanted romance.", None),
+    'theoldman': ('The Old Man', 4, 18, None, "Elaine gets the gang to volunteer to visit the elderly, but hers scares her, George's fires him, and Jerry loses his — whose record collection Kramer and Newman steal to sell to a vintage music store.", None),
+    'theimplant': ('The Implant', 4, 19, None, "Elaine is adamant that the woman Jerry likes has implants, but when she meets the woman in the sauna and trips and lands on her breasts, she isn't so sure they're implants.", None),
+    'thejuniormint': ('The Junior Mint', 4, 20, None, 'Elaine decides to visit her former boyfriend, who is in the hospital for a serious operation; Kramer and Jerry have an accident with a Junior Mint; Jerry has a date with a woman whose name rhymes with a female body part.', None),
+    'thesmellycar': ('The Smelly Car', 4, 21, None, 'After dinner, Jerry gets his car back from the valet. He and Elaine get in the car and realize that the valet has really bad B.O.. Jerry goes to great lengths to get the smell out of his car while Elaine goes to great lengths to get the smell out of her hair.', None),
+    'thehandicapspot': ('The Handicap Spot', 4, 22, None, "At Kramer's insistence, George parks his dad's car in a handicap spot. After a woman is injured because of it, George becomes his dad's butler while Kramer tries to help the woman.", None),
+    'thepilot': ('The Pilot', 4, 23, 24, 'Elaine tries to discourage Dalrymple\'s romantic pursuit; the television pilot "Jerry" gets cast and finally airs.', None),
+    'themango': ('The Mango', 5, 1, None, 'Elaine makes a startling confession.', None),
+    'thepuffyshirt': ('The Puffy Shirt', 5, 2, None, 'Kramer and his soft-spoken friend Leslie start a new line of clothing and Jerry accidentally agrees to wear it on the Today show.', None),
+    'theglasses': ('The Glasses', 5, 3, None, 'George loses his glasses at the health club.', None),
+    'thesniffingaccountant': ('The Sniffing Accountant', 5, 4, None, 'The gang gets suspicious of their accountant.', None),
+    'thebris': ('The Bris', 5, 5, None, "Elaine and Jerry are nervous about the religious duties they must do when they agree to become godparents to a couple's newborn; George nabs a great parking spot.", None),
+    'thelipreader': ('The Lip Reader', 5, 6, None, "George decides to use Jerry's girlfriend to spy on his friends by having her read their lips. Kramer claims he can also read lips and tries to prove it.", None),
+    'thenonfatyogurt': ('The Non-Fat Yogurt', 5, 7, None, 'Kramer invests in a new non-fat yogurt store.', None),
+    'thebarber': ('The Barber', 5, 8, None, 'Jerry regrets sticking with his longtime barber after he gets a ridiculous-looking haircut. George gets a job interview but the boss leaves him with a very cryptic ending. Kramer begs Elaine to let him take part in her charity bachelor auction.', None),
+    'themasseuse': ('The Masseuse', 5, 9, None, "Jerry gets mad when he dates a masseuse. Kramer and George get massages while Jerry doesn't. Meanwhile, Elaine's new boyfriend is Joel Rifkin, an innocent man who shares the same name as one of New York's most notorious serial killers.", None),
+    'thecigarstoreindian': ('The Cigar Store Indian', 5, 10, None, "Jerry is deemed a racist when he purchases a Native American statue for Elaine; Kramer tries to get Elaine's company to publish his coffee-table book; Elaine runs into a really creepy man on the subway who steals Frank's TV Guide and follows her to the Costanzas' house; George gets grounded when he has sex with a woman in his parents' bed.", None),
+    'theconversion': ('The Conversion', 5, 11, None, 'George changes his religion to Latvian Orthodox to keep his girlfriend happy; Jerry becomes curious as to why his girlfriend needs fungus cream.', None),
+    'thestall': ('The Stall', 5, 12, None, 'When mystery woman withholds toilet paper from Elaine, who turns out to be Jerry\'s new girlfriend, Jerry tries to stop her figuring it out. George becomes enamored with Elaine\'s "cool guy" boyfriend. Kramer keeps calling a phone sex line.', None),
+    'thedinnerparty': ('The Dinner Party', 5, 13, None, 'En route to a dinner party, Jerry and Elaine stop off at a bakery and get held up when the bakery runs out of what they want to purchase. Meanwhile, George and Kramer, en route to said dinner party, stop off at a liquor store to buy a bottle of wine and have a hard time picking one out.', None),
+    'themarinebiologist': ('The Marine Biologist', 5, 14, None, "George must pose as a marine biologist after Jerry's lie lands him a date, while Elaine clashes over an electronic organizer and Kramer turns the beach into his personal driving range.", None),
+    'thepie': ('The Pie', 5, 15, None, "While shopping for a new suit for a job interview, George and the others stumble upon a mannequin which scarily resembles Elaine. Meanwhile Jerry tries to figure out why his girlfriend won't try his apple pie at Monks.", None),
+    'thestandin': ('The Stand-In', 5, 16, None, 'Kramer gets a job with Mickey as a TV stand-in. Meanwhle, Jerry sets Elaine up with a guy who he says would be perfect for her; at the end of their first date he takes "it" out.', None),
+    'thewife': ('The Wife', 5, 17, None, "Jerry's girlfriend poses as his wife for a dry cleaning discount. Elaine gets mixed signals from a guy at the gym. George pees in the shower. Kramer meets his new girlfriend's family.", None),
+    'theraincoats': ('The Raincoats', 5, 18, 19, 'Jerry and his latest girlfriend finally get alone time when they go on a date to see "Schindler\'s List," where Newman oversees them making out.', None),
+    'thefire': ('The Fire', 5, 20, None, "George struggles to keep his cool in a fire. Elaine's co-worker heckles Jerry's act, and Jerry's retaliation causes an accident where Kramer has to save the day.", None),
+    'thehamptons': ('The Hamptons', 5, 21, None, "A weekend in the Hamptons to visit a friend's newborn leaves Jerry, George, Elaine and Kramer navigating awkward attractions, social embarrassments and wounded pride.", None),
+    'theopposite': ('The Opposite', 5, 22, None, "George adopts the opposite of his every instinct as Elaine's luck plummets, Jerry stays perfectly even, and Kramer chases an odd publishing opportunity.", None),
+    'thechaperone': ('The Chaperone', 6, 1, None, 'Jerry dates a Miss America contestant. Kramer tags along.', None),
+    'thebigsalad': ('The Big Salad', 6, 2, None, "George gets upset when he buys a large salad for Elaine but his girlfriend Julie gets the thanks for it. Elaine can't believe that he raises the subject with her and gets back to Julie, which doesn't bode well with George. Jerry reassesses his feelings for his new girlfriend.", None),
+    'thepledgedrive': ('The Pledge Drive', 6, 3, None, "Kramer finds Jerry's old birthday checks from his grandmother and insists he deposits them, which puts Nana in unexpected debt. Elaine accidentally tells the high talker a secret. Mr Pitt eats a Snickers bar with utensils.", None),
+    'thechinesewoman': ('The Chinese Woman', 6, 4, None, "George's telephone line crosses with that of a woman named Donna Chang, and everyone seeks her advice when she convinces them that she's Chinese. Jerry winds up dating her. Things get worse when Frank and Estelle announce a separation. Jerry and Elaine can't seem to figure out why Frank Costanza is having mysterious business dealings with a man in a cape.", None),
+    'thecouch': ('The Couch', 6, 5, None, "Jerry's new couch is completely ruined when Elaine upsets a man with a bladder condition. Kramer decides to start up his own new pizza business. George joins a book club but instead of reading the book he watches the movie.", None),
+    'thegymnast': ('The Gymnast', 6, 6, None, "Jerry's excitement about dating a gymnast diminishes after mediocre sex; George's girlfriend's mom catches him eating out of the trash; Kramer passes a kidney stone.", None),
+    'thesoup': ('The Soup', 6, 7, None, 'Jerry accepts an Armani suit from Kenny Bania, provided that he will treat him to a meal; Elaine dates a bounder from England; Kramer decides to eat fresh.', None),
+    'themomandpopstore': ('The Mom & Pop Store', 6, 8, None, "George buys a convertible he thinks was once owned by Jon Voight. Kramer tries to save a small shoe-repair business. Elaine answers a radio quiz, enabling Mr. Pitt to participate in the Macy's Thanksgiving Day Parade. Meanwhile, Jerry tries to solve the mystery of whether or not he's invited to Tim Whatley's annual Pre-Thanksgiving party.", None),
+    'thesecretary': ('The Secretary', 6, 9, None, 'George gets a secretary, saying he will go for efficiency and smarts rather than beauty. He hires a librarian-esque woman, only to find himself falling in love with her.', None),
+    'therace': ('The Race', 6, 10, None, 'A grade school acquaintance puts pressure on Jerry to finally settle an old score in the form of a race; Elaine is blacklisted from a Chinese restaurant.', None),
+    'theswitch': ('The Switch', 6, 11, None, "Jerry wants to switch from dating a non-laughing woman to dating her roommate; Elaine has difficulty retrieving a tennis racket she loaned out; George enlists Kramer's mother to spy on his seemingly bulimic girlfriend.", None),
+    'thelabelmaker': ('The Label Maker', 6, 12, None, "Tim Whatley gives Jerry a label maker as a thank you for his Super Bowl tickets. George is uncomfortable with his girlfriend's male roommate. Kramer and Newman play a game of Risk.", None),
+    'thescofflaw': ('The Scofflaw', 6, 13, None, 'Jerry and George reunite with an old friend recovering from cancer. Elaine still has feelings for an ex-boyfriend. Kramer helps solve a parking ticket mystery.', None),
+    'thehighlightsof100': ('The Highlights of 100', 6, 14, 15, "For the series' 100th episode, Jerry Seinfeld hosts a one hour retrospective with clips from previous episodes: the idea for a show about nothing; the smelly car; the puffy shirt; the astronaut pen; Jerry's hair; George's lack of hair; Mulva; Jerry's virgin girlfriend.", None),
+    'thebeard': ('The Beard', 6, 16, None, 'Elaine tries to convert a gay man to heterosexuality; George is upset when his blind date turns out to be bald; Jerry braces for a lie detector test.', None),
+    'thekisshello': ('The Kiss Hello', 6, 17, None, "George gets in an argument regarding a cancellation policy. Jerry and Elaine try to use Kramer's bluntness to deliver some much needed fashion advice.", None),
+    'thedoorman': ('The Doorman', 6, 18, None, 'Jerry is inconvenienced by a tenacious doorman at an apartment building; Kramer robs George on the street to put on a show for a group of German tourists.', None),
+    'thejimmy': ('The Jimmy', 6, 19, None, "Elaine dates a man whose habit of speaking in third person causes a wide array of confusion; George is blamed for the theft of Yankees' sports equipment.", None),
+    'thedoodle': ('The Doodle', 6, 20, None, "George dates a girl from Elaine's art class and wonders whether or not her humorous caricature of him is a sign that she likes him or not. Thanks to Newman's fleas, Jerry's visiting parents are forced to stay in Elaine's luxury hotel room. Elaine gets a potential job offer but accidentally leaves the manuscript in Jerry's flea-infested apartment.", None),
+    'thefusillijerry': ('The Fusilli Jerry', 6, 21, None, "Frank has an unfortunate accident involving one of Kramer's pasta sculptures; Kramer gets the wrong license plates; Jerry becomes disturbed when he finds out that his mechanic used his personal sex move on Elaine.", None),
+    'thediplomatsclub': ("The Diplomat's Club", 6, 22, None, "Jerry's simple airport meeting turns into a nightmare thanks to his incompetent agent; Kramer gets into hot water when he gambled with a rich Texan.", None),
+    'thefacepainter': ('The Face Painter', 6, 23, None, 'Jerry, Elaine, Kramer, and David Puddy go to two Stanley Cup playoff games; Kramer holds a grudge against a chimpanzee who hit him with a banana peel; George resolves to take the dramatic step of telling his girlfriend he loves her.', None),
+    'theunderstudy': ('The Understudy', 6, 24, None, "Jerry's girlfriend cries easily. George runs over Bette Midler during a softball game and Kramer gives in to her every demand. Elaine meets a new potential employer.", None),
+    'theengagement': ('The Engagement', 7, 1, None, "Jerry and George vow to turn their lives around. Elaine enlist Kramer's help with a noisy dog.", None),
+    'thepostponement': ('The Postponement', 7, 2, None, "George gets cold feet and tries everything he can to postpone the wedding; Elaine is jealous of George's engagement; Kramer spills hot coffee on himself.", None),
+    'themaestro': ('The Maestro', 7, 3, None, 'Elaine\'s latest boyfriend likes to be known as "The Maestro"; Kramer reaches an unsatisfactory settlement with the coffee company, much to his lawyer\'s chagrin.', None),
+    'thewink': ('The Wink', 7, 4, None, "Jerry squirts grapefruit into George's eye at breakfast, and for the rest of the day George is misinterpreted because everyone thinks he is winking at them.", None),
+    'thehottub': ('The Hot Tub', 7, 5, None, "Jerry helps a marathon runner that overslept at the Olympics. Elaine deals with writer's block. George pretends to be busy at work while Kramer gets a hot tub.", None),
+    'thesoupnazi': ('The Soup Nazi', 7, 6, None, "A temperamental soup vendor's rigid rules challenge Jerry, George, and Elaine; Kramer gets dragged into Elaine's armoire dilemma.", None),
+    'thesecretcode': ('The Secret Code', 7, 7, None, "George refuses to give anyone his secret code. Kramer buys a police scanner. Jerry does a series of ads for Leapin' Larry's Appliance Store. Elaine has dinner with J. Peterman but after she and Jerry bail on the dinner, George is stuck to dine with Peterman.", None),
+    'thepoolguy': ('The Pool Guy', 7, 8, None, "Jerry has a hard time telling the pool guy at his new health club that there isn't room for a 5th member of the group. George's worlds collide when Elaine starts hanging out with Susan. Kramer discovers that his phone number is one digit off from that of a popular movie-finding service.", None),
+    'thesponge': ('The Sponge', 7, 9, None, 'After learning that her prophylactic of choice is being discontinued, Elaine buys a case of Today sponges and scrutinizes her dates for their sponge-worthiness.', None),
+    'thegum': ('The Gum', 7, 10, None, "When Lloyd Braun comes back from the psychiatric hospital, Kramer takes him under his wing and convinces Jerry to buy gum from him and wear glasses that don't belong to him to prove that Lloyd isn't crazy. George tries to prove to his old neighbor Deena that he isn't crazy after a cashier short-changes him.", None),
+    'therye': ('The Rye', 7, 11, None, "After George's parents take back the bread they gifted to Susan's parents, George makes Jerry find another loaf and tries to appease Susan's parents by taking them on Kramer's Manhattan horse tours, to disastrous consequences.", None),
+    'thecaddy': ('The Caddy', 7, 12, None, "Elaine buys a friend a bra. Jerry and Kramer take care of George's car while he's away at Susan's family cottage.", None),
+    'theseven': ('The Seven', 7, 13, None, "George becomes upset when Susan's cousin names her baby with the name he planned to use for his first child; Jerry questions his girlfriend's style.", None),
+    'thecadillac': ('The Cadillac', 7, 14, 15, 'In this hour-long episode, Jerry performs the biggest show of his life in Atlantic City. He receives a rather generous paycheck for the event, and decides to buy his father a Cadillac. Unfortunately, doing so puts Morty in the hot seat with the condo board of directors, where he serves as president.', None),
+    'theshowerhead': ('The Shower Head', 7, 16, None, 'Peterman wants Elaine to go to Africa, but when Elaine tests positive for Opium in her physical, that means no dice. George tries to convince his parents to move to Florida so that he finally gets his "buffer zone," but they have problems with Jerry\'s parents.', None),
+    'thedoll': ('The Doll', 7, 17, None, 'George freaks out when he discovers that Susan has a doll that looks exactly like his mother. Jerry decides to use that as a bit on the Charles Grodin show when his prop gets destroyed in his carry-on luggage, but fellow comedian Sally Weaver screws up his bit by bringing him the wrong doll.', None),
+    'thefriarsclub': ('The Friars Club', 7, 18, None, "Jerry has a hard time getting membership in the Friar's Club when the Flying Sandos Brothers take his jacket during a show. Meanwhile, Elaine suspects that a new co-worker (Rob Schneider) is faking a hearing disorder to get out of doing work.", None),
+    'thewigmaster': ('The Wig Master', 7, 19, None, "Susan's friends are in town for the Broadway production of Joseph And The Amazing Technicolor Dreamcoat. Kramer gets to wear the coat and is mistaken for a pimp in public when he accuses a local parking lot of running a prostitution ring out of his car.", None),
+    'thecalzone': ('The Calzone', 7, 20, None, "George gets Steinbrenner hooked on eggplant calzones from a local Italian restaurant. But George gets banned from the restaurant when he's accused of stealing from the tip jar. He then asks Kramer to pick up the calzones, but Kramer gets kicked out when he tries to pay with pennies.", None),
+    'thebottledeposit': ('The Bottle Deposit', 7, 21, 22, "A garage mechanic steals Jerry's car. Elaine tries to win J. Peterman JFK's presidential golf clubs at an auction. George is asked to work on a mysterious assignment. Kramer and Newman run a recycling scam.", None),
+    'thewaitout': ('The Wait Out', 7, 23, None, 'A comment from George ends up causing a married couple to get divorced and Jerry and Elaine to date the soon-to-be exes. Kramer tries wearing tight jeans.', None),
+    'theinvitations': ('The Invitations', 7, 24, None, "It's finally time for George and Susan's wedding. George doesn't think he can go through with the wedding. But when Susan puts George in charge of the wedding invitations, George gets the cheapest ones in the lot, knowing that the glue for the envelopes is cheap.", None),
+    'thefoundation': ('The Foundation', 8, 1, None, 'George enjoys the single life. Elaine takes over the catalog when J. Peterman suddenly goes missing. Kramer is taking karate lessons.', None),
+    'thesoulmate': ('The Soul Mate', 8, 2, None, "George thinks the Board of Directors are talking behind his back. Kramer has a crush on Jerry's new girlfriend. Elaine doesn't see the big deal in having a baby.", None),
+    'thebizarrojerry': ('The Bizarro Jerry', 8, 3, None, "Elaine befriends a man with an uncannily familiar social circle, while Jerry fixates on a date's unusual quirk, Kramer stumbles into an office job, and George uses a photo to meet women.", None),
+    'thelittlekicks': ('The Little Kicks', 8, 4, None, 'Jerry is forced to bootleg a movie for Kramer\'s friend. George tries the "bad boy" image. No one has the heart to tell Elaine that she\'s a terrible dancer.', None),
+    'thepackage': ('The Package', 8, 5, None, 'A mysterious package arrives for Jerry. Elaine is curious about what the doctors are writing in her records. George tries to hit on the cute girl at the "One Hour Photo" place.', None),
+    'thefatigues': ('The Fatigues', 8, 6, None, "Jerry's new girlfriend's mentor is dating Bania; Kramer volunteers to host a Jewish singles mixer; George tries to study up on risk management; Elaine promotes a man she is afraid to fire.", None),
+    'thechecks': ('The Checks', 8, 7, None, "Jerry gets hundreds of royalty checks, worth 12 cents each, for appearing on a Japanese TV program and gets writer's cramp. George and Jerry pitch their pilot to Japanese TV executives.", None),
+    'thechickenroaster': ('The Chicken Roaster', 8, 8, None, "Kenny Rogers' Roasters sets up shop across the street from Jerry and Kramer's apartments. Unfortunately, their unusually large chicken sign causes problems for everybody. Kramer and Jerry wind up switching apartments — and personalities — because of it.", None),
+    'theabstinence': ('The Abstinence', 8, 9, None, 'Abstinence has surprising effects on George and Elaine as Jerry prepares for career day at his old school and Kramer transforms his apartment into a smoking lounge.', None),
+    'theandreadoria': ('The Andrea Doria', 8, 10, None, 'A survivor of a shipwreck beats George out of an apartment, so George decides to tell the landlords the tragedies of his life in hopes of getting it back based on pity.', None),
+    'thelittlejerry': ('The Little Jerry', 8, 11, None, 'Jerry bounces a check. Kramer buys a live chicken. George dates a female convict. Elaine dates a man who shaves his head.', None),
+    'themoney': ('The Money', 8, 12, None, "Jerry's parents believe he is financially unstable; Kramer has trouble sleeping with his girlfriend; Elaine enjoys her position as President of the J. Peterman catalog; George hopes to get his parents' money when they die.", None),
+    'thecomeback': ('The Comeback', 8, 13, None, 'George tries to come up with a good comeback after someone insults him. Elaine falls in love with a mysterious employee at the video store. Kramer wants to die a certain way. Jerry takes advice from a tennis player who stinks.', None),
+    'thevanburenboys': ('The Van Buren Boys', 8, 14, None, 'Kramer gets mixed up with a gang when he is mugged by them and mistakenly shows their secret sign.', None),
+    'thesusie': ('The Susie', 8, 15, None, "Kramer sets his watch an hour ahead. George tries to avoid a breakup with his girlfriend. A colleague keeps calling Elaine, Susie. Jerry gambles on a basketball game, but the bookie can't pay him.", None),
+    'thepothole': ('The Pothole', 8, 16, None, "Jerry accidentally knocks his girlfriend's toothbrush in the toilet. George drops his keys in a pothole that is paved over. A restaurant refuses to deliver food to Elaine's address. Kramer adopts a highway.", None),
+    'theenglishpatient': ('The English Patient', 8, 17, None, 'Elaine is dragged to see the movie The English Patient (1996) on multiple occasions, even though she absolutely hates the film.', None),
+    'thenap': ('The Nap', 8, 18, None, "George takes a nap under his desk. Kramer swims in the East River. Jerry has some maintenance done on his kitchen. Elaine's new boyfriend buys her a new mattress.", None),
+    'theyadayada': ('The Yada Yada', 8, 19, None, 'George\'s new girlfriend keeps including "Yada Yada" in her stories. Jerry is offended by Tim Whatley\'s Jewish jokes. Elaine tries to help her friends adopt a baby. Kramer and Mickey fight over two women.', None),
+    'themillennium': ('The Millennium', 8, 20, None, 'Kramer and Newman pre-pre-plan competing millennium parties; George schemes to get fired from the Yankees; Elaine protests bad service.', None),
+    'themuffintops': ('The Muffin Tops', 8, 21, None, 'Elaine tells her former boss Mr. Lippman about an idea to sell only the tops of muffins. Lippman does and Elaine is shocked to see the store, until he gives her a cut of the profits and she tells him how to improve the business.', None),
+    'thesummerofgeorge': ('The Summer of George', 8, 22, None, 'Unemployed again, George decides to have a "memorable" summer. Jerry\'s new girlfriend has another dude. Kramer wins a Tony Award. A new woman at work is hostile towards Elaine.', None),
+    'thebuttershave': ('The Butter Shave', 9, 1, None, 'Kramer discovers the amazing yet unknown uses of butter, but accidentally fries himself after using it as sunscreen.', None),
+    'thevoice': ('The Voice', 9, 2, None, "George's colleagues try to force him to leave, Jerry makes fun of his girlfriend's navel, Kramer hires an intern, and Elaine reunites with David Puddy — or does she?", None),
+    'theserenitynow': ('The Serenity Now', 9, 3, None, 'Jerry opens up his feelings. Elaine is getting hit on by the Jews. Kramer gets a screen door. George helps his father sell computers.', None),
+    'theblood': ('The Blood', 9, 4, None, "Jerry's parents hire their friend Izzy Mandelbaum to become Jerry's personal trainer while George decides to associate food and television with his love life.", None),
+    'thejunkmail': ('The Junk Mail', 9, 5, None, "Kramer is annoyed with the catalogs he keeps getting in the mail. Elaine falls in love with a guy because of his smile. George's parents are avoiding him. Jerry can't find it in his heart to reject a gift from an old school friend.", None),
+    'themervgriffinshow': ('The Merv Griffin Show', 9, 6, None, 'George runs over a flock of pigeons. Jerry\'s girlfriend has a vintage toy collection she won\'t let him touch. A new co-worker is freaking Elaine out. Kramer rebuilds the set of "The Merv Griffin Show" in his apartment.', None),
+    'theslicer': ('The Slicer', 9, 7, None, "Elaine borrows Kramer's meat slicer to feed her neighbor's cat while George tries to hide his not-so-great past from his new boss.", None),
+    'thebetrayal': ('The Betrayal', 9, 8, None, 'Elaine and the gang head to India to attend a wedding; Jerry betrays George by having sex with his prospective girlfriend; Kramer grapples with a malignant wish.', None),
+    'theapology': ('The Apology', 9, 9, None, "George is angered when an old acquaintance withholds a 12-Step-mandated apology; Jerry's girlfriend is too comfortable with her nudity; Elaine works with a germaphobe.", None),
+    'thestrike': ('The Strike', 9, 10, None, 'Jerry goes out with a woman who is beautiful one day and ugly the next. Kramer goes back to work at H&H Bagels. George makes up a charity. Elaine gives a fake number to a man.', None),
+    'thedealership': ('The Dealership', 9, 11, None, "Jerry looks to buy a new car from Elaine's boyfriend. George tries to find a snack. Kramer test drives a car.", None),
+    'thereversepeephole': ('The Reverse Peephole', 9, 12, None, "Elaine is embarrassed by Puddy's fur coat. Kramer tries to keep Newman from getting evicted. George carries everything in his wallet. Jerry is through with wallets.", None),
+    'thecartoon': ('The Cartoon', 9, 13, None, "Sally Weaver makes fun of Jerry. George's new girlfriend looks just like Jerry. Kramer takes a vow of silence. Elaine gets a job drawing cartoons for the New Yorker.", None),
+    'thestrongbox': ('The Strongbox', 9, 14, None, "George's new girlfriend refuses to break up with him. Jerry doesn't help out a neighbor. Elaine's new boyfriend is poor. Kramer tries to find a good place to hide his key for his strongbox.", None),
+    'thewizard': ('The Wizard', 9, 15, None, "Jerry goes down to Florida for his father's birthday. George tries to avoid Susan's parents. Elaine can't figure out her new boyfriend's nationality. Kramer decides to retire.", None),
+    'theburning': ('The Burning', 9, 16, None, "Elaine finds out that Puddy is religious. Kramer pretends to have gonorrhea. Jerry's new girlfriend has a tractor story to tell him. George wants everyone at work to like him.", None),
+    'thebookstore': ('The Bookstore', 9, 17, None, "George is forced to buy a book he took with him into the bathroom. Jerry finds out that his Uncle Leo is a shoplifter. Elaine doesn't want to be known as the office skank. Kramer and Newman start a Hong Kong rickshaw business.", None),
+    'thefrogger': ('The Frogger', 9, 18, None, "George is obsessed with preserving his Frogger high score for posterity; Jerry stays one step ahead of a serial killer; Elaine eats Peterman's expensive cake.", None),
+    'themaid': ('The Maid', 9, 19, None, 'Jerry gets into romance with his maid; George struggles to get the nickname "T-Bone" around the office; Elaine searches for a new telephone number.', None),
+    'thepuertoricanday': ('The Puerto Rican Day', 9, 20, None, 'Jerry, George, Kramer and Elaine get stuck in standstill traffic due to the massive Puerto Rican Day Parade.', None),
+    'theclipshow': ('The Clip Show', 9, 21, 22, 'Just as the four are about to go to the movies, Jerry looks back on the past nine years with the audience.', None),
+    'thefinale': ('The Finale', 9, 23, 24, "After George and Jerry land a production deal with NBC, the four head out for Paris on NBC's private plane and are waylaid in a small Massachusetts town.", None),
+}
+SEINFELD_ALIASES = {'goodnewsbadnews': 'theseinfeldchronicles', 'thehighlightsofahundred': 'thehighlightsof100', 'thechronicle': 'theclipshow'}   # IMDb names -> Wikipedia key
+
+SEALAB = {  # Sealab 2021: Wikipedia titles, S/E and plots (trivia dropped, long ones condensed, Dec 2026); name-matched
+ (1, 1): ("Radio Free Sealab", "Murphy starts a pirate radio station, which attracts the attention of the FCC."),
+ (1, 2): ("I, Robot", "While the station is in danger from a hull breach, the crew ponders what life would be like if they put their brains inside robot bodies."),
+ (1, 3): ("Happycake", "Murphy complains about his stolen Happy Cake oven, while Sparks shows off his mountain fortress."),
+ (1, 4): ("Chickmate", "Debbie's \"biological clock\" goes off, and she tries to find a crew member who would make a good father for her as-yet-unconceived baby."),
+ (1, 5): ("Predator", "A pseudo-invisible monster, reminiscent of the one from the movie Predator, goes on a killing spree in Sealab."),
+ (1, 6): ("Lost in Time", "While receiving unlicensed cable feeds for Captain Murphy, Quinn and Stormy are caught in a 15-minute time warp as Sealab continually blows up."),
+ (1, 7): ("Little Orphan Angry", "An \"orphan\" comes aboard Sealab, courtesy of the Final Request Foundation, with sinister plans in mind."),
+ (1, 8): ("Waking Quinn", "Electrically shocked in the station's tank room, Quinn drifts in and out of consciousness, dreaming a series of bizarre stories."),
+ (1, 9): ("All That Jazz", "Murphy gets trapped by a jazz-themed soda machine, while the rest of the crew goes out on tour with MC Chris."),
+ (1, 10): ("Murphy Murph and the Feng Shui Bunch", "Murphy is sold on redecorating the station according to feng shui rules, but Quinn distrusts the guy doing the selling. A showdown between the decorator and Marco reveals it all takes place in a video game played by Master Shake and Meatwad."),
+ (1, 11): ("In the Closet", "Due to a faulty door, the Sealab crew gets locked in a tool closet. A few black eyes result as they try to get out, but then they discover that a pack of unfed killer dogs are running around Sealab."),
+ (1, 12): ("Stimutacs", "Sparks starts pushing a new, \"mostly kelp\" energy pill that proves to be highly addictive."),
+ (1, 13): ("Swimming in Oblivion", "Behind the scenes at the chaotic \"set\" of Sealab 2021, where the voice actors use their own names rather than their characters'."),
+ (2, 1): ("Der Dieb", "A series of unexplained thefts leads Murphy to declare \"Martian law.\" In the ensuing madness, everyone ends up blaming Quinn for the thefts."),
+ (2, 2): ("The Policy", "After running up thousands of dollars in credit card debt, Murphy can't find a way to pay it off until Sparks takes out life insurance policies on the crew and sends them on a fatal fool's errand."),
+ (2, 3): ("Hail, Squishface", "A mysterious visitor brings an irresistibly cute Gloop onto the station, which Murphy names Squishface. There are two problems: Gloops stink, and they multiply so fast that Sealab is soon overrun with them."),
+ (2, 4): ("Bizarro", "The crew are held hostage by Bizarro versions of themselves."),
+ (2, 5): ("Legend of Baggy Pants", "After trying to start a game of golf next to the reactor core, turning Hesh into Monster Hesh in the process, Murphy goes looking for the pro shop and gets thoroughly lost."),
+ (2, 6): ("Tinfins", "The crew of Sealab, along with a vapid gossip-show host, a bear in lederhosen and guest stars Kid 'n Play, star in a sneak-preview special for the movie Tinfins, complete with plenty of ads for Grizzlebee's."),
+ (2, 7): ("7211", "A nuclear submarine crashes outside the station, and the crew must work quickly to stop an environmental disaster. The show's only \"serious\" episode, redubbed from an original Sealab 2020 episode."),
+ (2, 8): ("Feast of Alvis", "Captain Murphy's attempts at a happy Alvistide go awry thanks to non-Alvian crew members, an uncooperative electrician, and Alvis himself \"crapping the buffet.\""),
+ (2, 9): ("Brainswitch", "An accident leaves Quinn comatose and Stormy allegedly smarter. It's possible they have really switched brains."),
+ (2, 10): ("Vacation", "When Dr. Quinn forcibly takes a well-deserved vacation inside Sealab's walls, the crew tries to find out what he's doing, setting off chain reactions of misunderstood dialogue."),
+ (2, 11): ("Fusebox", "The electricity is out in Sealab, and the crew tries to turn the power back on, while the camera stays outside the station for eight minutes."),
+ (2, 12): ("Article 4", "A loophole in the Sealab charter turns everyone into captains, except Quinn, who is too proud to exploit it, and Stormy, who is too stupid. Captain Murphy, meanwhile, appears to have disappeared."),
+ (2, 13): ("Return to Oblivion", "A network executive audits the set of the hard-hitting action drama Sealab 2021, with hopes of somehow salvaging the dwindling series."),
+ (3, 1): ("Splitsville", "Debbie and Quinn break up, while Dr. Virjay gets his old rock band back together."),
+ (3, 2): ("Tourist Season", "Captain Murphy opens Sealab to tourists, eventually prompting Dr. Virjay to renounce his religion and begin eating beef."),
+ (3, 3): ("Red Dawn", "Kommissar Murphy brings Marxist-Leninist ideals to Sealab."),
+ (3, 4): ("Meet Beck Bristow", "Hollywood actor Beck Bristow comes to Sealab to study for a television role."),
+ (3, 5): ("I, Robot, Really", "After an incident with Chubby Carol, Quinn is blackmailed into giving each crew member a robot body, but it's unknown what will become of their old bodies."),
+ (3, 6): ("Frozen Dinner", "The crew attempts a daring rescue mission to Ice Station Zebra, where one inhabitant has turned to cannibalism, but the rescue fails because Debbie packed a dress instead of wetsuits."),
+ (3, 7): ("Tornado Shanks", "As Captain Murphy leaves for the Great Spice Wars, a new captain, Tornado Shanks, is given the helm."),
+ (3, 8): ("ASHDTV", "A delivery mishap and some dishonesty from Sparks land Sealab a brand-new Asteroid Smasher/high-definition television, which was supposed to go to Spacelab to destroy an asteroid hurtling toward Earth."),
+ (3, 9): ("Chalkboard Jungle", "Dr. Quinn teaches Debbie Love's class of fourth-graders while dealing with Tornado Shanks' warped and unscientific view of education."),
+ (3, 10): ("Dearly Beloved Seed", "The last of Captain Shanks' brothers, all named for mythical Greek heroes, dies of a heart attack on the toilet, while Hesh and Debbie Dupree get married."),
+ (3, 11): ("Craptastic Voyage", "Quinn, White Debbie and Stormy venture deep inside Tornado Shanks to destroy a malignant tumor in his head."),
+ (3, 12): ("Let 'Em Eat Corn", "Tornado Shanks declares Sealab a sovereign nation to make it his own tax haven, and secession fever sweeps the crew. Soon every new nation is armed with missiles bought from two British businessmen."),
+ (3, 13): ("Neptunati", "Stormy's meddlesome curiosity uncovers Shanks' membership in a world-controlling society, and endangers a large container of pus."),
+ (4, 1): ("Isla De Chupacabra", "A team-building exercise goes horribly wrong when the crew are attacked by chupacabras on Happy Funtime Island."),
+ (4, 2): ("Joy of Grief", "After the death of Marco, a grief counselor tries to help the Sealab crew through a hard time."),
+ (4, 3): ("Green Fever", "Zombies ravage Sealab as Debbie plans her (fifth) 30th birthday party."),
+ (4, 4): ("Sharko's Machine", "Marco's illegitimate son applies for a job on Sealab and must pass the civil service exam with help from Debbie and Quinn."),
+ (4, 5): ("Return of Marco", "Marco, who died three episodes ago, has somehow reappeared. Later, Marco and Debbie sing \"Waters of March\" in Portuguese."),
+ (4, 6): ("Casinko", "Sealab is in danger of crashing into an ancient burial ground, and a man named John Bear promises to save it, by dance, in exchange for a casino in Sealab's mess hall."),
+ (4, 7): ("Butchslap", "Marco's secret past from 50 years ago threatens the lives of the Sealab crew."),
+ (4, 8): ("Monkey Banana Raffle", "An eccentric trillionaire buys Sealab."),
+ (4, 9): ("Shrabster", "Told in reverse order, Pulp Fiction-style: Quinn engineers a shrimp-crab-lobster hybrid to end world hunger, Sparks sells the rights to Grizzlebee's, and Captain Shanks runs off with the queen shrabster."),
+ (4, 10): ("Cavemen", "Quinn and Stormy are stuck in a cave with only 10 minutes of oxygen while Sealab burns, rehashing their lives before ascending to heaven together."),
+ (4, 11): ("Moby Sick", "Quinn faces a moral dilemma when Abelard, a whale dying of \"whale cancer,\" begs to be euthanized, while environmentalists insist on saving him and Dolphin Boy vows to kill him."),
+ (4, 12): ("No Waterworld", "All the water around Sealab mysteriously disappears after an alien landing. Debbie conducts her own investigation, while Sparks sells off all the oxygen tanks."),
+ (4, 13): ("Legacy of Laughter", "The series finale, staged as an interview and Q&A session with the audience to promote Tinfins 2, with a greatest-hits tribute to the late Harry Goz as Captain Murphy."),
+}
+
+SEALAB_BY_NAME = {re.sub(r"[^a-z0-9]", "", v[0].lower()): k for k, v in SEALAB.items()}
+
+def _name_table_key(table, aliases, name):
+    """Key into a name-keyed episode table: exact (letters/digits only, "&" = "and"), alias, then
+    close match (0.88). Returns (key, part) where part is 1/2 when the feed names one half of a
+    two-part episode ("The Trip (1)", "The Boyfriend: Part 2")."""
+    n = re.sub(r"[^a-z0-9]", "", (name or "").lower().replace("&", "and").replace("\u00e9", "e"))
+    part = None
+    m = re.match(r"^(.*?)(?:part|pt)?([12])$", n)
+    for cand, pt in ((n, None), ((m.group(1), int(m.group(2))) if m else (None, None))):
+        if cand:
+            cand = aliases.get(cand, cand)
+            if cand in table:
+                return cand, pt
+    hit = difflib.get_close_matches(aliases.get(n, n), list(table), n=1, cutoff=0.88)
+    return (hit[0], None) if hit else (None, None)
+
 # KaBlam!: IMDb episode summaries (as on Snick), matched on the feed's episode name; feed S/E (TMDB order) kept.
 # Segment lists use the house " / " format. Key = episode name lowercased, letters and digits only.
 KABLAM = {
@@ -2117,6 +2372,10 @@ AMANDA_SHOW = {  # The Amanda Show: TMDB fan text overhauled into short descript
 
 # Whole-description replacements for one episode: (final title, sub-title) -> text
 EEL_DESC_OVERRIDE = {
+    ("This Is America, Charlie Brown", "The Building of the Transcontinental Railroad"): (   # fan text, condensed
+        "Charlie Brown reads his class a report on the building of the Transcontinental Railroad, as the Central "
+        "Pacific and Union Pacific race to lay track across the country. Snoopy's brother Spike finds work in a "
+        "railroad town, and Snoopy drives in the last spike."),
     ("Dr. Katz, Professional Therapist", "Paranoia"): (                   # TMDB text cut off at 1,000 chars
         "Ben wakes Katz in the middle of the night, claiming to hear a noise, and they both think they're being "
         "burglarized. No one gets in, but Katz and Ben overreact, getting new locks and bars on the windows. "
@@ -4613,6 +4872,19 @@ def build_eel(tv, root, cache):
             if title == "Tenchi Universe" and ep and 1 <= ep <= len(TENCHI_UNIVERSE):
                 _arc, season, ep, sub, _syn = TENCHI_UNIVERSE[ep - 1]
                 title, ep_end, pinned = f"Tenchi Universe - {_arc}", None, True
+            elif title == "Seinfeld" and sub and _name_table_key(SEINFELD, SEINFELD_ALIASES, sub)[0]:
+                _k, _pt = _name_table_key(SEINFELD, SEINFELD_ALIASES, sub)
+                sub, season, ep, ep_end, _syn, _parts = SEINFELD[_k]
+                if _pt and ep_end:                                          # one half of an hour-long episode
+                    sub, ep, ep_end = f"{sub}: Part {_pt}", ep + _pt - 1, None
+                    _syn = _parts[_pt - 1] if _parts else _syn
+                pinned = True
+            elif title == "Sealab 2021" and ((sub and _name_table_key(SEALAB_BY_NAME, {}, sub)[0])
+                                             or (not sub and season and ep and (season, ep) in SEALAB)):
+                _se = SEALAB_BY_NAME[_name_table_key(SEALAB_BY_NAME, {}, sub)[0]] if sub else (season, ep)
+                season, ep = _se
+                sub, _syn = SEALAB[_se]
+                ep_end, pinned = None, True
             elif title == "KaBlam!" and (
                     (sub and KABLAM_ALIASES.get(re.sub(r"[^a-z0-9]", "", sub.lower()), re.sub(r"[^a-z0-9]", "", sub.lower())) in KABLAM)
                     or (season, ep) in KABLAM_UNTITLED and (not sub or sub.lower() == "untitled")):
