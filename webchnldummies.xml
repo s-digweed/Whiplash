@@ -56,6 +56,10 @@
     <display-name>DIJIT</display-name>
     <icon src="https://i.imgur.com/7h0QRo9.png" />
   </channel>
+  <channel id="DIJI2">
+    <display-name>DIJI2</display-name>
+    <icon src="https://i.imgur.com/GgMfPl5.png" />
+  </channel>
   <channel id="Dotwave">
     <display-name>Dotwave</display-name>
     <icon src="https://i.imgur.com/GpmmAxf.png" />
@@ -155,6 +159,10 @@
   <channel id="EnerGeekFan">
     <display-name>EnerGeek Fan</display-name>
     <icon src="https://i.imgur.com/spdqBo8.png" />
+  </channel>
+  <channel id="TertiaryHolidays">
+    <display-name>Tertiary Holidays</display-name>
+    <icon src="https://i.imgur.com/91C9iez.png" />
   </channel>
   <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="SEP.Webchnl">
     <title lang="en">##### WEBCHNL #####</title>
@@ -1250,6 +1258,66 @@
   <programme start="20270106120000 +0000" stop="20270107000000 +0000" channel="DIJIT">
     <title lang="en">DIJIT / Joy.Rebel</title>
     <desc lang="en">Accept no imitation.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261225000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261227000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261228000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261229000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261230000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261230000000 +0000" stop="20261231000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20261231000000 +0000" stop="20270101000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270102000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270103000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270104000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270105000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20270105000000 +0000" stop="20270106000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
+  </programme>
+  <programme start="20270106000000 +0000" stop="20270107000000 +0000" channel="DIJI2">
+    <title lang="en">DIJI2</title>
+    <desc lang="en">Watch it.</desc>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223120000 +0000" channel="Dotwave">
     <title lang="en">Dotwave</title>
@@ -4430,5 +4498,125 @@ Surfing through the Obscure.</desc>
   <programme start="20270106120000 +0000" stop="20270107000000 +0000" channel="EnerGeekFan">
     <title lang="en">EnerGeek Fan</title>
     <desc lang="en">Este canal, parte de la familia EnerGeek, ofrece una programación diversa las 24 horas del día. Desde emocionantes caricaturas hasta cautivadoras series de animación japonesa, pasando por vibrantes series live-action y divertidas sitcoms, es el destino perfecto para todos los amantes del entretenimiento.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261224000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261225000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261226000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261227000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261228000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261229000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261230000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261230000000 +0000" stop="20261230120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261231000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261231000000 +0000" stop="20261231120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20261231120000 +0000" stop="20270101000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270102000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270103000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270104000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270104120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270104120000 +0000" stop="20270105000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270105000000 +0000" stop="20270105120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270105120000 +0000" stop="20270106000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270106000000 +0000" stop="20270106120000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
+  </programme>
+  <programme start="20270106120000 +0000" stop="20270107000000 +0000" channel="TertiaryHolidays">
+    <title lang="en">Tertiary Holidays</title>
+    <desc lang="en">Celebrate the holidays with Tertiary!</desc>
   </programme>
 </tv>
