@@ -326,6 +326,8 @@ FIXED_DESC = {
     "Late Night Mix":     _LATE_NIGHT_MIX_DESC,
     "Evening Mix":        _FIZZ_MIX_DESC,
     "Fizz Before Midnight": _FIZZ_BEFORE_MIDNIGHT_DESC,
+    "JNIME Movie Night": "Anime films after dark, picked fresh each weekend.",          # JNIME Sat-Sun 10 PM-2 AM ET
+    "JNIME is offline": "it feels right at home.",                                       # JNIME 5-6 AM ET (channel tagline)
     "The Sunday Roulette": ("No schedule, just shuffles.\n\nGolden-age favorites and dusty curiosities, the "
         "beloved and the barely remembered, spliced into one long goodnight.\n\nMonday's lurking."),   # feed: "Sunday Night Shuffle" (Dec 25 2026)
     "Christmas Toon Tree": ("Santa's sleigh is loaded with vintage holiday classics — talking toys, frosty snowmen "
@@ -5524,6 +5526,49 @@ RB_NAME       = "RetroBlast"
 RB_LOGO       = "https://i.imgur.com/m9GHMe9.png"
 RB_SCHED_FILE = "retroblast_schedule.json"
 RB_DAYS       = 30                      # rolling window (Fall weekly grid, US Eastern)
+
+# JNIME (webch.nl 24/7 anime channel): weekly grid from the channel's Discord image (Dec 2026, US Eastern)
+JNIME_OUTPUT     = "JNIME.xml"
+JNIME_ID         = "JNIME"
+JNIME_NAME       = "JNIME"
+JNIME_LOGO       = "https://i.imgur.com/kVC9ASD.png"
+JNIME_SCHED_FILE = "jnime_schedule.json"
+JNIME_DAYS       = 90                      # rolling window (perpetual weekly loop)
+# Display title -> (search name, first-air year) so the lookup lands on the right show
+# (anime, not the live-action version or a namesake). The year is tried first, then dropped.
+JNIME_LOOKUP = {
+    "Non Non Biyori": ("Non Non Biyori", 2013), "Poyopoyo Kansatsu Nikki": ("Poyopoyo Kansatsu Nikki", 2012),
+    "Chiikawa": ("Chiikawa", 2022), "Ruri Rocks": ("Ruri Rocks", 2025),
+    "Little Witch Academia": ("Little Witch Academia", 2017), "Minami-ke": ("Minami-ke", 2007),
+    "Otaku Elf": ("Otaku Elf", 2023), "Barakamon": ("Barakamon", 2014), "Servant × Service": ("Servant x Service", 2013),
+    "Horimiya": ("Horimiya", 2021), "Teasing Master Takagi-san": ("Teasing Master Takagi-san", 2018),
+    "Adventure Time: Fionna and Cake": ("Adventure Time: Fionna and Cake", 2023),
+    "Your Friendly Neighborhood Spider-Man": ("Your Friendly Neighborhood Spider-Man", 2025),
+    "Teen Titans": ("Teen Titans", 2003), "Don't Hug Me I'm Scared": ("Don't Hug Me I'm Scared", 2022),
+    "Courage the Cowardly Dog": ("Courage the Cowardly Dog", 1999), "Smiling Friends": ("Smiling Friends", 2020),
+    "Daria": ("Daria", 1997), "Clone High (2002)": ("Clone High", 2002), "The Eric Andre Show": ("The Eric Andre Show", 2012),
+    "Invincible": ("Invincible", 2021), "Arcane": ("Arcane", 2021), "Toradora!": ("Toradora!", 2008),
+    "Working!!": ("Working!!", 2010), "Tamako Market": ("Tamako Market", 2013), "Place to Place": ("Acchi Kocchi", 2012),
+    "Komi Can't Communicate": ("Komi Can't Communicate", 2021), "Sakura Quest": ("Sakura Quest", 2017),
+    "Spy x Family": ("Spy x Family", 2022), "The Devil Is a Part-Timer!": ("The Devil Is a Part-Timer!", 2013),
+    "Himouto! Umaru-chan": ("Himouto! Umaru-chan", 2015), "Asobi Asobase": ("Asobi Asobase", 2018),
+    "Pop Team Epic": ("Pop Team Epic", 2018), "Hare+Guu": ("Hare+Guu", 2001), "Ninja Nonsense": ("Ninja Nonsense", 2004),
+    "Your Lie in April": ("Your Lie in April", 2014), "ERASED": ("ERASED", 2016), "Naruto Shippuden": ("Naruto Shippuden", 2007),
+    "My Hero Academia": ("My Hero Academia", 2016), "Fire Force": ("Fire Force", 2019),
+    "Fullmetal Alchemist (2003)": ("Fullmetal Alchemist", 2003), "The Summer Hikaru Died": ("The Summer Hikaru Died", 2025),
+    "Paranoia Agent": ("Paranoia Agent", 2004), "Wonder Egg Priority": ("Wonder Egg Priority", 2021),
+    "Sonny Boy": ("Sonny Boy", 2021), "Serial Experiments Lain": ("Serial Experiments Lain", 1998),
+    "Cyberpunk: Edgerunners": ("Cyberpunk: Edgerunners", 2022), "Haibane Renmei": ("Haibane Renmei", 2002),
+    "Land of the Lustrous": ("Land of the Lustrous", 2017), "The Lost Village": ("The Lost Village", 2016),
+    "ID: INVADED": ("ID: INVADED", 2020), "Terror in Resonance": ("Terror in Resonance", 2014),
+    "Higurashi: When They Cry - GOU": ("Higurashi When They Cry GOU", 2020), "Tokyo Ghoul": ("Tokyo Ghoul", 2014),
+    "Inuyashiki": ("Inuyashiki", 2017), "Mieruko-chan": ("Mieruko-chan", 2021), "Dark Gathering": ("Dark Gathering", 2023),
+    "Pluto": ("Pluto", 2023), "Shiki": ("Shiki", 2010), "Another": ("Another", 2012),
+}
+JNIME_TVMAZE_Q = {"ID: INVADED": "ID:INVADED"}       # TVmaze's own spelling, where it differs
+JNIME_WESTERN = {"Adventure Time: Fionna and Cake", "Your Friendly Neighborhood Spider-Man", "Teen Titans",
+                 "Don't Hug Me I'm Scared", "Courage the Cowardly Dog", "Smiling Friends", "Daria",
+                 "Clone High (2002)", "The Eric Andre Show", "Invincible", "Arcane"}   # the LIMES block
 # One-off airings on specific (Eastern) dates, laid over the weekly grid. Rows are
 # [start_min, stop_min, title, desc, sub-title(optional)]; any grid show they overlap
 # is trimmed or dropped. Times are minutes from local midnight of that date.
@@ -6120,6 +6165,46 @@ def _overlay(rows, specials):
             out.append([a, b] + list(r[2:]))
     return sorted(out + [list(s) for s in specials], key=lambda r: r[0])
 
+def _jnime_overview(title, cache):
+    """JNIME show-level synopsis: TMDB (year first, then without; anime prefers an Animation
+    result so a live-action version or namesake can't win) -> OMDb (IMDb) -> TVmaze -> TVDB."""
+    if title in FIXED_DESC:
+        return FIXED_DESC[title]
+    key = "jnime|" + title
+    if cache["show_syn"].get(key) and not _looks_foreign(cache["show_syn"][key]):
+        return cache["show_syn"][key]
+    query, year = JNIME_LOOKUP.get(title, (re.sub(r"\s*\((19|20)\d\d\)\s*", " ", title).strip(), None))
+    anime = title not in JNIME_WESTERN
+    ov = ""
+    if TMDB_KEY:
+        for yr in ([year, None] if year else [None]):
+            params = {"query": query}
+            if yr: params["first_air_date_year"] = yr
+            res = [r for r in ((_tmdb_get("/search/tv", **params) or {}).get("results") or [])[:5]
+                   if r.get("overview") and not _looks_foreign(r["overview"])]
+            if anime:
+                res = [r for r in res if 16 in (r.get("genre_ids") or [])] or res
+            if res:
+                ov = res[0]["overview"].strip(); break
+    if not ov and OMDB_KEY:
+        ov = _omdb_plot(f"{query} ({year})" if year else query, cache, "series") or ""
+    if not ov and ENABLE_TVMAZE:                 # same rule: the year's show, and the animated one for anime
+        hits = [h.get("show") or {} for h in (_tvmaze_get("/search/shows", q=JNIME_TVMAZE_Q.get(title, query)) or [])
+                if isinstance(h, dict)][:5]
+        hits = [h for h in hits if h.get("summary")]
+        if year:
+            hits = [h for h in hits if (h.get("premiered") or "")[:4] == str(year)] or hits
+        if anime:
+            hits = [h for h in hits if h.get("type") == "Animation"] or []
+        if hits:
+            ov = _TAGS.sub("", hits[0]["summary"]).strip()
+    if not ov and ENABLE_TVDB:
+        tid = _resolve_tvdb_id(query, cache)
+        if tid:
+            ov = ((_tvdb_get(f"/series/{tid}") or {}).get("overview") or "").strip()
+    cache["show_syn"][key] = ov
+    return ov
+
 def build_weekly(ch_id, name, logo, sched, cache, end, start=None, tz=_central_to_utc, specials=None):
     """Expand a source-local weekly grid forward over [start, end), convert to
     UTC via tz() (DST-aware), attach show-level synopses.
@@ -6147,6 +6232,8 @@ def build_weekly(ch_id, name, logo, sched, cache, end, start=None, tz=_central_t
                 # one-off films on CCN/RetroBlast: prefer the IMDb plot when OMDb has it
                 if ch_id in OMDB_CHANNELS and re.search(r"\((19|20)\d\d\)$", title) and not subt:
                     desc = _omdb_plot(title, cache, "movie") or inline
+            elif ch_id == JNIME_ID:
+                desc = _jnime_overview(title, cache)
             else:
                 desc = _show_overview(title, cache, prefer_omdb=ch_id in OMDB_CHANNELS)
             p = ET.SubElement(tv, "programme", {
@@ -6871,6 +6958,7 @@ def main():
     nick_s, nick_e = _rolling(NICK_DAYS)
     tsd_s, tsd_e   = _rolling(TSD_DAYS)
     rb_s, rb_e     = _rolling(RB_DAYS, "America/New_York")
+    jn_s, jn_e     = _rolling(JNIME_DAYS, "America/New_York")
     # CCN: prefer the live site lineup; keep ccn_schedule.json in step as the fallback
     ccn_live = fetch_ccn_live()
     if ccn_live:
@@ -6892,7 +6980,8 @@ def main():
         (CCN_OUTPUT,  CCN_ID,  CCN_NAME,  CCN_LOGO,  CCN_SCHED_FILE,  ccn_e,  ccn_s,  _central_to_utc),
         (NICK_OUTPUT, NICK_ID, NICK_NAME, NICK_LOGO, NICK_SCHED_FILE, nick_e, nick_s, _central_to_utc),
         (TSD_OUTPUT,  TSD_ID,  TSD_NAME,  TSD_LOGO,  TSD_SCHED_FILE,  tsd_e,  tsd_s,  _central_to_utc),
-        (RB_OUTPUT,   RB_ID,   RB_NAME,   RB_LOGO,   RB_SCHED_FILE,   rb_e,   rb_s,   _eastern_to_utc)):
+        (RB_OUTPUT,   RB_ID,   RB_NAME,   RB_LOGO,   RB_SCHED_FILE,   rb_e,   rb_s,   _eastern_to_utc),
+        (JNIME_OUTPUT, JNIME_ID, JNIME_NAME, JNIME_LOGO, JNIME_SCHED_FILE, jn_e, jn_s, _eastern_to_utc)):
         sched = load_weekly_schedule(sfile)
         if not sched:
             continue
