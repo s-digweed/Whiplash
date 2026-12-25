@@ -4750,7 +4750,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261231202718 +0100" stop="20261231203110 +0100" channel="whiplashzenith">
+  <programme start="20261231202718 +0100" stop="20261231203001 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">1 clip</sub-title>
     <desc lang="fr">Tracklist : Raimu - Fluid Mind.</desc>
@@ -4759,71 +4759,33 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/488a6654-8540-4bff-96a5-570c711749d6" />
   </programme>
-  <programme start="20261231203110 +0100" stop="20261231213110 +0100" channel="whiplashzenith">
-    <title lang="fr">La Radio Libre zén!th</title>
+  <programme start="20261231203001 +0100" stop="20261231230717 +0100" channel="whiplashzenith">
+    <title lang="fr">zén!th Rétro 2026</title>
+    <category lang="fr">Émission spéciale</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/dc1e4244-7b19-4114-9ed4-8bfb81124beb" />
+    <new />
+  </programme>
+  <programme start="20261231230717 +0100" stop="20261231235743 +0100" channel="whiplashzenith">
+    <title lang="fr">Merci à tous !</title>
+    <sub-title lang="fr">21/12/2026 - Merci à tous ! (direct)</sub-title>
+    <desc lang="fr">Enregistrement du direct du 21/12/2026 (60 min).</desc>
     <date>2026</date>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/202ad334-763c-4200-bd5e-c745b891cc3f" />
+    <icon src="https://znth.tv/xmltv/icon/f851d7f5-13fa-42a9-afde-eda05ae00a0e" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261230065752 +0100" />
+    <previously-shown start="20261221000000 +0100" />
   </programme>
-  <programme start="20261231213110 +0100" stop="20261231222957 +0100" channel="whiplashzenith">
-    <title lang="fr">La Radio Libre zén!th</title>
-    <date>2026</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
+  <programme start="20261231235743 +0100" stop="20270101000000 +0100" channel="whiplashzenith">
+    <title lang="fr">Décompte avant minuit</title>
+    <category lang="fr">Émission spéciale</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/2084cbc5-29de-42f7-9507-eb2ac3fd21e3" />
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20261223153117 +0100" />
-  </programme>
-  <programme start="20261231222957 +0100" stop="20261231225849 +0100" channel="whiplashzenith">
-    <title lang="fr">Messes Basses avec Kenzoche</title>
-    <sub-title lang="fr">Messes Basses avec Kenzoche - S01E01 (version prototype)</sub-title>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/48fc3569-223b-474f-94a7-b2e35fe95011" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261230075753 +0100" />
-    <rating system="FR">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261231225849 +0100" stop="20261231230000 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : defacto2 - TDU-Jam - A little cracktro - ht-tduj.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/a1aebeee-ff6f-48da-b19d-ef6916557497" />
-  </programme>
-  <programme start="20261231230000 +0100" stop="20270101000000 +0100" channel="whiplashzenith">
-    <title lang="fr">Democracy Now!</title>
-    <desc lang="fr">Journalist Amy Goodman hosts this independent news program which features international journalists, grassroots leaders, independent analysts, as well as ordinary people directly affected by world events and U.S. policy.</desc>
-    <credits>
-      <actor>Amy Goodman</actor>
-      <actor>Juan Gonzalez</actor>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Documentaire</category>
-    <category lang="fr">News</category>
-    <category lang="fr">Talk</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/b6f788fe-a100-482a-8e4d-5828885bd9f0" />
-    <episode-num system="xmltv_ns">2025.351.</episode-num>
-    <episode-num system="onscreen">S2026E352</episode-num>
-    <previously-shown start="20261230230000 +0100" />
-    <star-rating system="Jellyfin">
-      <value>6.9/10</value>
-    </star-rating>
+    <icon src="https://znth.tv/xmltv/frame/6718f8e8-51e6-44cf-8f01-7635c06b0163" />
+    <new />
   </programme>
   <programme start="20270101000000 +0100" stop="20270101001643 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
