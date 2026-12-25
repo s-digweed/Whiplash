@@ -250,6 +250,17 @@ DESC_TYPOS = {
     "being the centre of attention": "being the center of attention",               # ditto
     "he can assistant her": "he can assist her",                                     # ditto
     ". While Randy finds it hard": ". Meanwhile, Randy finds it hard",               # ditto (fragment)
+    "the school Bastketball team": "the school basketball team",                   # Everybody Hates Chris S01 E03
+    "get him dropped.Back at home": "get him dropped. Back at home",               # ditto
+    "Peg meets and old rival": "Peg meets an old rival",                           # Married... with Children S02 E09
+    "Trouble head their way": "Trouble heads their way",                           # Married... with Children S02 E01
+    "animal guardian-a totally": "animal guardian — a totally",                    # American Dragon S02 E24
+    "hoping to transformer everyone": "hoping to transform everyone",              # Spider-Man TAS S04 E07
+    "holds it's annual": "holds its annual",                                       # Saved by the Bell S02 E08
+    "eats to much": "eats too much",                                               # Eek! The Cat "Paws"
+    "so he loans money from": "so he borrows money from",                          # Fish Hooks "Dollars and Fish"
+    "Rodney King And Reginald Deny": "Rodney King and Reginald Denny",             # In Living Color S04 E01
+    "Edward James Almos": "Edward James Olmos",                                    # ditto
 }
 
 FIXED_DESC = {
@@ -260,9 +271,7 @@ FIXED_DESC = {
         "Metallica's Shit Hits the Sheds tour at the Orange County Fair Speedway in Middletown, New York, on "
         "June 17, 1994."),                                                        # written for us (no source synopsis)
     "Ed, Edd n Eddy's Boo Haw Haw (2005)": "The Eds trick-or-treat on Halloween.",
-    "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)": ("Sick of getting lousy presents, Eddy schemes to get himself "
-        "adopted by one of the cul-de-sac kids so he can cash in on their Christmas gifts. Edd and Ed set out to "
-        "show him what Christmas is really about, while the Kanker sisters follow a mysterious star."),
+    "Ed, Edd n Eddy's Jingle Jingle Jangle (2004)": ("After discovering he's getting clothes for Christmas, Eddy tries to weasel his way into the holidays of the other children to ensure he gets good presents. Meanwhile, the Kanker sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd try to teach Eddy the true spirit of Christmas."),     # same text as RetroBlast (Dec 25 2026)
     "Minor Threat: Live at the 9:30 Club (1983)": ("Washington, D.C. hardcore pioneers Minor Threat play one of "
         "their last hometown shows, filmed at the 9:30 Club on June 23, 1983, a few months after the release of "
         "Out of Step."),
@@ -317,6 +326,8 @@ FIXED_DESC = {
     "Late Night Mix":     _LATE_NIGHT_MIX_DESC,
     "Evening Mix":        _FIZZ_MIX_DESC,
     "Fizz Before Midnight": _FIZZ_BEFORE_MIDNIGHT_DESC,
+    "The Sunday Roulette": ("No schedule, just shuffles.\n\nGolden-age favorites and dusty curiosities, the "
+        "beloved and the barely remembered, spliced into one long goodnight.\n\nMonday's lurking."),   # feed: "Sunday Night Shuffle" (Dec 25 2026)
     "Christmas Toon Tree": ("Santa's sleigh is loaded with vintage holiday classics — talking toys, frosty snowmen "
                             "and a jolly man in red.\n\nMerry everything."),           # Taqi's blurb   # Fizz's "Evening Mix", renamed Dec 2026
     "Toon Disney Shorts": _TOON_DISNEY_DESC,   # parked: old feed title for the block
@@ -833,6 +844,8 @@ def _state_split(desc):
 
 FINAL_TITLES = {   # Eel channels: show-name fixes applied on the way out (lookups keep the feed name)
     "Pee-Wee's Playhouse": "Pee-wee's Playhouse",
+    "Eerie Indiana": "Eerie, Indiana",
+    "Wayans Bros": "The Wayans Bros.",
 }
 SUB_FIXES = {      # Eel channels: episode-name fixes, (show, old) -> new; show "*" = any
     ("Fish Hooks", "Adventues in Fish-Sitting"): "Adventures in Fish-Sitting",
@@ -848,13 +861,40 @@ SUB_FIXES = {      # Eel channels: episode-name fixes, (show, old) -> new; show 
     ("Darkwing Duck", "Cleanliness is Next to Badliness"): "Cleanliness Is Next to Badliness",
     ("Goosebumps", "My Best Friend is Invisible"): "My Best Friend Is Invisible",
     ("*", "The Trap is Sprung"): "The Trap Is Sprung",
-    ("Megas XLR", "Dude, Where's My Head"): "Dude, Where's My Head?",          # Dragon Ball (1986), saga in the title varies
+    ("Megas XLR", "Dude, Where's My Head"): "Dude, Where's My Head?",
+    ("Megas XLR", "Junk In The Trunk"): "Junk in the Trunk",
+    ("The PJs", "Cruising For A Bluesing"): "Cruising for a Bluesing",
+    ("bro'Town", "Touched By A Teacher"): "Touched by a Teacher",
+    ("In Living Color", "Rodney King and Reginald Deny Speak Out"): "Rodney King and Reginald Denny Speak Out",          # Dragon Ball (1986), saga in the title varies
 }
+
+_SMALL = {"a", "an", "the", "and", "but", "or", "nor", "of", "in", "on", "at", "to", "for", "by", "vs.", "vs"}
+def _small_words(t):
+    """Title case with small words lowercase (not first/last): "Shawn Takes A New Stand" -> "Shawn Takes a New Stand"."""
+    w = t.split(" ")
+    return " ".join(x.lower() if 0 < i < len(w) - 1 and x.lower() in _SMALL else x for i, x in enumerate(w))
+
+def _lqtv_split(desc):
+    """Liquid Television: "Segments: A, B (x, y), C." -> "Segments: A / B (x, y) / C." (commas inside brackets kept)."""
+    m = re.match(r"(?s)^(\s*Segments:\s*)(.+?)\.?\s*$", desc)
+    if not m or " / " in desc:
+        return desc
+    items, cur, depth = [], "", 0
+    for ch in m.group(2):
+        depth += (ch == "(") - (ch == ")")
+        if ch == "," and depth == 0:
+            items.append(cur.strip()); cur = ""
+        else:
+            cur += ch
+    items.append(cur.strip())
+    return m.group(1) + " / ".join(x for x in items if x) + "."
 
 def _eel_names(title, sub):
     """Eel channels, final names: show-name fixes, episode-name fixes, and a story name that
     repeats in the episode name ("The Dark Phoenix: The Dark Phoenix: Part 3" -> "The Dark Phoenix: Part 3")."""
     title = FINAL_TITLES.get(title, title)
+    if sub and title == "The Wayans Bros.":                # feed wraps every episode name in brackets, Title Case
+        sub = _small_words(sub.strip().strip("()").strip())
     if sub:
         sub = SUB_FIXES.get((title, sub)) or SUB_FIXES.get(("*", sub)) or sub
         m = re.match(r"^(.+?): \1(?=:|$)", sub)
@@ -872,6 +912,7 @@ def _eel_tidy(s, desc=False):
     s = s.replace("`", "'").replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
     if desc:
         s = re.sub(r"\s*\bSource:\s*[^\n]*$", "", s).rstrip()
+        s = re.sub(r'^\s*From TV Guide:?\s*"(.+)"\s*$', r"\1", s, flags=re.S)    # The PJs: 'From TV Guide "..."' 
         s = re.sub(r";(?=[A-Za-z])", "; ", s)
         s = re.sub(r"(?<=\w) +([,.])(?=\s|$)", r"\1", s)
     return s
@@ -1025,6 +1066,8 @@ def _eel_segment_rename(title, start, channel=None):
     # Fizz's nightly classic-shorts block is titled just "Cartoons" in the feed.
     if channel == "fizz" and title == "Cartoons":
         return "Fizz Cartoons"
+    if channel == "toon-diggity" and title == "Sunday Night Shuffle":       # Dec 2026: Sun 10:10 PM-midnight ET
+        return "The Sunday Roulette"
     if channel == "toon-diggity" and title == "Christmas Cartoons":        # Dec 2026 rename (blurb in FIXED_DESC)
         return "Christmas Toon Tree"
     if channel == "fizz" and title == "Evening Mix":                # Dec 2026: Fizz-only rename (blurb in FIXED_DESC)
@@ -2372,6 +2415,13 @@ AMANDA_SHOW = {  # The Amanda Show: TMDB fan text overhauled into short descript
 
 # Whole-description replacements for one episode: (final title, sub-title) -> text
 EEL_DESC_OVERRIDE = {
+    ("This Is America, Charlie Brown", "The Wright Brothers at Kitty Hawk"): (   # TV Guide, tidied (Dec 25 2026)
+        "Charlie Brown, Linus, Peppermint Patty, Marcie and Linus' cousin Dolly witness the Wright Brothers' first "
+        "flight, while Snoopy and Woodstock demonstrate the principles of flight."),
+    ("In Living Color", "Men on Vacation"): (                              # best-of list in the house format
+        "Best-of episode. Sketches include: Amazing Grace - Rocky VI / Vera DeMilo: Veracosa, Mistress of "
+        "Destruction / Mudhead's Funeral / Men on Vacation / Homey the Clown: When Homey Met Sally."),
+    ("Ed, Edd n Eddy's Jingle Jingle Jangle (2004)", None): ("After discovering he's getting clothes for Christmas, Eddy tries to weasel his way into the holidays of the other children to ensure he gets good presents. Meanwhile, the Kanker sisters follow a light reminiscent of the Star of Bethlehem, while Ed and Edd try to teach Eddy the true spirit of Christmas."),   # same as RetroBlast
     ("This Is America, Charlie Brown", "The Building of the Transcontinental Railroad"): (   # fan text, condensed
         "Charlie Brown reads his class a report on the building of the Transcontinental Railroad, as the Central "
         "Pacific and Union Pacific race to lay track across the country. Snoopy's brother Spike finds work in a "
@@ -4552,6 +4602,29 @@ TOPGEAR_SPECIALS = {
 # Single episodes on the whiplash.cc channels whose source S/E is wrong (title, sub-title):
 # (season, episode, description) - Taqi's numbers and text.
 WL_EPISODE_PINS = {
+    # Gordon Behind Bars (UK, 2012): Apple TV descriptions (British text kept), Prime Video episode names (Dec 25 2026)
+    ("Gordon Behind Bars", "Episode 1"): (1, 1,
+        "Gordon Ramsay wants to get prisoners cooking food on the inside, to sell on the outside. He arrives at "
+        "Brixton Prison in south London, a category B Victorian jail, packed with drug dealers, burglars, muggers "
+        "and thieves, and picks twelve men. Gordon sets them a challenge: to cook dinner for the whole prison.",
+        "Prison Team Selection"),
+    ("Gordon Behind Bars", "Episode 2"): (1, 2,
+        "As Gordon's business gets busier, the prison's stringent systems and routines start getting to him, and he "
+        "struggles to keep his brigade together. Serial offender Lawrence loses it in the kitchen and tries to attack "
+        "another prisoner, and the authorities stop Jerome from being able to bake.",
+        "Public Bake Sale"),
+    ("Gordon Behind Bars", "Episode 3"): (1, 3,
+        "Gordon's been at Brixton Prison for two months, and it's time his Bad Boys Bakery business started bringing "
+        "in some proper money. The kitchen brigade is already two men down and facing the challenges from the prison "
+        "system is beginning to take its toll on Gordon. He invites big players from the coffee shop industry into "
+        "the prison to sample lemon treacle slices.",
+        "Sampling the Goods"),
+    ("Gordon Behind Bars", "Episode 4"): (1, 4,
+        "Gordon's served almost six months in Brixton Prison, but it will mean nothing if he doesn't leave a viable "
+        "business behind to keep prisoners working and earning. For his Bad Boys Bakery to stay open long term, he "
+        "has to get a big coffee chain to bulk buy his lemon curd treacle slice, and get Justice Secretary Ken Clarke "
+        "and the Ministry of Justice to give the Bad Boys Bakery the financial backing it needs to continue.",
+        "Showcase Week"),
     ("Dad's Army", "The Love of Three Oranges"): (8, 8,
         "The platoon decide to help the vicar with his bazaar to raise money for comforts for the troops. "
         "Three oranges are to be auctioned, and Captain Mainwaring is determined to get one for his wife."),
@@ -4632,6 +4705,8 @@ def _wl_pin(prog):
     pin = WL_EPISODE_PINS.get((title, sub))
     if pin:
         _wl_set_se(prog, pin[0], pin[1]); _set_desc(prog, pin[2])
+        if len(pin) > 3 and pin[3] and s_el is not None:       # optional 4th field: episode name
+            s_el.text = pin[3]
         return True
     if title in WL_GUIDE:
         _wl_guide(prog, title, s_el)
@@ -4757,6 +4832,8 @@ def copy_whiplash(tv, root, cache=None):
             _d = np.find("desc")
             if _d is not None and _d.text and re.search(r"\s*\n\s*/\s*", _d.text):
                 _d.text = re.sub(r"\s*\n\s*/\s*", " / ", _d.text)        # BIWI double eps: "seg 1\n / seg 2"
+            if _d is not None and _d.text and _d.text != _d.text.rstrip():
+                _d.text = _d.text.rstrip()                               # Gordon Behind Bars E2: trailing " \n"
             try:
                 _wl_pin(np) or _transformers_pin(np) or _wl_fill_gaps(np, cache)
             except Exception as e:                       # a lookup hiccup must never drop the channel
@@ -5225,6 +5302,8 @@ def build_eel(tv, root, cache):
                     desc = _cp_split(desc)
                 elif title == "The State (1994)":
                     desc = _state_split(desc)
+                elif title == "Liquid Television":
+                    desc = _lqtv_split(desc)
                 desc = _eel_tidy(desc, desc=True)
                 ET.SubElement(np, "desc", {"lang": "en"}).text = desc
                 got_desc += 1
