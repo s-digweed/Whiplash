@@ -1269,7 +1269,7 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/aeb662cc-7c88-44df-83b0-1f79732c949d" />
   </programme>
-  <programme start="20261226152847 +0100" stop="20261226153051 +0100" channel="whiplashzenith">
+  <programme start="20261226152847 +0100" stop="20261226160000 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">1 clip</sub-title>
     <desc lang="fr">Tracklist : defacto2 - First cracktro - Rogue - rogue-1109.</desc>
@@ -1278,7 +1278,13 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/13e8f2af-94cd-453b-a76a-e904f7e48a0f" />
   </programme>
-  <programme start="20261226153051 +0100" stop="20261226160000 +0100" channel="whiplashzenith">
+  <programme start="20261226160000 +0100" stop="20261226170004 +0100" channel="whiplashzenith">
+    <title lang="fr">La Radio Libre zén!th (direct)</title>
+    <category lang="fr">Direct</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/channel-icon" />
+  </programme>
+  <programme start="20261226170004 +0100" stop="20261226180139 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -1294,52 +1300,6 @@
     <episode-num system="xmltv_ns">0.6.</episode-num>
     <episode-num system="onscreen">S01E07</episode-num>
     <previously-shown start="20261225130157 +0100" />
-    <rating system="FR">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261226160000 +0100" stop="20261226170000 +0100" channel="whiplashzenith">
-    <title lang="fr">La Radio Libre zén!th (direct)</title>
-    <category lang="fr">Direct</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/channel-icon" />
-  </programme>
-  <programme start="20261226170000 +0100" stop="20261226173120 +0100" channel="whiplashzenith">
-    <title lang="fr">Le Live Très Particulier</title>
-    <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
-    <credits>
-      <actor>Yann Lancelin</actor>
-      <actor>Hugo Labatut</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Direct</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/73b8c396-a7b8-486d-9725-1dbb072e3cdb" />
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <previously-shown start="20261225135741 +0100" />
-    <rating system="FR">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261226173120 +0100" stop="20261226180139 +0100" channel="whiplashzenith">
-    <title lang="fr">Le Live Très Particulier</title>
-    <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
-    <credits>
-      <actor>Yann Lancelin</actor>
-      <actor>Hugo Labatut</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Direct</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/48bc2c0c-8e75-4322-9d2b-6600bb3c59cd" />
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-    <episode-num system="onscreen">S01E09</episode-num>
-    <previously-shown start="20261010120000 +0200" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -1931,7 +1891,7 @@
     <icon src="https://znth.tv/xmltv/icon/73b8c396-a7b8-486d-9725-1dbb072e3cdb" />
     <episode-num system="xmltv_ns">0.7.</episode-num>
     <episode-num system="onscreen">S01E08</episode-num>
-    <previously-shown start="20261226170000 +0100" />
+    <previously-shown start="20261225135741 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -1951,7 +1911,7 @@
     <icon src="https://znth.tv/xmltv/icon/48bc2c0c-8e75-4322-9d2b-6600bb3c59cd" />
     <episode-num system="xmltv_ns">0.8.</episode-num>
     <episode-num system="onscreen">S01E09</episode-num>
-    <previously-shown start="20261226173120 +0100" />
+    <previously-shown start="20261010120000 +0200" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -11574,7 +11534,7 @@ Karl's Diary includes his belief that Martians are more advanced than us because
   <programme start="20261227032000 -0500" stop="20261227034500 -0500" channel="toon-diggity">
     <title lang="en">The PJs</title>
     <sub-title lang="en">Cruising for a Bluesing</sub-title>
-    <desc lang="en">"Would-be bluesmen Thurgood, Walter, Jimmy and Sanchez get stranded in the urban wastelands of the South South Side on the way to the gig of their dreams."</desc>
+    <desc lang="en">Would-be bluesmen Thurgood, Walter, Jimmy and Sanchez get stranded in the urban wastelands of the South South Side on the way to the gig of their dreams.</desc>
     <episode-num system="onscreen">S03 E05</episode-num>
     <episode-num system="xmltv_ns">2.4.</episode-num>
   </programme>
