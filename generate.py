@@ -912,7 +912,7 @@ def _eel_tidy(s, desc=False):
     s = s.replace("`", "'").replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
     if desc:
         s = re.sub(r"\s*\bSource:\s*[^\n]*$", "", s).rstrip()
-        s = re.sub(r'^\s*From TV Guide:?\s*"(.+)"\s*$', r"\1", s, flags=re.S)    # The PJs: 'From TV Guide "..."' 
+        s = re.sub(r'^\s*From TV Guide:?\s*"+(.+?)"+\s*$', r"\1", s, flags=re.S)    # The PJs: 'From TV Guide "..."' 
         s = re.sub(r";(?=[A-Za-z])", "; ", s)
         s = re.sub(r"(?<=\w) +([,.])(?=\s|$)", r"\1", s)
     return s
