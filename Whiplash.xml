@@ -1278,7 +1278,7 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/13e8f2af-94cd-453b-a76a-e904f7e48a0f" />
   </programme>
-  <programme start="20261226153051 +0100" stop="20261226162635 +0100" channel="whiplashzenith">
+  <programme start="20261226153051 +0100" stop="20261226160000 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -1298,7 +1298,13 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261226162635 +0100" stop="20261226165755 +0100" channel="whiplashzenith">
+  <programme start="20261226160000 +0100" stop="20261226170000 +0100" channel="whiplashzenith">
+    <title lang="fr">La Radio Libre zén!th (direct)</title>
+    <category lang="fr">Direct</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/channel-icon" />
+  </programme>
+  <programme start="20261226170000 +0100" stop="20261226173120 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -1318,7 +1324,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261226165755 +0100" stop="20261226180139 +0100" channel="whiplashzenith">
+  <programme start="20261226173120 +0100" stop="20261226180139 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -1925,7 +1931,7 @@
     <icon src="https://znth.tv/xmltv/icon/73b8c396-a7b8-486d-9725-1dbb072e3cdb" />
     <episode-num system="xmltv_ns">0.7.</episode-num>
     <episode-num system="onscreen">S01E08</episode-num>
-    <previously-shown start="20261226162635 +0100" />
+    <previously-shown start="20261226170000 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -1945,7 +1951,7 @@
     <icon src="https://znth.tv/xmltv/icon/48bc2c0c-8e75-4322-9d2b-6600bb3c59cd" />
     <episode-num system="xmltv_ns">0.8.</episode-num>
     <episode-num system="onscreen">S01E09</episode-num>
-    <previously-shown start="20261226165755 +0100" />
+    <previously-shown start="20261226173120 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -2067,7 +2073,7 @@
     <icon src="https://znth.tv/xmltv/icon/4ece4b3d-5992-44cd-971b-38b72dc841e2" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20261226190258 +0100" />
+    <previously-shown start="20261226190308 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -2106,7 +2112,7 @@
     <icon src="https://znth.tv/xmltv/icon/112ada38-3146-4405-89e4-25ea80c575aa" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261226122956 +0100" />
+    <previously-shown start="20261226123000 +0100" />
   </programme>
   <programme start="20261227182403 +0100" stop="20261227202320 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Particulier</title>
@@ -2915,7 +2921,7 @@
     <icon src="https://znth.tv/xmltv/icon/b0b17831-ec15-4ded-995f-742fc7a09465" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20261226180139 +0100" />
+    <previously-shown start="20261226180150 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -2956,7 +2962,7 @@
     <icon src="https://znth.tv/xmltv/icon/5dc2632a-c40c-4fb6-b4db-e48abf8e24ab" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261226125237 +0100" />
+    <previously-shown start="20261226125241 +0100" />
   </programme>
   <programme start="20261228230000 +0100" stop="20261229000000 +0100" channel="whiplashzenith">
     <title lang="fr">Democracy Now!</title>
@@ -3241,7 +3247,7 @@
     <icon src="https://znth.tv/xmltv/icon/36dc5b78-178d-4103-92c7-1e7ad448f0b4" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261226131259 +0100" />
+    <previously-shown start="20261226131303 +0100" />
     <star-rating system="Jellyfin">
       <value>8.2/10</value>
     </star-rating>
@@ -3887,7 +3893,7 @@
     <icon src="https://znth.tv/xmltv/icon/1fe1f22e-9672-4362-a9d3-6bd1352271ae" />
     <episode-num system="xmltv_ns">0.10.</episode-num>
     <episode-num system="onscreen">S01E11</episode-num>
-    <previously-shown start="20261226092825 +0100" />
+    <previously-shown start="20261226092826 +0100" />
   </programme>
   <programme start="20261230090313 +0100" stop="20261230110105 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
@@ -3897,7 +3903,7 @@
     <icon src="https://znth.tv/xmltv/icon/6cf2d93d-5559-4bfc-8897-ab482bf15727" />
     <episode-num system="xmltv_ns">0.12.</episode-num>
     <episode-num system="onscreen">S01E13</episode-num>
-    <previously-shown start="20261226100037 +0100" />
+    <previously-shown start="20261226100038 +0100" />
   </programme>
   <programme start="20261230110105 +0100" stop="20261230111657 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
@@ -3985,7 +3991,7 @@
     <icon src="https://znth.tv/xmltv/icon/6121e91e-9099-42a7-a4d6-cac86531ef1a" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261226080137 +0100" />
+    <previously-shown start="20261226080138 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
