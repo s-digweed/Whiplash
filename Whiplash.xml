@@ -359,7 +359,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261226080133 +0100" stop="20261226083137 +0100" channel="whiplashzenith">
+  <programme start="20261226080133 +0100" stop="20261226082902 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <credits>
       <actor>Bert Monroy</actor>
@@ -377,6 +377,15 @@
     <rating system="FR">
       <value>10</value>
     </rating>
+  </programme>
+  <programme start="20261226082902 +0100" stop="20261226083137 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : Red Sector - Follow me.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/98258ed0-6544-46e3-8a5f-382cc46aeba8" />
   </programme>
   <programme start="20261226083137 +0100" stop="20261226085924 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
@@ -499,7 +508,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20261225071942 +0100" />
   </programme>
-  <programme start="20261226131346 +0100" stop="20261226143139 +0100" channel="whiplashzenith">
+  <programme start="20261226131346 +0100" stop="20261226143005 +0100" channel="whiplashzenith">
     <title lang="fr">On a vu pire</title>
     <sub-title lang="fr">20/12/2026 - On a vu pire (direct)</sub-title>
     <desc lang="fr">Enregistrement du direct du 20/12/2026 (58 min).</desc>
@@ -524,6 +533,15 @@
     <star-rating system="Jellyfin">
       <value>8.2/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261226143005 +0100" stop="20261226143139 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : WizardCrow - Fake Noise.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/eb700498-82e0-4300-904d-8524cf596c9c" />
   </programme>
   <programme start="20261226143139 +0100" stop="20261226144725 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
@@ -562,17 +580,11 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/59ce6610-6cbd-42f9-9dc0-6af10481d839" />
   </programme>
-  <programme start="20261226160006 +0100" stop="20261226170007 +0100" channel="whiplashzenith">
-    <title lang="fr">La Radio Libre zén!th</title>
-    <category lang="fr">Programme</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/channel-icon" />
-  </programme>
-  <programme start="20261226170007 +0100" stop="20261226170014 +0100" channel="whiplashzenith">
+  <programme start="20261226160006 +0100" stop="20261226170014 +0100" channel="whiplashzenith">
     <title lang="fr">La Radio Libre zén!th (direct)</title>
     <category lang="fr">Direct</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/channel-icon" />
+    <icon src="https://znth.tv/xmltv/frame/2084cbc5-29de-42f7-9507-eb2ac3fd21e3" />
   </programme>
   <programme start="20261226170014 +0100" stop="20261226180130 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
@@ -609,7 +621,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261226190248 +0100" stop="20261226215612 +0100" channel="whiplashzenith">
+  <programme start="20261226190248 +0100" stop="20261226202637 +0100" channel="whiplashzenith">
     <title lang="fr">L'Heure d'Improfessionnel</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -623,6 +635,16 @@
     <rating system="FR">
       <value>10</value>
     </rating>
+  </programme>
+  <programme start="20261226202637 +0100" stop="20261226215612 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">2 clips</sub-title>
+    <desc lang="fr">Tracklist : AiR - 7Aliens Products · HOSHINOHA - Dopamine ft. GUMI.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/5b76ef4a-ed72-4e6a-8e41-e77ca2f0396a" />
   </programme>
   <programme start="20261226215612 +0100" stop="20261226221655 +0100" channel="whiplashzenith">
     <title lang="fr">L'entrevue Perchée</title>
@@ -2395,6 +2417,7 @@
     <date>2026</date>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/202ad334-763c-4200-bd5e-c745b891cc3f" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
@@ -3045,6 +3068,7 @@
     <date>2026</date>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/202ad334-763c-4200-bd5e-c745b891cc3f" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
@@ -3996,6 +4020,7 @@
     <date>2026</date>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/2084cbc5-29de-42f7-9507-eb2ac3fd21e3" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
