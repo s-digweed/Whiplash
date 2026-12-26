@@ -218,6 +218,22 @@ _FIZZ_BEFORE_MIDNIGHT_DESC = ("The last sugar rush of the evening: Looney Tunes,
 _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden age."
 # Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
 DESC_TYPOS = {
+    "finds it's way onto": "finds its way onto",                  # South Park "How to Eat With Your Butt" (Dec 26 2026)
+    "Chris lets a neighbourhood kid": "Chris lets a neighborhood kid",   # Everybody Hates Chris (American show)
+    "relative and decides to go": "relative and decide to go",     # Married... with Children "Eatin' Out"
+    "is constantly abrupted": "is constantly interrupted",         # Married... with Children "Al Goes to the Dogs"
+    "Brak loses to his dad and trys again": "Brak loses to his dad and tries again",   # The Brak Show "The Eye"
+    "The officers are Reno 911! are": "The officers of Reno 911! are",   # Reno 911! "Burning Man Festival"
+    "good sense of humour": "good sense of humor",                 # Fish Hooks (American show)
+    "Graffitti is appearing": "Graffiti is appearing",             # Shaun the Sheep "Let's Spray"
+    "school calenders": "school calendars",                        # Saved by the Bell "Model Students"
+    "he accidently drops": "he accidentally drops",                # Home Improvement "Don't Tell Momma"
+    "for gluing Vinnie McGurn's, a bully's, butt": "for gluing bully Vinnie McGurn's butt",   # Home Improvement
+    "the Skeleton King' skull": "the Skeleton King's skull",       # Super Robot Monkey Team "Secret Society"
+    "episode of GRevolution": "episode of G-Revolution",           # Beyblade "Swiped on the Streets"
+    "earn back Brianna's trust,.": "earn back Brianna's trust.",   # Kick Buttowski "Sister Pact"
+    "A gang tries to takes over the popular hangout, and Max, PJ and his cousin Debbie tries his best":
+        "A gang tries to take over the popular hangout, and Max, PJ and his cousin Debbie try their best",   # Goof Troop
     "from a sority to": "from a sorority to",                      # 3-South S01 E11 (source)
     "Joe gets jeolous": "Joe gets jealous",                        # 3-South S01 E11
     "Del loose all their money": "Del lose all their money",       # 3-South S01 E12
@@ -264,6 +280,7 @@ DESC_TYPOS = {
 }
 
 FIXED_DESC = {
+    "Cheech & Chong's Up in Smoke (1978)": ("Two hapless stoners, Pedro and Man, cross the Mexican border into the US in a van built out of marijuana, with a narcotics sergeant hot on their trail."),   # Dec 26 2026
     "Lupin III: The Mystery of Mamo (1978)": ("While attempting to win the affections of a beautiful "
         "rival, a master thief risks death to learn the secret intentions of a wealthy and seemingly immortal, "
         "but certainly ruthless, recluse."),                                      # IMDb; title as TMDB
@@ -2320,6 +2337,7 @@ def _name_table_key(table, aliases, name):
 # KaBlam!: IMDb episode summaries (as on Snick), matched on the feed's episode name; feed S/E (TMDB order) kept.
 # Segment lists use the house " / " format. Key = episode name lowercased, letters and digits only.
 KABLAM = {
+    'sasquatchercise': ('Sasquatch-ercise', "Action League Now!: The Flesh fails his license renewal test and is fired, so the Action League helps him retake it / Prometheus and Bob: Bob plays softball / Life with Loopy: Larry uses Loopy's hamster Edison in an energy project, until growth pellets make Edison a BIG problem / Emmett Freedy: Everyone thinks Emmett has lice, but it's cereal on his head / Henry and June call Richard Simmons to get them in shape for a fitness test."),   # feed text tidied (Dec 26 2026)
     'allpurposekablam': ('All Purpose Kablam!', 'In the "Sniz & Fondue" short "Second-Hand Sniz," Sniz refuses to learn how to tell time until it can get his friends out of trouble. In the "Action League Now!" short "Nightmare on Memory Lane," Meltman suffers amnesia. In the "Prometheus & Bob" short "Bridge," Prometheus tries to get Bob to cross a log bridge. In "Lava," a creature rides a rocket across various landscapes. In the "Life with Loopy" short "Back to Nature," Loopy\'s refusal to take a bath causes a garden to grow from her body and attract unwanted visitors.'),
     'builtforspeed': ('Built for Speed', 'Louie the hamster and Louie the chameleon are jealous of the family dog getting all the attention.'),
     'comicsfortomorrowtoday': ('Comics for Tomorrow Today', 'In the "Sniz & Fondue" short "Mod Stylin\'," Sniz uses a hair product that ironically causes baldness. In the "Action League Now!" short "The Wrath of Spot-Zilla (Part 1)," a giant dog attacks the Action League. In the "Prometheus & Bob" short "Music," Prometheus unsuccessfully tries to get Bob to play a wooden horn and drums. In "Lava," a Tarzan-like character swings from various ropes, including a creature\'s tail. In the "Life with Loopy" short "Egghead," Loopy becomes egg-shaped after eating too many eggs, causing a chicken to come after her.'),
@@ -2417,6 +2435,14 @@ AMANDA_SHOW = {  # The Amanda Show: TMDB fan text overhauled into short descript
 
 # Whole-description replacements for one episode: (final title, sub-title) -> text
 EEL_DESC_OVERRIDE = {
+    ("Cheech & Chong's Up in Smoke (1978)", None): ("Two hapless stoners, Pedro and Man, cross the Mexican border into the US in a van built out of marijuana, with a narcotics sergeant hot on their trail."),   # feed had no desc (Dec 26 2026)
+    ("Cheech & Chong's Up in Smoke", None): ("Two hapless stoners, Pedro and Man, cross the Mexican border into the US in a van built out of marijuana, with a narcotics sergeant hot on their trail."),
+    ("Viva La Bam", "State of Bam"): (                                     # source garbled (Dec 26 2026)
+        "Bam wants to sail a car on the water, but when the township denies his request, he declares his own "
+        "little state. As always: cursing, pranks, explosions and Vito."),
+    ("Evil Con Carne", "Son of Evil"): (                                   # source tidied (Dec 26 2026)
+        "Destructicus Con Carne, the son of Hector and Major Doctor Ghastly, arrives from the future to say hi, "
+        "but lets slip what lies ahead — and that he's a protector of truth and justice."),
     ("This Is America, Charlie Brown", "The Wright Brothers at Kitty Hawk"): (   # TV Guide, tidied (Dec 25 2026)
         "Charlie Brown, Linus, Peppermint Patty, Marcie and Linus' cousin Dolly witness the Wright Brothers' first "
         "flight, while Snoopy and Woodstock demonstrate the principles of flight."),
@@ -4185,6 +4211,9 @@ WL_FIXED_DESC = {
                "I AM GETTING SOME BEAUTY SLEEP"
                "\n\n"
                "I'LL BE BACK SOON",
+    # one-off specials with no feed desc (Dec 26 2026); keyed on the feed title (renamed afterwards)
+    "Father Ted: A Christmassy Ted": ("Ted wins a Golden Cleric for rescuing priests lost in a department store's "
+                                      "lingerie section, but one of them, Father Todd Unctious, has designs on the award."),
 }
 
 def _add_fixed_desc(prog):
@@ -4266,6 +4295,8 @@ WL_TITLE_RENAME = {
     "The Transformers": "The Transformers (1984)",   # Window TV: the G1 cartoon; the year also steers TMDB
     "CHANNEL OFF-AIR": "Channel Off-Air",            # Whiplash Cinema filler: no block capitals
     "Bangers and Cash": "Bangers & Cash",             # official title (Window TV)
+    "Father Ted: A Christmassy Ted": "Father Ted: A Christmassy Ted (1996)",   # one-off special: title (year)
+    "Bo Burnham: Words, Words, Words": "Bo Burnham: Words, Words, Words (2010)",  # one-off special: title (year)
 }
 
 # Window TV's off-air placeholder: "..programmes start at 5pm GMT" -> tidy title + a blurb (Taqi's text).
