@@ -5372,7 +5372,8 @@
     </star-rating>
   </programme>
   <programme start="20261225190010 -0500" stop="20261225200000 -0500" channel="whiplash">
-    <title lang="en">Father Ted: A Christmassy Ted</title>
+    <title lang="en">Father Ted: A Christmassy Ted (1996)</title>
+    <desc lang="en">Ted wins a Golden Cleric for rescuing priests lost in a department store's lingerie section, but one of them, Father Todd Unctious, has designs on the award.</desc>
     <episode-num system="onscreen">S00 E01</episode-num>
     <rating>
       <value>TV-14</value>
@@ -5472,7 +5473,7 @@
     <previously-shown />
   </programme>
   <programme start="20261226014500 -0500" stop="20261226024500 -0500" channel="whiplash">
-    <title lang="en">Father Ted: A Christmassy Ted</title>
+    <title lang="en">Father Ted: A Christmassy Ted (1996)</title>
     <desc lang="en">Father Ted, Father Dougal and six other priests take a wrong turn while Christmas shopping and end up lost in the lingerie section of a huge department store.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
@@ -5990,9 +5991,8 @@
     <previously-shown />
   </programme>
   <programme start="20261227020000 -0500" stop="20261227030500 -0500" channel="whiplash">
-    <title lang="en">Bo Burnham: Words, Words, Words</title>
+    <title lang="en">Bo Burnham: Words, Words, Words (2010)</title>
     <desc lang="en">Bo Burnham is back with a new one-man show full of his patented songs and wordplay, as well as haikus, dramatic readings, blasphemy, and so much more in his first hour-long special, shot live in his home town of Boston.</desc>
-    <date>2010</date>
     <category lang="en">Movie</category>
     <category lang="en">Comedy</category>
     <rating>
@@ -9338,7 +9338,7 @@ Theme song performer: John Prine</desc>
   <programme start="20261228044500 -0500" stop="20261228050000 -0500" channel="eel-channel">
     <title lang="en">The Brak Show</title>
     <sub-title lang="en">The Eye</sub-title>
-    <desc lang="en">Brak's father reads that a huge staring contest is in town. He tells Brak of how he was the best starer in the 70's. Brak wants to be a good starer too. Brak loses to his dad and trys again. He loses, again. Then, Zorak comes in and challenges Brak's father to a staring contest. Zorak doesn't fall for dad's tricks. A few minutes later, a wasp comes in the house and stings Zorak's eye. Zorak won't blink anyway. Even more wasps come in and sting Zorak's eyes and he still won't blink. Brak's mom calls an ambulence and they take Zorak away. Suddenly, a huge eye comes in. It's the eye. After a to be continued, Brak's dad refuses to stare.</desc>
+    <desc lang="en">Brak's father reads that a huge staring contest is in town. He tells Brak of how he was the best starer in the 70's. Brak wants to be a good starer too. Brak loses to his dad and tries again. He loses, again. Then, Zorak comes in and challenges Brak's father to a staring contest. Zorak doesn't fall for dad's tricks. A few minutes later, a wasp comes in the house and stings Zorak's eye. Zorak won't blink anyway. Even more wasps come in and sting Zorak's eyes and he still won't blink. Brak's mom calls an ambulence and they take Zorak away. Suddenly, a huge eye comes in. It's the eye. After a to be continued, Brak's dad refuses to stare.</desc>
     <episode-num system="onscreen">S01 E09</episode-num>
     <episode-num system="xmltv_ns">0.8.</episode-num>
   </programme>
@@ -9386,7 +9386,7 @@ Lights low, voltage high.</desc>
   <programme start="20261228074000 -0500" stop="20261228080500 -0500" channel="eel-channel">
     <title lang="en">Everybody Hates Chris</title>
     <sub-title lang="en">Everybody Hates Fat Mike</sub-title>
-    <desc lang="en">Chris lets a neighbourhood kid ride his bike, despite Julius's warnings, and he takes off with it.
+    <desc lang="en">Chris lets a neighborhood kid ride his bike, despite Julius's warnings, and he takes off with it.
 
 When Julius's co-workers go on strike he takes up some of the housework, much to Rochelle's annoyance.</desc>
     <episode-num system="onscreen">S01 E05</episode-num>
@@ -9471,14 +9471,14 @@ Games include: Window Pain; Irritable Bowl Syndrome; Muddy Runs; Tumbling Domino
   <programme start="20261228121000 -0500" stop="20261228123500 -0500" channel="eel-channel">
     <title lang="en">South Park</title>
     <sub-title lang="en">How to Eat With Your Butt</sub-title>
-    <desc lang="en">Cartman has finally gone too far when a prank involving Kenny's sweet cheeks results in him blowing a "funny fuse." After a photo of Kenny's better side finds it's way onto the side of a milk carton, an unusual couple arrives in South Park to claim their missing child. Much ass kissing ensues.</desc>
+    <desc lang="en">Cartman has finally gone too far when a prank involving Kenny's sweet cheeks results in him blowing a "funny fuse." After a photo of Kenny's better side finds its way onto the side of a milk carton, an unusual couple arrives in South Park to claim their missing child. Much ass kissing ensues.</desc>
     <episode-num system="onscreen">S05 E10</episode-num>
     <episode-num system="xmltv_ns">4.9.</episode-num>
   </programme>
   <programme start="20261228123500 -0500" stop="20261228130000 -0500" channel="eel-channel">
     <title lang="en">Reno 911!</title>
     <sub-title lang="en">Burning Man Festival</sub-title>
-    <desc lang="en">The officers are Reno 911! are humanitarians for the right price. But are some hookers too crazy, no matter how much money?</desc>
+    <desc lang="en">The officers of Reno 911! are humanitarians for the right price. But are some hookers too crazy, no matter how much money?</desc>
     <episode-num system="onscreen">S01 E10</episode-num>
     <episode-num system="xmltv_ns">0.9.</episode-num>
   </programme>
@@ -9492,7 +9492,7 @@ Games include: Window Pain; Irritable Bowl Syndrome; Muddy Runs; Tumbling Domino
   <programme start="20261228132500 -0500" stop="20261228135000 -0500" channel="eel-channel">
     <title lang="en">Viva La Bam</title>
     <sub-title lang="en">State of Bam</sub-title>
-    <desc lang="en">On this episode, Bam gets the idea to sail on a water.... with a car. But when the townships denies his request to do it, he decides to make his own little state. Like always, lots of cursing, playing tricks on each other, blowing up s***, and Vito.</desc>
+    <desc lang="en">Bam wants to sail a car on the water, but when the township denies his request, he declares his own little state. As always: cursing, pranks, explosions and Vito.</desc>
     <episode-num system="onscreen">S04 E04</episode-num>
     <episode-num system="xmltv_ns">3.3.</episode-num>
   </programme>
@@ -9556,7 +9556,7 @@ Pull up a folding chair.</desc>
   <programme start="20261228180500 -0500" stop="20261228183000 -0500" channel="eel-channel">
     <title lang="en">Married... with Children</title>
     <sub-title lang="en">Eatin' Out</sub-title>
-    <desc lang="en">The Bundys inherit some money from a relative and decides to go to a fancy restaurant, but Al accidentally forgets his wallet. It is up to Bud and Kelly to go back and get the wallet, but they decide to ditch their parents at the restaurant, unable to pay the bill.</desc>
+    <desc lang="en">The Bundys inherit some money from a relative and decide to go to a fancy restaurant, but Al accidentally forgets his wallet. It is up to Bud and Kelly to go back and get the wallet, but they decide to ditch their parents at the restaurant, unable to pay the bill.</desc>
     <episode-num system="onscreen">S03 E10</episode-num>
     <episode-num system="xmltv_ns">2.9.</episode-num>
   </programme>
@@ -9570,7 +9570,7 @@ Pull up a folding chair.</desc>
   <programme start="20261228185500 -0500" stop="20261228192000 -0500" channel="eel-channel">
     <title lang="en">Married... with Children</title>
     <sub-title lang="en">Al Goes to the Dogs</sub-title>
-    <desc lang="en">Al's construction of a dog house for Lucky is constantly abrupted when a building instructor hired by Marcy complains about every little detail.</desc>
+    <desc lang="en">Al's construction of a dog house for Lucky is constantly interrupted when a building instructor hired by Marcy complains about every little detail.</desc>
     <episode-num system="onscreen">S10 E21</episode-num>
     <episode-num system="xmltv_ns">9.20.</episode-num>
   </programme>
@@ -9597,6 +9597,7 @@ Pull up a folding chair.</desc>
   </programme>
   <programme start="20261228203500 -0500" stop="20261228220500 -0500" channel="eel-channel">
     <title lang="en">Cheech &amp; Chong's Up in Smoke (1978)</title>
+    <desc lang="en">Two hapless stoners, Pedro and Man, cross the Mexican border into the US in a van built out of marijuana, with a narcotics sergeant hot on their trail.</desc>
   </programme>
   <programme start="20261228220500 -0500" stop="20261228223000 -0500" channel="eel-channel">
     <title lang="en">It's Always Sunny in Philadelphia</title>
@@ -10460,7 +10461,7 @@ Guest appearance: John Rhys-Davies as Captain Proteus</desc>
   <programme start="20261228035000 -0500" stop="20261228041500 -0500" channel="fizz">
     <title lang="en">Super Robot Monkey Team Hyperforce Go!</title>
     <sub-title lang="en">Secret Society</sub-title>
-    <desc lang="en">A mysterious underground cult steals the Skeleton King' skull to gain limitless power, leading to a series of curses that fall upon Shuggazoom. The Hyperforce investigates beneath the city to stop the cult and the catastrophes. Meanwhile, witch Valeena and Mandarin set out to the same location to retrieve the skull.</desc>
+    <desc lang="en">A mysterious underground cult steals the Skeleton King's skull to gain limitless power, leading to a series of curses that fall upon Shuggazoom. The Hyperforce investigates beneath the city to stop the cult and the catastrophes. Meanwhile, witch Valeena and Mandarin set out to the same location to retrieve the skull.</desc>
     <episode-num system="onscreen">S04 E10</episode-num>
     <episode-num system="xmltv_ns">3.9.</episode-num>
   </programme>
@@ -10512,7 +10513,7 @@ Guest appearance: John Rhys-Davies as Captain Proteus</desc>
   <programme start="20261228074000 -0500" stop="20261228080500 -0500" channel="fizz">
     <title lang="en">Fish Hooks</title>
     <sub-title lang="en">Funny Fish</sub-title>
-    <desc lang="en">Oscar seems to be the only one without a good sense of humour, so Milo and Bea tell Oscar to just pretend everything's funny. But he goes too far.</desc>
+    <desc lang="en">Oscar seems to be the only one without a good sense of humor, so Milo and Bea tell Oscar to just pretend everything's funny. But he goes too far.</desc>
     <episode-num system="onscreen">S01 E11</episode-num>
     <episode-num system="xmltv_ns">0.10.</episode-num>
   </programme>
@@ -10533,7 +10534,7 @@ Guest appearance: John Rhys-Davies as Captain Proteus</desc>
   <programme start="20261228082500 -0500" stop="20261228083500 -0500" channel="fizz">
     <title lang="en">Shaun the Sheep</title>
     <sub-title lang="en">Let's Spray</sub-title>
-    <desc lang="en">Graffitti is appearing around the farm, and The Farmer has given Bitzer the job of removing the painted artwork.</desc>
+    <desc lang="en">Graffiti is appearing around the farm, and The Farmer has given Bitzer the job of removing the painted artwork.</desc>
     <episode-num system="onscreen">S03 E05</episode-num>
     <episode-num system="xmltv_ns">2.4.</episode-num>
   </programme>
@@ -10561,7 +10562,7 @@ Guest appearance: John Rhys-Davies as Captain Proteus</desc>
   <programme start="20261228095000 -0500" stop="20261228101500 -0500" channel="fizz">
     <title lang="en">Beyblade - G-Revolution</title>
     <sub-title lang="en">Swiped on the Streets</sub-title>
-    <desc lang="en">The World Championships are about to begin, but now that Kai has left the BBA Revolution, he must side with someone else. Who will that end up being? Also, how well will Daichi and Tyson get along? Find out in this episode of GRevolution.</desc>
+    <desc lang="en">The World Championships are about to begin, but now that Kai has left the BBA Revolution, he must side with someone else. Who will that end up being? Also, how well will Daichi and Tyson get along? Find out in this episode of G-Revolution.</desc>
     <episode-num system="onscreen">S03 E09</episode-num>
     <episode-num system="xmltv_ns">2.8.</episode-num>
   </programme>
@@ -10678,7 +10679,7 @@ Guest appearance: John Rhys-Davies as Captain Proteus</desc>
   <programme start="20261228165000 -0500" stop="20261228171500 -0500" channel="fizz">
     <title lang="en">Saved by the Bell</title>
     <sub-title lang="en">Model Students</sub-title>
-    <desc lang="en">After a heated debate about the school calenders, a photographer decides to use Jessie, Lisa and Kelly in a photo shoot where Kelly is chosen as the winner of a contest that'll make her famous in France.</desc>
+    <desc lang="en">After a heated debate about the school calendars, a photographer decides to use Jessie, Lisa and Kelly in a photo shoot where Kelly is chosen as the winner of a contest that'll make her famous in France.</desc>
     <episode-num system="onscreen">S02 E10</episode-num>
     <episode-num system="xmltv_ns">1.9.</episode-num>
   </programme>
@@ -10727,7 +10728,7 @@ Guest appearance: John Rhys-Davies as Captain Proteus</desc>
   <programme start="20261228194500 -0500" stop="20261228201000 -0500" channel="fizz">
     <title lang="en">Home Improvement</title>
     <sub-title lang="en">Don't Tell Momma</sub-title>
-    <desc lang="en">Jill dents the car, so Tim decides to fix it but he accidently drops a three ton beam on it and tries to hide it from Jill. Meanwhile, Brad and Randy are kicked off of the school bus for gluing Vinnie McGurn's, a bully's, butt.</desc>
+    <desc lang="en">Jill dents the car, so Tim decides to fix it but he accidentally drops a three ton beam on it and tries to hide it from Jill. Meanwhile, Brad and Randy are kicked off of the school bus for gluing bully Vinnie McGurn's butt.</desc>
     <episode-num system="onscreen">S04 E02</episode-num>
     <episode-num system="xmltv_ns">3.1.</episode-num>
   </programme>
@@ -10762,7 +10763,7 @@ Guest appearance: John Rhys-Davies as Captain Proteus</desc>
   <programme start="20261228215000 -0500" stop="20261228221500 -0500" channel="fizz">
     <title lang="en">Evil Con Carne</title>
     <sub-title lang="en">Son of Evil</sub-title>
-    <desc lang="en">The son of Hector and Major Doctor Ghastly which is Destructicus Con Carne is from the future and comes back to say hi but incidentally tells his parents what happens in the future and that he's a protecter of truth and justice.</desc>
+    <desc lang="en">Destructicus Con Carne, the son of Hector and Major Doctor Ghastly, arrives from the future to say hi, but lets slip what lies ahead — and that he's a protector of truth and justice.</desc>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
@@ -11574,7 +11575,7 @@ The union never strikes.</desc>
   <programme start="20261228104500 -0500" stop="20261228111000 -0500" channel="toon-diggity">
     <title lang="en">Goof Troop</title>
     <sub-title lang="en">Leader of the Pack</sub-title>
-    <desc lang="en">A gang tries to takes over the popular hangout, and Max, PJ and his cousin Debbie tries his best to stop them.</desc>
+    <desc lang="en">A gang tries to take over the popular hangout, and Max, PJ and his cousin Debbie try their best to stop them.</desc>
     <episode-num system="onscreen">S01 E20</episode-num>
     <episode-num system="xmltv_ns">0.19.</episode-num>
   </programme>
@@ -11588,15 +11589,7 @@ The union never strikes.</desc>
   <programme start="20261228113500 -0500" stop="20261228120000 -0500" channel="toon-diggity">
     <title lang="en">KaBlam!</title>
     <sub-title lang="en">Sasquatch-ercise</sub-title>
-    <desc lang="en">Action League Now : The Flesh fails his licence renewing test and is fired so the action League tries to make the Flesh Take the test again.
-
-Prometheus &amp; Bob Softball: Bob plays softball.
-
-Life with Loopy Alternative Hamsters: Larry uses loopy's hamster Edison in an energy project, but when Edison eats some growth pellets, Loopy faces a BIG problem.
-
-Emmett Freedy: Everyone thinks Emmett Has lice when he really has a piece of cereal on his head.
-
-Henry &amp; June theme Henry and June as couch potatoes (overweight with no energy), call Richard Simmons to get them ready for a physical fitness test.</desc>
+    <desc lang="en">Action League Now!: The Flesh fails his license renewal test and is fired, so the Action League helps him retake it / Prometheus and Bob: Bob plays softball / Life with Loopy: Larry uses Loopy's hamster Edison in an energy project, until growth pellets make Edison a BIG problem / Emmett Freedy: Everyone thinks Emmett has lice, but it's cereal on his head / Henry and June call Richard Simmons to get them in shape for a fitness test.</desc>
     <episode-num system="onscreen">S04 E01</episode-num>
     <episode-num system="xmltv_ns">3.0.</episode-num>
   </programme>
