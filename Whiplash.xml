@@ -352,7 +352,7 @@
     <episode-num system="onscreen">S01E05</episode-num>
     <previously-shown start="20261224060138 +0100" />
   </programme>
-  <programme start="20261231100436 +0100" stop="20261231151501 +0100" channel="whiplashzenith">
+  <programme start="20261231100436 +0100" stop="20261231104739 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -362,7 +362,52 @@
     <episode-num system="onscreen">S01E12</episode-num>
     <new />
   </programme>
-  <programme start="20261231151501 +0100" stop="20261231203001 +0100" channel="whiplashzenith">
+  <programme start="20261231104739 +0100" stop="20261231124646 +0100" channel="whiplashzenith">
+    <title lang="fr">Le Live Particulier</title>
+    <credits>
+      <actor>Yann Lancelin</actor>
+      <actor>Hugo Labatut</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/9a3aa8bf-1bb5-4991-b36c-e40e0ab649bb" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <previously-shown start="20261228203051 +0100" />
+    <rating system="FR">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261231124646 +0100" stop="20261231124757 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : acrisec64 - Acrise &amp; Excess C64 Cracktro #9.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/a390cd35-699b-45d8-a86b-03f0c2e9ef66" />
+  </programme>
+  <programme start="20261231124757 +0100" stop="20261231131726 +0100" channel="whiplashzenith">
+    <title lang="fr">Gilet Rouge</title>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/e118a4d6-b831-481e-af0c-120f61a99c52" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <previously-shown start="20261230060049 +0100" />
+  </programme>
+  <programme start="20261231131726 +0100" stop="20261231151501 +0100" channel="whiplashzenith">
+    <title lang="fr">US Alençon - USSA Vertou (21-11-2026)</title>
+    <category lang="fr">Programme</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/0efcfda8-4af0-4ff1-9684-243ebe4e25a6" />
+    <new />
+  </programme>
+  <programme start="20261231151501 +0100" stop="20261231151552 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">1 clip</sub-title>
     <desc lang="fr">Tracklist : Half Deep - Making Lofi Hip Hop in Renoise.</desc>
@@ -370,6 +415,125 @@
     <category lang="fr">Tracker Music</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/0e916bf9-5f12-4e64-bb8d-c0593cdeb54b" />
+  </programme>
+  <programme start="20261231151552 +0100" stop="20261231161549 +0100" channel="whiplashzenith">
+    <title lang="fr">L'Heure d'Improfessionnel</title>
+    <sub-title lang="fr">20/12/2026 - L'Heure d'Improfessionnel (direct)</sub-title>
+    <desc lang="fr">Enregistrement du direct du 20/12/2026 (58 min).</desc>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/83b7aed7-2a1a-4f72-bbe8-9df97dee9ff2" />
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <previously-shown start="20261230185928 +0100" />
+    <rating system="FR">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261231161549 +0100" stop="20261231171534 +0100" channel="whiplashzenith">
+    <title lang="fr">La Radio Libre zén!th</title>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/2084cbc5-29de-42f7-9507-eb2ac3fd21e3" />
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <previously-shown start="20261223153117 +0100" />
+  </programme>
+  <programme start="20261231171534 +0100" stop="20261231181222 +0100" channel="whiplashzenith">
+    <title lang="fr">On a vu pire</title>
+    <sub-title lang="fr">20/12/2026 - On a vu pire (direct)</sub-title>
+    <desc lang="fr">Enregistrement du direct du 20/12/2026 (58 min).</desc>
+    <credits>
+      <actor>Alexis Arroyo</actor>
+      <actor>Kike Vázquez</actor>
+      <actor>Verónica Merchant</actor>
+      <guest>Alejandro Calva</guest>
+      <guest>Ari Albarrán</guest>
+      <guest>Sebastián Esquivel</guest>
+      <guest>Enrique Arreola</guest>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/36dc5b78-178d-4103-92c7-1e7ad448f0b4" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <previously-shown start="20261230072937 +0100" />
+    <star-rating system="Jellyfin">
+      <value>8.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231181222 +0100" stop="20261231185202 +0100" channel="whiplashzenith">
+    <title lang="fr">Pixel Perfect</title>
+    <sub-title lang="fr">Pixel Perfect - Episode final (Worms WMD)</sub-title>
+    <credits>
+      <actor>Bert Monroy</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Documentaire</category>
+    <category lang="fr">Reality</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/bc2baa51-b934-422c-89e5-5a87cd608f20" />
+    <previously-shown start="20261230120118 +0100" />
+    <rating system="FR">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261231185202 +0100" stop="20261231190147 +0100" channel="whiplashzenith">
+    <title lang="fr">À travers la lentille</title>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/7d679c4f-c9d7-40a6-9a77-c2af04cc86c2" />
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <new />
+  </programme>
+  <programme start="20261231190147 +0100" stop="20261231193045 +0100" channel="whiplashzenith">
+    <title lang="fr">Messes Basses avec Kenzoche</title>
+    <sub-title lang="fr">Messes Basses avec Kenzoche - S01E01 (version prototype)</sub-title>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/00813d0b-8188-4b79-b359-8f0ec207a5aa" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <previously-shown start="20261230195844 +0100" />
+    <rating system="FR">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261231193045 +0100" stop="20261231203001 +0100" channel="whiplashzenith">
+    <title lang="fr">Le Live Très Particulier</title>
+    <sub-title lang="fr">19/12/2026 - Le Live Très Particulier (direct)</sub-title>
+    <desc lang="fr">Enregistrement du direct du 19/12/2026 (58 min).</desc>
+    <credits>
+      <actor>Yann Lancelin</actor>
+      <actor>Hugo Labatut</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Émission</category>
+    <category lang="fr">Série</category>
+    <category lang="fr">Direct</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/icon/a2fd8b1a-aef9-4776-aa7a-6a392b0f1527" />
+    <episode-num system="xmltv_ns">0.14.</episode-num>
+    <episode-num system="onscreen">S01E15</episode-num>
+    <previously-shown start="20261219000000 +0100" />
+    <rating system="FR">
+      <value>10</value>
+    </rating>
   </programme>
   <programme start="20261231203001 +0100" stop="20261231230717 +0100" channel="whiplashzenith">
     <title lang="fr">zén!th Rétro 2026</title>
