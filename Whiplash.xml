@@ -309,7 +309,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <previously-shown start="20261205120000 +0100" />
   </programme>
-  <programme start="20261231072713 +0100" stop="20261231083149 +0100" channel="whiplashzenith">
+  <programme start="20261231072713 +0100" stop="20261231083145 +0100" channel="whiplashzenith">
     <title lang="fr">La Radio Libre zén!th</title>
     <sub-title lang="fr">La Radio Libre zén!th - S01E04 - 26-12</sub-title>
     <date>2026</date>
@@ -322,7 +322,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <new />
   </programme>
-  <programme start="20261231083149 +0100" stop="20261231090331 +0100" channel="whiplashzenith">
+  <programme start="20261231083145 +0100" stop="20261231090327 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -332,7 +332,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <new />
   </programme>
-  <programme start="20261231090331 +0100" stop="20261231093743 +0100" channel="whiplashzenith">
+  <programme start="20261231090327 +0100" stop="20261231093739 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -342,7 +342,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <new />
   </programme>
-  <programme start="20261231093743 +0100" stop="20261231100436 +0100" channel="whiplashzenith">
+  <programme start="20261231093739 +0100" stop="20261231100432 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -352,7 +352,7 @@
     <episode-num system="onscreen">S01E05</episode-num>
     <previously-shown start="20261224060138 +0100" />
   </programme>
-  <programme start="20261231100436 +0100" stop="20261231104739 +0100" channel="whiplashzenith">
+  <programme start="20261231100432 +0100" stop="20261231104735 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -362,7 +362,7 @@
     <episode-num system="onscreen">S01E12</episode-num>
     <new />
   </programme>
-  <programme start="20261231104739 +0100" stop="20261231124646 +0100" channel="whiplashzenith">
+  <programme start="20261231104735 +0100" stop="20261231124641 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Particulier</title>
     <credits>
       <actor>Yann Lancelin</actor>
@@ -380,7 +380,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261231124646 +0100" stop="20261231124757 +0100" channel="whiplashzenith">
+  <programme start="20261231124641 +0100" stop="20261231124752 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">1 clip</sub-title>
     <desc lang="fr">Tracklist : acrisec64 - Acrise &amp; Excess C64 Cracktro #9.</desc>
@@ -389,7 +389,7 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/a390cd35-699b-45d8-a86b-03f0c2e9ef66" />
   </programme>
-  <programme start="20261231124757 +0100" stop="20261231131726 +0100" channel="whiplashzenith">
+  <programme start="20261231124752 +0100" stop="20261231131722 +0100" channel="whiplashzenith">
     <title lang="fr">Gilet Rouge</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -400,14 +400,14 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20261230060049 +0100" />
   </programme>
-  <programme start="20261231131726 +0100" stop="20261231151501 +0100" channel="whiplashzenith">
+  <programme start="20261231131722 +0100" stop="20261231151456 +0100" channel="whiplashzenith">
     <title lang="fr">US Alençon - USSA Vertou (21-11-2026)</title>
     <category lang="fr">Programme</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/0efcfda8-4af0-4ff1-9684-243ebe4e25a6" />
     <new />
   </programme>
-  <programme start="20261231151501 +0100" stop="20261231151552 +0100" channel="whiplashzenith">
+  <programme start="20261231151456 +0100" stop="20261231151547 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">1 clip</sub-title>
     <desc lang="fr">Tracklist : Half Deep - Making Lofi Hip Hop in Renoise.</desc>
@@ -416,7 +416,7 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/0e916bf9-5f12-4e64-bb8d-c0593cdeb54b" />
   </programme>
-  <programme start="20261231151552 +0100" stop="20261231161549 +0100" channel="whiplashzenith">
+  <programme start="20261231151547 +0100" stop="20261231161545 +0100" channel="whiplashzenith">
     <title lang="fr">L'Heure d'Improfessionnel</title>
     <sub-title lang="fr">20/12/2026 - L'Heure d'Improfessionnel (direct)</sub-title>
     <desc lang="fr">Enregistrement du direct du 20/12/2026 (58 min).</desc>
@@ -433,7 +433,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261231161549 +0100" stop="20261231171534 +0100" channel="whiplashzenith">
+  <programme start="20261231161545 +0100" stop="20261231171530 +0100" channel="whiplashzenith">
     <title lang="fr">La Radio Libre zén!th</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -445,7 +445,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <previously-shown start="20261223153117 +0100" />
   </programme>
-  <programme start="20261231171534 +0100" stop="20261231181222 +0100" channel="whiplashzenith">
+  <programme start="20261231171530 +0100" stop="20261231181218 +0100" channel="whiplashzenith">
     <title lang="fr">On a vu pire</title>
     <sub-title lang="fr">20/12/2026 - On a vu pire (direct)</sub-title>
     <desc lang="fr">Enregistrement du direct du 20/12/2026 (58 min).</desc>
@@ -471,7 +471,7 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231181222 +0100" stop="20261231185202 +0100" channel="whiplashzenith">
+  <programme start="20261231181218 +0100" stop="20261231185158 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Pixel Perfect - Episode final (Worms WMD)</sub-title>
     <credits>
@@ -488,7 +488,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261231185202 +0100" stop="20261231190147 +0100" channel="whiplashzenith">
+  <programme start="20261231185158 +0100" stop="20261231190143 +0100" channel="whiplashzenith">
     <title lang="fr">À travers la lentille</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -499,7 +499,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <new />
   </programme>
-  <programme start="20261231190147 +0100" stop="20261231193045 +0100" channel="whiplashzenith">
+  <programme start="20261231190143 +0100" stop="20261231193040 +0100" channel="whiplashzenith">
     <title lang="fr">Messes Basses avec Kenzoche</title>
     <sub-title lang="fr">Messes Basses avec Kenzoche - S01E01 (version prototype)</sub-title>
     <date>2026</date>
@@ -514,7 +514,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261231193045 +0100" stop="20261231203001 +0100" channel="whiplashzenith">
+  <programme start="20261231193040 +0100" stop="20261231202957 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <sub-title lang="fr">19/12/2026 - Le Live Très Particulier (direct)</sub-title>
     <desc lang="fr">Enregistrement du direct du 19/12/2026 (58 min).</desc>
@@ -535,14 +535,14 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20261231203001 +0100" stop="20261231230717 +0100" channel="whiplashzenith">
+  <programme start="20261231202957 +0100" stop="20261231230712 +0100" channel="whiplashzenith">
     <title lang="fr">zén!th Rétro 2026</title>
     <category lang="fr">Émission spéciale</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/dc1e4244-7b19-4114-9ed4-8bfb81124beb" />
     <new />
   </programme>
-  <programme start="20261231230717 +0100" stop="20261231235800 +0100" channel="whiplashzenith">
+  <programme start="20261231230712 +0100" stop="20261231235759 +0100" channel="whiplashzenith">
     <title lang="fr">Merci à tous !</title>
     <sub-title lang="fr">21/12/2026 - Merci à tous ! (direct)</sub-title>
     <desc lang="fr">Enregistrement du direct du 21/12/2026 (60 min).</desc>
@@ -556,178 +556,59 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20261221000000 +0100" />
   </programme>
-  <programme start="20261231235800 +0100" stop="20270101000000 +0100" channel="whiplashzenith">
+  <programme start="20261231235759 +0100" stop="20270101000000 +0100" channel="whiplashzenith">
     <title lang="fr">Décompte avant minuit</title>
     <category lang="fr">Émission spéciale</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/a0a55e06-f473-4060-995e-cfa96fb9f930" />
     <new />
   </programme>
-  <programme start="20270101000000 +0100" stop="20270101000106 +0100" channel="whiplashzenith">
+  <programme start="20270101000000 +0100" stop="20270101000124 +0100" channel="whiplashzenith">
     <title lang="fr">Minuit 2027</title>
     <category lang="fr">Émission spéciale</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/50371dbc-508f-41ec-acee-b47155af202f" />
     <new />
   </programme>
-  <programme start="20270101000106 +0100" stop="20270101001602 +0100" channel="whiplashzenith">
+  <programme start="20270101000124 +0100" stop="20270101001648 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Raimu - Inner Link · HoneyWorks - メイドインジャパン · WHITE JAM - Boyfriend · ROCK A JAPONICA - ぶっちぎりデイズ！！</desc>
+    <desc lang="fr">Tracklist : msell2 - Demoscene Pinball · Lethargy - Wavemode · Virtual Dreams &amp; Fairlight - Faktory · qop - in his name (party version)</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/fddbb7c4-c0e7-46cf-b228-e549e0cc12f5" />
+  </programme>
+  <programme start="20270101001648 +0100" stop="20270101003047 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HOSHINOHA - Dear Sea Anemone ft. Flower · MARETU - ビノミ ft. 初音ミク · seeeeecun - 馬鹿者 · MiliSen - Daydream ft. Kasane Teto.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/416173ca-f523-4994-a634-5d50c4dba76b" />
+  </programme>
+  <programme start="20270101003047 +0100" stop="20270101004605 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Raimu - Kosame · Desire/TTE - Second Nature · hipnaware - Rare Intro · Momentvm/The PhazeMelters - Pixies In My Interrupt Handler.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Lo-Fi</category>
-    <category lang="fr">J-Pop</category>
+    <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/f05da616-c349-4b60-93c0-1a3e56797866" />
+    <icon src="https://znth.tv/xmltv/frame/d64d8989-fe17-4e24-8016-d71cf9d54f79" />
   </programme>
-  <programme start="20270101001602 +0100" stop="20270101003452 +0100" channel="whiplashzenith">
+  <programme start="20270101004605 +0100" stop="20270101005708 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : LOLUET - crack · Dead Hackers Society - Sweety · DKW - 0xF_Anniversary.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c241e4f3-06e4-4a4a-a8a1-757e5d5d6ce0" />
-  </programme>
-  <programme start="20270101003452 +0100" stop="20270101004208 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : Offence - Spaceout.</desc>
+    <desc lang="fr">Tracklist : Rufus T. Firefly - TNL The New Link · 0mni - 17 Degree Difference · WormTunes - Biospeleology.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/85401fee-4496-4dcf-8942-f724d058ac55" />
-  </programme>
-  <programme start="20270101004208 +0100" stop="20270101010011 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Alex Menchi - Katakis &amp; Denaris Music Intro · Honey Wizard - Open Case · Dosgamert - Anachronisms (1997) · Andreas Viklund - Dreams.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4212cebf-b008-470e-9bf3-3185f509e72d" />
-  </programme>
-  <programme start="20270101010011 +0100" stop="20270101011638 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Sebek Fereh Ra - Chiptune Fairy · HOSHINOHA - Fever Dream ft. Hatsune Miku · MARETU - ミセエネン ft. 初音ミク · Vane Lily - Devil's Casino ft. Gumi Eng.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/04363b7e-f569-45f8-8f94-2ef40e9fe541" />
-  </programme>
-  <programme start="20270101011638 +0100" stop="20270101013611 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : MiliSen - Daydream ft. Kasane Teto · deft / TAS - Triplerot · Science - Subspace · defacto2 - First cracktro - Rogue - rogue-1109.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/36a316ba-ce48-4819-9999-d8cd077dfcd0" />
-  </programme>
-  <programme start="20270101013611 +0100" stop="20270101015554 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : Cosine - Spectral · RiSING STYLE - Elle · noh - FACT.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">J-Rock</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/b2f5914d-b63b-4f5d-a5de-4ac051b2cc13" />
-  </programme>
-  <programme start="20270101015554 +0100" stop="20270101020134 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : napskint - Real.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/2ecfe6da-3c6e-42f6-8c24-1291f7d7026c" />
-  </programme>
-  <programme start="20270101020134 +0100" stop="20270101021643 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : SpecialThanks - ミラコーナイト · iZme - Starling Crowds · TXMIYAMA - OUTSIDERS · iju - DIVA - Ah!</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/839bb85d-d581-40e3-bcbf-022bca58ad81" />
-  </programme>
-  <programme start="20270101021643 +0100" stop="20270101023638 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : HoneyWorks - ジュリエッタ · Samar Productions - Amanita (80%) · defacto2 - DEViANCE Cracktro 2006.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/5d54614a-5a71-460b-a214-ea3cc817c385" />
-  </programme>
-  <programme start="20270101023638 +0100" stop="20270101023838 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : NEMESiS - Civilization intro.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/24233448-196e-42a8-a183-b444d4ff56e0" />
-  </programme>
-  <programme start="20270101023838 +0100" stop="20270101025340 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Hokuto Force - Another World Intro · Vane Lily - Heart's Claws ft. Gumi Eng · Flavor Foley - 炜WARD ROMANCE ft. Feng Yi · Yasuha - Ephemeral Eternity ft. Hatsune Miku.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/ae300b30-d4ba-43f2-b745-ad1208eabf68" />
-  </programme>
-  <programme start="20270101025340 +0100" stop="20270101031204 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : MiliSen - Villainess in Lipstick ft. Hatsune Miku · Fairlight &amp; Offence ! - Redefinition · Rebels - Outland Demo · Rufus T. Firefly - TNL The New Link.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/b77472e1-45bb-49b5-8412-5ae7b6545f21" />
-  </programme>
-  <programme start="20270101031204 +0100" stop="20270101033101 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Andylon - Jul-demo (1990) · SOUNDER - DAY BY DAY · ドレスコーズ - 襲撃 · noh - MONTANA.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">J-Rock</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/34322c9d-156f-453c-910b-8310e29ebac3" />
-  </programme>
-  <programme start="20270101033101 +0100" stop="20270101034639 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : aeronauts - バースデイ · MARETU - ビノミ ft. 初音ミク · Vane Lily - Harlequin Contraption ft. Kasane Teto · HeavenWraith - Real ft. Hatsune Miku.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c3829977-1ecf-49ab-8045-c716da601b1d" />
-  </programme>
-  <programme start="20270101034639 +0100" stop="20270101035734 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : seeeeecun - トニト · WormTunes - BREACH PROTOCOL · 0mni - Aurora Australis.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
     <category lang="fr">Electronic</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/558658dc-dce9-44ae-a88c-c0cfa6002d15" />
+    <icon src="https://znth.tv/xmltv/frame/8f1569ff-2df3-4287-ad73-bbe25d593cba" />
   </programme>
-  <programme start="20270101035734 +0100" stop="20270101040806 +0100" channel="whiplashzenith">
+  <programme start="20270101005708 +0100" stop="20270101010723 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">1 clip</sub-title>
     <desc lang="fr">Tracklist : Psygnosis - FIIIX 2.0.</desc>
@@ -736,86 +617,206 @@
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/1661d60a-348e-42b2-a3ca-4c91f39d9add" />
   </programme>
-  <programme start="20270101040806 +0100" stop="20270101042135 +0100" channel="whiplashzenith">
+  <programme start="20270101010723 +0100" stop="20270101012034 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : MARETU - スクラマイズ ft. 初音ミク · Flavor Foley - ELECTRIC WEEKEND ZONE ft. KAITO · seeeeecun - ホワイトダウト · HOSHINOHA - Photosynthesis ft. Adachi Rei.</desc>
+    <desc lang="fr">Tracklist : MARETU - うみなおし ft. 初音ミク · Vane Lily - Pitter-Patter ft. Enid &amp; Hatsune Miku · syudou - 狂乱ピエロ ft. 初音ミク · HOSHINOHA - Dancing In The Rain ft. Hatsune Miku.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/a41acb20-944f-4236-9ddc-39ee68b452bc" />
-  </programme>
-  <programme start="20270101042135 +0100" stop="20270101043300 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : acrisec64 - Acrise &amp; Excess C64 Cracktro #9 · Angels - Prince of Persia · Budbrain - Africa · Fossil - PCambrian Comrades.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/a390cd35-699b-45d8-a86b-03f0c2e9ef66" />
-  </programme>
-  <programme start="20270101043300 +0100" stop="20270101044710 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Android Apartment - 悲しい ANDROID · Raimu - Wisteria Arbour · seeeeecun - 傍若舞人 · MiliSen - Fever Dream ft. Kasane Teto SV2.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">City Pop</category>
-    <category lang="fr">Lo-Fi</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c4b5c109-bd1c-472d-a835-a8726bac444e" />
-  </programme>
-  <programme start="20270101044710 +0100" stop="20270101050022 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : なきそ - お呪い ft. 花隈千冬 · Flavor Foley - Human ft. SF-A2 Miki · Razor 1911 - Colin McRae Rally 2 · qop - doddering.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/6473f476-2bb3-4e57-a7fe-43961c67a204" />
-  </programme>
-  <programme start="20270101050022 +0100" stop="20270101051058 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : compoundsound - Modplug Tracker Demo · Razor1911 - Settlers 3 intro · MiliSen - I Love You the Most「一番好きよ」 ft. Kasane Teto &amp; Hibiki Koto · seeeeecun - 呪いのポーズ.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/aad7270a-b53a-4220-a9cb-1284be6b8fbc" />
-  </programme>
-  <programme start="20270101051058 +0100" stop="20270101052905 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : MARETU - うみなおし ft. 初音ミク · なきそ - みなごろし ft. 歌愛ユキ · napskint - Wreckage · J-Rox - REDEMPTION.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">J-Rock</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/67c36259-8639-4486-84b4-6e5a303e19be" />
   </programme>
-  <programme start="20270101052905 +0100" stop="20270101054509 +0100" channel="whiplashzenith">
+  <programme start="20270101012034 +0100" stop="20270101013818 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : THE MICRO HEAD 4N'S - BLUE MOON · Urara - REVOLVER · MiliSen - Song of the Goddess「女神の歌」 ft. Hatsune Miku · seeeeecun - デーモンライフ.</desc>
+    <desc lang="fr">Tracklist : PainteR - Adobe products 2014 · Neuropa - Seven Circles · SuperJet Spade - Stereotactics Rewritten · WizardCrow - Digital Death.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/f6fa5c62-9399-4739-bb3a-71b0266c1971" />
+  </programme>
+  <programme start="20270101013818 +0100" stop="20270101015246 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : WormTunes - wiley worm the Disgrace · 0mni - Monkey Sing, Monkey Dance. · HOSHINOHA - Nozomi ft. Hatsune Miku · MARETU - マエガミスト ft. 初音ミク.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Electronic</category>
     <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/bb7e4062-ebbc-4c10-aed9-d61cb8fbf2cb" />
+    <icon src="https://znth.tv/xmltv/frame/444ff3d1-0c40-44b1-a957-ddf7d2f5a91a" />
   </programme>
-  <programme start="20270101054509 +0100" stop="20270101060101 +0100" channel="whiplashzenith">
+  <programme start="20270101015246 +0100" stop="20270101020650 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Vane Lily - Paparazzi Murder Party ft. Gumi Eng · Flavor Foley - CONNECT：COMMUNE ft. Hatsune Miku · Crispy Camera Club - 季節のはじまり · MARETU - ニューダーリン ft. 初音ミク.</desc>
+    <desc lang="fr">Tracklist : Flavor Foley - Water the Roses ft. GUMI · なきそ - げのげ ft. ロス · Raimu - Dandelion's Lullaby · WormTunes - a worm as old as grime.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Lo-Fi</category>
+    <category lang="fr">Electronic</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/ef897bda-2ca4-40fd-b2f4-12a9e2a4eef4" />
+  </programme>
+  <programme start="20270101020650 +0100" stop="20270101022139 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : 0mni - Chateau Delve · Honey Wizard - Comestible · Speedvicio - Forest Trouble · arcologies - bethany home.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/e7ffb30a-072c-4159-905f-7304ab480cb5" />
+  </programme>
+  <programme start="20270101022139 +0100" stop="20270101023359 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : R2R - LVC-Audio 2.1 · Raimu - Love Under The Roof · なきそ - 今は限り ft. 初音ミク · seeeeecun - 大暴食.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <category lang="fr">Lo-Fi</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/260b4223-b970-4847-bbdd-a1dfb4e2b261" />
+  </programme>
+  <programme start="20270101023359 +0100" stop="20270101025058 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : 駒木優 - 抱きしめること ft. 初音ミク · Vane Lily - Devil's Casino ft. Gumi Eng · Softarden - NanoPluse · Andreas Viklund - A.L.W.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/fb324d4d-0b4e-4210-9fcf-01c3bc634dae" />
+  </programme>
+  <programme start="20270101025058 +0100" stop="20270101030526 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Laggy - Enjoying the night · Franggdrasil - Keygen Song · なきそ - 化けの花 ft. 初音ミク · Jamie Paige - ROT FOR CLOUT ft. Kasane Teto.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/0b596b39-589d-4b35-9e4b-6b4683e6c32f" />
+  </programme>
+  <programme start="20270101030526 +0100" stop="20270101031922 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : SAWTOWNE - POKÉDANCE ft. Hatsune Miku · seeeeecun - 傍若舞人 · Crispy Camera Club - rock'n'roll wind · Yasuha - Ephemeral Eternity ft. Hatsune Miku.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
     <category lang="fr">Rock</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/2741ece1-ea96-4c1c-be8a-c3713a9d85c9" />
+    <icon src="https://znth.tv/xmltv/frame/dfe64e41-08eb-4052-9c0e-180641d81ecf" />
   </programme>
-  <programme start="20270101060101 +0100" stop="20270101062944 +0100" channel="whiplashzenith">
+  <programme start="20270101031922 +0100" stop="20270101033521 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Vane Lily - A Crow's Trial ft. Dex &amp; Gumi Eng · MARETU - アイムハイ ft. 初音ミク · Jamie Paige - Cadmium Colors ft. Kasane Teto · WormTunes - Annelid Assembler.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Electronic</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/33ba328f-4646-4c8f-a0ce-18a54e129b01" />
+  </programme>
+  <programme start="20270101033521 +0100" stop="20270101035216 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : 0mni - Sun Filled Nights · Android Apartment - 悲しい ANDROID · HoneyWorks - メイドインジャパン · ROCK A JAPONICA - わたしの地図.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">City Pop</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/11c420fc-89dd-4e9f-8bac-e741e14aaf9e" />
+  </programme>
+  <programme start="20270101035216 +0100" stop="20270101041000 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">3 clips</sub-title>
+    <desc lang="fr">Tracklist : Viewtrade - スイートソング · 上野優華 - 君までの距離 · Dead Hackers Society - Sweety.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/e3fbf631-bb6b-4c0c-a5b2-7d6f5f1d7ec6" />
+  </programme>
+  <programme start="20270101041000 +0100" stop="20270101042333 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : Hokuto Force - Wizard of Wor.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/4842f621-5c45-43d4-ad27-6ac8b04b649c" />
+  </programme>
+  <programme start="20270101042333 +0100" stop="20270101044246 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">3 clips</sub-title>
+    <desc lang="fr">Tracklist : Offence - Spaceout · Dimension X - Retina Burn One · ROCK A JAPONICA - タコ感.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/85401fee-4496-4dcf-8942-f724d058ac55" />
+  </programme>
+  <programme start="20270101044246 +0100" stop="20270101044743 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : HoneyWorks - おまえも♡</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/aba04882-5ec7-4522-baaf-015d33817526" />
+  </programme>
+  <programme start="20270101044743 +0100" stop="20270101050412 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : INSRiA - Pick Me Up · KLYDIX - 儚い幻 (Fleeting Illusion) · SpecialThanks - ミラコーナイト · noh - MONTANA.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <category lang="fr">J-Rock</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/ba00234c-c538-4b7d-8fe1-86703b409336" />
+  </programme>
+  <programme start="20270101050412 +0100" stop="20270101052306 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : THE BLUE HEARTS - キスしてほしい · ドレスコーズ - やりすぎた天使 · HeavenWraith - Wayward Soul's Serenade ft. Hatsune Miku · Flavor Foley - Human ft. SF-A2 Miki.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Rock</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/2776dcf6-79f9-4ca2-a3cd-ee91aae6fec7" />
+  </programme>
+  <programme start="20270101052306 +0100" stop="20270101053648 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Vane Lily - higanbana milk tea ft. shian · なきそ - 間際の乙女 ft. 初音ミク · Crispy Camera Club - 季節のはじまり · VVLV Music - Outdoor Session.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Rock</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/d5aa5454-4be8-4085-9e19-cf6046883888" />
+  </programme>
+  <programme start="20270101053648 +0100" stop="20270101055127 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : FreezeFlame - Žan Šadl-Ferš - Joyful path to the next dawn · KenKoTaiji - Breakcore Challenge · Lazy Panda - Keygen · Disaster Area - Gagrakacka Mind Zones.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/03059cc3-8818-4b6b-90eb-050236baea80" />
+  </programme>
+  <programme start="20270101055127 +0100" stop="20270101060129 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">3 clips</sub-title>
+    <desc lang="fr">Tracklist : Hokuto Force - Another World Intro · Andylon - Jul-demo (1990) · NEMESiS - Civilization intro.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/ae300b30-d4ba-43f2-b745-ad1208eabf68" />
+  </programme>
+  <programme start="20270101060129 +0100" stop="20270101063012 +0100" channel="whiplashzenith">
     <title lang="fr">Gilet Rouge</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -824,9 +825,9 @@
     <icon src="https://znth.tv/xmltv/icon/e118a4d6-b831-481e-af0c-120f61a99c52" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261231124757 +0100" />
+    <previously-shown start="20261231124752 +0100" />
   </programme>
-  <programme start="20270101062944 +0100" stop="20270101070118 +0100" channel="whiplashzenith">
+  <programme start="20270101063012 +0100" stop="20270101070145 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -836,7 +837,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20261230215810 +0100" />
   </programme>
-  <programme start="20270101070118 +0100" stop="20270101072922 +0100" channel="whiplashzenith">
+  <programme start="20270101070145 +0100" stop="20270101072950 +0100" channel="whiplashzenith">
     <title lang="fr">Messes Basses avec Kenzoche</title>
     <sub-title lang="fr">Messes Basses avec Kenzoche - S01E01 (version prototype)</sub-title>
     <date>2026</date>
@@ -846,12 +847,12 @@
     <icon src="https://znth.tv/xmltv/icon/00813d0b-8188-4b79-b359-8f0ec207a5aa" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261231190147 +0100" />
+    <previously-shown start="20261231190143 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101072922 +0100" stop="20270101075944 +0100" channel="whiplashzenith">
+  <programme start="20270101072950 +0100" stop="20270101080012 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -861,7 +862,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <previously-shown start="20261231065651 +0100" />
   </programme>
-  <programme start="20270101075944 +0100" stop="20270101083205 +0100" channel="whiplashzenith">
+  <programme start="20270101080012 +0100" stop="20270101083234 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -871,7 +872,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <previously-shown start="20261230222939 +0100" />
   </programme>
-  <programme start="20270101083205 +0100" stop="20270101084207 +0100" channel="whiplashzenith">
+  <programme start="20270101083234 +0100" stop="20270101084236 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 1</sub-title>
     <desc lang="fr">In this first edition of the series we meet the 23 participants taking part in this survival challenge as they enter the 600-acre wilderness that will be their home for the next year.</desc>
@@ -899,7 +900,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20261217123124 +0100" />
   </programme>
-  <programme start="20270101084207 +0100" stop="20270101085240 +0100" channel="whiplashzenith">
+  <programme start="20270101084236 +0100" stop="20270101085309 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 2</sub-title>
     <desc lang="fr">The 23 participants must learn to live together - which is easier for some than others. Anton is confronted over the time it is taking him to build his cabin, leading to disagreements over other work.</desc>
@@ -928,7 +929,7 @@
     <episode-num system="onscreen">S01E02</episode-num>
     <previously-shown start="20261217124126 +0100" />
   </programme>
-  <programme start="20270101085240 +0100" stop="20270101090333 +0100" channel="whiplashzenith">
+  <programme start="20270101085309 +0100" stop="20270101090403 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 3</sub-title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
@@ -957,7 +958,7 @@
     <episode-num system="onscreen">S01E03</episode-num>
     <new />
   </programme>
-  <programme start="20270101090333 +0100" stop="20270101091503 +0100" channel="whiplashzenith">
+  <programme start="20270101090403 +0100" stop="20270101091533 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 4</sub-title>
     <desc lang="fr">Spring has arrived and while one of the male participants sets his romantic sights on one of the women, another member of the group attempts to split the group and force the weaker members to leave.</desc>
@@ -986,7 +987,7 @@
     <episode-num system="onscreen">S01E04</episode-num>
     <previously-shown start="20261221123054 +0100" />
   </programme>
-  <programme start="20270101091503 +0100" stop="20270101092550 +0100" channel="whiplashzenith">
+  <programme start="20270101091533 +0100" stop="20270101092620 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 5</sub-title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
@@ -1016,7 +1017,7 @@
     <episode-num system="onscreen">S01E05</episode-num>
     <new />
   </programme>
-  <programme start="20270101092550 +0100" stop="20270101094441 +0100" channel="whiplashzenith">
+  <programme start="20270101092620 +0100" stop="20270101094510 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 6</sub-title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
@@ -1044,7 +1045,7 @@
     <episode-num system="onscreen">S01E06</episode-num>
     <new />
   </programme>
-  <programme start="20270101094441 +0100" stop="20270101095622 +0100" channel="whiplashzenith">
+  <programme start="20270101094510 +0100" stop="20270101095651 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 7</sub-title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
@@ -1072,7 +1073,7 @@
     <episode-num system="onscreen">S01E07</episode-num>
     <previously-shown start="20261221124224 +0100" />
   </programme>
-  <programme start="20270101095622 +0100" stop="20270101101147 +0100" channel="whiplashzenith">
+  <programme start="20270101095651 +0100" stop="20270101101217 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <sub-title lang="fr">Épisode 8</sub-title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
@@ -1096,7 +1097,7 @@
     <episode-num system="onscreen">S01E08</episode-num>
     <new />
   </programme>
-  <programme start="20270101101147 +0100" stop="20270101102632 +0100" channel="whiplashzenith">
+  <programme start="20270101101217 +0100" stop="20270101102702 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
     <credits>
@@ -1118,7 +1119,7 @@
     <episode-num system="onscreen">S02E06</episode-num>
     <new />
   </programme>
-  <programme start="20270101102632 +0100" stop="20270101103956 +0100" channel="whiplashzenith">
+  <programme start="20270101102702 +0100" stop="20270101104026 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
     <credits>
@@ -1140,7 +1141,7 @@
     <episode-num system="onscreen">S02E07</episode-num>
     <new />
   </programme>
-  <programme start="20270101103956 +0100" stop="20270101110108 +0100" channel="whiplashzenith">
+  <programme start="20270101104026 +0100" stop="20270101110134 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
     <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
     <credits>
@@ -1162,52 +1163,43 @@
     <episode-num system="onscreen">S02E08</episode-num>
     <new />
   </programme>
-  <programme start="20270101110108 +0100" stop="20270101111010 +0100" channel="whiplashzenith">
+  <programme start="20270101110134 +0100" stop="20270101111926 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : acrisec64 - Acrise C64 Cracktro #6 · Universe - JAM · Prodigy - Crack Intro Super Street Fighter II · Rob Huston - Guild of Thieves: You GoT It!</desc>
+    <desc lang="fr">Tracklist : HoneyWorks - ハートブーケ · tradd - Amber Grain · iZme - Starling Crowds · ROCK A JAPONICA - Dreaming Road.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
+    <category lang="fr">J-Pop</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/61090622-d00a-46dd-9891-be571a599884" />
+    <icon src="https://znth.tv/xmltv/frame/20e868c4-ed69-44e5-8f8f-b1d56f537e6f" />
   </programme>
-  <programme start="20270101111010 +0100" stop="20270101112549 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : Aleksander D - Goat Simulator 2014 1.1.28847 +7 · Tuteju79 - Space Axe · Andreas Viklund - When I Saw You.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/ddc994a4-d3c2-4d9e-8f5b-aea0f5e43c07" />
-  </programme>
-  <programme start="20270101112549 +0100" stop="20270101113656 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : Neuropa - Seven Circles.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/8e9c303c-3070-4120-bdac-00cb6ab19f12" />
-  </programme>
-  <programme start="20270101113656 +0100" stop="20270101115120 +0100" channel="whiplashzenith">
+  <programme start="20270101111926 +0100" stop="20270101113432 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : HOSHINOHA - Octopus Girl (Demo) ft. Hatsune Miku · seeeeecun - 馬鹿者 · なきそ - 毒して頂戴 ft. 初音ミク · HeavenWraith - No Encore ft. Hatsune Miku.</desc>
+    <desc lang="fr">Tracklist : CATTS - Entomofilia ft. Gumi Megpoid · Vane Lily - Harlequin Contraption ft. Kasane Teto · HOSHINOHA - HATSUNE MACINTOSH ft. Hatsune Miku · seeeeecun - 呪いのポーズ.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/f25d145e-6165-410b-bdd2-584292d508cf" />
+    <icon src="https://znth.tv/xmltv/frame/0ef89732-6230-4674-8f58-7b9493664245" />
   </programme>
-  <programme start="20270101115120 +0100" stop="20270101120127 +0100" channel="whiplashzenith">
+  <programme start="20270101113432 +0100" stop="20270101115038 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : Raw Quant - My Kindergarten +3 · acrisec64 - Acrise Cracktro #12 · Red Sector - Follow me.</desc>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Raw Quant - My Kindergarten +3 · Union - Yacdt · Fossil - PCambrian Comrades · Hetero - Razor 1911 Cracktro.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Demoscene</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/46a888be-2bef-4d32-9dbb-493badba1363" />
   </programme>
-  <programme start="20270101120127 +0100" stop="20270101130123 +0100" channel="whiplashzenith">
+  <programme start="20270101115038 +0100" stop="20270101120153 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">2 clips</sub-title>
+    <desc lang="fr">Tracklist : WormTunes - Wriggling Organic Research Mechanism · 0mni - It recursed, with powerful resistance.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Electronic</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/b40c5138-f51b-4677-9576-7b214930e7d2" />
+  </programme>
+  <programme start="20270101120153 +0100" stop="20270101130150 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 1</sub-title>
     <credits>
@@ -1227,7 +1219,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101130123 +0100" stop="20270101133823 +0100" channel="whiplashzenith">
+  <programme start="20270101130150 +0100" stop="20270101133850 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 2</sub-title>
     <credits>
@@ -1247,7 +1239,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101133823 +0100" stop="20270101135430 +0100" channel="whiplashzenith">
+  <programme start="20270101133850 +0100" stop="20270101135456 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 4</sub-title>
     <credits>
@@ -1267,7 +1259,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101135430 +0100" stop="20270101143138 +0100" channel="whiplashzenith">
+  <programme start="20270101135456 +0100" stop="20270101143204 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 6</sub-title>
     <credits>
@@ -1287,72 +1279,71 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101143138 +0100" stop="20270101144809 +0100" channel="whiplashzenith">
+  <programme start="20270101143204 +0100" stop="20270101144910 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Vane Lily - The Making of a Chimera ft. Utatane Piko · なきそ - 触れたら最後 ft. 歌愛ユキ · 駒木優 - 抱きしめること ft. 初音ミク · HOSHINOHA - Dear Sea Anemone ft. Flower.</desc>
+    <desc lang="fr">Tracklist : WE ARE! - PAIN part Ⅱ · ACHOOU WACHAA - 未完成な日々を今 · aeronauts - バースデイ · napskint - Real.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Rock</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/8fde90db-1f60-44fb-bdd5-23119d841a58" />
+  </programme>
+  <programme start="20270101144910 +0100" stop="20270101150425 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HOSHINOHA - Aquarium ft. Hatsune Miku · Jamie Paige - BIRDBRAIN (w/ OK Glass) ft. Kasane Teto · seeeeecun - アングリーヘッド · MARETU - ゴキブリの味 ft. 初音ミク.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/0c4d007d-7bb1-4cbf-a012-e40f8d9b9c7b" />
+    <icon src="https://znth.tv/xmltv/frame/dfd3f171-1a3e-4258-b190-906d2056aa13" />
   </programme>
-  <programme start="20270101144809 +0100" stop="20270101150642 +0100" channel="whiplashzenith">
+  <programme start="20270101150425 +0100" stop="20270101152229 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Disaster Area - Gagrakacka Mind Zones · Razor 1911 - WARGASM · Necktwister666 - Narcotic Flower Demo · Lethargy - Wavemode.</desc>
+    <desc lang="fr">Tracklist : ROCK A JAPONICA - タンバリン、凛々 · HoneyWorks - ジュリエッタ · iju - DIVA - Ah! · ユタ州 - ダブンガ.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
+    <category lang="fr">J-Pop</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/ff32172d-0cd8-49ad-bc1d-90759907181f" />
+    <icon src="https://znth.tv/xmltv/frame/e24d4c77-727a-474a-b5fd-798f097c030e" />
   </programme>
-  <programme start="20270101150642 +0100" stop="20270101152410 +0100" channel="whiplashzenith">
+  <programme start="20270101152229 +0100" stop="20270101153210 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Mokotz - La Complainte du Nolife · Yasuha - Neverlasting Love ft. Hatsune Miku · MiliSen - Witch That You Are 「魔女だから」 ft. Hatsune Miku · Jamie Paige - Dance Delightful ft. Adachi Rei.</desc>
+    <sub-title lang="fr">3 clips</sub-title>
+    <desc lang="fr">Tracklist : なきそ - みまま ft. 歌愛ユキ · Vane Lily - Of Matches and Rust ft. Apollo Kepler · HOSHINOHA - Dear Miss Invisible (Demo) ft. Flower &amp; Hatsune Miku.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/1193a400-744a-4207-b63d-3122339b9c58" />
+    <icon src="https://znth.tv/xmltv/frame/4d920350-2010-4dac-8fe5-ee572fc84271" />
   </programme>
-  <programme start="20270101152410 +0100" stop="20270101153143 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : Vane Lily - The H.A.G. ft. Apollo Kepler · mxd's Channel - adlibsp.rad.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/7e42a786-bd9e-4c25-820f-e0a2c5c0fd7f" />
-  </programme>
-  <programme start="20270101153143 +0100" stop="20270101171643 +0100" channel="whiplashzenith">
+  <programme start="20270101153210 +0100" stop="20270101171710 +0100" channel="whiplashzenith">
     <title lang="fr">L'enfant du Net</title>
     <category lang="fr">Film</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/2b74bcf4-8bda-4b7f-a181-dda8dec3044d" />
     <new />
   </programme>
-  <programme start="20270101171643 +0100" stop="20270101174207 +0100" channel="whiplashzenith">
+  <programme start="20270101171710 +0100" stop="20270101174234 +0100" channel="whiplashzenith">
     <title lang="fr">Drame 71 (court-métrage)</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/1dffc63f-c5a1-4dcc-8471-c0868a84e4ed" />
     <previously-shown start="20261220100327 +0100" />
   </programme>
-  <programme start="20270101174207 +0100" stop="20270101175627 +0100" channel="whiplashzenith">
+  <programme start="20270101174234 +0100" stop="20270101175654 +0100" channel="whiplashzenith">
     <title lang="fr">La Noche de los Muertos</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/c2878c09-c006-4a8d-8af3-d4d0952ef0c6" />
     <new />
   </programme>
-  <programme start="20270101175627 +0100" stop="20270101180118 +0100" channel="whiplashzenith">
+  <programme start="20270101175654 +0100" stop="20270101180144 +0100" channel="whiplashzenith">
     <title lang="fr">La Vérité sur les METALLEUX !</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/fa180a3c-b1a4-4632-a806-61e27d901660" />
     <previously-shown start="20261220205846 +0100" />
   </programme>
-  <programme start="20270101180118 +0100" stop="20270101190221 +0100" channel="whiplashzenith">
+  <programme start="20270101180144 +0100" stop="20270101190246 +0100" channel="whiplashzenith">
     <title lang="fr">L'Heure d'Improfessionnel</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -1367,7 +1358,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101190221 +0100" stop="20270101200339 +0100" channel="whiplashzenith">
+  <programme start="20270101190246 +0100" stop="20270101200405 +0100" channel="whiplashzenith">
     <title lang="fr">L'Heure d'Improfessionnel</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -1382,7 +1373,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101200339 +0100" stop="20270101203106 +0100" channel="whiplashzenith">
+  <programme start="20270101200405 +0100" stop="20270101203128 +0100" channel="whiplashzenith">
     <title lang="fr">Open Source</title>
     <sub-title lang="fr">Épisode 1</sub-title>
     <date>2019</date>
@@ -1394,7 +1385,7 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20261227180103 +0100" />
   </programme>
-  <programme start="20270101203106 +0100" stop="20270101212528 +0100" channel="whiplashzenith">
+  <programme start="20270101203128 +0100" stop="20270101212550 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -1414,7 +1405,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101212528 +0100" stop="20270101222036 +0100" channel="whiplashzenith">
+  <programme start="20270101212550 +0100" stop="20270101222057 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -1434,7 +1425,7 @@
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270101222036 +0100" stop="20270101230000 +0100" channel="whiplashzenith">
+  <programme start="20270101222057 +0100" stop="20270101230000 +0100" channel="whiplashzenith">
     <title lang="fr">Messes Basses avec Kenzoche</title>
     <desc lang="fr">Messes Basses avec Kenzoche, c'est l'émission où Kenzoche reçoit des artistes pour dire tout haut ce que personne n'ose dire. {BR}{BR}Ce soir, Kenzoche reçoit @boucledore84, un cinéaste, artiste et activiste politique avignonnais (et accessoirement son meilleur pote). {BR}{BR}Retrouvez Messes Basses avec Kenzoche sur : {BR}https://www.znth.tv/{BR}https://instagram.com/@messesbasseskenzoche{BR}{BR} —  —  — {BR}Une émission @kenzocheprod{BR}© Tous droits réservés - 2025-2026{BR}{BR}POUR CEUX QUI BOUGENT, PAS POUR CEUX QUI S'CHIENT DESSUS.</desc>
     <date>20260905</date>
@@ -1463,9 +1454,9 @@
     <category lang="fr">News</category>
     <category lang="fr">Talk</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/15509c01-8b62-4755-a7c7-9e25522b8b85" />
-    <episode-num system="xmltv_ns">2025.363.</episode-num>
-    <episode-num system="onscreen">S2026E364</episode-num>
+    <icon src="https://znth.tv/xmltv/icon/7eda21a6-8262-43e4-9643-b6a5eb1dd78f" />
+    <episode-num system="xmltv_ns">2025.364.</episode-num>
+    <episode-num system="onscreen">S2026E365</episode-num>
     <new />
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
@@ -1734,7 +1725,7 @@
     <icon src="https://znth.tv/xmltv/icon/112ada38-3146-4405-89e4-25ea80c575aa" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101200339 +0100" />
+    <previously-shown start="20270101200405 +0100" />
   </programme>
   <programme start="20270102062350 +0100" stop="20270102065413 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
@@ -1744,7 +1735,7 @@
     <icon src="https://znth.tv/xmltv/icon/d7009263-8ed5-4716-accf-185b94f21d85" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20270101072922 +0100" />
+    <previously-shown start="20270101072950 +0100" />
   </programme>
   <programme start="20270102065413 +0100" stop="20270102075259 +0100" channel="whiplashzenith">
     <title lang="fr">La Radio Libre zén!th</title>
@@ -1756,7 +1747,7 @@
     <icon src="https://znth.tv/xmltv/icon/2084cbc5-29de-42f7-9507-eb2ac3fd21e3" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20261231161549 +0100" />
+    <previously-shown start="20261231161545 +0100" />
   </programme>
   <programme start="20270102075259 +0100" stop="20270102083152 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
@@ -1776,7 +1767,7 @@
     <icon src="https://znth.tv/xmltv/icon/7588063b-d469-46bf-a12e-dc12c0428506" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261231083149 +0100" />
+    <previously-shown start="20261231083145 +0100" />
   </programme>
   <programme start="20270102090335 +0100" stop="20270102093551 +0100" channel="whiplashzenith">
     <title lang="fr">Tout le Monde Veut Prendre Son Bloc</title>
@@ -2401,7 +2392,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/83b7aed7-2a1a-4f72-bbe8-9df97dee9ff2" />
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <episode-num system="onscreen">S01E04</episode-num>
-    <previously-shown start="20261231151552 +0100" />
+    <previously-shown start="20261231151547 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -2416,7 +2407,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/00813d0b-8188-4b79-b359-8f0ec207a5aa" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101070118 +0100" />
+    <previously-shown start="20270101070145 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -2473,7 +2464,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/15509c01-8b62-4755-a7c7-9e25522b8b85" />
     <episode-num system="xmltv_ns">2025.363.</episode-num>
     <episode-num system="onscreen">S2026E364</episode-num>
-    <previously-shown start="20270101230000 +0100" />
+    <new />
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
     </star-rating>
@@ -2702,7 +2693,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/dff573b4-53fe-4903-83e6-ea096f7ffb34" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101062944 +0100" />
+    <previously-shown start="20270101063012 +0100" />
   </programme>
   <programme start="20270103065328 +0100" stop="20270103072710 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
@@ -2852,7 +2843,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/65010cab-6255-4197-9241-85c680ecc9b7" />
     <episode-num system="xmltv_ns">0.5.</episode-num>
     <episode-num system="onscreen">S01E06</episode-num>
-    <previously-shown start="20270101135430 +0100" />
+    <previously-shown start="20270101135456 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -3319,7 +3310,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/36dc5b78-178d-4103-92c7-1e7ad448f0b4" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20261231171534 +0100" />
+    <previously-shown start="20261231171530 +0100" />
     <star-rating system="Jellyfin">
       <value>8.2/10</value>
     </star-rating>
@@ -3960,7 +3951,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/28848409-d9a0-4f13-8dba-dd05e1d778c9" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20270101075944 +0100" />
+    <previously-shown start="20270101080012 +0100" />
   </programme>
   <programme start="20270104203150 +0100" stop="20270104212853 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
@@ -4011,7 +4002,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/e118a4d6-b831-481e-af0c-120f61a99c52" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101060101 +0100" />
+    <previously-shown start="20270101060129 +0100" />
   </programme>
   <programme start="20270104230000 +0100" stop="20270105000000 +0100" channel="whiplashzenith">
     <title lang="fr">Democracy Now!</title>
@@ -4343,7 +4334,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/0f2b514d-e3e6-4f16-b082-af10ff8ba97f" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101083205 +0100" />
+    <previously-shown start="20270101083234 +0100" />
   </programme>
   <programme start="20270105084143 +0100" stop="20270105085215 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4372,7 +4363,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/43531f5a-00ad-414c-af14-34674314e683" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20270101084207 +0100" />
+    <previously-shown start="20270101084236 +0100" />
   </programme>
   <programme start="20270105085215 +0100" stop="20270105090309 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4401,7 +4392,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/561a4d8c-6576-4b0a-8f39-170fbb5053f9" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20270101085240 +0100" />
+    <previously-shown start="20270101085309 +0100" />
   </programme>
   <programme start="20270105090309 +0100" stop="20270105091439 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4430,7 +4421,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/39ec88b3-81cc-45f9-8eef-d68db5d1b1d5" />
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <episode-num system="onscreen">S01E04</episode-num>
-    <previously-shown start="20270101090333 +0100" />
+    <previously-shown start="20270101090403 +0100" />
   </programme>
   <programme start="20270105091439 +0100" stop="20270105092526 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4460,7 +4451,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/ce077a27-2be8-4978-a8fb-47dad09b1930" />
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <episode-num system="onscreen">S01E05</episode-num>
-    <previously-shown start="20270101091503 +0100" />
+    <previously-shown start="20270101091533 +0100" />
   </programme>
   <programme start="20270105092526 +0100" stop="20270105094417 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4488,7 +4479,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/1d5e1cee-3ca7-49e9-9dc6-706d00e41300" />
     <episode-num system="xmltv_ns">0.5.</episode-num>
     <episode-num system="onscreen">S01E06</episode-num>
-    <previously-shown start="20270101092550 +0100" />
+    <previously-shown start="20270101092620 +0100" />
   </programme>
   <programme start="20270105094417 +0100" stop="20270105095558 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4516,7 +4507,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/f2be9581-857a-426a-b955-b76d82c95646" />
     <episode-num system="xmltv_ns">0.6.</episode-num>
     <episode-num system="onscreen">S01E07</episode-num>
-    <previously-shown start="20270101094441 +0100" />
+    <previously-shown start="20270101094510 +0100" />
   </programme>
   <programme start="20270105095558 +0100" stop="20270105101123 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4540,7 +4531,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/2c091887-447d-404d-9a60-bd9d3be60c74" />
     <episode-num system="xmltv_ns">0.7.</episode-num>
     <episode-num system="onscreen">S01E08</episode-num>
-    <previously-shown start="20270101095622 +0100" />
+    <previously-shown start="20270101095651 +0100" />
   </programme>
   <programme start="20270105101123 +0100" stop="20270105102608 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4562,7 +4553,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/13f45362-2dce-48e9-9943-6fb425e8997a" />
     <episode-num system="xmltv_ns">1.5.</episode-num>
     <episode-num system="onscreen">S02E06</episode-num>
-    <previously-shown start="20270101101147 +0100" />
+    <previously-shown start="20270101101217 +0100" />
   </programme>
   <programme start="20270105102608 +0100" stop="20270105103932 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4584,7 +4575,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/0ca98833-8484-4206-b56c-21fc5d7e0200" />
     <episode-num system="xmltv_ns">1.6.</episode-num>
     <episode-num system="onscreen">S02E07</episode-num>
-    <previously-shown start="20270101102632 +0100" />
+    <previously-shown start="20270101102702 +0100" />
   </programme>
   <programme start="20270105103932 +0100" stop="20270105110117 +0100" channel="whiplashzenith">
     <title lang="fr">Eden</title>
@@ -4606,7 +4597,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/dbfe53d6-0bab-4e6f-8216-e2185cce75e7" />
     <episode-num system="xmltv_ns">1.7.</episode-num>
     <episode-num system="onscreen">S02E08</episode-num>
-    <previously-shown start="20270101103956 +0100" />
+    <previously-shown start="20270101104026 +0100" />
   </programme>
   <programme start="20270105110117 +0100" stop="20270105111709 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
@@ -4700,7 +4691,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/5e764fad-4314-4cca-bdad-be6c96cf1577" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101120127 +0100" />
+    <previously-shown start="20270101120153 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -4810,7 +4801,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/5df695a8-676a-4b6d-8e9f-5f0b8e7eab48" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101180118 +0100" />
+    <previously-shown start="20270101180144 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -4825,7 +4816,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/b0b17831-ec15-4ded-995f-742fc7a09465" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20270101190221 +0100" />
+    <previously-shown start="20270101190246 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -4877,7 +4868,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/07c73327-9333-4e0f-b040-c781c0d54b23" />
     <episode-num system="xmltv_ns">0.12.</episode-num>
     <episode-num system="onscreen">S01E13</episode-num>
-    <previously-shown start="20270101203106 +0100" />
+    <previously-shown start="20270101203128 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -5177,7 +5168,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/b635f027-9c53-4fde-ba84-3302c8a5281f" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101222036 +0100" />
+    <previously-shown start="20270101222057 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -6277,7 +6268,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <icon src="https://znth.tv/xmltv/icon/a37c6213-39f1-4109-930e-dad33ad81fcb" />
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <episode-num system="onscreen">S01E04</episode-num>
-    <previously-shown start="20270101133823 +0100" />
+    <previously-shown start="20270101133850 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -6334,7 +6325,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <category lang="fr">Reality</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/bc2baa51-b934-422c-89e5-5a87cd608f20" />
-    <previously-shown start="20261231181222 +0100" />
+    <previously-shown start="20261231181218 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
