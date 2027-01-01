@@ -218,6 +218,7 @@ _FIZZ_BEFORE_MIDNIGHT_DESC = ("The last sugar rush of the evening: Looney Tunes,
 _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden age."
 # Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
 DESC_TYPOS = {
+    "and no doubt would he have drowned if the team had not saved him": "and he would have drowned if the team hadn't saved him",   # SRMTHFG "Depths of Fear"
     "same estate as him.Ricky says": "same estate as him. Ricky says",   # The Ricky Gervais Show "Art"
     "has set up a booth were children": "has set up a booth where children",   # The Brak Show "Bully" (Dec 27 2026)
     "paranoid,confused": "paranoid, confused",                     # Kenny vs. Spenny "Who Can Dance the Longest?"
@@ -3032,6 +3033,7 @@ def _drop_crossref(t):
     return t[m.end()].upper() + t[m.end() + 1:] if m and len(t) > m.end() else t
 
 EEL_DESC_OVERRIDE = {
+    ("The Brak Show", "We Ski in Peace"): "Brak wants to go to work with Father on \"Go to Work with Your Father Day,\" but his mom reveals that Father doesn't have a job. When he shows her the secret underground base where he keeps Earth safe for no pay, she forces him to get a real job at the local ice cream shop, just as alien ants from outer space attack.",
     ("Martin", "Baby You Can Drive My Car"): "Everybody pools together to buy a raffle ticket from Roscoe and wins a brand new SUV. They decide to share it, each driving on a different day of the week, but they all end up running the vehicle into the ground and have to get rid of it.",
     ("Jackie Chan Adventures", "Enter the Cat"): "Jackie finds a highly valued cat statue that magically transforms anyone it scratches. Forced to steal it back for a gangster while Jackie is in jail, Jade retrieves the statue but gets scratched in the process, and Uncle's research says the cure lies within.",
     ("Heavy Traffic (1973)", None): "A dropout struggles to become a cartoonist and filmmaker, drawing inspiration from the harsh, gritty world around him. When he gets a chance to pitch a film idea to a movie mogul, the story proves too outrageous: a far-future Earth where a mutant antihero challenges and kills God.",
@@ -4782,6 +4784,31 @@ def fetch_xml_safe(url, name, headers=None, tries=3):
         time.sleep(20)
     return ET.fromstring("<tv></tv>")
 
+# Window TV left whiplash.cc's schedule.xml (Dec 31 2026); it relaunches 25 Jan 2027 at 8pm GMT (its Discord).
+# While the feed has nothing for it, fill the channel with offline blocks up to the relaunch.
+WINDOW_TV_OFFLINE = ("Window TV is currently offline...",
+                     "Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new "
+                     "programming, and more films, documentaries and special events.",
+                     datetime(2027, 1, 25, 20, 0, tzinfo=timezone.utc))
+
+def _offline_filler(tv, cid, title, desc, until, days=7, block_h=12):
+    """Append 12-hour offline blocks for channel cid from the end of what it has (or now) up to
+    `until`, at most `days` ahead. Used only when the feed gave the channel nothing this run."""
+    now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
+    stops = [p.get("stop")[:14] for p in tv.findall("programme") if p.get("channel") == cid and p.get("stop")]
+    start = max([now] + [datetime.strptime(s, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc) for s in stops])
+    end = min(until, now + timedelta(days=days))
+    added = 0
+    while start < end:
+        stop = min(start + timedelta(hours=block_h), end)
+        p = ET.SubElement(tv, "programme", {"start": start.strftime("%Y%m%d%H%M%S +0000"),
+                                            "stop": stop.strftime("%Y%m%d%H%M%S +0000"), "channel": cid})
+        ET.SubElement(p, "title", {"lang": "en"}).text = title
+        ET.SubElement(p, "desc", {"lang": "en"}).text = desc
+        start, added = stop, added + 1
+    if added:
+        print(f"NOTE: {cid} not in the feed - added {added} offline filler block(s) up to {end:%Y-%m-%d %H:%M} UTC")
+
 def _carry_over_empty(tv, old_path):
     """Any channel that came out EMPTY this run keeps its programmes from the last published
     guide (only ones that haven't finished yet), so a feed blip never blanks a channel.
@@ -5589,6 +5616,7 @@ WL_DESC_TYPOS = {
     "hostage at Paddy's; while": "hostage at Paddy's while",   # It's Always Sunny "The Gang Gets Held Hostage"
     "a unexpected": "an unexpected",                    # King of the Hill "Be True to Your Fool"
     "househould": "household",                          # King of the Hill "After the Mold Rush"
+    "Maris throws Niles out of the house after he stands up to her. Frasier and Martin talk Niles out of crawling back, but...": "Niles follows Frasier's advice to stand up to Maris, but she responds by asking for a divorce.",   # Frasier "The Last Time I Saw Maris" (TMDB)
     "extravagent": "extravagant",                       # The Simpsons "I'm with Cupid"
     "Old school vs. New age. \nWhen a competition": "Old school vs. New age. When a competition",   # King of the Hill "Dances With Dogs" (Biwi)
     "Old school vs. New age.\nWhen a competition": "Old school vs. New age. When a competition",    # ditto, no space
@@ -7848,7 +7876,10 @@ def _main():
     print(f"Fetching {EEL_URL} ..."); eel_root = fetch_xml_safe(EEL_URL, "Eel")
     tv = build_all(wl_root, eel_root, cache)
     _NOTE_CTX[0] = ""
+    _wtv_fresh = any(p.get("channel") == "whiplashwindowtv" for p in tv.findall("programme"))
     carried = _carry_over_empty(tv, EPG_OUTPUT)
+    if not _wtv_fresh:
+        _offline_filler(tv, "whiplashwindowtv", *WINDOW_TV_OFFLINE)
     if carried:
         print(f"WARNING: empty this run, kept from the last guide: {', '.join(carried)}")
     if tv.find("programme") is None:
