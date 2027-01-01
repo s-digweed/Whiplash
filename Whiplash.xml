@@ -875,86 +875,14 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20261227180103 +0100" />
   </programme>
-  <programme start="20270101203000 +0100" stop="20270101204728 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : 0mni - Collect N!! (In-game Ver.) · WormTunes - streetside slither · HoneyWorks - おまえも♡ · INSRiA - Pick Me Up.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <category lang="fr">J-Pop</category>
+  <programme start="20270101203000 +0100" stop="20270101221136 +0100" channel="whiplashzenith">
+    <title lang="fr">Un Nouveau Lycée</title>
+    <category lang="fr">Film</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c87cd4da-bebe-446e-9fa1-fba7fa0a62ec" />
+    <icon src="https://znth.tv/xmltv/icon/7b0bdf36-cc94-4197-b218-a6f228a5c031" />
+    <new />
   </programme>
-  <programme start="20270101204728 +0100" stop="20270101210031 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : ROCK A JAPONICA - ぶっちぎりデイズ！！ · iju - DIVA - Ah! · VVLV Music - Dark Star · deetsay - RAVELOOP14.XM.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/85014622-3630-4ae5-9ae8-ec153b9a1440" />
-  </programme>
-  <programme start="20270101210031 +0100" stop="20270101211559 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Andreas Viklund - Dreamland · Sebek Fereh Ra - Chiptune Fairy · HOSHINOHA - A Whale's Sermon ft. Kaai Yuki · Jamie Paige - ROT FOR CLOUT ft. Kasane Teto.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/663ae86a-9f61-41ad-add7-6ca78e114a97" />
-  </programme>
-  <programme start="20270101211559 +0100" stop="20270101212551 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : seeeeecun - トニト · なきそ - みまま ft. 歌愛ユキ · Raimu - Dawn Thoughts · acrisec64 - Acrise &amp; Excess C64 Cracktro #6.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Lo-Fi</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/558658dc-dce9-44ae-a88c-c0cfa6002d15" />
-  </programme>
-  <programme start="20270101212551 +0100" stop="20270101213456 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : compoundsound - Modplug Tracker Demo · Razor1911 - Settlers 3 intro · eschorama - SCALA Rave · Flavor Foley - Water the Roses ft. GUMI.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/aad7270a-b53a-4220-a9cb-1284be6b8fbc" />
-  </programme>
-  <programme start="20270101213456 +0100" stop="20270101214939 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : MARETU - ミセエネン ft. 初音ミク · MiliSen - In This Beautiful World ft. Kasane Teto · Vane Lily - Paparazzi Murder Party ft. Gumi Eng · Raimu - Kaze Ni Natte.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Lo-Fi</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/ab20493e-82b7-49ee-9ddf-bd3249067e8a" />
-  </programme>
-  <programme start="20270101214939 +0100" stop="20270101220409 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : J-Rox - REDEMPTION · noh - FACT · ドレスコーズ - やりすぎた天使 · napskint - Real.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/ae027e52-7fe5-40b5-a198-d6539e337cc8" />
-  </programme>
-  <programme start="20270101220409 +0100" stop="20270101221132 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : Flavor Foley - streetcat ft. Nekomura Iroha · Nonsense's Tracks - AutoCorrection ft. Kasane Teto.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/5c4b20dc-4a3a-4f27-821a-814a4990c115" />
-  </programme>
-  <programme start="20270101221132 +0100" stop="20270101230000 +0100" channel="whiplashzenith">
+  <programme start="20270101221136 +0100" stop="20270101230000 +0100" channel="whiplashzenith">
     <title lang="fr">Messes Basses avec Kenzoche</title>
     <desc lang="fr">Messes Basses avec Kenzoche, c'est l'émission où Kenzoche reçoit des artistes pour dire tout haut ce que personne n'ose dire. {BR}{BR}Ce soir, Kenzoche reçoit @boucledore84, un cinéaste, artiste et activiste politique avignonnais (et accessoirement son meilleur pote). {BR}{BR}Retrouvez Messes Basses avec Kenzoche sur : {BR}https://www.znth.tv/{BR}https://instagram.com/@messesbasseskenzoche{BR}{BR} —  —  — {BR}Une émission @kenzocheprod{BR}© Tous droits réservés - 2025-2026{BR}{BR}POUR CEUX QUI BOUGENT, PAS POUR CEUX QUI S'CHIENT DESSUS.</desc>
     <date>20260905</date>
@@ -4413,7 +4341,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/b635f027-9c53-4fde-ba84-3302c8a5281f" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101221132 +0100" />
+    <previously-shown start="20270101221136 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -14668,6 +14596,10 @@ Monday's lurking.</desc>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
   <programme start="20270108160000 +0000" stop="20270108170000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
