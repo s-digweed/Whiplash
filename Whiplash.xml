@@ -911,9 +911,9 @@
     <category lang="fr">News</category>
     <category lang="fr">Talk</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/7eda21a6-8262-43e4-9643-b6a5eb1dd78f" />
-    <episode-num system="xmltv_ns">2025.364.</episode-num>
-    <episode-num system="onscreen">S2026E365</episode-num>
+    <icon src="https://znth.tv/xmltv/icon/bcbf7c4c-4b7b-4229-a5d4-724777f6aa9b" />
+    <episode-num system="xmltv_ns">2026.0.</episode-num>
+    <episode-num system="onscreen">S2027E001</episode-num>
     <new />
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
@@ -1916,8 +1916,8 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/bcbf7c4c-4b7b-4229-a5d4-724777f6aa9b" />
     <episode-num system="xmltv_ns">2026.0.</episode-num>
-    <episode-num system="onscreen">S2027E01</episode-num>
-    <new />
+    <episode-num system="onscreen">S2027E001</episode-num>
+    <previously-shown start="20270101230000 +0100" />
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
     </star-rating>
@@ -3780,7 +3780,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/647efd29-4b70-4c65-bce9-51f41ab3e5d6" />
     <episode-num system="xmltv_ns">0.22.</episode-num>
-    <episode-num system="onscreen">S01E23</episode-num>
+    <episode-num system="onscreen">S01E023</episode-num>
     <new />
   </programme>
   <programme start="20270105102553 +0100" stop="20270105110103 +0100" channel="whiplashzenith">
@@ -4397,7 +4397,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/100591be-dc0c-445f-8d5b-148df994f15b" />
     <episode-num system="xmltv_ns">0.5.</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="onscreen">S01E006</episode-num>
     <new />
   </programme>
   <programme start="20270106090035 +0100" stop="20270106092856 +0100" channel="whiplashzenith">
@@ -4407,7 +4407,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/11753377-afe8-455a-95b3-5a41c9c6ed1f" />
     <episode-num system="xmltv_ns">0.6.</episode-num>
-    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="onscreen">S01E007</episode-num>
     <new />
   </programme>
   <programme start="20270106092856 +0100" stop="20270106095721 +0100" channel="whiplashzenith">
@@ -4417,7 +4417,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/905fde78-4896-4c7d-ab8b-31feefb13d6c" />
     <episode-num system="xmltv_ns">0.11.</episode-num>
-    <episode-num system="onscreen">S01E12</episode-num>
+    <episode-num system="onscreen">S01E012</episode-num>
     <new />
   </programme>
   <programme start="20270106095721 +0100" stop="20270106102708 +0100" channel="whiplashzenith">
@@ -4427,7 +4427,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/3508bb85-0967-49d7-8e7e-be2a9284f583" />
     <episode-num system="xmltv_ns">0.14.</episode-num>
-    <episode-num system="onscreen">S01E15</episode-num>
+    <episode-num system="onscreen">S01E015</episode-num>
     <new />
   </programme>
   <programme start="20270106102708 +0100" stop="20270106110117 +0100" channel="whiplashzenith">
@@ -4437,7 +4437,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/179a7eee-ea82-48ae-93ff-8417568b6f7f" />
     <episode-num system="xmltv_ns">0.17.</episode-num>
-    <episode-num system="onscreen">S01E18</episode-num>
+    <episode-num system="onscreen">S01E018</episode-num>
     <new />
   </programme>
   <programme start="20270106110117 +0100" stop="20270106111357 +0100" channel="whiplashzenith">
@@ -6117,7 +6117,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/icon/7714beb8-c015-4ca3-8a84-3b296eb42e69" />
     <episode-num system="xmltv_ns">0.89.</episode-num>
-    <episode-num system="onscreen">S01E90</episode-num>
+    <episode-num system="onscreen">S01E090</episode-num>
     <new />
   </programme>
   <programme start="20270108095508 +0100" stop="20270108101714 +0100" channel="whiplashzenith">
@@ -14514,7 +14514,7 @@ Monday's lurking.</desc>
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
-  <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="whiplashwindowtv">
+  <programme start="20270108200000 +0000" stop="20270108220000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
