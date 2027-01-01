@@ -3553,244 +3553,228 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/4df6c20a-dd23-460d-936e-28b51b196373" />
   </programme>
-  <programme start="20270105000000 +0100" stop="20270105002029 +0100" channel="whiplashzenith">
+  <programme start="20270105000000 +0100" stop="20270105001453 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : melcom - FERNWEH · Cosine - Spectral.</desc>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HOSHINOHA - I'm Glad You're Here ft. Hatsune Miku · Yasuha - Faded Love ft. Yasuha. · なきそ - 罰して光 ft. 初音ミク · seeeeecun - デーモンライフ.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
+    <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/7dc56537-bb9f-48f8-91e2-82b31d5c4566" />
+    <icon src="https://znth.tv/xmltv/frame/cd8f41b6-cbe9-4fd3-9ab6-94db51a15777" />
   </programme>
-  <programme start="20270105002029 +0100" stop="20270105002548 +0100" channel="whiplashzenith">
+  <programme start="20270105001453 +0100" stop="20270105003007 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : The Home School Dad - Revolutions Vol 1 · Razor1911 - Jazz and Faust intro.</desc>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : RiTSUMUGo - 感傷幽音 (RiTSUMUGo Remix) · KLYDIX - 儚い幻 (Fleeting Illusion) · ROCK A JAPONICA - ぶっちぎりデイズ！！ · The Wisely Brothers - キキララ (acoustic)</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
+    <category lang="fr">J-Pop</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/8c580c04-2b25-443a-951b-d7a88246ae50" />
+    <icon src="https://znth.tv/xmltv/frame/219c1e39-55c3-4e24-ad68-0532377e0dfd" />
   </programme>
-  <programme start="20270105002548 +0100" stop="20270105004433 +0100" channel="whiplashzenith">
+  <programme start="20270105003007 +0100" stop="20270105005042 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : Cavetown - Green · Commodore Club - Desert Dream.</desc>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Cavetown - Green · WormTunes - Dirt Party (Momentum's Subterranean Rave Remix) · 0mni - Deus Ex Machina · Psygnosis - FIIIX 2.0.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Indie Pop</category>
-    <category lang="fr">Demoscene</category>
+    <category lang="fr">Electronic</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/be5d7034-5141-49cb-8764-b030e0ee250e" />
   </programme>
-  <programme start="20270105004433 +0100" stop="20270105005807 +0100" channel="whiplashzenith">
+  <programme start="20270105005042 +0100" stop="20270105010722 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : Desire - Is Real · The Electronic Knights - Hologon.</desc>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Speedvicio - La Salamagnana · dotyman5 - Digital Insanity · Neuropa - LumiSaDe · FreezeFlame - Žan Šadl-Ferš - Joyful path to the next dawn.</desc>
     <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/4b10b633-e3bc-4a59-aef1-e2e0805fc31b" />
+  </programme>
+  <programme start="20270105010722 +0100" stop="20270105012358 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : ZeWei - 紫。「tripping into maturity」 · iZme - Starling Crowds · HoneyWorks - ジュリエッタ · ROCK A JAPONICA - タコ感.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/756570de-2b8f-44a8-8f4f-dc2a48c9ba6a" />
+  </programme>
+  <programme start="20270105012358 +0100" stop="20270105013919 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HOSHINOHA - The Best Day Of My Life ft. Hatsune Miku · MARETU - ダーリン ft. 初音ミク · Jamie Paige - SQUARE UP ft. GUMI &amp; rachel lake · seeeeecun - 是非に此方へ.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/4ee801f2-76f9-4cd6-87fc-130642779487" />
+  </programme>
+  <programme start="20270105013919 +0100" stop="20270105015854 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : WormTunes - Burrow Boogie · 0mni - Collect N!! (In-game Ver.) · noh - MONTANA · napskint - Real.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">J-Rock</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/4d532cd9-cc98-4537-b925-8331d5cf324f" />
+  </programme>
+  <programme start="20270105015854 +0100" stop="20270105021455 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : TATAMIBOY - sunset · SpecialThanks - 明日も明後日も · seeeeecun - 厭世ペイ · Vane Lily - Lose Your Head ft. Kasane Teto.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Rock</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/84a14bb1-13e9-41c1-addd-fddba0be2aa3" />
+  </programme>
+  <programme start="20270105021455 +0100" stop="20270105022810 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : MiliSen - Witch That You Are 「魔女だから」 ft. Hatsune Miku · Flavor Foley - streetcat ft. Nekomura Iroha · WormTunes - DETRISCORE · 0mni - Lost Task (Remastered)</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Electronic</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/3dfc849e-7ff4-4965-bff9-e7ff0d154aa0" />
+  </programme>
+  <programme start="20270105022810 +0100" stop="20270105024242 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HOSHINOHA - TV Girlfriend ft. Hatsune Miku · syudou - 狂乱ピエロ ft. 初音ミク · Vane Lily - Sticky Situation ft. Kevin · なきそ - 花めかない ft. 初音ミク.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/d9135aa2-6012-45c0-817d-b5195dae701c" />
+  </programme>
+  <programme start="20270105024242 +0100" stop="20270105025702 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Raimu - Aki · WormTunes - WHOS_THE_DISGRACE_NOW.txt · 0mni - EXECUTION BY EXCESSIVE CAPITILISATION (2023) · Jamie Paige - ROT FOR CLOUT ft. Kasane Teto.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Lo-Fi</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/fa13d71d-0080-4209-8177-c65dd2452574" />
+  </programme>
+  <programme start="20270105025702 +0100" stop="20270105031009 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : 酩酊睡眠薬 - 超自我 ft. IA · HOSHINOHA - Fever Dream ft. Hatsune Miku · Vane Lily - Harlequin Contraption ft. Kasane Teto · Croaker - PDM-SWRS.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
     <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/8a6388bb-d3a9-4c65-a94b-7c760b114c64" />
+    <icon src="https://znth.tv/xmltv/frame/0f405436-64da-421b-96d9-0d2b6522cd79" />
   </programme>
-  <programme start="20270105005807 +0100" stop="20270105011659 +0100" channel="whiplashzenith">
+  <programme start="20270105031009 +0100" stop="20270105032841 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Smash Designs - Triage 2 · Razor 1911 - Colin McRae Rally 2 · Mahna Mahna - PEZ Demo · なきそ - ひみつ気分 ft. 歌愛ユキ.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/cb6d2b5d-abe8-4bbb-a9d8-d59c879ec957" />
+  </programme>
+  <programme start="20270105032841 +0100" stop="20270105034210 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Vane Lily - The Other One Left ft. Solaria · seeeeecun - マイ・ディスカバリィ · MARETU - マエガミスト ft. 初音ミク · Raimu - Walking in Silence.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Lo-Fi</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/fe587bc0-35d8-4cba-a285-25f6e208cdaf" />
+  </programme>
+  <programme start="20270105034210 +0100" stop="20270105035710 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HoneyWorks - 新時代 ft. LIP×LIP · Viewtrade - スイートソング · KontactLab - YOU ARE THE FIRE · 上野優華 - 君までの距離.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/d65ca989-9e5d-4221-b378-a86501bd2877" />
+  </programme>
+  <programme start="20270105035710 +0100" stop="20270105041057 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : amagilly - Floppy · Speedvicio - Crazy World · no9 - emeryten rave · Andreas Viklund - Dreamland.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/24fcdf8c-d506-4677-8e83-b4e08e1e7e0b" />
+  </programme>
+  <programme start="20270105041057 +0100" stop="20270105042618 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Jamie Paige - NO EULOGIES · MARETU - エンゼル92 ft. 初音ミク · Flavor Foley - Spoken For ft. Kasane Teto · seeeeecun - 謝畜.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/5eaf2381-7d71-4a15-b68f-7e1181bcb81b" />
+  </programme>
+  <programme start="20270105042618 +0100" stop="20270105044430 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : napskint - core 芯 · ドレスコーズ - 襲撃 · THE MICRO HEAD 4N'S - BLUE MOON · aeronauts - バースデイ.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Rock</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/4572501e-cf2c-42e8-a09b-4c47cc9acc6f" />
+  </programme>
+  <programme start="20270105044430 +0100" stop="20270105045720 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Raimu - Fluid Mind · WaveFX - Ghostbyte · Mandarine - Unusual Suspects Demo · acrisec64 - Acrise &amp; Excess C64 Cracktro #3.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Lo-Fi</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/488a6654-8540-4bff-96a5-570c711749d6" />
+  </programme>
+  <programme start="20270105045720 +0100" stop="20270105051321 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Atarian - A New Beginning · Flavor Foley - weathergirl ft. Eleanor Forte · HOSHINOHA - Dopamine ft. GUMI · MiliSen - Daydream ft. Kasane Teto.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/ba13a02b-ef4f-49b8-9cbc-c2db0803ab23" />
+  </programme>
+  <programme start="20270105051321 +0100" stop="20270105052913 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : seeeeecun - 乱痴気ボウイ · WormTunes - BREACH PROTOCOL · 0mni - Collect N!! (Reasonably Sized Ver.) · ROCKET K - Can't I Kiss Dear Mr.Santa.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/2a8ec48a-080d-4f4d-9401-e91af90dd871" />
+  </programme>
+  <programme start="20270105052913 +0100" stop="20270105055010 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HoneyWorks - ヒロインたるもの！ ft. 涼海ひより · ユタ州 - ダブンガ · INSRiA - Pick Me Up · Censor Design - Viva Las Vegas.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/67500afe-9605-46f1-948f-fafb5c8807fd" />
+  </programme>
+  <programme start="20270105055010 +0100" stop="20270105060109 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : Lemon - Rink a Dink REDUX · HoneyWorks - ヒロインたるもの！ ft. 涼海ひより · tradd - Amber Grain.</desc>
+    <desc lang="fr">Tracklist : defacto2 - First cracktro - Rogue - rogue-1109 · Science - Subspace · Mario G - From Under Ending 2.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Demoscene</category>
-    <category lang="fr">J-Pop</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/3038afc5-9d45-4d85-89b7-b2e04f5be759" />
+    <icon src="https://znth.tv/xmltv/frame/13e8f2af-94cd-453b-a76a-e904f7e48a0f" />
   </programme>
-  <programme start="20270105011659 +0100" stop="20270105012051 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : The Wisely Brothers - キキララ (acoustic)</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/2edc3b41-4b86-40d4-bf71-7d30e97696b5" />
-  </programme>
-  <programme start="20270105012051 +0100" stop="20270105013907 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : LOLUET - crack · SOUNDER - DAY BY DAY · napskint - Real · ドレスコーズ - 襲撃.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <category lang="fr">J-Rock</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c241e4f3-06e4-4a4a-a8a1-757e5d5d6ce0" />
-  </programme>
-  <programme start="20270105013907 +0100" stop="20270105015855 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Urara - REVOLVER · WormTunes - DETRISCORE · 0mni - Lost Task (Remastered) · Psygnosis - FIIIX 2.0.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <category lang="fr">Electronic</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/7f69dac1-4c36-4bf6-a464-ca3cf3042aa9" />
-  </programme>
-  <programme start="20270105015855 +0100" stop="20270105021626 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : SpecialThanks - ミラコーナイト · ドレスコーズ - ドレミ · napskint - Jump Up · THE BLUE HEARTS - キスしてほしい.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/839bb85d-d581-40e3-bcbf-022bca58ad81" />
-  </programme>
-  <programme start="20270105021626 +0100" stop="20270105023204 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : TXMIYAMA - OUTSIDERS · WHITE JAM - Boyfriend · HoneyWorks - おまえも♡ · ROCKET K - Can't I Kiss Dear Mr.Santa.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/b42fc966-2d76-4793-933e-593651b80669" />
-  </programme>
-  <programme start="20270105023204 +0100" stop="20270105024737 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : WormTunes - wanna be a worm · 0mni - Aurora Australis · Vane Lily - Shadow's Art ft. Yohioloid · seeeeecun - 疑神暗鬼.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c04f8851-5032-411d-a629-8afa5c7d6843" />
-  </programme>
-  <programme start="20270105024737 +0100" stop="20270105025909 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : なきそ - 春はバケモノ ft. 初音ミク · HOSHINOHA - Dancing In The Rain ft. Hatsune Miku · Android Apartment - 悲しい ANDROID · WormTunes - wiley worm the Disgrace.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">City Pop</category>
-    <category lang="fr">Electronic</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c9cd3807-2c2d-42fc-b501-09b9ef045a0a" />
-  </programme>
-  <programme start="20270105025909 +0100" stop="20270105031820 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : 0mni - Chateau Delve · Raimu - Wisteria Arbour · HoneyWorks - No.1 · ROCK A JAPONICA - タンバリン、凛々.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <category lang="fr">Lo-Fi</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/e7ffb30a-072c-4159-905f-7304ab480cb5" />
-  </programme>
-  <programme start="20270105031820 +0100" stop="20270105033503 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : ユタ州 - ダブンガ · 上野優華 - 君までの距離 · Flavor Foley - Human ft. SF-A2 Miki · HeavenWraith - Real ft. Hatsune Miku.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/b43398ca-dea5-41fe-8a80-161057852e07" />
-  </programme>
-  <programme start="20270105033503 +0100" stop="20270105035046 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : HOSHINOHA - Reze ft. Kasane Teto &amp; Hatsune Miku · なきそ - 罰して光 ft. 初音ミク · PainteR - Adobe products 2014 · Neuropa - Meganeura.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/fcc2d2b3-8887-4046-96c1-e9248881c3bf" />
-  </programme>
-  <programme start="20270105035046 +0100" stop="20270105040524 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : ICU - MailOut Enterprise 10 · FreezeFlame - Žan Šadl-Ferš - Joyful path to the next dawn · Raimu - What We've Lost · WormTunes - Sub-Surface-Stride.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">Lo-Fi</category>
-    <category lang="fr">Electronic</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/392ed008-518d-4355-8e9e-b86e68d01e7d" />
-  </programme>
-  <programme start="20270105040524 +0100" stop="20270105042013 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : 0mni - Deus Ex Machina · なきそ - お呪い ft. 花隈千冬 · HOSHINOHA - Dopamine ft. GUMI · Flavor Foley - weathergirl ft. Eleanor Forte.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4e63d0f9-edf3-430a-b27a-0aa7e7101d3a" />
-  </programme>
-  <programme start="20270105042013 +0100" stop="20270105043843 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : syudou - 私だけを見てて ft. 初音ミク · Aleksander D - Goat Simulator 2014 1.1.28847 +7 · Softarden - NanoPluse · amagilly - Floppy.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/162eaf17-5bde-4601-b94e-07c1b32750ee" />
-  </programme>
-  <programme start="20270105043843 +0100" stop="20270105045233 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Lazy Panda - Keygen · HOSHINOHA - The Fish That Sleeps With Me ft. Megurine Luka · MARETU - ヤミツキ ft. 初音ミク · seeeeecun - デーモンライフ.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/6e8c4d9f-7931-4091-b8b9-b763a420a50f" />
-  </programme>
-  <programme start="20270105045233 +0100" stop="20270105051140 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : HeavenWraith - Caged ft. Hatsune Miku · KLYDIX - 儚い幻 (Fleeting Illusion) · HoneyWorks - LOVE ANTHEM · Cheyanne - Millionaire.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/bcba44c2-39f9-41b4-82fa-e7db164ce8c9" />
-  </programme>
-  <programme start="20270105051140 +0100" stop="20270105052623 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Viewtrade - スイートソング · Raimu - Ame No Asa · Funky Fish - In the Night · WizardCrow - Digital Death.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <category lang="fr">Lo-Fi</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/e3fbf631-bb6b-4c0c-a5b2-7d6f5f1d7ec6" />
-  </programme>
-  <programme start="20270105052623 +0100" stop="20270105054346 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : PPPPPP - Pushing Onwards · Andreas Viklund - Dreamland · HOSHINOHA - Somebody Help Me, I'm in Love! (Demo) ft. Hatsune Miku · Vane Lily - The Making of a Chimera ft. Utatane Piko.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/a2e88408-a5cd-4529-aa77-06b56db96b4f" />
-  </programme>
-  <programme start="20270105054346 +0100" stop="20270105055806 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : seeeeecun - アングリーヘッド · MiliSen - Queen's Gambit ft. Kasane Teto · HoneyWorks - メイドインジャパン · ROCK A JAPONICA - わたしの地図.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/051aae29-86d3-4cf6-9ea8-e0e3a97b0260" />
-  </programme>
-  <programme start="20270105055806 +0100" stop="20270105060111 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : WormTunes - i worm for the surface.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/f0a0d4af-7525-4878-bec3-36dc1da92557" />
-  </programme>
-  <programme start="20270105060111 +0100" stop="20270105062916 +0100" channel="whiplashzenith">
+  <programme start="20270105060109 +0100" stop="20270105062914 +0100" channel="whiplashzenith">
     <title lang="fr">Messes Basses avec Kenzoche</title>
     <sub-title lang="fr">Messes Basses avec Kenzoche - S01E01 (version prototype)</sub-title>
     <date>2026</date>
@@ -3805,7 +3789,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270105062916 +0100" stop="20270105065938 +0100" channel="whiplashzenith">
+  <programme start="20270105062914 +0100" stop="20270105065936 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -3815,7 +3799,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <episode-num system="onscreen">S01E02</episode-num>
     <previously-shown start="20270104075647 +0100" />
   </programme>
-  <programme start="20270105065938 +0100" stop="20270105072658 +0100" channel="whiplashzenith">
+  <programme start="20270105065936 +0100" stop="20270105072656 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -3825,7 +3809,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <episode-num system="onscreen">S01E03</episode-num>
     <previously-shown start="20270104195908 +0100" />
   </programme>
-  <programme start="20270105072658 +0100" stop="20270105083132 +0100" channel="whiplashzenith">
+  <programme start="20270105072656 +0100" stop="20270105084343 +0100" channel="whiplashzenith">
     <title lang="fr">La Radio Libre zén!th</title>
     <sub-title lang="fr">La Radio Libre zén!th - S01E04 - 26-12</sub-title>
     <date>2026</date>
@@ -3838,337 +3822,96 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <episode-num system="onscreen">S01E04</episode-num>
     <previously-shown start="20270103072642 +0100" />
   </programme>
-  <programme start="20270105083132 +0100" stop="20270105084134 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 1</sub-title>
-    <desc lang="fr">In this first edition of the series we meet the 23 participants taking part in this survival challenge as they enter the 600-acre wilderness that will be their home for the next year.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <guest>Costa D'Angelo</guest>
-      <guest>Tom Sweet</guest>
-      <guest>Asher Whitehead</guest>
-      <guest>Gus Turner</guest>
-      <director>Garth Davis</director>
-      <writer>Zoe Kazan</writer>
-    </credits>
-    <date>2016</date>
+  <programme start="20270105084343 +0100" stop="20270105090917 +0100" channel="whiplashzenith">
+    <title lang="fr">Quitte ou Double</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/0f2b514d-e3e6-4f16-b082-af10ff8ba97f" />
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270101083127 +0100" />
-  </programme>
-  <programme start="20270105084134 +0100" stop="20270105085207 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 2</sub-title>
-    <desc lang="fr">The 23 participants must learn to live together - which is easier for some than others. Anton is confronted over the time it is taking him to build his cabin, leading to disagreements over other work.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <guest>Vaughan Reilly</guest>
-      <guest>Tandi Wright</guest>
-      <guest>Josh McConville</guest>
-      <guest>Simon Maiden</guest>
-      <director>Garth Davis</director>
-      <writer>Zoe Kazan</writer>
-    </credits>
-    <date>2016</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/43531f5a-00ad-414c-af14-34674314e683" />
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20270101084129 +0100" />
-  </programme>
-  <programme start="20270105085207 +0100" stop="20270105090300 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 3</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <guest>Robert Morgan</guest>
-      <guest>Vaughan Reilly</guest>
-      <guest>Anita Hegh</guest>
-      <guest>Oscar Redding</guest>
-      <director>Garth Davis</director>
-      <writer>Zoe Kazan</writer>
-    </credits>
-    <date>2016</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/561a4d8c-6576-4b0a-8f39-170fbb5053f9" />
+    <icon src="https://znth.tv/xmltv/icon/ca84851b-9186-47ba-9613-16ed292c067d" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20270101085202 +0100" />
+    <new />
   </programme>
-  <programme start="20270105090300 +0100" stop="20270105091430 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 4</sub-title>
-    <desc lang="fr">Spring has arrived and while one of the male participants sets his romantic sights on one of the women, another member of the group attempts to split the group and force the weaker members to leave.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <guest>Robert Morgan</guest>
-      <guest>Christopher Sommers</guest>
-      <guest>Amelia Reynolds</guest>
-      <guest>Martha Plimpton</guest>
-      <director>Garth Davis</director>
-      <writer>Zoe Kazan</writer>
-    </credits>
-    <date>2016</date>
+  <programme start="20270105090917 +0100" stop="20270105094311 +0100" channel="whiplashzenith">
+    <title lang="fr">50 Blocks</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/39ec88b3-81cc-45f9-8eef-d68db5d1b1d5" />
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <previously-shown start="20270101090255 +0100" />
+    <icon src="https://znth.tv/xmltv/icon/14ebaf3f-3fb2-47ed-a9e0-072bd8f8613d" />
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <previously-shown start="20261212120000 +0100" />
   </programme>
-  <programme start="20270105091430 +0100" stop="20270105092518 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 5</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <guest>Christopher Sommers</guest>
-      <guest>Brad McMurray</guest>
-      <guest>Anita Hegh</guest>
-      <guest>Jack Barry</guest>
-      <director>Laure de Clermont-Tonnerre</director>
-      <writer>Zoe Kazan</writer>
-      <writer>Alexander Chee</writer>
-    </credits>
-    <date>2017</date>
+  <programme start="20270105094311 +0100" stop="20270105102553 +0100" channel="whiplashzenith">
+    <title lang="fr">Pause Vélo</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/ce077a27-2be8-4978-a8fb-47dad09b1930" />
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <previously-shown start="20270101091425 +0100" />
+    <icon src="https://znth.tv/xmltv/icon/647efd29-4b70-4c65-bce9-51f41ab3e5d6" />
+    <episode-num system="xmltv_ns">0.22.</episode-num>
+    <episode-num system="onscreen">S01E23</episode-num>
+    <new />
   </programme>
-  <programme start="20270105092518 +0100" stop="20270105094408 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 6</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Costa D'Angelo</actor>
-      <guest>Christopher Sommers</guest>
-      <guest>Brad McMurray</guest>
-      <guest>Joseph Zada</guest>
-      <guest>Joe Anders</guest>
-      <director>Laure de Clermont-Tonnerre</director>
-      <writer>Zoe Kazan</writer>
-    </credits>
-    <date>2017</date>
+  <programme start="20270105102553 +0100" stop="20270105110103 +0100" channel="whiplashzenith">
+    <title lang="fr">Quitte ou Double</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/1d5e1cee-3ca7-49e9-9dc6-706d00e41300" />
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <previously-shown start="20270101092513 +0100" />
-  </programme>
-  <programme start="20270105094408 +0100" stop="20270105095549 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 7</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Costa D'Angelo</actor>
-      <guest>Robert Morgan</guest>
-      <guest>Brad McMurray</guest>
-      <guest>Joseph Zada</guest>
-      <guest>Joe Anders</guest>
-      <director>Laure de Clermont-Tonnerre</director>
-      <writer>Zoe Kazan</writer>
-    </credits>
-    <date>2017</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/f2be9581-857a-426a-b955-b76d82c95646" />
+    <icon src="https://znth.tv/xmltv/icon/339d3073-e3df-410a-84fa-a7269c2ec734" />
     <episode-num system="xmltv_ns">0.6.</episode-num>
     <episode-num system="onscreen">S01E07</episode-num>
-    <previously-shown start="20270101094403 +0100" />
+    <new />
   </programme>
-  <programme start="20270105095549 +0100" stop="20270105101114 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 8</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <date>2017</date>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/2c091887-447d-404d-9a60-bd9d3be60c74" />
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <previously-shown start="20270101095544 +0100" />
-  </programme>
-  <programme start="20270105101114 +0100" stop="20270105102559 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/13f45362-2dce-48e9-9943-6fb425e8997a" />
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-    <episode-num system="onscreen">S02E06</episode-num>
-    <previously-shown start="20270101101109 +0100" />
-  </programme>
-  <programme start="20270105102559 +0100" stop="20270105103923 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/0ca98833-8484-4206-b56c-21fc5d7e0200" />
-    <episode-num system="xmltv_ns">1.6.</episode-num>
-    <episode-num system="onscreen">S02E07</episode-num>
-    <previously-shown start="20270101102554 +0100" />
-  </programme>
-  <programme start="20270105103923 +0100" stop="20270105110112 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/dbfe53d6-0bab-4e6f-8216-e2185cce75e7" />
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-    <episode-num system="onscreen">S02E08</episode-num>
-    <previously-shown start="20270101103919 +0100" />
-  </programme>
-  <programme start="20270105110112 +0100" stop="20270105111723 +0100" channel="whiplashzenith">
+  <programme start="20270105110103 +0100" stop="20270105111341 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : WormTunes - a worm as old as grime · 0mni - Lost Task (Teto's Encore) · Jamie Paige - I Wish That I Could Fall ft. GUMI SV · HOSHINOHA - Monster ft. Hatsune Miku.</desc>
+    <desc lang="fr">Tracklist : 0mni - may · WormTunes - super worm world - worm1 · seeeeecun - 傍若舞人 · MARETU - スヂ ft. 初音ミク.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Electronic</category>
     <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/5c70bf23-33ca-4213-bf40-a7a28ab4bbf7" />
+    <icon src="https://znth.tv/xmltv/frame/8c67429c-a75d-4200-86bd-dee3d05c31a9" />
   </programme>
-  <programme start="20270105111723 +0100" stop="20270105113141 +0100" channel="whiplashzenith">
+  <programme start="20270105111341 +0100" stop="20270105112808 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : seeeeecun - シニヨンの兵隊 · なきそ - い咒り ft. 初音ミク · WormTunes - gooey groove · 0mni - Red and Orange Crowding the Sky.</desc>
+    <desc lang="fr">Tracklist : HeavenWraith - Burn ft. Hatsune Miku · HOSHINOHA - Dear Sea Anemone ft. Flower · SpecialThanks - ミラコーナイト · noh - FACT.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">J-Rock</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/d021318a-d2b9-4d7c-82d1-c98803e32b35" />
+  </programme>
+  <programme start="20270105112808 +0100" stop="20270105114355 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : FOUR GET ME A NOTS - Beautiful · J-Rox - REDEMPTION · Vane Lily - Lovebug Venom ft. KOSMiYU · MiliSen - Tale of the Snow Queen ft. Eleanor Forte &amp; Kasane Teto.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Rock</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/934fdf2b-6fd8-4490-92a1-dd141e504a3f" />
+  </programme>
+  <programme start="20270105114355 +0100" stop="20270105115900 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : seeeeecun - 涅槃 · MARETU - うみたがり ft. 初音ミク · WormTunes - gooey groove · 0mni - Lunchtime Mixtape.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
     <category lang="fr">Electronic</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/481c1246-084f-40a4-b53b-7aed4d55aa8b" />
+    <icon src="https://znth.tv/xmltv/frame/44bbd918-22b3-4bb1-9cfd-c15e004d8dce" />
   </programme>
-  <programme start="20270105113141 +0100" stop="20270105114654 +0100" channel="whiplashzenith">
+  <programme start="20270105115900 +0100" stop="20270105120123 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Vincent - ACIDFALL · Speedvicio - Your Destiny · WizardCrow - Bonus Level · wyrmwood - phthalo.</desc>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : DBH - Idea Tracker 1.2.4.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Tracker Music</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/05d4a914-2461-46d1-bf3d-5e410c181718" />
+    <icon src="https://znth.tv/xmltv/frame/a430712c-e43f-45f8-b690-f944b051041a" />
   </programme>
-  <programme start="20270105114654 +0100" stop="20270105120129 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : ACHOOU WACHAA - 未完成な日々を今 · napskint - core 芯 · noh - MONTANA · WormTunes - BIG MUD.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <category lang="fr">Electronic</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/d207f842-4d9c-4140-81f9-331ade2fe4c5" />
-  </programme>
-  <programme start="20270105120129 +0100" stop="20270105124344 +0100" channel="whiplashzenith">
+  <programme start="20270105120123 +0100" stop="20270105124338 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <credits>
       <actor>Bert Monroy</actor>
@@ -4187,7 +3930,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270105124344 +0100" stop="20270105131106 +0100" channel="whiplashzenith">
+  <programme start="20270105124338 +0100" stop="20270105131101 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <credits>
       <actor>Bert Monroy</actor>
@@ -4206,7 +3949,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270105131106 +0100" stop="20270105141103 +0100" channel="whiplashzenith">
+  <programme start="20270105131101 +0100" stop="20270105141057 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 1</sub-title>
     <credits>
@@ -4226,7 +3969,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270105141103 +0100" stop="20270105143107 +0100" channel="whiplashzenith">
+  <programme start="20270105141057 +0100" stop="20270105143107 +0100" channel="whiplashzenith">
     <title lang="fr">Pixel Perfect</title>
     <sub-title lang="fr">Épisode 3</sub-title>
     <credits>
@@ -4246,44 +3989,43 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270105143107 +0100" stop="20270105144602 +0100" channel="whiplashzenith">
+  <programme start="20270105143107 +0100" stop="20270105144711 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Franggdrasil - Keygen Song · VVLV Music - Space Travel · New Order - Blue Monday (1997) · WizardCrow - Fake Noise.</desc>
+    <desc lang="fr">Tracklist : seeeeecun - 大暴食 · HeavenWraith - Black Night Paradigm ft. Amane &amp; HIRAGA · HOSHINOHA - I'm Glad You're Here (Demo) ft. Hatsune Miku · MARETU - トウテツ ft. 初音ミク.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
+    <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/67cbfa34-4673-43cc-acc3-70f1314b0b3b" />
+    <icon src="https://znth.tv/xmltv/frame/4f9a93be-2928-4f29-aa87-ca80f4de821a" />
   </programme>
-  <programme start="20270105144602 +0100" stop="20270105150420 +0100" channel="whiplashzenith">
+  <programme start="20270105144711 +0100" stop="20270105145705 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : WormTunes - Biospeleology · 0mni - Lunchtime Mixtape · wyrmwood - katydid · arcologies - bethany home.</desc>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : deft / TAS - Triplerot.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/aceefd18-fb8e-4e7c-991d-3a062534bc8f" />
-  </programme>
-  <programme start="20270105150420 +0100" stop="20270105152107 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : KenKoTaiji - ChipBreak · Tuteju79 - Space Axe · ZeWei - 紫。「tripping into maturity」 · HoneyWorks - ハートブーケ.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/2a36111c-7267-45f0-8621-f90b15c66936" />
-  </programme>
-  <programme start="20270105152107 +0100" stop="20270105153123 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : KontactLab - YOU ARE THE FIRE · ROCK A JAPONICA - タコ感 · acrisec64 - Acrise C64 Cracktro #1.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
     <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/20100275-6d88-42b4-881b-1b757799aa92" />
+    <icon src="https://znth.tv/xmltv/frame/a091b010-c092-47ff-aeee-ba36f93fffad" />
+  </programme>
+  <programme start="20270105145705 +0100" stop="20270105151747 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">3 clips</sub-title>
+    <desc lang="fr">Tracklist : Cosine - Spectral · Pex Mahoney - Monophono · hipnaware - Rare Intro.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/b2f5914d-b63b-4f5d-a5de-4ac051b2cc13" />
+  </programme>
+  <programme start="20270105151747 +0100" stop="20270105153123 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : WormTunes - i worm for the surface · 0mni - Aurora Australis · Raimu - Inner Link · syudou - 純愛感染経路 ft. 初音ミク.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">Lo-Fi</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/f0a0d4af-7525-4878-bec3-36dc1da92557" />
   </programme>
   <programme start="20270105153123 +0100" stop="20270105173821 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB - Intégrale Saison 5</title>
@@ -4307,14 +4049,14 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/frame/1b9e8027-c2c9-4948-ae9f-edee2fc5cecf" />
     <new />
   </programme>
-  <programme start="20270105174642 +0100" stop="20270105175106 +0100" channel="whiplashzenith">
+  <programme start="20270105174642 +0100" stop="20270105175105 +0100" channel="whiplashzenith">
     <title lang="fr">Ceci n'est pas une fiction _ Création collective _ 2019</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/c9686f1d-04cd-4bcf-ab8f-bd1245cc4878" />
     <previously-shown start="20261230175335 +0100" />
   </programme>
-  <programme start="20270105175106 +0100" stop="20270105180110 +0100" channel="whiplashzenith">
+  <programme start="20270105175105 +0100" stop="20270105180110 +0100" channel="whiplashzenith">
     <title lang="fr">Damné en fuite</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
@@ -4413,7 +4155,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20270104060111 +0100" />
   </programme>
-  <programme start="20270105230000 +0100" stop="20270105235902 +0100" channel="whiplashzenith">
+  <programme start="20270105230000 +0100" stop="20270106000000 +0100" channel="whiplashzenith">
     <title lang="fr">Democracy Now!</title>
     <desc lang="fr">Journalist Amy Goodman hosts this independent news program which features international journalists, grassroots leaders, independent analysts, as well as ordinary people directly affected by world events and U.S. policy.</desc>
     <credits>
@@ -4433,15 +4175,6 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
     </star-rating>
-  </programme>
-  <programme start="20270105235902 +0100" stop="20270106000000 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : acrisec64 - Acrise C64 Cracktro #8.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4df6c20a-dd23-460d-936e-28b51b196373" />
   </programme>
   <programme start="20270106000000 +0100" stop="20270106001154 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
@@ -4714,7 +4447,7 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <icon src="https://znth.tv/xmltv/icon/28848409-d9a0-4f13-8dba-dd05e1d778c9" />
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S01E03</episode-num>
-    <previously-shown start="20270105065938 +0100" />
+    <previously-shown start="20270105065936 +0100" />
   </programme>
   <programme start="20270106075252 +0100" stop="20270106083052 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
@@ -5302,7 +5035,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <icon src="https://znth.tv/xmltv/icon/00813d0b-8188-4b79-b359-8f0ec207a5aa" />
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <previously-shown start="20270105060111 +0100" />
+    <previously-shown start="20270105060109 +0100" />
     <rating system="FR">
       <value>10</value>
     </rating>
@@ -6156,263 +5889,240 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
       <value>6.9/10</value>
     </star-rating>
   </programme>
-  <programme start="20270108000000 +0100" stop="20270108002043 +0100" channel="whiplashzenith">
+  <programme start="20270108000000 +0100" stop="20270108001326 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : aeronauts - バースデイ · THE MICRO HEAD 4N'S - BLUE MOON · ドレスコーズ - ドレミ · napskint - Wreckage.</desc>
+    <desc lang="fr">Tracklist : Vane Lily - LAUGHTRACK ft. MikaMagica · HeavenWraith - Camellia ft. Hatsune Miku · seeeeecun - アングリーヘッド · MiliSen - Freefall ft. Kasane Teto.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
+    <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c3829977-1ecf-49ab-8045-c716da601b1d" />
+    <icon src="https://znth.tv/xmltv/frame/95a892c4-1a88-4556-8e7c-36667e5c26da" />
   </programme>
-  <programme start="20270108002043 +0100" stop="20270108003313 +0100" channel="whiplashzenith">
+  <programme start="20270108001326 +0100" stop="20270108002645 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Raimu - Walking in Silence · seeeeecun - 鬼ごっこ ft. 宮下遊 · HOSHINOHA - The Best Day Of My Life ft. Hatsune Miku · MARETU - うまれるまえは ft. 初音ミク.</desc>
+    <desc lang="fr">Tracklist : Raimu - Inner Link · acrisec64 - Acrise &amp; Excess C64 Cracktro #6 · Retream - The Cure Demo · defacto2 - DEViANCE Cracktro 2006.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Lo-Fi</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/f05da616-c349-4b60-93c0-1a3e56797866" />
+  </programme>
+  <programme start="20270108002645 +0100" stop="20270108004050 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : melcom - FERNWEH · seeeeecun - 欲望 · なきそ - 絶交 ft. 歌愛ユキ・ナースロボ＿タイプＴ · Vane Lily - Heart's Claws ft. Gumi Eng.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
     <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/e20ddb14-306c-40a6-ad7d-8f43b1be3b88" />
+    <icon src="https://znth.tv/xmltv/frame/7dc56537-bb9f-48f8-91e2-82b31d5c4566" />
   </programme>
-  <programme start="20270108003313 +0100" stop="20270108005135 +0100" channel="whiplashzenith">
+  <programme start="20270108004050 +0100" stop="20270108005317 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : HeavenWraith - Burn ft. Hatsune Miku · Cosine - Spectral.</desc>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : HOSHINOHA - A Whale's Sermon ft. Kaai Yuki · Momentvm/The PhazeMelters - Pixies In My Interrupt Handler · Rob Huston - Guild of Thieves: You GoT It! · Hokuto Force - Commodore Robot Demo.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
     <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/d021318a-d2b9-4d7c-82d1-c98803e32b35" />
+    <icon src="https://znth.tv/xmltv/frame/8640a2bc-d4fe-4b9c-ab56-debb2595e3c2" />
   </programme>
-  <programme start="20270108005135 +0100" stop="20270108010312 +0100" channel="whiplashzenith">
+  <programme start="20270108005317 +0100" stop="20270108011147 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : jojoreloaded - Second Reality C64 · qop - in his name (party version)</desc>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : Bomb &amp; sanity &amp; Dreamdealers - e255 Demo · THE BLUE HEARTS - キスしてほしい · ドレスコーズ - 襲撃 · ACHOOU WACHAA - 未完成な日々を今.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Demoscene</category>
+    <category lang="fr">J-Rock</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/63e543f8-aab6-45d4-acb5-c374bc705329" />
+    <icon src="https://znth.tv/xmltv/frame/ca85529b-959b-44c5-b249-822bb9f29c66" />
   </programme>
-  <programme start="20270108010312 +0100" stop="20270108011656 +0100" channel="whiplashzenith">
+  <programme start="20270108011147 +0100" stop="20270108012919 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : TATAMIBOY - sunset · ROCK A JAPONICA - ぶっちぎりデイズ！！ · Cheyanne - Millionaire · ROCKET K - Can't I Kiss Dear Mr.Santa.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Rock</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/84a14bb1-13e9-41c1-addd-fddba0be2aa3" />
+  </programme>
+  <programme start="20270108012919 +0100" stop="20270108014546 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : ZeWei - 紫。「tripping into maturity」 · Sebek Fereh Ra - Aldonka · Neuropa - Satellite View · BetaMaster - QuickTime Pro 7.0.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/756570de-2b8f-44a8-8f4f-dc2a48c9ba6a" />
+  </programme>
+  <programme start="20270108014546 +0100" stop="20270108020658 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : UnknownRori - Nostalgic Blood from the East · WormTunes - Burrow Boogie · Psygnosis - FIIIX 2.0 · 0mni - Lost Task (Remastered)</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <category lang="fr">Electronic</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/3e9cd0aa-beaf-4fc5-83e4-5a9f896f5c8b" />
+  </programme>
+  <programme start="20270108020658 +0100" stop="20270108021917 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : MiliSen - Queen's Gambit ft. Kasane Teto · HOSHINOHA - Dear Sea Anemone ft. Flower · Vane Lily - Lamentations ft. Cong Zheng · MARETU - ニューダーリン ft. 初音ミク.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/c71cf899-44ea-4c43-bab4-83ab937d7a44" />
+  </programme>
+  <programme start="20270108021917 +0100" stop="20270108023638 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : DBH - Idea Tracker 1.2.4 · wyrmwood - satellite · Sebek Fereh Ra - Chiptune Fairy · Neuropa - LumiSaDe.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/a430712c-e43f-45f8-b690-f944b051041a" />
+  </programme>
+  <programme start="20270108023638 +0100" stop="20270108025318 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : seeeeecun - ピルグリム · 駒木優 - 抱きしめること ft. 初音ミク · Vane Lily - Golden Idol ft. NYL · HOSHINOHA - HATSUNE MACINTOSH ft. Hatsune Miku.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/8bca3c58-51e9-4fe4-8e44-3ae3cc377414" />
+  </programme>
+  <programme start="20270108025318 +0100" stop="20270108031023 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : ユタ州 - ダブンガ · tradd - Amber Grain · HoneyWorks - No.1 · KontactLab - YOU ARE THE FIRE.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/b43398ca-dea5-41fe-8a80-161057852e07" />
+  </programme>
+  <programme start="20270108031023 +0100" stop="20270108032623 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : seeeeecun - アウェーボーイ · MARETU - マエガミスト ft. 初音ミク · MiliSen - Witch That You Are 「魔女だから」 ft. Hatsune Miku · Jamie Paige - I Wish That I Could Fall ft. GUMI SV.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/8c9f8011-cd63-4adb-bd2e-26e76e9993e2" />
+  </programme>
+  <programme start="20270108032623 +0100" stop="20270108034315 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : Raw Quant - My Kindergarten +3 · 0mni - Sun Filled Nights · WormTunes - Astroparasite.</desc>
+    <desc lang="fr">Tracklist : Dimension X - Retina Burn One · WaveFX - Ghostbyte · Science - Subspace.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Demoscene</category>
-    <category lang="fr">Electronic</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/46a888be-2bef-4d32-9dbb-493badba1363" />
+    <icon src="https://znth.tv/xmltv/frame/33bc60cd-e637-4746-b72e-4b0b0fe01ff0" />
   </programme>
-  <programme start="20270108011656 +0100" stop="20270108012719 +0100" channel="whiplashzenith">
+  <programme start="20270108034315 +0100" stop="20270108035503 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : Psygnosis - FIIIX 2.0.</desc>
+    <desc lang="fr">Tracklist : Daniel Cordell - Leander / Galahad.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
+    <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/1661d60a-348e-42b2-a3ca-4c91f39d9add" />
+    <icon src="https://znth.tv/xmltv/frame/67668a9e-bff5-4891-80e9-7abfd81e563e" />
   </programme>
-  <programme start="20270108012719 +0100" stop="20270108014138 +0100" channel="whiplashzenith">
+  <programme start="20270108035503 +0100" stop="20270108041018 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Raimu - Like Petals on the Face · FOUR GET ME A NOTS - Beautiful · Urara - REVOLVER · ドレスコーズ - やりすぎた天使.</desc>
+    <desc lang="fr">Tracklist : Raimu - Kosame · noh - MONTANA · Urara - REVOLVER · SOUNDER - DAY BY DAY.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Lo-Fi</category>
     <category lang="fr">J-Rock</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/00f9fdb6-e12d-4365-8c51-56459a36de0d" />
+    <icon src="https://znth.tv/xmltv/frame/d64d8989-fe17-4e24-8016-d71cf9d54f79" />
   </programme>
-  <programme start="20270108014138 +0100" stop="20270108015443 +0100" channel="whiplashzenith">
+  <programme start="20270108041018 +0100" stop="20270108042605 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : napskint - Real · acrisec64 - Acrise &amp; Excess C64 Cracktro #9 · Fairlight &amp; Offence ! - Redefinition · Vintage Computing Carinthia - Animated Squiral.</desc>
+    <desc lang="fr">Tracklist : napskint - Real · KLYDIX - 儚い幻 (Fleeting Illusion) · Viewtrade - スイートソング · iju - DIVA - Ah!</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">J-Rock</category>
-    <category lang="fr">Demoscene</category>
+    <category lang="fr">J-Pop</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/2ecfe6da-3c6e-42f6-8c24-1291f7d7026c" />
   </programme>
-  <programme start="20270108015443 +0100" stop="20270108021224 +0100" channel="whiplashzenith">
+  <programme start="20270108042605 +0100" stop="20270108043729 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : QBit - mod.funkadelic · seeeeecun - 是非に此方へ · Flavor Foley - Queen of Venus ft. Adachi Rei · Jamie Paige - NO EULOGIES.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/2a37c9c4-95a2-4a2e-926d-fdd0eaa053d4" />
-  </programme>
-  <programme start="20270108021224 +0100" stop="20270108022216 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : なきそ - い咒り ft. 初音ミク · dotyman5 - Digital Insanity · Speedvicio - Stop The Fight 2 · arcologies - coma.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/32410689-c4f9-4eac-9d6c-3dd9010946b8" />
-  </programme>
-  <programme start="20270108022216 +0100" stop="20270108023616 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Ayetherah - My First FastTracker 2 Song · WE ARE! - PAIN part Ⅱ · RiSING STYLE - Elle · noh - FACT.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">J-Rock</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/564cef97-7b8b-4500-94bc-3808d8c3877a" />
-  </programme>
-  <programme start="20270108023616 +0100" stop="20270108025344 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : SpecialThanks - ミラコーナイト · Universe - JAM · Alex Menchi - Crack Intro TRSI from KGB · Offence - Spaceout.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/839bb85d-d581-40e3-bcbf-022bca58ad81" />
-  </programme>
-  <programme start="20270108025344 +0100" stop="20270108030340 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : compoundsound - Modplug Tracker Demo · PPPPPP - Pushing Onwards · Lazy Panda - Keygen · R2R - IK Multimedia 1.0.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">Tracker Music</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/aad7270a-b53a-4220-a9cb-1284be6b8fbc" />
-  </programme>
-  <programme start="20270108030340 +0100" stop="20270108031629 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : Neuropa - Phylogenesis · Condense &amp; Syndrome - Freestyle.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Tracker Music</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/ecdf3447-019f-4224-b97e-04c483bad2cf" />
-  </programme>
-  <programme start="20270108031629 +0100" stop="20270108033304 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : Hokuto Force - Wizard of Wor · Angels - Prince of Persia.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4842f621-5c45-43d4-ad27-6ac8b04b649c" />
-  </programme>
-  <programme start="20270108033304 +0100" stop="20270108034350 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Desire - Is Real · Raimu - Fluid Mind · Alex Menchi - Paranoimia Crack Intro · acrisec64 - Acrise Cracktro #11.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">Lo-Fi</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/8a6388bb-d3a9-4c65-a94b-7c760b114c64" />
-  </programme>
-  <programme start="20270108034350 +0100" stop="20270108040123 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : Dead Hackers Society - Sweety · defacto2 - DEViANCE Cracktro 2006 · HoneyWorks - メイドインジャパン.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4eb46f03-4b02-434d-8bb4-c38794c01dc7" />
-  </programme>
-  <programme start="20270108040123 +0100" stop="20270108040712 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : ROCK A JAPONICA - タコ感.</desc>
+    <desc lang="fr">Tracklist : HoneyWorks - LOVE ANTHEM · Great Vazelinus - 54hp · Marcel Schindler (trancefish) - Some 80s Synthiepop · VVLV Music - Outdoor Session.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">J-Pop</category>
+    <category lang="fr">Tracker Music</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/91af3685-6c8d-4696-a67a-bd072ae5ae5f" />
+    <icon src="https://znth.tv/xmltv/frame/08c03fb5-d9b6-4c2d-a028-380687d675ff" />
   </programme>
-  <programme start="20270108040712 +0100" stop="20270108042312 +0100" channel="whiplashzenith">
+  <programme start="20270108043729 +0100" stop="20270108045554 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : LOLUET - crack · KLYDIX - 儚い幻 (Fleeting Illusion) · MARETU - スクラマイズ ft. 初音ミク · Jamie Paige - Radiant Revival ft. Hatsune Miku.</desc>
+    <desc lang="fr">Tracklist : wyrmwood - katydid · WormTunes - a worm as old as grime · 0mni - Red and Orange Crowding the Sky · Ghostown &amp; Haujobb - Last Train To Danzig.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
-    <category lang="fr">VOCALOID</category>
+    <category lang="fr">Tracker Music</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c241e4f3-06e4-4a4a-a8a1-757e5d5d6ce0" />
+    <icon src="https://znth.tv/xmltv/frame/a50f878c-e656-4844-bfcf-3ec3ffc3b3cf" />
   </programme>
-  <programme start="20270108042312 +0100" stop="20270108043633 +0100" channel="whiplashzenith">
+  <programme start="20270108045554 +0100" stop="20270108051147 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : HeavenWraith - Camellia ft. Hatsune Miku · seeeeecun - 涅槃 · Raimu - Dandelion's Lullaby · WormTunes - gooey groove.</desc>
+    <desc lang="fr">Tracklist : Mario G - From Under Ending 2 · acrisec64 - Acrise &amp; Excess C64 Cracktro #2 · martin81bayern - Velvet Vision · WormTunes - i worm for the surface.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Lo-Fi</category>
+    <category lang="fr">Demoscene</category>
     <category lang="fr">Electronic</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/fb2b8a3f-1e87-4ca2-a385-05defbb2aff2" />
+    <icon src="https://znth.tv/xmltv/frame/988de823-7621-4ac4-addb-8b5b4637407b" />
   </programme>
-  <programme start="20270108043633 +0100" stop="20270108045220 +0100" channel="whiplashzenith">
+  <programme start="20270108051147 +0100" stop="20270108052622 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : 0mni - Lost Task (Teto's Encore) · HOSHINOHA - RITA ft. Hatsune Miku · MARETU - しう ft. 初音ミク · seeeeecun - ホワイトダウト.</desc>
+    <desc lang="fr">Tracklist : 0mni - The Harsh Sun on a Glass Beach · HoneyWorks - おまえも♡ · Ryochimu - 夜空に輝く君が好き ft. 水野マリナ · iZme - Starling Crowds.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Electronic</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/6286b9f1-87d7-435d-84af-504a539a7601" />
-  </programme>
-  <programme start="20270108045220 +0100" stop="20270108050553 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Nonsense's Tracks - AutoCorrection ft. Kasane Teto · HoneyWorks - おまえも♡ · WHITE JAM - Boyfriend · Viewtrade - スイートソング.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
     <category lang="fr">J-Pop</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/e6f389d8-7885-4601-8653-84e00d936256" />
+    <icon src="https://znth.tv/xmltv/frame/22c26a2d-a0eb-42a5-bb19-2277d3392123" />
   </programme>
-  <programme start="20270108050553 +0100" stop="20270108051953 +0100" channel="whiplashzenith">
+  <programme start="20270108052622 +0100" stop="20270108054327 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : ROCKET K - Can't I Kiss Dear Mr.Santa · HOSHINOHA - Find Me ft. Otomachi Una · seeeeecun - 欲望 · Vane Lily - LAUGHTRACK ft. MikaMagica.</desc>
+    <desc lang="fr">Tracklist : ROCK A JAPONICA - わたしの地図 · seeeeecun - 傍若舞人 · MiliSen - Daydream ft. Kasane Teto · Jamie Paige - Cadmium Colors ft. Kasane Teto.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">J-Pop</category>
     <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/327814e3-cfbc-41f4-aac1-41c0bcb07d52" />
+    <icon src="https://znth.tv/xmltv/frame/12bb7279-9077-44ec-b6a7-311645a4a223" />
   </programme>
-  <programme start="20270108051953 +0100" stop="20270108053430 +0100" channel="whiplashzenith">
+  <programme start="20270108054327 +0100" stop="20270108055225 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Jamie Paige - Dance Delightful ft. Adachi Rei · Masters Of Electric City - Unsolved (fractals) · Bomb &amp; sanity &amp; Dreamdealers - e255 Demo · Chris Baird - Dr J"'s Sagittarius.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">VOCALOID</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/20484a02-50c5-4061-a392-a79a965fa3d2" />
-  </programme>
-  <programme start="20270108053430 +0100" stop="20270108055012 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Science - Subspace · Vane Lily - Lose Your Head ft. Kasane Teto · HOSHINOHA - Nozomi ft. Hatsune Miku · MiliSen - Song of the Goddess「女神の歌」 ft. Hatsune Miku.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">VOCALOID</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/8da6346b-a39d-41bc-9f16-b0aafbdd68b5" />
-  </programme>
-  <programme start="20270108055012 +0100" stop="20270108060109 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">3 clips</sub-title>
-    <desc lang="fr">Tracklist : Jamie Paige - BIRDBRAIN (w/ OK Glass) ft. Kasane Teto · wyrmwood - phthalo · Half Deep - Making Lofi Hip Hop in Renoise.</desc>
+    <desc lang="fr">Tracklist : なきそ - みなごろし ft. 歌愛ユキ · youns - Sweet Tune · LegitGuru - Hopes and Dreams Silent Killer Chiptune Remix · Speedvicio - La Salamagnana.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
     <category lang="fr">Tracker Music</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/d657970d-e588-460f-9481-14004fa39deb" />
+    <icon src="https://znth.tv/xmltv/frame/22080f11-efe4-4e2e-b412-12008ea14413" />
   </programme>
-  <programme start="20270108060109 +0100" stop="20270108070110 +0100" channel="whiplashzenith">
+  <programme start="20270108055225 +0100" stop="20270108060049 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">2 clips</sub-title>
+    <desc lang="fr">Tracklist : Funky Fish - In the Night · acrisec64 - Acrise C64 Cracktro #7.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Tracker Music</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/c9707bd7-56fd-47c6-95b3-7b6b126a7f9b" />
+  </programme>
+  <programme start="20270108060049 +0100" stop="20270108070050 +0100" channel="whiplashzenith">
     <title lang="fr">La Radio Libre zén!th</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -6424,7 +6134,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20270107063634 +0100" />
   </programme>
-  <programme start="20270108070110 +0100" stop="20270108072915 +0100" channel="whiplashzenith">
+  <programme start="20270108070050 +0100" stop="20270108072854 +0100" channel="whiplashzenith">
     <title lang="fr">Messes Basses avec Kenzoche</title>
     <sub-title lang="fr">Messes Basses avec Kenzoche - S01E01 (version prototype)</sub-title>
     <date>2026</date>
@@ -6439,7 +6149,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270108072915 +0100" stop="20270108075937 +0100" channel="whiplashzenith">
+  <programme start="20270108072854 +0100" stop="20270108075916 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -6447,9 +6157,9 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <icon src="https://znth.tv/xmltv/icon/d7009263-8ed5-4716-accf-185b94f21d85" />
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S01E02</episode-num>
-    <previously-shown start="20270105062916 +0100" />
+    <previously-shown start="20270105062914 +0100" />
   </programme>
-  <programme start="20270108075937 +0100" stop="20270108083135 +0100" channel="whiplashzenith">
+  <programme start="20270108075916 +0100" stop="20270108084326 +0100" channel="whiplashzenith">
     <title lang="fr">L'Échelle des Gains</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
@@ -6459,299 +6169,111 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S01E03</episode-num>
     <previously-shown start="20270107195840 +0100" />
   </programme>
-  <programme start="20270108083135 +0100" stop="20270108084446 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 1</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <date>2017</date>
+  <programme start="20270108084326 +0100" stop="20270108091600 +0100" channel="whiplashzenith">
+    <title lang="fr">50 Blocks</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/e201cac6-a309-4363-b3b3-59b5ce30cbf0" />
-    <episode-num system="xmltv_ns">1.0.</episode-num>
-    <episode-num system="onscreen">S02E01</episode-num>
-    <new />
+    <icon src="https://znth.tv/xmltv/icon/582e4324-7885-4ea6-a8e6-31d05eab3837" />
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <previously-shown start="20261212120000 +0100" />
   </programme>
-  <programme start="20270108084446 +0100" stop="20270108085512 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 2</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <date>2017</date>
+  <programme start="20270108091600 +0100" stop="20270108095508 +0100" channel="whiplashzenith">
+    <title lang="fr">Pause Vélo</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/36e87891-a19f-4a0f-bc8c-284a805cdfd3" />
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-    <episode-num system="onscreen">S02E02</episode-num>
+    <icon src="https://znth.tv/xmltv/icon/7714beb8-c015-4ca3-8a84-3b296eb42e69" />
+    <episode-num system="xmltv_ns">0.89.</episode-num>
+    <episode-num system="onscreen">S01E90</episode-num>
     <new />
   </programme>
-  <programme start="20270108085512 +0100" stop="20270108090649 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
+  <programme start="20270108095508 +0100" stop="20270108101714 +0100" channel="whiplashzenith">
+    <title lang="fr">100 Secondes</title>
     <sub-title lang="fr">Épisode 3</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
     <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
+      <actor>Omar Sy</actor>
+      <actor>Fred Testot</actor>
     </credits>
-    <date>2017</date>
+    <date>2005</date>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
+    <category lang="fr">Comédie</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/17c78246-dd95-4a11-9ce0-f5ba08c45da8" />
-    <episode-num system="xmltv_ns">1.2.</episode-num>
-    <episode-num system="onscreen">S02E03</episode-num>
+    <icon src="https://znth.tv/xmltv/icon/2890d97c-1cb9-4ffb-9432-fb3aa782bbf6" />
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
     <new />
   </programme>
-  <programme start="20270108090649 +0100" stop="20270108091748 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 4</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <date>2017</date>
+  <programme start="20270108101714 +0100" stop="20270108104932 +0100" channel="whiplashzenith">
+    <title lang="fr">Quitte ou Double</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/1878f9f7-23f3-4f0b-9f2c-ec919fec8430" />
-    <episode-num system="xmltv_ns">1.3.</episode-num>
-    <episode-num system="onscreen">S02E04</episode-num>
+    <icon src="https://znth.tv/xmltv/icon/3ceb4a73-4961-46a3-901c-cf224dcd5af6" />
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
     <new />
   </programme>
-  <programme start="20270108091748 +0100" stop="20270108093023 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <sub-title lang="fr">Épisode 5</sub-title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <date>2017</date>
+  <programme start="20270108104932 +0100" stop="20270108110109 +0100" channel="whiplashzenith">
+    <title lang="fr">L'entrevue Perchée</title>
     <category lang="fr">Émission</category>
     <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/afa09126-f0f0-4aab-96d0-285f28251463" />
-    <episode-num system="xmltv_ns">1.4.</episode-num>
-    <episode-num system="onscreen">S02E05</episode-num>
+    <icon src="https://znth.tv/xmltv/icon/fdc47a84-c5bd-4841-99e7-53e2cb79fc92" />
+    <episode-num system="xmltv_ns">0.74.</episode-num>
+    <episode-num system="onscreen">S01E75</episode-num>
     <new />
   </programme>
-  <programme start="20270108093023 +0100" stop="20270108094820 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/8f2ed377-4843-4000-9bce-4e53fa768956" />
-    <episode-num system="xmltv_ns">2.0.</episode-num>
-    <episode-num system="onscreen">S03E01</episode-num>
-    <new />
-  </programme>
-  <programme start="20270108094820 +0100" stop="20270108100025 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/365f7ea9-3da1-4ce7-ba95-ad7b4b2456ba" />
-    <episode-num system="xmltv_ns">2.1.</episode-num>
-    <episode-num system="onscreen">S03E02</episode-num>
-    <new />
-  </programme>
-  <programme start="20270108100025 +0100" stop="20270108101423 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/d0e6056d-6299-478e-a592-343153b68d58" />
-    <episode-num system="xmltv_ns">2.2.</episode-num>
-    <episode-num system="onscreen">S03E03</episode-num>
-    <new />
-  </programme>
-  <programme start="20270108101423 +0100" stop="20270108102826 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/d21c876a-c219-4014-a413-e5864d987c5d" />
-    <episode-num system="xmltv_ns">2.3.</episode-num>
-    <episode-num system="onscreen">S03E04</episode-num>
-    <new />
-  </programme>
-  <programme start="20270108102826 +0100" stop="20270108104317 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/c0619961-5340-4a8e-b51b-ab5437cc7abd" />
-    <episode-num system="xmltv_ns">2.4.</episode-num>
-    <episode-num system="onscreen">S03E05</episode-num>
-    <new />
-  </programme>
-  <programme start="20270108104317 +0100" stop="20270108110103 +0100" channel="whiplashzenith">
-    <title lang="fr">Eden</title>
-    <desc lang="fr">Reality series filmed over the course of a year on an isolated Scottish peninsula that has been cut off from the rest of the country. 23 men and women try to build a new life and a new society from scratch.</desc>
-    <credits>
-      <actor>Florence Pugh</actor>
-      <actor>Christopher Abbott</actor>
-      <actor>Mike Faist</actor>
-      <actor>Hoon Lee</actor>
-      <actor>Ciarán Hinds</actor>
-      <actor>Joseph Zada</actor>
-      <actor>Costa D'Angelo</actor>
-      <producer>Jack Sainte-Rose</producer>
-    </credits>
-    <category lang="fr">Émission</category>
-    <category lang="fr">Série</category>
-    <category lang="fr">Reality</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/890a5dec-bb79-460b-aeda-3799d1652686" />
-    <episode-num system="xmltv_ns">2.5.</episode-num>
-    <episode-num system="onscreen">S03E06</episode-num>
-    <new />
-  </programme>
-  <programme start="20270108110103 +0100" stop="20270108111745 +0100" channel="whiplashzenith">
+  <programme start="20270108110109 +0100" stop="20270108111810 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : WormTunes - wanna be a worm · 0mni - Lunchtime Mixtape · HoneyWorks - ジュリエッタ · tradd - Amber Grain.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/c04f8851-5032-411d-a629-8afa5c7d6843" />
-  </programme>
-  <programme start="20270108111745 +0100" stop="20270108113518 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : 上野優華 - 君までの距離 · KontactLab - YOU ARE THE FIRE · Mahna Mahna - PEZ Demo · Chrylian - Sonate To Her</desc>
+    <desc lang="fr">Tracklist : HoneyWorks - ヒロインたるもの！ ft. 涼海ひより · ROCK A JAPONICA - Dreaming Road · TXMIYAMA - OUTSIDERS · WHITE JAM - Boyfriend.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">J-Pop</category>
-    <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/a26cf83b-af89-4bbd-a2eb-6f8fcc0fa476" />
+    <icon src="https://znth.tv/xmltv/frame/67500afe-9605-46f1-948f-fafb5c8807fd" />
   </programme>
-  <programme start="20270108113518 +0100" stop="20270108114823 +0100" channel="whiplashzenith">
+  <programme start="20270108111810 +0100" stop="20270108113233 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : Accession - Graveyard Party Blues · VERSUS - Fallout 2 intro · Mokotz - La Complainte du Nolife · Raimu - Hebi.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <category lang="fr">Lo-Fi</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/86947e54-9c60-4d7f-ad00-7b5dbe4dca6f" />
-  </programme>
-  <programme start="20270108114823 +0100" stop="20270108120133 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : MiliSen - One More Bite ft. Kasane Teto · MARETU - うみなおし ft. 初音ミク · HOSHINOHA - Take Me Back to the '80s ft. Kagamine Rin · DBH - Idea Tracker 1.2.4.</desc>
+    <desc lang="fr">Tracklist : seeeeecun - 乱痴気ボウイ · MiliSen - Pastel Pace ft. Kasane Teto · MARETU - スクラマイズ ft. 初音ミク · Vane Lily - digital⧸physical heart ft. anri.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">VOCALOID</category>
-    <category lang="fr">Tracker Music</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/8c26c542-21b1-40e1-98e4-67c0924fff12" />
+    <icon src="https://znth.tv/xmltv/frame/2a8ec48a-080d-4f4d-9401-e91af90dd871" />
   </programme>
-  <programme start="20270108120133 +0100" stop="20270108121024 +0100" channel="whiplashzenith">
+  <programme start="20270108113233 +0100" stop="20270108114536 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : 0mni - Monkey Sing, Monkey Dance. · WormTunes - wiley worm the Disgrace · なきそ - ド屑 ft. 歌愛ユキ · CATTS - Entomofilia ft. Gumi Megpoid.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Electronic</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/d7edaac3-5856-4aee-999f-67059cea098f" />
+  </programme>
+  <programme start="20270108114536 +0100" stop="20270108115956 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">4 clips</sub-title>
+    <desc lang="fr">Tracklist : MARETU - マジカルドクター ft. 初音ミク · MiliSen - Waiting for Tomorrow ft. Kasane Teto · HoneyWorks - 新時代 ft. LIP×LIP · 上野優華 - 君までの距離.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <category lang="fr">J-Pop</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/340e7575-dc88-4aa6-93b8-e749d198fa7c" />
+  </programme>
+  <programme start="20270108115956 +0100" stop="20270108120116 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">1 clip</sub-title>
+    <desc lang="fr">Tracklist : acrisec64 - Acrise C64 Cracktro #6.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">Demoscene</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/61090622-d00a-46dd-9891-be571a599884" />
+  </programme>
+  <programme start="20270108120116 +0100" stop="20270108121007 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Persona Non Grata</sub-title>
     <desc lang="fr">Fantöm réapparaît et remonte les niveaux un par un, en refusant toute aide. Pendant ce temps, la Guilde Noob fait la connaissance de la Guilde des Traqueurs de Reliques, fondée par Maître Zen pour se venger et détruire la Guilde Noob.</desc>
@@ -6778,7 +6300,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S03E13</episode-num>
     <previously-shown start="20270106133719 +0100" />
   </programme>
-  <programme start="20270108121024 +0100" stop="20270108121808 +0100" channel="whiplashzenith">
+  <programme start="20270108121007 +0100" stop="20270108121751 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Buyabuyak (Partie 1/2)</sub-title>
     <desc lang="fr">La Guilde Noob, épaulé par Max Middle, entre dans le sixième étage de la tour de Galamadriabuyak. Ils doivent faire face à la Guilde des Traqueurs de Reliques, décidé à leur voler le butin.</desc>
@@ -6805,7 +6327,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S03E15</episode-num>
     <new />
   </programme>
-  <programme start="20270108121808 +0100" stop="20270108122449 +0100" channel="whiplashzenith">
+  <programme start="20270108121751 +0100" stop="20270108122432 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Buyabuyak (Partie 2/2)</sub-title>
     <desc lang="fr">La Guilde Noob continue le sixième étage de la tour de Galamadriabuyak.</desc>
@@ -6832,7 +6354,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S03E16</episode-num>
     <new />
   </programme>
-  <programme start="20270108122449 +0100" stop="20270108123316 +0100" channel="whiplashzenith">
+  <programme start="20270108122432 +0100" stop="20270108123259 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Furie</sub-title>
     <desc lang="fr">La Guilde Noob effectue un stage chez le Maître des Compétences, qui leur apprend à utiliser leur furie. Gaea fait la connaissance d'Omega Zellette, la sœur d'Omega Zell.</desc>
@@ -6859,7 +6381,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S03E17</episode-num>
     <new />
   </programme>
-  <programme start="20270108123316 +0100" stop="20270108130440 +0100" channel="whiplashzenith">
+  <programme start="20270108123259 +0100" stop="20270108130423 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Rosaphir</sub-title>
     <desc lang="fr">La Coalition décide de lancer une attaque pour prendre Centralis, la capitale de l'Empire. La bataille est livrée dans la plaine de Centralis. Amaras et Fantöm sont sur le point de s'affronter quand Spectre apparaît et empêche l'affrontement pour préserver l'équilibre entre les trois factions.
@@ -6888,7 +6410,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S03E18</episode-num>
     <previously-shown start="20270106135622 +0100" />
   </programme>
-  <programme start="20270108130440 +0100" stop="20270108131310 +0100" channel="whiplashzenith">
+  <programme start="20270108130423 +0100" stop="20270108131253 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">PK-Dilles</sub-title>
     <desc lang="fr">Couette, Gaea, Omega Zell et Sparadrap sont en quête dans la forêt quand ils rencontrent T-Man et Dark Avenger. À la fin de l'épisode, Oméga Zell prétend qu'Arthéon vient de le nommer chef de guilde.</desc>
@@ -6915,7 +6437,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S04E01</episode-num>
     <new />
   </programme>
-  <programme start="20270108131310 +0100" stop="20270108132147 +0100" channel="whiplashzenith">
+  <programme start="20270108131253 +0100" stop="20270108132130 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Conflit d'intérêt</sub-title>
     <desc lang="fr">Devenu chef de la Guilde Noob, Omega Zell cherche à en exclure les filles, provoquant le mécontentement de Gaea. En quête, ils rencontrent des joueurs de la Coalition.</desc>
@@ -6942,7 +6464,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S04E02</episode-num>
     <new />
   </programme>
-  <programme start="20270108132147 +0100" stop="20270108132938 +0100" channel="whiplashzenith">
+  <programme start="20270108132130 +0100" stop="20270108132921 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Sourcelame</sub-title>
     <desc lang="fr">Les membres de la Guilde Noob rencontrent Arthéon qui délaisse temporairement la Guilde pour se lancer à la recherche de l'épée Sourcelame en compagnie de Kary, de la faction de l'Ordre. Arthéon retire à Oméga Zell ses fonctions de premier officier de la Guilde pour les confier à Gaea.</desc>
@@ -6969,7 +6491,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S04E03</episode-num>
     <new />
   </programme>
-  <programme start="20270108132938 +0100" stop="20270108133955 +0100" channel="whiplashzenith">
+  <programme start="20270108132921 +0100" stop="20270108133938 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Dramégatique</sub-title>
     <desc lang="fr">Face aux abus de pouvoir de Gaea, qui force les membres à farmer pour amasser des crédits dont elle seule profitera, Omega Zell quitte la Guilde Noob. Par ailleurs, Couette est la première de la guilde à atteindre le niveau 100.</desc>
@@ -6996,7 +6518,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S04E04</episode-num>
     <new />
   </programme>
-  <programme start="20270108133955 +0100" stop="20270108134910 +0100" channel="whiplashzenith">
+  <programme start="20270108133938 +0100" stop="20270108134853 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Bad Reputation</sub-title>
     <desc lang="fr">Gaea perd ses points de réputation et devient une sans faction. Elle rejoint la Coalition et la Guilde des adorateurs de Gaea. Omega Zell atteint le niveau 100 seul. Sparadrap devient officier principal de la Guilde Noob.</desc>
@@ -7023,7 +6545,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S04E05</episode-num>
     <new />
   </programme>
-  <programme start="20270108134910 +0100" stop="20270108140029 +0100" channel="whiplashzenith">
+  <programme start="20270108134853 +0100" stop="20270108140012 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Reconnaissance</sub-title>
     <desc lang="fr">Oméga Zell parvient enfin à rentrer dans la Guilde Justice.</desc>
@@ -7050,7 +6572,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S04E06</episode-num>
     <new />
   </programme>
-  <programme start="20270108140029 +0100" stop="20270108143122 +0100" channel="whiplashzenith">
+  <programme start="20270108140012 +0100" stop="20270108143146 +0100" channel="whiplashzenith">
     <title lang="fr">NOOB</title>
     <sub-title lang="fr">Même pas en rêve</sub-title>
     <desc lang="fr">Thomas Lepape (Ystos) crée un personnage reroll, de classe assassin, et rejoint la Guilde Noob. Sparadrap atteint le niveau 100.</desc>
@@ -7077,45 +6599,43 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S04E07</episode-num>
     <new />
   </programme>
-  <programme start="20270108143122 +0100" stop="20270108145043 +0100" channel="whiplashzenith">
+  <programme start="20270108143146 +0100" stop="20270108145215 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : VWestlife - Shazam · Disaster Area - Gagrakacka Mind Zones · Momentvm/The PhazeMelters - Pixies In My Interrupt Handler · Censor Design - Aliens in Wonderland.</desc>
+    <desc lang="fr">Tracklist : acrisec64 - Acrise Cracktro #10 · Alex Menchi - Paranoimia Crack Intro · debuglive - Syntax Demoparty Melbourne 2012 · Raw Quant - My Kindergarten +3.</desc>
     <category lang="fr">Clip musical</category>
     <category lang="fr">Demoscene</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/b00c5249-15ee-4ce2-bfbf-68b4abc70e8c" />
+    <icon src="https://znth.tv/xmltv/frame/ab7e6f14-d812-4d38-bf11-e9ef2f26638b" />
   </programme>
-  <programme start="20270108145043 +0100" stop="20270108150647 +0100" channel="whiplashzenith">
+  <programme start="20270108145215 +0100" stop="20270108150814 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : napskint - core 芯 · ACHOOU WACHAA - 未完成な日々を今 · SpecialThanks - 明日も明後日も · VANILLA WAVE - TIME TO CHANGE.</desc>
+    <desc lang="fr">Tracklist : VNaneP - Cruel Destiny ft. Fukase · Vane Lily - Lovebug Venom ft. KOSMiYU · MiliSen - If I Could Visit Yesterday ft. Kasane Teto · Yasuha - Faded Love ft. Yasuha.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Rock</category>
+    <category lang="fr">VOCALOID</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4572501e-cf2c-42e8-a09b-4c47cc9acc6f" />
+    <icon src="https://znth.tv/xmltv/frame/2db10b62-c9ef-465c-b04c-2db528868def" />
   </programme>
-  <programme start="20270108150647 +0100" stop="20270108152442 +0100" channel="whiplashzenith">
+  <programme start="20270108150814 +0100" stop="20270108152345 +0100" channel="whiplashzenith">
     <title lang="fr">Clips musicaux</title>
     <sub-title lang="fr">4 clips</sub-title>
-    <desc lang="fr">Tracklist : WormTunes - Burrow Boogie · 0mni - Deus Ex Machina · ROCK A JAPONICA - わたしの地図 · HoneyWorks - ハートブーケ.</desc>
+    <desc lang="fr">Tracklist : Ayetherah - My First FastTracker 2 Song · Neuropa - Mushroom Dimensions · DJiNN - myPlan 1.22 · BlueElectric05 - Hedgie Dance.</desc>
     <category lang="fr">Clip musical</category>
-    <category lang="fr">Electronic</category>
-    <category lang="fr">J-Pop</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4d532cd9-cc98-4537-b925-8331d5cf324f" />
-  </programme>
-  <programme start="20270108152442 +0100" stop="20270108153114 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">2 clips</sub-title>
-    <desc lang="fr">Tracklist : INSRiA - Pick Me Up · PainteR - Adobe products 2014.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">J-Pop</category>
     <category lang="fr">Tracker Music</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/ba00234c-c538-4b7d-8fe1-86703b409336" />
+    <icon src="https://znth.tv/xmltv/frame/564cef97-7b8b-4500-94bc-3808d8c3877a" />
   </programme>
-  <programme start="20270108153114 +0100" stop="20270108174649 +0100" channel="whiplashzenith">
+  <programme start="20270108152345 +0100" stop="20270108153136 +0100" channel="whiplashzenith">
+    <title lang="fr">Clips musicaux</title>
+    <sub-title lang="fr">2 clips</sub-title>
+    <desc lang="fr">Tracklist : MARETU - 脳内革命ガール ft. 初音ミク · HOSHINOHA - A Whale's Sermon (Demo) ft. Kaai Yuki.</desc>
+    <category lang="fr">Clip musical</category>
+    <category lang="fr">VOCALOID</category>
+    <language>fr</language>
+    <icon src="https://znth.tv/xmltv/frame/5699acb4-bfe5-4a3c-a94a-57f97d0be5a6" />
+  </programme>
+  <programme start="20270108153136 +0100" stop="20270108174710 +0100" channel="whiplashzenith">
     <title lang="fr">Roi de France</title>
     <desc lang="fr">Film indépendant français.</desc>
     <date>2023</date>
@@ -7129,28 +6649,28 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
       <value>Tous publics</value>
     </rating>
   </programme>
-  <programme start="20270108174649 +0100" stop="20270108175022 +0100" channel="whiplashzenith">
+  <programme start="20270108174710 +0100" stop="20270108175044 +0100" channel="whiplashzenith">
     <title lang="fr">Promenade de Santé</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/77d46c15-c279-4e86-962a-8e1ef9c95c69" />
     <previously-shown start="20261220170105 +0100" />
   </programme>
-  <programme start="20270108175022 +0100" stop="20270108175150 +0100" channel="whiplashzenith">
+  <programme start="20270108175044 +0100" stop="20270108175212 +0100" channel="whiplashzenith">
     <title lang="fr">Risque d'averse</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/8a000691-bf8a-4fae-8a6c-fa1353fd9c53" />
     <previously-shown start="20270102225604 +0100" />
   </programme>
-  <programme start="20270108175150 +0100" stop="20270108180110 +0100" channel="whiplashzenith">
+  <programme start="20270108175212 +0100" stop="20270108180101 +0100" channel="whiplashzenith">
     <title lang="fr">Sans Laisser de Traces (Concours Lelouch)</title>
     <category lang="fr">Court métrage</category>
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/294ca317-191c-48bb-8ec0-e88ae9e77774" />
     <previously-shown start="20261219101029 +0100" />
   </programme>
-  <programme start="20270108180110 +0100" stop="20270108190212 +0100" channel="whiplashzenith">
+  <programme start="20270108180101 +0100" stop="20270108190203 +0100" channel="whiplashzenith">
     <title lang="fr">L'Heure d'Improfessionnel</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -7165,7 +6685,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270108190212 +0100" stop="20270108200331 +0100" channel="whiplashzenith">
+  <programme start="20270108190203 +0100" stop="20270108200321 +0100" channel="whiplashzenith">
     <title lang="fr">L'Heure d'Improfessionnel</title>
     <date>2026</date>
     <category lang="fr">Émission</category>
@@ -7180,7 +6700,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270108200331 +0100" stop="20270108203121 +0100" channel="whiplashzenith">
+  <programme start="20270108200321 +0100" stop="20270108203120 +0100" channel="whiplashzenith">
     <title lang="fr">Open Source</title>
     <sub-title lang="fr">Épisode 1</sub-title>
     <date>2019</date>
@@ -7192,7 +6712,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20270107080439 +0100" />
   </programme>
-  <programme start="20270108203121 +0100" stop="20270108213112 +0100" channel="whiplashzenith">
+  <programme start="20270108203120 +0100" stop="20270108213111 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -7212,7 +6732,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
       <value>10</value>
     </rating>
   </programme>
-  <programme start="20270108213112 +0100" stop="20270108222533 +0100" channel="whiplashzenith">
+  <programme start="20270108213111 +0100" stop="20270108222533 +0100" channel="whiplashzenith">
     <title lang="fr">Le Live Très Particulier</title>
     <desc lang="fr">Petite sœur hebdomadaire du Live Particulier, Le Live Très Particulier propose une formule plus intimiste et décalée. Dans une ambiance décontractée, l'émission garde l'ADN du Live Particulier ! talk sans filtre, débats francs et humour décomplexé, tout en explorant des thèmes plus niche et en accueillant des invités au profil atypique. Chrapati et Yann y déploient leur franc-parler habituel, mais dans un format plus court et spontané, où l'improvisation et les digressions sont reines. Entre apartés surréalistes, mini-sketchs impromptus et discussions qui partent dans tous les sens, Le Live Très Particulier cultive l'inattendu. Moins policé, plus expérimental : chaque émission est une surprise, même pour ceux qui l'animent.</desc>
     <credits>
@@ -7242,7 +6762,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <episode-num system="onscreen">S01E01</episode-num>
     <previously-shown start="20270107222507 +0100" />
   </programme>
-  <programme start="20270108230000 +0100" stop="20270108235902 +0100" channel="whiplashzenith">
+  <programme start="20270108230000 +0100" stop="20270109000000 +0100" channel="whiplashzenith">
     <title lang="fr">Democracy Now!</title>
     <desc lang="fr">Journalist Amy Goodman hosts this independent news program which features international journalists, grassroots leaders, independent analysts, as well as ordinary people directly affected by world events and U.S. policy.</desc>
     <credits>
@@ -7262,15 +6782,6 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
     </star-rating>
-  </programme>
-  <programme start="20270108235902 +0100" stop="20270109000000 +0100" channel="whiplashzenith">
-    <title lang="fr">Clips musicaux</title>
-    <sub-title lang="fr">1 clip</sub-title>
-    <desc lang="fr">Tracklist : acrisec64 - Acrise C64 Cracktro #8.</desc>
-    <category lang="fr">Clip musical</category>
-    <category lang="fr">Demoscene</category>
-    <language>fr</language>
-    <icon src="https://znth.tv/xmltv/frame/4df6c20a-dd23-460d-936e-28b51b196373" />
   </programme>
   <programme start="20261231190010 -0500" stop="20261231194500 -0500" channel="whiplash">
     <title lang="en">Gordon Ramsay's 24 Hours to Hell and Back</title>
@@ -15141,6 +14652,10 @@ Monday's lurking.</desc>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
   <programme start="20270108120000 +0000" stop="20270108130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270108130000 +0000" stop="20270108140000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
