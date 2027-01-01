@@ -7272,530 +7272,7 @@ En marge de la bataille, Gaea, Omega Zell et Sparadrap se retrouvent confrontés
     <language>fr</language>
     <icon src="https://znth.tv/xmltv/frame/4df6c20a-dd23-460d-936e-28b51b196373" />
   </programme>
-  <programme start="20261230190000 -0500" stop="20261230194500 -0500" channel="whiplash">
-    <title lang="en">Kitchen Nightmares (US)</title>
-    <sub-title lang="en">Revisited #9</sub-title>
-    <desc lang="en">Gordon Ramsay revisits some of his greatest challenges on this all-new special episode. Back in Boston’s north end, Ramsay catches up sisters Rita and Lisa from La Galleria to see if this duo has kept up his improvements. In Hanson, MA, Ramsay checks in on the Olde Hitching Post to see if owner Tom has fulfilled his promise to hand over the reins to daughter Andrea. Then, at the Prohibition Gastropub in Everett Washington, Ramsay pays a visit to Rishi, the professional belly dancer-turned-restaurant owner, to see if she’s given up dancing and shifted focus to running the establishment. Find out if Chef Ramsay’s guidance was taken seriously or if his advice was tossed in trash in the all-new “Revisited” Season Finale episode.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S06 E10</episode-num>
-    <episode-num system="xmltv_ns">5.9.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230194500 -0500" stop="20261230201500 -0500" channel="whiplash">
-    <title lang="en">Parks and Recreation</title>
-    <sub-title lang="en">Ron and Tammy</sub-title>
-    <desc lang="en">Leslie is upset when she learns the library department wants to take over her lot. Making matters worse, the library is run by Ron's ex-wife Tammy, who still has a powerful emotional hold on him. Meanwhile, Andy gets a job in hopes of winning Ann back.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S02 E08</episode-num>
-    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230201500 -0500" stop="20261230204500 -0500" channel="whiplash">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Cece Crashes</sub-title>
-    <desc lang="en">Cece crashes at the loft after a bad breakup, and convinces Jess that Nick may like her more than just a friend and roommate.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230204500 -0500" stop="20261230211500 -0500" channel="whiplash">
-    <title lang="en">New Girl</title>
-    <sub-title lang="en">Thanksgiving</sub-title>
-    <desc lang="en">Jess hosts Thanksgiving dinner at the loft, which naturally goes horribly awry.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230211500 -0500" stop="20261230220000 -0500" channel="whiplash">
-    <title lang="en">House</title>
-    <sub-title lang="en">Control</sub-title>
-    <desc lang="en">Billionaire entrepreneur Edward Vogler spends $100 million on the clinic and becomes the new Chairman of the Board. As a businessman, Vogler intends to turn the clinic into a profitable venue for his biotech venture and plans to eliminate the financially draining services of Dr. House. Meanwhile, a businesswoman who has it all - perfect life, perfect body, perfect job - finds herself inexplicably paralyzed. When he diagnoses her secret, House must risk his job and his medical license to get her a necessary transplant.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Suspense</category>
-    <episode-num system="onscreen">S01 E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230220000 -0500" stop="20261230223000 -0500" channel="whiplash">
-    <title lang="en">Two and a Half Men</title>
-    <sub-title lang="en">Sarah Like Puny Alan</sub-title>
-    <desc lang="en">Charlie finally gets a chance for a double date with a hot neighbor, who is out for revenge on her cheating husband, and her sister who's a hot soap opera actress, and needs Alan to come along. The problem is that Alan gets sick from Jake, so Charlie takes them to a steam room to help Alan get rid of his flu symptoms. This backfires, as Charlie also gets sick, but he has no intentions of canceling the date.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E13</episode-num>
-    <episode-num system="xmltv_ns">0.12.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230223000 -0500" stop="20261230230000 -0500" channel="whiplash">
-    <title lang="en">Two and a Half Men</title>
-    <sub-title lang="en">I Can't Afford Hyenas</sub-title>
-    <desc lang="en">Stan, Charlie's accountant, tries to explain Charlie's financial woes to him.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Romance</category>
-    <episode-num system="onscreen">S01 E14</episode-num>
-    <episode-num system="xmltv_ns">0.13.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230230000 -0500" stop="20261230233000 -0500" channel="whiplash">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">Sweet Dee's Dating a Retarded Person</sub-title>
-    <desc lang="en">Dee gets involved with a famous local rapper who might be mentally challenged, and whose success inspires the rest of the gang to start a band.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S03 E09</episode-num>
-    <episode-num system="xmltv_ns">2.8.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261230233000 -0500" stop="20261231000000 -0500" channel="whiplash">
-    <title lang="en">It's Always Sunny in Philadelphia</title>
-    <sub-title lang="en">Mac is a Serial Killer</sub-title>
-    <desc lang="en">After Mac arrives to the bar with scratches on his neck and exhibiting strange behavior, Frank comes to the conclusion that he is the serial killer terrorizing young women in Philadelphia. Frank sets out with his trusty chainsaw and a doubtful Charlie to find evidence to implicate Mac in the murders. In search of another suspect, Dennis and Dee do a little role-playing in order to help themselves better understand who they might be dealing with.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S03 E10</episode-num>
-    <episode-num system="xmltv_ns">2.9.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231000000 -0500" stop="20261231010000 -0500" channel="whiplash">
-    <title lang="en">Top Gear</title>
-    <sub-title lang="en">£100 Car Challenge</sub-title>
-    <desc lang="en">The trio are challenged to find a functioning car for £100 or less, and the Porsche GT3 RS and Ferrari 360 CS compete on the race track. Jordan is in the Reasonably Priced Car.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Talk Show</category>
-    <category lang="en">Travel</category>
-    <episode-num system="onscreen">S04 E03</episode-num>
-    <episode-num system="xmltv_ns">3.2.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231010000 -0500" stop="20261231014500 -0500" channel="whiplash">
-    <title lang="en">Bar Rescue</title>
-    <sub-title lang="en">Beach Bummer</sub-title>
-    <desc lang="en">Kilkenny's Irish Pub - Redondo Beach, CA
-
-Bar expert Jon Taffer is called to Redondo Beach, CA, to save Kilkenny’s, an Irish pub on the decline. Though bar manager Carlos threatens Jon’s method and the pub’s success, owner Allie refuses to fire him.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231014500 -0500" stop="20261231021000 -0500" channel="whiplash">
-    <title lang="en">Jon Benjamin Has a Van</title>
-    <sub-title lang="en">Border</sub-title>
-    <desc lang="en">After pushing his producer (Matt Walsh) over the border of Mexico a year ago without his passport to get back in America, Jon visits him and manages to push the man over the border of Guatemala. Some time after, arriving to interview an infamous drug cartel leader, Jon learns his producer became the cartel leader prior to the Guatemalan government storming the complex. In a heated chase, it ended with the producer pushed over the border of El Salvador and having Jon's passport on him as Jon is taken away to experience Guatemala's justice system. Also included is "You Can't Shoot Here", in which Jon gets a glimpse of some of New York's most elusive filming locations.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231021000 -0500" stop="20261231023500 -0500" channel="whiplash">
-    <title lang="en">Jon Benjamin Has a Van</title>
-    <sub-title lang="en">Little Little Italy</sub-title>
-    <desc lang="en">During an investigative report on Italian communities in New York, Jon finds himself in a feud between Little Italy and Little Little Italy, a tiny town in the back room of a Little Italy establishment full of Italians only inches tall. Complicating things, Jon strikes up a romantic relationship with the daughter of the Don in Little Little Italy. Also includes "Jon Takes On Gay Marriage," in which Jon half-heartedly attempts to find what people really think of the hot button issue, and an interview with an interviewer who survived interviewing a hideously mangled man.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231023500 -0500" stop="20261231032500 -0500" channel="whiplash">
-    <title lang="en">The X-Files</title>
-    <sub-title lang="en">Lazarus</sub-title>
-    <desc lang="en">When FBI Agent Jack Willis and bank robber Warren Dupre are both shot at the same time during a robbery attempt, Dupre dies when Willis is brought back to life. When Willis rushes out of the hospital and begins acting strangely, Mulder concludes that Dupre has come back to life in Willis' body.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Crime</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Science Fiction</category>
-    <category lang="en">Suspense</category>
-    <category lang="en">Thriller</category>
-    <episode-num system="onscreen">S01 E15</episode-num>
-    <episode-num system="xmltv_ns">0.14.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231032500 -0500" stop="20261231041500 -0500" channel="whiplash">
-    <title lang="en">The X-Files</title>
-    <sub-title lang="en">Young at Heart</sub-title>
-    <desc lang="en">Mulder becomes the target of someone from his past named John Barnett. He was a jewelry store robber with an itchy trigger finger that Mulder sent to prison when he first joined the Bureau. The only problem is that Barnett died four years ago.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Crime</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Science Fiction</category>
-    <category lang="en">Suspense</category>
-    <category lang="en">Thriller</category>
-    <episode-num system="onscreen">S01 E16</episode-num>
-    <episode-num system="xmltv_ns">0.15.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231041500 -0500" stop="20261231044000 -0500" channel="whiplash">
-    <title lang="en">Frasier</title>
-    <sub-title lang="en">An Affair to Forget</sub-title>
-    <desc lang="en">Niles takes up a sword to fence for Maris' honor after a caller to Frasier's show gives Frasier the idea that Maris is having an affair with her fencing instructor.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S02 E21</episode-num>
-    <episode-num system="xmltv_ns">1.20.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231044000 -0500" stop="20261231050500 -0500" channel="whiplash">
-    <title lang="en">Frasier</title>
-    <sub-title lang="en">Agents in America, Part III</sub-title>
-    <desc lang="en">On Bebe's advice, Frasier stages a "sick-out" to finagle a pay raise. After the station paints over his parking space, cleans out his cubicle and auditions replacements, Frasier demands that Bebe negotiate. Of course with Bebe, negotiations are never simple.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S02 E22</episode-num>
-    <episode-num system="xmltv_ns">1.21.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231050500 -0500" stop="20261231060000 -0500" channel="whiplash">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231060000 -0500" stop="20261231065000 -0500" channel="whiplash">
-    <title lang="en">MythBusters</title>
-    <sub-title lang="en">Chinese Invasion Alarm</sub-title>
-    <desc lang="en">Is an ancient Chinese text alluding to a subterranean sonar system that could apparently detect and intercept an invasion from below true? Is the five-second rule for food really safe to eat?</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E16</episode-num>
-    <episode-num system="xmltv_ns">2.15.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231065000 -0500" stop="20261231071500 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">Cotton; Rodeo Roping Chutes; Asian Noodles; Rotary Engines</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for Cotton, Rodeo Roping Chutes, Asian Noodles, and Rotary Engines and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S31 E09</episode-num>
-    <episode-num system="xmltv_ns">30.8.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231071500 -0500" stop="20261231074000 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">Sleeper Rigs; Pecans; Steel Pulleys; Acetate Eyewear</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for Sleeper Rigs, Pecans, Steel Pulleys, and Acetate Eyewear and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S31 E10</episode-num>
-    <episode-num system="xmltv_ns">30.9.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231074000 -0500" stop="20261231083500 -0500" channel="whiplash">
-    <title lang="en">MythBusters</title>
-    <sub-title lang="en">Confederate Rocket</sub-title>
-    <desc lang="en">The American Civil War was fought with bayonets, muskets and cannons. But was that all? Not according to the MythBusters.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Mystery</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S03 E17</episode-num>
-    <episode-num system="xmltv_ns">2.16.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231083500 -0500" stop="20261231090000 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">Wood Slat Baskets; Bells; Gyroscopic Stabilizers</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for Wood Slat Baskets, Bells, and Gyroscopic Stabilizers and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S31 E11</episode-num>
-    <episode-num system="xmltv_ns">30.10.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231090000 -0500" stop="20261231092500 -0500" channel="whiplash">
-    <title lang="en">How It's Made</title>
-    <sub-title lang="en">DeLorean Restoration; Bison Fibre; Shuffleboard Tables; Friction Forged Knives</sub-title>
-    <desc lang="en">This episode demonstrates the production processes for DeLorean Restoration, Bison Fibre, Shuffleboard Tables, and Friction Forged Knives and shows how each is made.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S31 E12</episode-num>
-    <episode-num system="xmltv_ns">30.11.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231092500 -0500" stop="20261231103000 -0500" channel="whiplash">
-    <title lang="en">Rick Stein's Mediterranean Escapes</title>
-    <sub-title lang="en">Episode 3</sub-title>
-    <desc lang="en">Follow along as Rick Stein travels the Mediterranean and presents views of the locales and cuisine that fueled his passion for cooking.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231103000 -0500" stop="20261231110500 -0500" channel="whiplash">
-    <title lang="en">Mortimer &amp; Whitehouse: Gone Fishing</title>
-    <sub-title lang="en">Wild Brown Trout - River Usk, South Wales</sub-title>
-    <desc lang="en">Paul and Bob travel to the picturesque River Usk in Wales, where Paul’s father first taught him to fish as a child. They discuss their respective childhoods and reflect on their own family lives.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E01</episode-num>
-    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
-    <rating>
-      <value>6</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231110500 -0500" stop="20261231114000 -0500" channel="whiplash">
-    <title lang="en">Mortimer &amp; Whitehouse: Gone Fishing</title>
-    <sub-title lang="en">The Carp - Bentley Lake, Essex</sub-title>
-    <desc lang="en">Paul and Bob brave the wild lakes of Essex in search of the mighty carp. They visit a beauty clinic to see if there are any suitable treatments available to re-capture their youth.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
-    <rating>
-      <value>6</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231114000 -0500" stop="20261231122500 -0500" channel="whiplash">
-    <title lang="en">Canal Boat Diaries</title>
-    <sub-title lang="en">Simpson to Little Tring</sub-title>
-    <desc lang="en">During a cold snap Robbie gets iced in on the Grand Union Canal. Later, his parents pay a visit and help him through Marsworth Locks.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">History</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Travel</category>
-    <episode-num system="onscreen">S05 E10</episode-num>
-    <episode-num system="xmltv_ns">4.9.0/1</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261231122500 -0500" stop="20261231132000 -0500" channel="whiplash">
-    <title lang="en">Ramsay's Kitchen Nightmares</title>
-    <sub-title lang="en">La Parra de Burriana</sub-title>
-    <desc lang="en">Gordon heads for Spain, where Laurence's up-market restaurant amid the Costa del Sol's caffs is, simply, a shambles.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S04 E01</episode-num>
-    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231132000 -0500" stop="20261231141000 -0500" channel="whiplash">
-    <title lang="en">The Hotel Inspector</title>
-    <sub-title lang="en">Sparkles Hotel</sub-title>
-    <desc lang="en">Sparkles is a children's hotel in Blackpool that's hell on earth for adults.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S02 E04</episode-num>
-    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
-    <previously-shown />
-  </programme>
-  <programme start="20261231141000 -0500" stop="20261231145500 -0500" channel="whiplash">
-    <title lang="en">Flipping Bangers</title>
-    <sub-title lang="en">Mazda MX-5</sub-title>
-    <desc lang="en">Gus and Will head 200 miles south to track down one of the most popular ragtops in the world - the Mazda MX-5.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S01 E09</episode-num>
-    <episode-num system="xmltv_ns">0.8.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231145500 -0500" stop="20261231160000 -0500" channel="whiplash">
-    <title lang="en">Rick Stein's Mediterranean Escapes</title>
-    <sub-title lang="en">Episode 4</sub-title>
-    <desc lang="en">Follow along as Rick Stein travels the Mediterranean and presents views of the locales and cuisine that fueled his passion for cooking.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-G</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231160000 -0500" stop="20261231162500 -0500" channel="whiplash">
-    <title lang="en">Brain Games</title>
-    <sub-title lang="en">Compassion</sub-title>
-    <desc lang="en">Join host Jason Silva in interactive games and experiments to explore your brain's capacity for compassion. Discover if you were born naughty or nice and explore the chances of finding a psychopath among your family and friends.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S04 E01</episode-num>
-    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231162500 -0500" stop="20261231170000 -0500" channel="whiplash">
-    <title lang="en">Brain Games</title>
-    <sub-title lang="en">Addiction</sub-title>
-    <desc lang="en">Learn all about addictions and why some can actually be good for you. Find out why you can't stop checking your phone and why that awful pop song gets stuck in your head. And, discover one of the most addictive sounds in the world.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Reality</category>
-    <episode-num system="onscreen">S04 E02</episode-num>
-    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231170000 -0500" stop="20261231173000 -0500" channel="whiplash">
-    <title lang="en">Frasier</title>
-    <sub-title lang="en">The Innkeepers</sub-title>
-    <desc lang="en">Frasier and Niles open their own restaurant, "Les Frères Heureux" (The Happy Brothers). When Opening Night arrives, everything that can go wrong does.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S02 E23</episode-num>
-    <episode-num system="xmltv_ns">1.22.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231173000 -0500" stop="20261231180000 -0500" channel="whiplash">
-    <title lang="en">Modern Family</title>
-    <sub-title lang="en">My Funky Valentine</sub-title>
-    <desc lang="en">Phil and Claire break from their traditional Valentine's Day dinner date and plan a little "role play" excursion. Meanwhile, Jay and Gloria's ideas of romance clash when he takes her to a comedy show, and Mitchell and Cameron play cupid for Manny.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E15</episode-num>
-    <episode-num system="xmltv_ns">0.14.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231180000 -0500" stop="20261231183000 -0500" channel="whiplash">
-    <title lang="en">Bob's Burgers</title>
-    <sub-title lang="en">Frigate Me Knot</sub-title>
-    <desc lang="en">Linda encourages Teddy to attend a farewell ceremony for the ship on which he served in the Navy, but it means confronting his Navy pals.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S12 E13</episode-num>
-    <episode-num system="xmltv_ns">11.12.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231183000 -0500" stop="20261231190000 -0500" channel="whiplash">
-    <title lang="en">Bob's Burgers</title>
-    <sub-title lang="en">Boywatch</sub-title>
-    <desc lang="en">Tina decides to join the Junior Lifeguards, but when she struggles with the training, one of her fellow junior guards, Parker, tries to convince her to quit. Meanwhile, business booms when Bob and Linda offer free wi-fi at the restaurant, but it is soon threatened by a cyber-attack.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S08 E17</episode-num>
-    <episode-num system="xmltv_ns">7.16.0/1</episode-num>
-    <rating>
-      <value>TV-14</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231190000 -0500" stop="20261231194500 -0500" channel="whiplash">
+  <programme start="20261231190010 -0500" stop="20261231194500 -0500" channel="whiplash">
     <title lang="en">Gordon Ramsay's 24 Hours to Hell and Back</title>
     <sub-title lang="en">Catfish Cabin</sub-title>
     <desc lang="en">Ramsay and his team try to revamp Catfish Cabin, a traditional Southern-style restaurant in Memphis, Tenn.</desc>
@@ -9846,7 +9323,7 @@ Griff is in London. But instead of working his way up the Thames, he heads off f
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20270104164000 -0500" stop="20270104230020 -0500" channel="whiplash">
+  <programme start="20270104164000 -0500" stop="20270105000000 -0500" channel="whiplash">
     <title lang="en">Brain Games</title>
     <sub-title lang="en">Intuition</sub-title>
     <desc lang="en">The power of intuition — when you know something to be true without knowing why — is one of the mind's greatest mysteries. Test your intuition and learn how your brain makes decisions without you having to think about it.</desc>
@@ -9863,91 +9340,520 @@ Griff is in London. But instead of working his way up the Thames, he heads off f
     </rating>
     <previously-shown />
   </programme>
-  <programme start="20261230190013 -0500" stop="20261230200015 -0500" channel="whiplash2">
+  <programme start="20270105000000 -0500" stop="20270105010500 -0500" channel="whiplash">
+    <title lang="en">Top Gear</title>
+    <sub-title lang="en">Episode 4</sub-title>
+    <desc lang="en">Jeremy Clarkson, Richard Hammond and James May replace the conventional train's carriages and locomotive with a series of caravans attached to a specially modified car.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Talk Show</category>
+    <category lang="en">Travel</category>
+    <episode-num system="onscreen">S17 E04</episode-num>
+    <episode-num system="xmltv_ns">16.3.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105010500 -0500" stop="20270105015000 -0500" channel="whiplash">
+    <title lang="en">Alan Davies: As Yet Untitled</title>
+    <sub-title lang="en">The Bringer of Spiders</sub-title>
+    <desc lang="en">QI favourite Alan Davies invites four of his fellow comics to join him for an hilariously unscripted chat. With Bob Mortimer, Marcus Brigstocke, Katherine Ryan and Jon Robins.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105015000 -0500" stop="20270105021500 -0500" channel="whiplash">
+    <title lang="en">Adam Ruins Everything</title>
+    <sub-title lang="en">Adam Ruins Cars</sub-title>
+    <desc lang="en">Adam exposes the surprising truths behind car dealerships, unearths the dirty little secrets of car ownership, and reveals that the concept of "jaywalking" was created by auto manufacturers to blame pedestrians for car crashes.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105021500 -0500" stop="20270105024000 -0500" channel="whiplash">
+    <title lang="en">Adam Ruins Everything</title>
+    <sub-title lang="en">Adam Ruins Forensic Science</sub-title>
+    <desc lang="en">Adam uncovers the scary truth behind unreliable methods that are commonly used to build evidence in criminal cases. He explains why polygraph machines are pseudoscientific hokum, demonstrates why your memories cannot be trusted, and exposes the flaws of forensic sciences like fingerprinting, hair strand matches and bite mark analysis - which often send innocent people to jail.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">History</category>
+    <category lang="en">News</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105024000 -0500" stop="20270105032500 -0500" channel="whiplash">
+    <title lang="en">Buffy the Vampire Slayer</title>
+    <sub-title lang="en">What's My Line?: Part 1</sub-title>
+    <desc lang="en">Its Career Week at Sunnydale High and Buffy is faced with the reality that she has no future apart from that of a Slayer. Meanwhile, in order to stop the Slayer from ending his plan to restore Drusilla's strength, Spike sends four deadly assassins to ensure the Slayer has no future. Also, a mysterious girl is following Buffy and Angel around and Xander and Cordelia are trapped in Buffy's house after being attacked by one of the assassins.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Romance</category>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105032500 -0500" stop="20270105041000 -0500" channel="whiplash">
+    <title lang="en">Buffy the Vampire Slayer</title>
+    <sub-title lang="en">What's My Line?: Part 2</sub-title>
+    <desc lang="en">After getting in a fight with the mysterious woman, Kendra, Buffy learns that her temporary death in the hands of the Master had activated the choice for the next Slayer, and she is fighting her. After calling a truce and convinced by Giles to work together, Buffy and Kendra team up to save Angel from Spike and Drusilla. Meanwhile, trapped in Buffy's basement, Xander and Cordelia start their relationship and Willow and her computer-mate, Oz start an intiguing friendship, until Oz is shot by another assassin who targets Buffy.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Romance</category>
+    <episode-num system="onscreen">S02 E10</episode-num>
+    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105041000 -0500" stop="20270105043500 -0500" channel="whiplash">
+    <title lang="en">Frasier</title>
+    <sub-title lang="en">The Friend</sub-title>
+    <desc lang="en">Frasier's on-air appeal for friendship backfires when a complete bore calls.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E11</episode-num>
+    <episode-num system="xmltv_ns">2.10.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105043500 -0500" stop="20270105050000 -0500" channel="whiplash">
+    <title lang="en">Frasier</title>
+    <sub-title lang="en">Come Lie With Me</sub-title>
+    <desc lang="en">Frasier lays down the law after finding out Joe spent the night in Daphne's room, leaving the Cranes paralyzed at the thought that Daphne may move out.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E12</episode-num>
+    <episode-num system="xmltv_ns">2.11.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105050000 -0500" stop="20270105060000 -0500" channel="whiplash">
     <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230200015 -0500" stop="20261230210017 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105060000 -0500" stop="20270105065500 -0500" channel="whiplash">
+    <title lang="en">MythBusters</title>
+    <sub-title lang="en">Bullets Fired Up</sub-title>
+    <desc lang="en">Can celebratory gunfire kill when the bullets fall back to Earth? Grant, Tory and Kari quench their thirst with another round of "Vodka Myths."</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S04 E07</episode-num>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261230210017 -0500" stop="20261230220019 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105065500 -0500" stop="20270105072000 -0500" channel="whiplash">
+    <title lang="en">How It's Made</title>
+    <sub-title lang="en">Chemical Tank Pressure Vents; Candy Wafers; Food Trucks; Traditional Ropes</sub-title>
+    <desc lang="en">This episode demonstrates the production processes for Chemical Tank Pressure Vents, Candy Wafers, Food Trucks, and Traditional Ropes and shows how each is made.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S27 E02</episode-num>
+    <episode-num system="xmltv_ns">26.1.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261230220019 -0500" stop="20261230230021 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105072000 -0500" stop="20270105074500 -0500" channel="whiplash">
+    <title lang="en">How It's Made</title>
+    <sub-title lang="en">Graphene; World's Smallest Car; Force Testers; Composite Cans</sub-title>
+    <desc lang="en">This episode demonstrates the production processes for Graphene, World's Smallest Car, Force Testers, and Composite Cans and shows how each is made.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S27 E03</episode-num>
+    <episode-num system="xmltv_ns">26.2.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261230230021 -0500" stop="20261231000002 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105074500 -0500" stop="20270105084000 -0500" channel="whiplash">
+    <title lang="en">MythBusters</title>
+    <sub-title lang="en">Myths Re-Opened</sub-title>
+    <desc lang="en">The team revisits myths explored from "Split Arrow," "Confederate Rocket," and "Bulletproof Water."</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S04 E08</episode-num>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231000002 -0500" stop="20261231000013 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105084000 -0500" stop="20270105090500 -0500" channel="whiplash">
+    <title lang="en">How It's Made</title>
+    <sub-title lang="en">LED Tubes; Chocolate Peanut Butter Bars; Robotic Medication Dispensers</sub-title>
+    <desc lang="en">This episode demonstrates the production processes for LED Tubes, Chocolate Peanut Butter Bars, and Robotic Medication Dispensers and shows how each is made.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S27 E04</episode-num>
+    <episode-num system="xmltv_ns">26.3.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231000013 -0500" stop="20261231010015 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105090500 -0500" stop="20270105093000 -0500" channel="whiplash">
+    <title lang="en">How It's Made</title>
+    <sub-title lang="en">Commercial Drones; Aquarium Fish; Runway Cleaners; Shuttlecocks</sub-title>
+    <desc lang="en">This episode demonstrates the production processes for Commercial Drones, Aquarium Fish, Runway Cleaners, and Shuttlecocks and shows how each is made.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S27 E05</episode-num>
+    <episode-num system="xmltv_ns">26.4.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231010015 -0500" stop="20261231020016 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105093000 -0500" stop="20270105102000 -0500" channel="whiplash">
+    <title lang="en">Planet Earth</title>
+    <sub-title lang="en">Fresh Water</sub-title>
+    <desc lang="en">Fresh water is our most precious resource and it defines the distribution of life on land. Follow the descent of rivers from their mountain sources to the sea. Watch spectacular waterfalls, fly inside the Grand Canyon and explore the wildlife below the ice in the world's deepest lake. Witness unique and dramatic moments of animal behavior: a showdown between smooth-coated otters and mugger crocodiles; deep-diving long tailed macaques; massive flocks of snow geese on the wing and a piranha frenzy in the perilous waters of the world's largest wetland.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S01 E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231020016 -0500" stop="20261231030018 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105102000 -0500" stop="20270105104500 -0500" channel="whiplash">
+    <title lang="en">Four in a Bed</title>
+    <sub-title lang="en">Derwent House</sub-title>
+    <desc lang="en">Jon Shorrock and his wife Julia run the four-star B&amp;B Derwent House in West Sussex. They take the boys to the local shooting range and the girls for an afternoon at the local spa.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S02 E11</episode-num>
+    <episode-num system="xmltv_ns">1.10.0/1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231030018 -0500" stop="20261231040020 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105104500 -0500" stop="20270105111500 -0500" channel="whiplash">
+    <title lang="en">Four in a Bed</title>
+    <sub-title lang="en">Kirkby Park B&amp;B</sub-title>
+    <desc lang="en">The hosts are soul mates Peter and Sharron Sorsky, who share the warmth of their Liverpool home with the week's guests.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S02 E12</episode-num>
+    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231040020 -0500" stop="20261231050012 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105111500 -0500" stop="20270105120500 -0500" channel="whiplash">
+    <title lang="en">Escape to the Country</title>
+    <sub-title lang="en">Wiltshire</sub-title>
+    <desc lang="en">Jules Hudson goes property shopping with a couple who want to move to be nearer to their son in the Wiltshire countryside. With a budget of £400,000 to spend, they're up for a project. Away from the house hunt, Jules meets a farmer who's reviving a prehistoric tradition in his Wiltshire field.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Home and Garden</category>
+    <episode-num system="onscreen">S15 E07</episode-num>
+    <episode-num system="xmltv_ns">14.6.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231050012 -0500" stop="20261231060014 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105120500 -0500" stop="20270105130000 -0500" channel="whiplash">
+    <title lang="en">Ramsay's Kitchen Nightmares</title>
+    <sub-title lang="en">La Riviera Revisited</sub-title>
+    <desc lang="en">Gordon returns to La Riviera - now renamed Abstract - a fine dining restaurant in Inverness, as they plan to expand. Top French chef Loic Lefebvre is still there and has been promoted.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S04 E05</episode-num>
+    <episode-num system="xmltv_ns">3.4.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231060014 -0500" stop="20261231070016 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105130000 -0500" stop="20270105135000 -0500" channel="whiplash">
+    <title lang="en">The Hotel Inspector</title>
+    <sub-title lang="en">Worlington Hall Hotel Revisited</sub-title>
+    <desc lang="en">Ruth Watson tackles two sisters who have taken on a Suffolk hotel.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S02 E08</episode-num>
+    <episode-num system="xmltv_ns">1.7.0/1</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261231070016 -0500" stop="20261231080018 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105135000 -0500" stop="20270105143500 -0500" channel="whiplash">
+    <title lang="en">Wheeler Dealers</title>
+    <sub-title lang="en">Corvette C2</sub-title>
+    <desc lang="en">This car is one of America's first sportscars and it's amazingly good to drive. This is why the C2 Stingray is one of the world's sports icons. Mike heads to the USA to hunt for a car that's rust free and happens upon an example that's been partly restored...and at a great price. But the C2 is far from being finished and it needs Edd's experienced hands to get it on the road to recovery.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S10 E09</episode-num>
+    <episode-num system="xmltv_ns">9.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231080018 -0500" stop="20261231090020 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105143500 -0500" stop="20270105152500 -0500" channel="whiplash">
+    <title lang="en">Planet Earth</title>
+    <sub-title lang="en">Caves</sub-title>
+    <desc lang="en">The Cave of Swallows in Mexico is a 400m vertical shaft, deep enough to engulf the Empire State Building. The Lechuguilla cave system in the USA is 193km long and 500m deep with astonishing crystal formations hanging from its chambers. Although often overlooked, caves are remarkable habitats with equally bizarre wildlife. Cave angel fish cling to the walls behind cave waterfalls with microscopic hooks on their flattened fins. Cave swiftlets navigate by echo-location and build nests out of saliva. The Texas cave salamander has neither eyes nor pigment. Unique access to a hidden world of stalactites, stalagmites, snotites and troglodytes brings a wealth of surprises.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <rating>
+      <value>TV-G</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231090020 -0500" stop="20261231100022 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105152500 -0500" stop="20270105155000 -0500" channel="whiplash">
+    <title lang="en">Brain Games</title>
+    <sub-title lang="en">Common Sense</sub-title>
+    <desc lang="en">From knowing when to cross the street to avoiding hot stoves, your brain is constantly making judgments that you likely take for granted. We chalk it up to common sense - but just how common is it? Through interactive games and mind-bending challenges, unravel your mental shortcuts and learn how to harness the power of collective thinking. Play along to understand how your common sense can either lead you astray or keep you on the right track.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S05 E01</episode-num>
+    <episode-num system="xmltv_ns">4.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231100022 -0500" stop="20261231110014 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105155000 -0500" stop="20270105170000 -0500" channel="whiplash">
+    <title lang="en">Brain Games</title>
+    <sub-title lang="en">Left vs. Right</sub-title>
+    <desc lang="en">Whether you're a left-handed artist or a right-handed accountant, we all use both sides of our brains. But is there any science behind the notion that the left half or our brain is the creative side while the right half is more logical? In this episode about your left and right brain, we're going to put you through a series of games and experiments designed to find out how the two sides operate, what they really control, and whether or not one side of your brain dominates the other.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S05 E02</episode-num>
+    <episode-num system="xmltv_ns">4.1.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231110014 -0500" stop="20261231120016 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105170000 -0500" stop="20270105173000 -0500" channel="whiplash">
+    <title lang="en">Frasier</title>
+    <sub-title lang="en">Moon Dance</sub-title>
+    <desc lang="en">Daphne gives Niles ballroom dancing lessons, as he prepares for the annual "Snow Ball". When his date falls ill, Niles takes Daphne to the ball, providing him with the night of his life.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E13</episode-num>
+    <episode-num system="xmltv_ns">2.12.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231120016 -0500" stop="20261231130018 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105173000 -0500" stop="20270105180000 -0500" channel="whiplash">
+    <title lang="en">Modern Family</title>
+    <sub-title lang="en">Game Changer</sub-title>
+    <desc lang="en">iPad release day falls on Phil's birthday, giving Claire an opportunity to finally score an ideal gift for her technophile husband. Manny and Gloria humor Jay — a sore loser at board games — by suppressing their superior chess skills. Mitchell questions his ability to protect his family, while crossed baby monitor signals compel Cameron to secretly intervene in the love life of a neighboring couple.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S01 E19</episode-num>
+    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231130018 -0500" stop="20261231140020 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105180000 -0500" stop="20270105183000 -0500" channel="whiplash">
+    <title lang="en">Bob's Burgers</title>
+    <sub-title lang="en">To Bob, or Not to Bob</sub-title>
+    <desc lang="en">Bob, Linda and the kids help Mr. Fischoeder put on a play to get his brother Felix to confess to a theft. Louise is jealous of Tina's hands.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S13 E01</episode-num>
+    <episode-num system="xmltv_ns">12.0.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231140020 -0500" stop="20261231150022 -0500" channel="whiplash2">
-    <title lang="en">Channel OFF-AIR</title>
+  <programme start="20270105183000 -0500" stop="20270105190000 -0500" channel="whiplash">
+    <title lang="en">Bob's Burgers</title>
+    <sub-title lang="en">The Trouble with Doubles</sub-title>
+    <desc lang="en">Bob and Linda’s double-date plans take a disastrous turn when the couples find themselves trapped inside an Escape Room. Meanwhile, with the parents out of the house, Louise hosts a zombie-movie night, but when the zombies turn out to be too scary, Tina must take charge.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S08 E14</episode-num>
+    <episode-num system="xmltv_ns">7.13.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
     <previously-shown />
   </programme>
-  <programme start="20261231150022 -0500" stop="20270101000008 -0500" channel="whiplash2">
+  <programme start="20270105190000 -0500" stop="20270105194500 -0500" channel="whiplash">
+    <title lang="en">Kitchen Nightmares (US)</title>
+    <sub-title lang="en">Lido di Manhattan Beach</sub-title>
+    <desc lang="en">Chef Ramsay visits a Lido Di Manhattan Beach in Manhattan Beach, CA. Lisa Hemmat grew up in and around the food service industry and inherited the entrepreneurial spirit from her parents. Shortly after graduating with a business degree from USC Marshall School of Business she secured a loan (with her parents as co-signers) and purchased Lido Di Manhattan in June of 2004, at the ripe old age of 23. Having been left with a strong staff, including a veteran cook in the kitchen, Lisa felt secure and confident in her decision to become the next great Los Angeles restaurateur. Five years later, Lisa is struggling to pay her bills and has come to the harsh realization that she is barely making ends meet. Chef Ramsay gives Lisa a lesson in restaurant business 101.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Reality</category>
+    <episode-num system="onscreen">S02 E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105194500 -0500" stop="20270105201500 -0500" channel="whiplash">
+    <title lang="en">Parks and Recreation</title>
+    <sub-title lang="en">The Set Up</sub-title>
+    <desc lang="en">Ann sets Leslie up on a blind date with a co-worker, which does not go as well as Leslie hoped. An old friend of Ann's makes Mark feel insecure.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S02 E13</episode-num>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105201500 -0500" stop="20270105204500 -0500" channel="whiplash">
+    <title lang="en">New Girl</title>
+    <sub-title lang="en">Bells</sub-title>
+    <desc lang="en">Jess gets jealous when Winston joins her troubled-youth handbell quartet. Nick and Schmidt each have their own idea of how to fix their broken toilet.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105204500 -0500" stop="20270105211500 -0500" channel="whiplash">
+    <title lang="en">New Girl</title>
+    <sub-title lang="en">Bad in Bed</sub-title>
+    <desc lang="en">When Jess decides to take her relationship with Paul to the next level, she consults with the guys. Schmidt competes with his office female counterpart.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S01 E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105211500 -0500" stop="20270105220000 -0500" channel="whiplash">
+    <title lang="en">House</title>
+    <sub-title lang="en">Kids</sub-title>
+    <desc lang="en">During an meningitis outbreak which overwhelms the clinic, House is drawn to a single patient: a 12-year-old whose symptoms don't quite match everyone else's. House, Foreman, and Chase must devise ingenious ways and locations to treat the girl's delicate condition in the middle of the chaos, and make an unexpected discovery. Meanwhile, House asks Cameron to come back to her job but she has one requirement that he might not be able to meet.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Suspense</category>
+    <episode-num system="onscreen">S01 E19</episode-num>
+    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105220000 -0500" stop="20270105223000 -0500" channel="whiplash">
+    <title lang="en">How I Met Your Mother</title>
+    <sub-title lang="en">Mary the Paralegal</sub-title>
+    <desc lang="en">Robin is nominated to receive an award for a news report and everyone needs a date to take to the show. Barney introduces Ted to Mary as a date that Ted can take to the show. Originally Ted is opposed to the idea of just trying to save face in front of Robin but when she shows up with a date he changes his mind. Robin asks Mary lots of questions, and Ted begins to really like Mary, despite her occupation.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romance</category>
+    <episode-num system="onscreen">S01 E19</episode-num>
+    <episode-num system="xmltv_ns">0.18.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105223000 -0500" stop="20270105230000 -0500" channel="whiplash">
+    <title lang="en">How I Met Your Mother</title>
+    <sub-title lang="en">Best Prom Ever</sub-title>
+    <desc lang="en">Lily, Barney and Robin attend a high school prom to scout out a potential band for Lily and Marshall's wedding reception. In order to get in Lily and Robin pretend to be the dates of two kids who were going alone. Ted and Marshall are back at the apartment where they are preparing the invitations to be sent out.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romance</category>
+    <episode-num system="onscreen">S01 E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.0/1</episode-num>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270105230000 -0500" stop="20270105232122 -0500" channel="whiplash">
+    <title lang="en">It's Always Sunny in Philadelphia</title>
+    <sub-title lang="en">Mac's Banging the Waitress</sub-title>
+    <desc lang="en">Charlie finds out that the waitress has been seeing someone. He calls on Mac, his so-called best friend, to find out more information about the guy and to beat him up. However, it turns out that Mac is the guy the waitress has supposedly been seeing. Dennis, heartbroken that he's not Charlie's best friend, tries to win him over.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S04 E04</episode-num>
+    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20261231190009 -0500" stop="20270101000008 -0500" channel="whiplash2">
     <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
@@ -9963,23 +9869,55 @@ Griff is in London. But instead of working his way up the Thames, he heads off f
     <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20270104000007 -0500" stop="20270104230257 -0500" channel="whiplash2">
+  <programme start="20270104000007 -0500" stop="20270105000002 -0500" channel="whiplash2">
     <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230235802 +0000" stop="20261231000000 +0000" channel="whiplashcinema">
-    <title lang="en">Channel Off-Air</title>
-    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
-
-We hope to return in a hopefully much improved state soon.</desc>
+  <programme start="20270105000002 -0500" stop="20270105152624 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
   </programme>
-  <programme start="20261231000000 +0000" stop="20261231120000 +0000" channel="whiplashcinema">
-    <title lang="en">Channel Off-Air</title>
-    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
-
-We hope to return in a hopefully much improved state soon.</desc>
+  <programme start="20270105152624 -0500" stop="20270105153904 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
   </programme>
-  <programme start="20261231120000 +0000" stop="20270101000000 +0000" channel="whiplashcinema">
+  <programme start="20270105153904 -0500" stop="20270105160014 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105160014 -0500" stop="20270105170016 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105170016 -0500" stop="20270105180018 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105180018 -0500" stop="20270105190020 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105190020 -0500" stop="20270105200022 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105200022 -0500" stop="20270105210013 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105210013 -0500" stop="20270105220015 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105220015 -0500" stop="20270105230017 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20270105230017 -0500" stop="20270105230335 -0500" channel="whiplash2">
+    <title lang="en">Channel OFF-AIR</title>
+    <previously-shown />
+  </programme>
+  <programme start="20261231235840 +0000" stop="20270101000000 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
@@ -10033,97 +9971,25 @@ We hope to return in a hopefully much improved state soon.</desc>
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20270105000000 +0000" stop="20270105040120 +0000" channel="whiplashcinema">
+  <programme start="20270105000000 +0000" stop="20270105120000 +0000" channel="whiplashcinema">
     <title lang="en">Channel Off-Air</title>
     <desc lang="en">Programming on Whiplash Cinema is currently suspended.
 
 We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261230190013 -0500" stop="20261230200015 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
+  <programme start="20270105120000 +0000" stop="20270106000000 +0000" channel="whiplashcinema">
+    <title lang="en">Channel Off-Air</title>
+    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
+
+We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261230200015 -0500" stop="20261230210017 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
+  <programme start="20270106000000 +0000" stop="20270106040158 +0000" channel="whiplashcinema">
+    <title lang="en">Channel Off-Air</title>
+    <desc lang="en">Programming on Whiplash Cinema is currently suspended.
+
+We hope to return in a hopefully much improved state soon.</desc>
   </programme>
-  <programme start="20261230210017 -0500" stop="20261230220019 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261230220019 -0500" stop="20261230230021 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261230230021 -0500" stop="20261231000002 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231000002 -0500" stop="20261231000013 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231000013 -0500" stop="20261231010015 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231010015 -0500" stop="20261231020016 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231020016 -0500" stop="20261231030018 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231030018 -0500" stop="20261231040020 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231040020 -0500" stop="20261231050012 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231050012 -0500" stop="20261231060014 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231060014 -0500" stop="20261231070016 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231070016 -0500" stop="20261231080018 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231080018 -0500" stop="20261231090020 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231090020 -0500" stop="20261231100022 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231100022 -0500" stop="20261231110014 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231110014 -0500" stop="20261231120016 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231120016 -0500" stop="20261231130018 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231130018 -0500" stop="20261231140020 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231140020 -0500" stop="20261231150022 -0500" channel="whiplashatlas">
-    <title lang="en">Channel OFF-AIR</title>
-    <previously-shown />
-  </programme>
-  <programme start="20261231150022 -0500" stop="20270101000008 -0500" channel="whiplashatlas">
+  <programme start="20261231190009 -0500" stop="20270101000008 -0500" channel="whiplashatlas">
     <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
@@ -10139,827 +10005,55 @@ We hope to return in a hopefully much improved state soon.</desc>
     <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20270104000007 -0500" stop="20270104230502 -0500" channel="whiplashatlas">
+  <programme start="20270104000007 -0500" stop="20270105000002 -0500" channel="whiplashatlas">
     <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230184437 -0500" stop="20261230190639 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Smoking and the Bandit</sub-title>
-    <desc lang="en">When smoking is banned in all Arlen restaurants and bars, an infuriated Dale stands up for the smoking community in an act of defiance by going from bar to bar disguised as the smoking bandit. When Joseph caomes to idolize the Bandit Dale tries to keep his identity unknown. Peggy seeks to uncover the smoking bandit's secret identity for the Arlen Bystander.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S09 E12</episode-num>
-    <episode-num system="xmltv_ns">8.11.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105000002 -0500" stop="20270105152624 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230190639 -0500" stop="20261230192939 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Tales from the Public Domain</sub-title>
-    <desc lang="en">When Homer gets a notice from the library that he has a book of classic tales that is years overdue, he finds it on the shelf and reads three stories: The Odyssey (where Homer and his bar buddies try to get home after fighting the Trojans), Joan of Arc (where Lisa leads the French against the English with the help of God), and Hamlet (where Bart tries to kill Moe after Moe kills Homer in order to marry Marge).</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S13 E14</episode-num>
-    <episode-num system="xmltv_ns">12.13.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105152624 -0500" stop="20270105153904 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230192939 -0500" stop="20261230195246 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Lady Bouvier's Lover</sub-title>
-    <desc lang="en">Grandpa Simpson falls for Marge's mother, but loses out to a competitor; Bart gets ripped off shopping at home with Homer's credit card.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S05 E21</episode-num>
-    <episode-num system="xmltv_ns">4.20.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105153904 -0500" stop="20270105160014 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230195246 -0500" stop="20261230201422 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">King of the Ant Hill</sub-title>
-    <desc lang="en">Hank wants to have the best lawn in the neighborhood for Cinco de Mayo, and he decides that Dale's weekly bug-spraying is hurting his lawn. He tells Dale not to spray his lawn anymore. The war begins. Meanwhile, Bobby captures the Queen Fire Ant, and her hold on him becomes hypnotic.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S01 E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105160014 -0500" stop="20270105170016 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230201422 -0500" stop="20261230203623 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Husky Bobby</sub-title>
-    <desc lang="en">Bobby becomes a successful model for overweight boys' clothes. Peggy is happy that Bobby is feeling good about himself. But Hank is worried that Bobby will get picked on.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S02 E06</episode-num>
-    <episode-num system="xmltv_ns">1.5.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105170016 -0500" stop="20270105180018 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230203623 -0500" stop="20261230204726 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Jimmy Kimmel; Tyler The Creator</sub-title>
-    <desc lang="en">Jimmy Kimmel and Tyler The Creator are interviewed. Also: HEALTH performs.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S03 E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
+  <programme start="20270105180018 -0500" stop="20270105190020 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230204726 -0500" stop="20261230210941 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Glen Peggy Glen Ross</sub-title>
-    <desc lang="en">Peggy loses her job at The Arlen Bystander and begins a new career as a real estate agent. Meanwhile, after Dale buys a set of titanium golf clubs at a police auction, he gives the clubs to Hank. However, Hank has trouble playing with a set of clubs that once belonged to a convicted murderer.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S11 E06</episode-num>
-    <episode-num system="xmltv_ns">10.5.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105190020 -0500" stop="20270105200022 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230210941 -0500" stop="20261230225456 -0500" channel="whiplashbiwi">
-    <title lang="en">Asteroid City (2023)</title>
-    <desc lang="en">In an American desert town circa 1955, the itinerary of a Junior Stargazer/Space Cadet convention is spectacularly disrupted by world-changing events.</desc>
-    <category lang="en">Movie</category>
+  <programme start="20270105200022 -0500" stop="20270105210013 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230225456 -0500" stop="20261230231901 -0500" channel="whiplashbiwi">
-    <title lang="en">SpongeBob SquarePants</title>
-    <sub-title lang="en">Help Wanted / Reef Blower / Tea at the Treedome</sub-title>
-    <desc lang="en">SpongeBob finally applies for a job at the Krusty Krab. / SpongeBob finds the perfect use for his high powered reef blower. / SpongeBob meets Sandy Cheeks for the first time.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <episode-num system="onscreen">S01 E01</episode-num>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
+  <programme start="20270105210013 -0500" stop="20270105220015 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230231901 -0500" stop="20261230234118 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Hair Today, Gone Today</sub-title>
-    <desc lang="en">Nancy turns to her mother for help when the stress of home life and unresolved feelings for Redcorn cause her hair to fall out.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S11 E10</episode-num>
-    <episode-num system="xmltv_ns">10.9.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105220015 -0500" stop="20270105230017 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261230234118 -0500" stop="20261231000431 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Girly Edition</sub-title>
-    <desc lang="en">Lisa becomes the anchor of a kids’ news program but is upstaged by Bart’s treacly human interest stories. At home, Homer corrupts a helper monkey.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S09 E21</episode-num>
-    <episode-num system="xmltv_ns">8.20.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
+  <programme start="20270105230017 -0500" stop="20270105230642 -0500" channel="whiplashatlas">
+    <title lang="en">Channel OFF-AIR</title>
     <previously-shown />
   </programme>
-  <programme start="20261231000431 -0500" stop="20261231001604 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Tichina Arnold; Steve Schirripa</sub-title>
-    <desc lang="en">Actress Tichina Arnold and actor Steve Shirripa are interviewed; Ariel Pink performs.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S04 E04</episode-num>
-    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231001604 -0500" stop="20261231002716 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Ryan Kwanten; Beyonce &amp; Jay-Z</sub-title>
-    <desc lang="en">Eric and the band turn the monologue into a nu metal song.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S03 E03</episode-num>
-    <episode-num system="xmltv_ns">2.2.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231002716 -0500" stop="20261231003849 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Jaleel Blanco</sub-title>
-    <desc lang="en">Eric welcomes Mia Khalifa and Jaleel White. Human statutes have a brutal fight in New York City. Goober Driver goes off roading.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S06 E02</episode-num>
-    <episode-num system="xmltv_ns">5.1.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231003849 -0500" stop="20261231010122 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Vision Quest</sub-title>
-    <desc lang="en">Worried about how Dale is raising Joseph, John Redcorn asks Hank to take the boy he fathered on a vision quest. It's Dale who winds up having a vision — and it leads him to decide that he's really an Indian. To John Redcorn's horror, Dale starts to "train" Joseph in the Indian way, shown to him through a series of odd dreams. Dales dream interpretation is all wrong, and takes him and Joseph to the zoo, to kill some pandas.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S07 E12</episode-num>
-    <episode-num system="xmltv_ns">6.11.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231010122 -0500" stop="20261231012301 -0500" channel="whiplashbiwi">
-    <title lang="en">Home Movies</title>
-    <sub-title lang="en">Class Trip</sub-title>
-    <desc lang="en">A class trip to a hotel provides a great opportunity for some 'on location'footage. It sounds like a great plan until Paula is asked to chaperone the trip with Mr. Lynch. Coach McGuirk has to get a second job to pay for damages resulting from a fight with the office coffeemaker.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S02 E09</episode-num>
-    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231012301 -0500" stop="20261231013418 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Lou Ferrigno; Downtown Julie Brown</sub-title>
-    <desc lang="en">Lou Ferrigno and Downtown Julie Brown are interviewed.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S02 E03</episode-num>
-    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231013418 -0500" stop="20261231015607 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Sleight of Hank</sub-title>
-    <desc lang="en">Hank and Peggy go to a magic show where Peggy gets to be the volunteer in the best trick. Hank tries to figure out how the trick was done, and Peggy won't tell him. Meanwhile, Bobby is looking for a way to liven up his Sunday School report on Jesus, and when he sees the magician, he incorporates some of the tricks and patter into the report, calling it "The Amazing Jesus."</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S03 E15</episode-num>
-    <episode-num system="xmltv_ns">2.14.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231015607 -0500" stop="20261231021821 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">The Petriot Act</sub-title>
-    <desc lang="en">When Hank agrees to take in a soldier's pet, he gets Duke, a vicious, mean-spirited cat. Hank takes Duke to visit Dr. Leslie, a veterinarian who runs a battery of tests and presents Hank with a bill for several thousand dollars.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S09 E06</episode-num>
-    <episode-num system="xmltv_ns">8.5.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231021821 -0500" stop="20261231024141 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Homer Goes to College</sub-title>
-    <desc lang="en">Homer takes Nuclear Physics 101 at the local college, where he gets a trio of nerdy tutors expelled for extracurricular activities.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S05 E03</episode-num>
-    <episode-num system="xmltv_ns">4.2.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231024141 -0500" stop="20261231030357 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Uh-Oh, Canada</sub-title>
-    <desc lang="en">After Boomhauer trades houses with a Canadian family for the summer the Arlen gang tries to make some new neighbors at feel welcome. However it soon becomes apparent that Canadians and Arlenites do not see eye to eye.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S13 E18</episode-num>
-    <episode-num system="xmltv_ns">12.17.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231030357 -0500" stop="20261231032702 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Homer to the Max</sub-title>
-    <desc lang="en">A new TV series features a suave and debonair character named Homer Simpson. Homer capitalizes on his new namesake, until the character is rewritten to be a bumbling fool. Trying to recapture the positive attention he enjoyed, Homer changes his name to "Max Power."</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S10 E13</episode-num>
-    <episode-num system="xmltv_ns">9.12.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231032702 -0500" stop="20261231035018 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Simpsoncalifragilisticexpiala (Annoyed Grunt) cious</sub-title>
-    <desc lang="en">Marge is stressed by the demands of motherhood and the Simpsons get a magical British nanny, who floats down from the sky holding an umbrella.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S08 E13</episode-num>
-    <episode-num system="xmltv_ns">7.12.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231035018 -0500" stop="20261231041159 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Pray Anything</sub-title>
-    <desc lang="en">Homer becomes depressed when he sees that Ned Flanders seems to be better off than him. To remedy this, he begins to pray constantly. Meanwhile, the Simpsons discover that tree roots have clogged up their plumbing. The house becomes too run down to live in, and Homer prays for a solution. Homer is injured while attending church; he sues Reverend Lovejoy and is awarded the deed to the church. He throws a huge house-warming party, in which all of the partiers drink and engage in sinful activities. It suddenly starts raining and the town begins to flood. The townspeople flee to the roof of the church. Homer tries praying again but the flood keeps rising. Reverend Lovejoy returns in a helicopter and leads everyone in prayer, asking God to forgive them, and the rain stops.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S14 E10</episode-num>
-    <episode-num system="xmltv_ns">13.9.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231041159 -0500" stop="20261231043414 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Milhouse of Sand and Fog</sub-title>
-    <desc lang="en">Never one to miss the opportunity to make a quick buck, Homer cashes in on Maggie's bout of chicken pox. He decides to host a Pox Party and charges parents to infect their children.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S17 E03</episode-num>
-    <episode-num system="xmltv_ns">16.2.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231043414 -0500" stop="20261231045715 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">The Blunder Years</sub-title>
-    <desc lang="en">After tricking Marge into thinking an advertising spokesman is coming to visit her, Homer takes Marge and the rest of the family to a restaurant. A hypnotist uses his powers on Homer, and makes him remember a horrific childhood incident where Homer found a dead body in a ravine. The Simpson family decides to investigate this and find out where the body came from.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S13 E05</episode-num>
-    <episode-num system="xmltv_ns">12.4.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231045715 -0500" stop="20261231050823 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">Chance The Rapper; Mel B</sub-title>
-    <desc lang="en">Chance The Rapper and Mel B are interviewed. Musical guests Questlove and Henry Rollins.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S02 E09</episode-num>
-    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231050823 -0500" stop="20261231053038 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Brake My Wife, Please</sub-title>
-    <desc lang="en">Homer becomes obsessed with using new gadgets in his car. One day, he becomes distracted and drives off a pier, losing his driver's license. Unable to use a car, Homer starts to learn the joys of walking. Meanwhile, Marge shoulders the burden of Homer's driving duties and becomes stressed out. One day, as Homer sings about the virtues of walking, Marge accidentally runs him over with her car. Later, as Homer recuperates from the accident, he begins to suspect that Marge is trying to hurt him. They fight and go to see a marriage counselor. The counselor advises Homer to perform one completely unselfish gesture to win Marge back. Homer holds a party with all of her friends and a surprised Marge tells Homer that she loves him.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S14 E20</episode-num>
-    <episode-num system="xmltv_ns">13.19.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231053038 -0500" stop="20261231073041 -0500" channel="whiplashbiwi">
-    <title lang="en">The Shining (1980)</title>
-    <desc lang="en">Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.</desc>
-    <category lang="en">Movie</category>
-    <previously-shown />
-  </programme>
-  <programme start="20261231073041 -0500" stop="20261231075403 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">The Call of the Simpsons</sub-title>
-    <desc lang="en">The Simpsons put the wild back in the wilderness when their RV goes over a cliff and Homer and Bart go for help, get lost and lose their clothes.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231075403 -0500" stop="20261231081605 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Lucky's Wedding Suit</sub-title>
-    <desc lang="en">Season finale. When Lucky wants to give Luanne the expensive wedding that she desires, he sues Dale with a frivolous lawsuit after having an accident on the job. After Lucky's lawyer finds out that Dale does not have insurance, he goes after Strickland Propane.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S11 E12</episode-num>
-    <episode-num system="xmltv_ns">10.11.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231081605 -0500" stop="20261231083917 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Bart Sells His Soul</sub-title>
-    <desc lang="en">Bart sells his soul to Milhouse for five dollars, but soon regrets his decision. Meanwhile, Moe turns the Tavern into a family-friendly restaurant.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S07 E04</episode-num>
-    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231083917 -0500" stop="20261231090137 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">New Kid on the Block</sub-title>
-    <desc lang="en">Bart has a crush on his new neighbor, a teenage girl who only has eyes for Jimbo Jones. Bart sets out to prove that Jimbo is not as tough as he seems.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S04 E08</episode-num>
-    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231090137 -0500" stop="20261231092430 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">A Star Is Burns</sub-title>
-    <desc lang="en">Film critic Jay Sherman is among the judges at the Springfield Film Festival, which Mr. Burns conspires to win by bribing some judges.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S06 E18</episode-num>
-    <episode-num system="xmltv_ns">5.17.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231092430 -0500" stop="20261231094634 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Rome-Old and Juli-Eh</sub-title>
-    <desc lang="en">Selma and Grampa embark on a May-December romance, and Bart and Lisa get into trouble with deliverymen over cardboard boxes.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S18 E15</episode-num>
-    <episode-num system="xmltv_ns">17.14.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231094634 -0500" stop="20261231100852 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Pour Some Sugar on Kahn</sub-title>
-    <desc lang="en">Kahn escapes to the bar and takes up Karaoke after Minh's father comes to visit. Meanwhile, Bobby and Peggy compete in an escalating game where they try to outdo each other.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S12 E16</episode-num>
-    <episode-num system="xmltv_ns">11.15.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231100852 -0500" stop="20261231103240 -0500" channel="whiplashbiwi">
-    <title lang="en">The Inbetweeners</title>
-    <sub-title lang="en">Xmas Party</sub-title>
-    <desc lang="en">It's the end of term and Will has been voted the chairman of the Christmas prom committee, an enviable position indeed.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231103240 -0500" stop="20261231105504 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Lucky See, Monkey Do</sub-title>
-    <desc lang="en">Lucky's sister Myrna and her children attend a baby shower in which Peggy is throwing for Luanne. It doesn't take long before Myrna and Peggy clash over how the children will be raised by Luanne, with Peggy wanting the good, old fashioned skills where as Myrna likes the more modern way and by the book.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S13 E08</episode-num>
-    <episode-num system="xmltv_ns">12.7.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231105504 -0500" stop="20261231111746 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">The Parent Rap</sub-title>
-    <desc lang="en">Bart gets in trouble for joyriding in a police car, but feels confident he will be let off by Judge Snyder. However, Snyder goes on vacation before ruling his verdict and is replaced with a coldhearted judge named Constance Harm. She accuses Homer of being a negligent father and sentences him to be tethered to Bart. The two are against it at first but later start to bond. Marge however is unable to take anymore of it and slices the tether off of them both. Homer and Marge then go after Judge Harm only to end up sinking her houseboat. Eventually Bart decides to take punishment and is about to be sentenced to 5 year in juvenile hall, only though Judge Snyder returns and dismisses Harm.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S13 E02</episode-num>
-    <episode-num system="xmltv_ns">12.1.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231111746 -0500" stop="20261231114100 -0500" channel="whiplashbiwi">
-    <title lang="en">The Marvelous Misadventures of Flapjack</title>
-    <sub-title lang="en">SHUT iT / Who's Moochin' Who?</sub-title>
-    <desc lang="en">After an argument involving Bubbie's tooth door, Flapjack and Captain K'nuckles decide to swap lives for the day, in order to see whose life is more difficult.For K'nuckles who's dressed as Flapjack, he ended up framing the real Flapjack by do nefarious deeds. / Flapjack and Captain K'nuckles take in a rich stranger and hope to profit from their kindness so they can pay off their dock tickets and be able to return to the Harbor.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <episode-num system="onscreen">S02 E03</episode-num>
-    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231114100 -0500" stop="20261231120306 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Good Hill Hunting</sub-title>
-    <desc lang="en">All the kids in the neighborhood are going on their first hunt, but Hank is unable to get a hunting license for him and Bobby. Bobby is so upset about being denied the chance at a rite of passage that he starts to regress into acting like a little kid. Hank reluctantly decides to take Bobby hunting at the La Grunta Resort.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S03 E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231120306 -0500" stop="20261231122610 -0500" channel="whiplashbiwi">
-    <title lang="en">Trailer Park Boys</title>
-    <sub-title lang="en">Never Cry Shitwolf</sub-title>
-    <desc lang="en">Julian gets out of jail only to discover that Ricky is the new supervisor of Sunnyvale Trailer Park. Ricky and his assistant, Bubbles, have been carrying out various illegal activities.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Crime</category>
-    <episode-num system="onscreen">S04 E01</episode-num>
-    <episode-num system="xmltv_ns">3.0.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231122610 -0500" stop="20261231124753 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Hank's Dirty Laundry</sub-title>
-    <desc lang="en">When Hank tries to buy a new dryer, he is told that his credit is no good because he owes money to Arlen Video. The video store's computer says he rented and never returned a pornographic movie, Cuffs and Collars.
-Hank refuses to pay for a movie he never rented, and sets out to prove that the computer was wrong.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S02 E17</episode-num>
-    <episode-num system="xmltv_ns">1.16.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231124753 -0500" stop="20261231131115 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Homer Loves Flanders</sub-title>
-    <desc lang="en">Flanders' extra ticket to the big game makes him Homer's new best friend, a role that sorely tests Flanders' patience.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S05 E16</episode-num>
-    <episode-num system="xmltv_ns">4.15.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231131115 -0500" stop="20261231133420 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">The Last Temptation of Krust</sub-title>
-    <desc lang="en">Krusty bombs at a charity comedy event and feels like a tired old hack. With the Simpsons’ support, Krusty takes his act in a fresh new direction… but in the end, his true nature asserts itself.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S09 E15</episode-num>
-    <episode-num system="xmltv_ns">8.14.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231133420 -0500" stop="20261231135742 -0500" channel="whiplashbiwi">
-    <title lang="en">The Marvelous Misadventures of Flapjack</title>
-    <sub-title lang="en">Flapjack Goes To a Party / Rye Ruv Roo</sub-title>
-    <desc lang="en">Flapjack gets invited to a birthday party, but feel embarrassed when the other kids perceive K'nuckles and Bubbie as 'weirdos', including for himself. / Flapjack pretends to be a dog for Lady Nicklebottoms while K'nuckles finds the actual dog. However, after Flapjack and Lady Nicklebottoms have such a good time together, Charles (Nicklebottoms' butler) gets jealous and attempts to throw Flapjack into the sea. Meanwhile, K'nuckles experiences the joys of owning a dog.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Family</category>
-    <category lang="en">Fantasy</category>
-    <category lang="en">Horror</category>
-    <episode-num system="onscreen">S02 E21</episode-num>
-    <episode-num system="xmltv_ns">1.20.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231135742 -0500" stop="20261231142043 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Treehouse of Horror XII</sub-title>
-    <desc lang="en">In the twelfth Treehouse of Horror episode:
-
-Hex and the City – While on a day trip through Ethnictown, Homer's bumbling catches the ire of a gypsy, who curses Homer's family and friends into receiving nothing but bad luck.
-
-House of Whacks – in this mixed parody of Demon Seed and 2001: A Space Odyssey, Marge buys an automated house and customizes it with the Pierce Brosnan personality, who falls for Marge and attempts to murder Homer.
-
-Wiz Kids – In this Harry Potter parody, Bart and Lisa go to a school for wizards, and Lord Montemort (Mr. Burns) uses Bart to capture Lisa's magic.
-
-Guest star: Pierce Brosnan and Matthew Perry.[20]</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S13 E01</episode-num>
-    <episode-num system="xmltv_ns">12.0.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231142043 -0500" stop="20261231144345 -0500" channel="whiplashbiwi">
-    <title lang="en">Trailer Park Boys</title>
-    <sub-title lang="en">A Shit Leopard Can't Change Its Spots</sub-title>
-    <desc lang="en">Ricky gets pissed off at Julian for inviting Officer Erica Miller on the cruise.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Crime</category>
-    <episode-num system="onscreen">S03 E08</episode-num>
-    <episode-num system="xmltv_ns">2.7.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231144345 -0500" stop="20261231150754 -0500" channel="whiplashbiwi">
-    <title lang="en">The Inbetweeners</title>
-    <sub-title lang="en">Bunk Off</sub-title>
-    <desc lang="en">Will, Simon, Jay and Neil bunk off school. They head to Neil's house to get drunk, where Simon has a vodka-induced romantic revelation about his childhood sweetheart.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S01 E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231150754 -0500" stop="20261231162458 -0500" channel="whiplashbiwi">
-    <title lang="en">The Nightmare Before Christmas (1993)</title>
-    <desc lang="en">Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.</desc>
-    <category lang="en">Movie</category>
-    <previously-shown />
-  </programme>
-  <programme start="20261231162458 -0500" stop="20261231164926 -0500" channel="whiplashbiwi">
-    <title lang="en">Invader ZIM</title>
-    <sub-title lang="en">Bestest Friend / NanoZIM</sub-title>
-    <desc lang="en">When Zim makes a huge scene over his inability to eat lunch food, he overhears one of the girls at school talking about how inhuman he seems to be and how he has no friends. In an attempt to appear more normal, Zim decides to spend time with a student named Keef, though Zim soon finishes his plan and he considers himself normal, so he tries to get Keef to leave him alone. Much to Zim’s chagrin, however, Keef continues to follow Zim around, so Zim decides to take unorthodox measures to ensure Keef leaves him alone. / When Dib finally manages to get a picture of Zim without him in his disguise, Zim formulates a plan to shrink himself down into a microscopic size to get into Dib’s body and perform a brain wipe to prevent him from remembering where he located the picture. Fortunately for Dib, his father has been working on some technology that may just help Dib stop Zim before it’s too late, though he’ll been to be careful because he’s extremely vulnerable due to the fact that Zim is inside of him.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Action</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Children</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Family</category>
-    <category lang="en">Horror</category>
-    <category lang="en">Science Fiction</category>
-    <episode-num system="onscreen">S01 E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <rating>
-      <value>TV-Y7</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231164926 -0500" stop="20261231171216 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Little Big Mom</sub-title>
-    <desc lang="en">When Marge leaves the house to recuperate from a skating injury, everything goes to hell - until Lisa convinces Homer and Bart they have leprosy.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S11 E10</episode-num>
-    <episode-num system="xmltv_ns">10.9.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231171216 -0500" stop="20261231173423 -0500" channel="whiplashbiwi">
-    <title lang="en">King of the Hill</title>
-    <sub-title lang="en">Not in My Back Hoe</sub-title>
-    <desc lang="en">Hank meets a man, Hal, who is exactly like him in every way and they start to spend time together. He and Hal become great friends, making Dale and Bill jealous. Hank is torn between the friendships, when the group doesn't mesh.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S04 E08</episode-num>
-    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231173423 -0500" stop="20261231175753 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Bart Gets Hit by a Car</sub-title>
-    <desc lang="en">After Mr. Burns hits Bart with his car, ambulance-chasing attorney Lionel Hutz persuades Homer and Marge to sue for a million dollars.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S02 E10</episode-num>
-    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231175753 -0500" stop="20261231182111 -0500" channel="whiplashbiwi">
-    <title lang="en">The Simpsons</title>
-    <sub-title lang="en">Mr. Lisa Goes to Washington</sub-title>
-    <desc lang="en">Lisa's essay wins the Simpsons a trip to Washington, D.C., where her faith in democracy is shaken by her unethical Congressman.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S03 E02</episode-num>
-    <episode-num system="xmltv_ns">2.1.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231182111 -0500" stop="20261231184416 -0500" channel="whiplashbiwi">
-    <title lang="en">Home Movies</title>
-    <sub-title lang="en">Stowaway</sub-title>
-    <desc lang="en">The kids decide to run away to Europe and become ex-patriot artists, but find their plan is a little lost at sea. Back home, McGuirk's car breaks down and he has no money to fix it. He asks Tom Wilsonberg, author of 'Starting Early: The New World of Corporate Kids,'for financial advice. Tom's answer? Gambling.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S03 E12</episode-num>
-    <episode-num system="xmltv_ns">2.11.0/1</episode-num>
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231184416 -0500" stop="20261231185530 -0500" channel="whiplashbiwi">
-    <title lang="en">The Eric Andre Show</title>
-    <sub-title lang="en">The 50th Episode!</sub-title>
-    <desc lang="en">Eric welcomes Blake Griffin and Stormy Daniels in the season finale. His crossing guard skills stink and Miss Eric Andre will be finally crowned.</desc>
-    <category lang="en">Series</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Talk Show</category>
-    <episode-num system="onscreen">S05 E10</episode-num>
-    <episode-num system="xmltv_ns">4.9.0/1</episode-num>
-    <rating>
-      <value>TV-MA</value>
-    </rating>
-    <previously-shown />
-  </programme>
-  <programme start="20261231185530 -0500" stop="20261231191842 -0500" channel="whiplashbiwi">
+  <programme start="20261231185545 -0500" stop="20261231191842 -0500" channel="whiplashbiwi">
     <title lang="en">The Simpsons</title>
     <sub-title lang="en">Saturdays of Thunder</sub-title>
     <desc lang="en">When Homer helps Bart build a soapbox racer, it does little for the car but a lot for their relationship.</desc>
@@ -11919,6 +11013,792 @@ Meanwhile, Erik attempts to help Paula get a job. Sh.</desc>
     <category lang="en">Drama</category>
     <episode-num system="onscreen">S12 E18</episode-num>
     <episode-num system="xmltv_ns">11.17.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270101230100 -0500" stop="20270101232402 -0500" channel="whiplashbiwi">
+    <title lang="en">The Marvelous Misadventures of Flapjack</title>
+    <sub-title lang="en">Bam! / Lost at Land</sub-title>
+    <desc lang="en">K'nuckles is bullied by a group of sailors in the Candy Barrel and Flapjack tries to convince him he is not a wimp. / K'nuckles and Flapjack get stranded on a strange island and are unable to find the ocean.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Horror</category>
+    <episode-num system="onscreen">S02 E30</episode-num>
+    <episode-num system="xmltv_ns">1.29.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270101232402 -0500" stop="20270101234614 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">The Mook, the Chef, the Wife and Her Homer</sub-title>
+    <desc lang="en">Lisa's friendship with Fat Tony's son Michael prompts mob boss Tony to invite the Simpsons over for dinner. Michael says he'd rather be a chef than take over the family business, but that's before Tony is shot by a rival mobster.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S18 E01</episode-num>
+    <episode-num system="xmltv_ns">17.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270101234614 -0500" stop="20270101235745 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">The Making of Season Five</sub-title>
+    <desc lang="en">A look at the behind the scenes of season 5.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S00 E37</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270101235745 -0500" stop="20270102001950 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">The Monkey Suit</sub-title>
+    <desc lang="en">Working through their checklists of things to do before summer ends, Lisa gets the family to go a museum. At the Springfield Museum of Natural History there is an exhibit Lisa is excited to see on Women’s History turns into an exhibit on the history of weapons, which excites Homer and Bart. When Flanders sees the exhibit of evolution and another that mocks creationism, he raises an alarm. Reverend Lovejoy gets Skinner to have creationism taught in school. Lisa is the only one who holds onto the scientific theory. She brings the topic up at the town meeting and the town votes to teach only one theory, creationism. Lisa decides to hold her own class on evolution, until she is arrested. The ACLU gives her a lawyer who is up against a slick Southern lawyer, but ultimately it’s a family member that is a key to her defense.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S17 E21</episode-num>
+    <episode-num system="xmltv_ns">16.20.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102001950 -0500" stop="20270102004246 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Maximum Homerdrive</sub-title>
+    <desc lang="en">After beating Homer in a steak-eating competition, a trucker dies; Homer and Bart take over his rig to complete his shipment.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S10 E17</episode-num>
+    <episode-num system="xmltv_ns">9.16.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102004246 -0500" stop="20270102010627 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Treehouse of Horror IV</sub-title>
+    <desc lang="en">Homer sells his soul; Vampire Burns invites the Simpsons for dinner; Bart sees a gremlin damaging his school bus.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S05 E05</episode-num>
+    <episode-num system="xmltv_ns">4.4.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102010627 -0500" stop="20270102012854 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">On a Clear Day I Can't See My Sister</sub-title>
+    <desc lang="en">Lisa does what every little sister has dreamed of - she gets a restraining order put on her big brother. Bart is forced to live in the back garden, but soon realises the joy of communing with nature.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S16 E11</episode-num>
+    <episode-num system="xmltv_ns">15.10.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102012854 -0500" stop="20270102014026 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">J-Moe</sub-title>
+    <desc lang="en">Dave Koz joins Eric's house band.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S01 E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102014026 -0500" stop="20270102020241 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Blood and Sauce</sub-title>
+    <desc lang="en">The guys discuss what they want to pass on to their children, Bill becomes despondent because he doesn’t have any. In an effort to cheer him up, they help Bill put together a Dauterive family reunion, only to be thwarted by the realization that Bill only has one living relative. Bill winds up sharing an incredible barbeque with his neighbors and teaches Bobby the secret sauce recipe.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S11 E03</episode-num>
+    <episode-num system="xmltv_ns">10.2.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102020241 -0500" stop="20270102040234 -0500" channel="whiplashbiwi">
+    <title lang="en">The Shining (1980)</title>
+    <desc lang="en">Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.</desc>
+    <category lang="en">Movie</category>
+    <previously-shown />
+  </programme>
+  <programme start="20270102040234 -0500" stop="20270102042724 -0500" channel="whiplashbiwi">
+    <title lang="en">The Inbetweeners</title>
+    <sub-title lang="en">Home Alone</sub-title>
+    <desc lang="en">Will is left home alone when his mother goes away for the weekend with an old schoolfriend, so he decides to take advantage of the situation. After a wild time with the boys ordering items off the internet and raiding the fridge, he wakes up to an unpleasant shock.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E05</episode-num>
+    <episode-num system="xmltv_ns">2.4.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102042724 -0500" stop="20270102044932 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Midnight Rx</sub-title>
+    <desc lang="en">Homer, Grampa, Apu and Flanders travel to Canada to buy sorely needed prescription drugs with fake Canadian health-care cards.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S16 E06</episode-num>
+    <episode-num system="xmltv_ns">15.5.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102044932 -0500" stop="20270102051148 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">The Ziff Who Came to Dinner</sub-title>
+    <desc lang="en">The Simpsons go on a late-night attic search after Bart and Lisa (who are freaked out over a horror movie Homer let them watch) begin hearing voices — and find Marge's ex-prom date Artie Ziff, who's on the run for cheating the shareholders of his company.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S15 E14</episode-num>
+    <episode-num system="xmltv_ns">14.13.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102051148 -0500" stop="20270102053340 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">The Perils of Polling</sub-title>
+    <desc lang="en">Appalled that Luanne is unprepared to vote, Hank takes the family to the local fair where she can meet the political candidates. Hank is further appalled to find that Luanne has decided to vote Communist because the candidate is handsome. Bobby saves the life of a drowning pig at the fair and is invited to meet Texas Governor (and presidential candidate) George W. Bush. Hank, staunchly pro-Bush, takes Luanne to the rally where she falls for Bush. Unfortunately, Bush's wet, limp, awful handshake leaves Hank shocked and disappointed.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S05 E01</episode-num>
+    <episode-num system="xmltv_ns">4.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102053340 -0500" stop="20270102055819 -0500" channel="whiplashbiwi">
+    <title lang="en">Invader ZIM</title>
+    <sub-title lang="en">A Room with a Moose / Hamstergeddon</sub-title>
+    <desc lang="en">When Zim formulates a plan to get revenge on his skoolmates and especially Dib, he gets them all participating on a fieldtrip. Dib, however, realizes that the driver of the bus isn’t real, but due to his constant theories, the other students disregard his warnings. Zim decides to gloat about his magnificent plan and he informs Dib of every detail in confidence that Dib can do nothing to stop him, though Dib refuses to give up and he does everything he can to save his skoolmates and himself; despite the fact that he doesn’t know why Zim’s plans involve a room with a moose. / While at skool one day, Ms. Bitters tells the class that they need a new pet hamster due to the orders of the skool’s board of directors. When the hamster arrives, all the children love the hamster because of how adorable it is, in which Zim decides to exploit that fact since the hamster could help make the humans too weak to resist him. Zim plants an Irken device on the hamster that will permit it to grow larger and be controlled by Zim, but when the hamster grows rampant and breaks free, Zim must attempt to stop the huge hamster from destroying his headquarters, all the while worrying about the growing military presence that may have no choice but to attack the hamster, which would ruin all of his efforts.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Children</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Family</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <episode-num system="onscreen">S01 E12</episode-num>
+    <episode-num system="xmltv_ns">0.11.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102055819 -0500" stop="20270102062149 -0500" channel="whiplashbiwi">
+    <title lang="en">The Marvelous Misadventures of Flapjack</title>
+    <sub-title lang="en">Sea Legs (Too Big for His Britches) / No Syrup for Old Flapjacks</sub-title>
+    <desc lang="en">After Flapjack finds a pair of legs adrift at sea, Captain K'nuckles uses them to terrorize the people of Stormalong Harbor. However, when a sea monster's torso comes to reclaim the legs, a battle for ownership occurs. / Flapjack is told the origin of his name before getting his first "special flapjacks." However, when Captain K'nuckles informs Flapjack he can't eat pancakes without syrup, so the two set out to solve the recent syrup shortage.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Horror</category>
+    <episode-num system="onscreen">S01 E29</episode-num>
+    <episode-num system="xmltv_ns">0.28.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102062149 -0500" stop="20270102064403 -0500" channel="whiplashbiwi">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Identifying a Body</sub-title>
+    <desc lang="en">Brendon is doing a good job trying to raise money for the school walk-a-thon, but Coach McGuirk is doing a better job spending it. No worries! Coach's long-lost Uncle Pedro has died and left something for him in his will.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S02 E02</episode-num>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102064403 -0500" stop="20270102070850 -0500" channel="whiplashbiwi">
+    <title lang="en">SpongeBob SquarePants</title>
+    <sub-title lang="en">Mermaid Man and Barnacle Boy III / Squirrel Jokes</sub-title>
+    <desc lang="en">When Mermaid Man and Barnacle Boy go away for the weekend, they ask SpongeBob and Patrick to house sit for them. / SpongeBob becomes an overnight stand up comedy sensation when he starts telling derogatory jokes about squirrels.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Children</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <episode-num system="onscreen">S02 E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102070850 -0500" stop="20270102073116 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">A Rover Runs Through It</sub-title>
+    <desc lang="en">Peggy returns home to Montana to reconcile with her mother, only to find that her family may lose its land because of escalating property taxes caused by Hollywood stars moving to Montana.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S09 E01</episode-num>
+    <episode-num system="xmltv_ns">8.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102073116 -0500" stop="20270102075306 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Peggy's Turtle Song</sub-title>
+    <desc lang="en">After Bobby eats too much sugar one morning, he is mistakenly diagnosed with attention deficit disorder. Feeling guilty about not spending enough time with her son, Peggy decides to give up teaching and be a stay-at-home mother, a decision Hank fully approves of. But Peggy is so bored at home that she starts taking guitar lessons, and composes a symbolic song about a turtle trapped in her shell. Meanwhile, Bobby takes pills for his ADD, and Luanne becomes convinced that she caught ADD from Bobby.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S02 E22</episode-num>
+    <episode-num system="xmltv_ns">1.21.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102075306 -0500" stop="20270102081511 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">The Incredible Hank</sub-title>
+    <desc lang="en">Hank has an idea, he wants to take Bobby to the doctor to get him some testosterone supplements to boost his energy. The doctor informs the Hills, that he just doesn't hand out testosterone to kids as an energy booster, he does, however give it to adult males who suffer from "PMS". Peggy secretly gets the prescription filled, and drugs Hank. Soon, Hank's a born-again teenager, with boundless energy and drive. When the prescription runs out, she runs into trouble when the doctor refuses a refill.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S08 E04</episode-num>
+    <episode-num system="xmltv_ns">7.3.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102081511 -0500" stop="20270102083754 -0500" channel="whiplashbiwi">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Get Away From My Mom</sub-title>
+    <desc lang="en">Brendon learns the awful truth - that his mom is dating his soccer coach.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S01 E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102083754 -0500" stop="20270102090118 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Homer vs. Lisa and the 8th Commandment</sub-title>
+    <desc lang="en">Homer becomes the most popular guy in town when he gets an illegal cable hook-up, but Lisa fears he will go to hell for violating the Eighth Commandment.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S02 E13</episode-num>
+    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102090118 -0500" stop="20270102092409 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Behind the Laughter</sub-title>
+    <desc lang="en">A "Behind the Music"-style look at the Simpsons, narrated by VH1's Jim Forbes, shows their rise to stardom — and the "private hell" that followed.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S11 E22</episode-num>
+    <episode-num system="xmltv_ns">10.21.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102092409 -0500" stop="20270102094635 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Barting Over</sub-title>
+    <desc lang="en">Bart learns that he was once a child actor in commercials and that all the money earned was spent by Homer. In retaliation, Bart petitions the court to have himself legally emancipated from his parents and moves out of the Simpson house. Bart is initially miserable in his new apartment, but discovers that skateboarder Tony Hawk lives on one of the floors above. He and Hawk become friends, and Bart is content with his new life. Homer apologizes to Bart and requests that he return home. Bart accepts the apology, but tells his family that he is going on tour with Hawk. At an event, Homer speaks to Bart and finally promises Bart that he will never treat him badly again.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S14 E11</episode-num>
+    <episode-num system="xmltv_ns">13.10.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102094635 -0500" stop="20270102100813 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Hank's Got the Willies</sub-title>
+    <desc lang="en">Hank is worried because Bobby seems to have no goal in life and no role model. He takes Bobby to the golf course, where Bobby accidentally hits Hank's idol, Willie Nelson, with a golf club. Meanwhile, Peggy is upset because Hank pays more attention to his guitar "Betsy", than he does to her. Luanne is failing braidwork at the beauty academy.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S01 E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102100813 -0500" stop="20270102101939 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">Stacey Dash; Jack McBrayer</sub-title>
+    <desc lang="en">Actress Stacey Dash and actor Jack McBrayer are interviewed; A$AP Rocky, Danny Brown and Go Dreamer perform.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S04 E02</episode-num>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102101939 -0500" stop="20270102104249 -0500" channel="whiplashbiwi">
+    <title lang="en">Trailer Park Boys</title>
+    <sub-title lang="en">Don't Cross the Shit Line</sub-title>
+    <desc lang="en">The boys star in another one of J-Roc's greasy porn films. Randy and Lahey manage to get Ray arrested for disability fraud.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <episode-num system="onscreen">S05 E06</episode-num>
+    <episode-num system="xmltv_ns">4.5.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102104249 -0500" stop="20270102110505 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Peggy's Gone to Pots</sub-title>
+    <desc lang="en">Peggy tries to reach the pinnacle of real estate success by selling houses in the exclusive neighborhood of Arlen Heights, but she winds up selling pots door to door. Meanwhile the real Rusty Shackleford pays a visit to Dale.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S11 E09</episode-num>
+    <episode-num system="xmltv_ns">10.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102110505 -0500" stop="20270102111632 -0500" channel="whiplashbiwi">
+    <title lang="en">The Eric Andre Show</title>
+    <sub-title lang="en">Woodchipper Hijinks</sub-title>
+    <desc lang="en">Eric welcomes Chanel West Coast and Donald Glover. Confusion ensues when a tow truck tows another tow truck.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Talk Show</category>
+    <episode-num system="onscreen">S06 E05</episode-num>
+    <episode-num system="xmltv_ns">5.4.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102111632 -0500" stop="20270102130201 -0500" channel="whiplashbiwi">
+    <title lang="en">Edward Scissorhands (1990)</title>
+    <desc lang="en">A small suburban town receives a visit from a castaway unfinished science experiment named Edward.</desc>
+    <category lang="en">Movie</category>
+    <previously-shown />
+  </programme>
+  <programme start="20270102130201 -0500" stop="20270102132503 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Bart of Darkness</sub-title>
+    <desc lang="en">Stuck in his room with a broken leg, Bart hears a high-pitched scream. When he looks through his telescope, he sees a guilty Ned Flanders burying the evidence.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S06 E01</episode-num>
+    <episode-num system="xmltv_ns">5.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102132503 -0500" stop="20270102134809 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Make Room for Lisa</sub-title>
+    <desc lang="en">Indebted from a mishap at the Smithsonian, Homer lets a cell phone company put a transmitter in the house. Forced to share a room with Bart, Lisa resents Homer until a New Age experience gives her empathy.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S10 E16</episode-num>
+    <episode-num system="xmltv_ns">9.15.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102134809 -0500" stop="20270102141045 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">The Texas Skilsaw Massacre</sub-title>
+    <desc lang="en">When Hank falls through his kitchen floor, he discovers the underground escape tunnel Dale has been building. What's worse, Hank can't move back into his house until the floor is repaired, and he is forced to move in with the Gribbles, where Dale's annoying habits threaten to push Hank over the edge. When Hank accidentally cuts off Dale's finger with a skilsaw, Dale claims he did it on purpose. A judge orders Hank to stay 100 yards away from Dale at all times, and to attend anger management classes.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S07 E07</episode-num>
+    <episode-num system="xmltv_ns">6.6.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102141045 -0500" stop="20270102143404 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Homer Defined</sub-title>
+    <desc lang="en">Homer's averting of a nuclear meltdown earns him employee-of-the-month honors — and a call from Magic Johnson; Milhouse's parents prohibit him from playing with Bart.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E05</episode-num>
+    <episode-num system="xmltv_ns">2.4.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102143404 -0500" stop="20270102145620 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Uncool Customer</sub-title>
+    <desc lang="en">After Peggy finds out that she is not cool she befriends one of Arlen's most glamorous and cool moms in an effort to learn how to be cool. Bobby befriends her daughter, a girl named Michael Savage.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S13 E12</episode-num>
+    <episode-num system="xmltv_ns">12.11.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102145620 -0500" stop="20270102151914 -0500" channel="whiplashbiwi">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Curses</sub-title>
+    <desc lang="en">Brendon gets in trouble for making a movie about a foul-mouthed robot. The neighborhood kids love it; the parents hate it, and Paula orders Brendon to re-shoot and make a G-rated version. Meanwhile, Melissa gets jealous when her dad, Erik, wants to date a woman from his journal writing class.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S04 E07</episode-num>
+    <episode-num system="xmltv_ns">3.6.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102151914 -0500" stop="20270102154220 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Viva Ned Flanders</sub-title>
+    <desc lang="en">When clean-living Ned Flanders wants to experience a new side of life, Homer takes him to Las Vegas. After a drunken binge, they marry a pair of cocktail waitresses.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S10 E10</episode-num>
+    <episode-num system="xmltv_ns">9.9.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102154220 -0500" stop="20270102160435 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Earthy Girls Are Easy</sub-title>
+    <desc lang="en">Hank helps Strickland Propane go green after a local paper slams the company for dumping old propane tanks into the river. Buck seizes the opportunity to impress the ladies by organizing an earth benefit concert.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S13 E02</episode-num>
+    <episode-num system="xmltv_ns">12.1.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102160435 -0500" stop="20270102162736 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Joust Like a Woman</sub-title>
+    <desc lang="en">Peggy stirs up rebellion among female workers at a Renaissance Faire where Hank is trying to land a big account. When she is assigned to be a house cleaning wench, she refuses to stay in character, and behaving inferior to the men. When she tries to approach the King, he dismisses her, which starts a war that Peggy needs to win.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S06 E08</episode-num>
+    <episode-num system="xmltv_ns">5.7.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102162736 -0500" stop="20270102165046 -0500" channel="whiplashbiwi">
+    <title lang="en">The Marvelous Misadventures of Flapjack</title>
+    <sub-title lang="en">N is For Navy / What's Eatin' Ya, Cap'm?</sub-title>
+    <desc lang="en">Flapjack enters the navy, only to find it's not exciting as he thought it was. / K'nuckles becomes infested with termites.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Family</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Horror</category>
+    <episode-num system="onscreen">S02 E34</episode-num>
+    <episode-num system="xmltv_ns">1.33.0/1</episode-num>
+    <rating>
+      <value>TV-Y7</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102165046 -0500" stop="20270102171301 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Mommie Beerest</sub-title>
+    <desc lang="en">When Marge discovers Homer has remortgaged the house to help Moe's bar, she takes over as landlady. Little does Homer know, Moe and Marge are a match made in pub heaven.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S16 E07</episode-num>
+    <episode-num system="xmltv_ns">15.6.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102171301 -0500" stop="20270102173523 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Dale to the Chief</sub-title>
+    <desc lang="en">When Dale re-reads the Warren Commission Report, he is stunned to realize that maybe the government was right all along about who killed Kennedy. Dale decides to abandon his anti-government ways and becomes an insufferable flag-waving patriot. Meanwhile, Hank tries to battle through government red tape when his sex is listed as "female" on his new driver's license.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S09 E05</episode-num>
+    <episode-num system="xmltv_ns">8.4.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102173523 -0500" stop="20270102175803 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">The Great Money Caper</sub-title>
+    <desc lang="en">Homer and Bart become father–son con artists (after Bart is given money out of pity when Homer decided to not take him home), but soon find that they are the ones being had.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S12 E07</episode-num>
+    <episode-num system="xmltv_ns">11.6.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102175803 -0500" stop="20270102182013 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Death of a Propane Salesman</sub-title>
+    <desc lang="en">Hank and Luanne survive the Mega Lo Mart explosion, but Buckley is no more. Hank finds that he is scared of propane, and tries to figure out how to deal with his fear of dying. Meanwhile, Luanne, who lost all her hair in the explosion, decides to become an activist like Sinead O'Connor.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S03 E01</episode-num>
+    <episode-num system="xmltv_ns">2.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102182013 -0500" stop="20270102184348 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Bart Gets an 'F'</sub-title>
+    <desc lang="en">Bart fails four consecutive history exams and the school psychiatrist recommends that Bart repeat the fourth grade.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S02 E01</episode-num>
+    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102184348 -0500" stop="20270102190652 -0500" channel="whiplashbiwi">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Honkey Magoo</sub-title>
+    <desc lang="en">Life turns upside-down for Brendon, Jason and Melissa when they find a lost puppy, which Brendon names Honkey Magoo. The hyper puppy quickly runs out of friends after wrecking Paula's house, ruining the kids' movie, chasing off Mr. Lynch's cats and turning Jason's new parakeet against him.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S04 E08</episode-num>
+    <episode-num system="xmltv_ns">3.7.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102190652 -0500" stop="20270102193008 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Black Widower</sub-title>
+    <desc lang="en">Bart suspects something rotten when Selma gets engaged to Sideshow Bob.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S03 E21</episode-num>
+    <episode-num system="xmltv_ns">2.20.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102193008 -0500" stop="20270102195335 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Itchy &amp; Scratchy: The Movie</sub-title>
+    <desc lang="en">Bart is punished by being barred from the Itchy and Scratchy movie.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S04 E06</episode-num>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102195335 -0500" stop="20270102201633 -0500" channel="whiplashbiwi">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Psycho-Delicate</sub-title>
+    <desc lang="en">Brendon, Jason and Melissa try their hand at a Hitchcock-style thriller. They want to get into a film festival run by a local video store clerk. Coach McGuirk spends all his time at a diner, trying to woo a roller-skating waitress/actress named Fred. Meanwhile, Paula tries to get a refund from her hairdresser.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S04 E06</episode-num>
+    <episode-num system="xmltv_ns">3.5.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102201633 -0500" stop="20270102203908 -0500" channel="whiplashbiwi">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Director's Cut</sub-title>
+    <desc lang="en">Jealousy is the order of the day when Brendon faces a creative rival and Coach McGuirk feels threatened by a likeable assistant coach.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S01 E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102203908 -0500" stop="20270102215612 -0500" channel="whiplashbiwi">
+    <title lang="en">The Nightmare Before Christmas (1993)</title>
+    <desc lang="en">Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.</desc>
+    <category lang="en">Movie</category>
+    <previously-shown />
+  </programme>
+  <programme start="20270102215612 -0500" stop="20270102221901 -0500" channel="whiplashbiwi">
+    <title lang="en">Trailer Park Boys</title>
+    <sub-title lang="en">Where in the Fuck Is Randy's Barbeque?</sub-title>
+    <desc lang="en">Julian comes up with a plan to "remarket" barbeques. Ricky thinks it's a good idea to get his daughter, Trinity, and her friends in the Junior Achievers' Program to steal the barbeques since they are minors and won't go to jail.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <episode-num system="onscreen">S03 E06</episode-num>
+    <episode-num system="xmltv_ns">2.5.0/1</episode-num>
+    <rating>
+      <value>TV-MA</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102221901 -0500" stop="20270102224228 -0500" channel="whiplashbiwi">
+    <title lang="en">The Simpsons</title>
+    <sub-title lang="en">Itchy &amp; Scratchy &amp; Marge</sub-title>
+    <desc lang="en">Maggie attacks Homer with a mallet after seeing it on Itchy &amp; Scratchy. Marge begins a protest outside the production offices, demanding the show be retooled to prevent further violence.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S02 E09</episode-num>
+    <episode-num system="xmltv_ns">1.8.0/1</episode-num>
+    <rating>
+      <value>TV-PG</value>
+    </rating>
+    <previously-shown />
+  </programme>
+  <programme start="20270102224228 -0500" stop="20270102230424 -0500" channel="whiplashbiwi">
+    <title lang="en">King of the Hill</title>
+    <sub-title lang="en">Take Me Out of the Ball Game</sub-title>
+    <desc lang="en">When Thatherton stacks his company softball team with pro sports stars, Hank pulls Peggy off of her own softball team to become the ace pitcher for Strickland Propane. Unfortunately, Hank's over-managing causes her to lose her stuff, and her love for the sport.</desc>
+    <category lang="en">Series</category>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S03 E24</episode-num>
+    <episode-num system="xmltv_ns">2.23.0/1</episode-num>
     <rating>
       <value>TV-PG</value>
     </rating>
@@ -15229,6 +15109,10 @@ Monday's lurking.</desc>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
   <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
