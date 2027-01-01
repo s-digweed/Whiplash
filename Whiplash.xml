@@ -9325,7 +9325,7 @@ Griff is in London. But instead of working his way up the Thames, he heads off f
   <programme start="20270103170000 -0500" stop="20270103173000 -0500" channel="whiplash">
     <title lang="en">Frasier</title>
     <sub-title lang="en">The Last Time I Saw Maris</sub-title>
-    <desc lang="en">Maris throws Niles out of the house after he stands up to her. Frasier and Martin talk Niles out of crawling back, but...</desc>
+    <desc lang="en">Niles follows Frasier's advice to stand up to Maris, but she responds by asking for a divorce.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <episode-num system="onscreen">S03 E08</episode-num>
@@ -12790,7 +12790,7 @@ Dad gives us his opinions of Chelmsford's V97 and Stereolab receive some Vinvl J
   <programme start="20270102043500 -0500" stop="20270102045000 -0500" channel="eel-channel">
     <title lang="en">The Brak Show</title>
     <sub-title lang="en">We Ski in Peace</sub-title>
-    <desc lang="en">Brak wants to go to work with Father for "Go To Work with your Father Day". Brak's mom tells Brak the truth that Father doesn't work. Father shows mother a secret underground base, where he works for no money keeping Earth safe. Brak's mom forces him to get a real job at the local Ice Cream Shop. Meanwhile, Alien Ants from Outer Space attack while Father is away from his old job...</desc>
+    <desc lang="en">Brak wants to go to work with Father on "Go to Work with Your Father Day," but his mom reveals that Father doesn't have a job. When he shows her the secret underground base where he keeps Earth safe for no pay, she forces him to get a real job at the local ice cream shop, just as alien ants from outer space attack.</desc>
     <episode-num system="onscreen">S02 E11</episode-num>
     <episode-num system="xmltv_ns">1.10.</episode-num>
   </programme>
@@ -13929,7 +13929,7 @@ Short, sharp and fizzing.</desc>
   <programme start="20270102034500 -0500" stop="20270102041000 -0500" channel="fizz">
     <title lang="en">Super Robot Monkey Team Hyperforce Go!</title>
     <sub-title lang="en">Depths of Fear</sub-title>
-    <desc lang="en">It's hot in Shuggazoom City. Very hot. So the monkeys decide to cool off with a swim, and everyone seems excited; except Sprx-77 and Chiro. But the water begins to rise, and soon floods the city. On a rescue mission, Chiro's fear holds him back once more, and no doubt would he have drowned if the team had not saved him at the last minute. Deciding to get to the source of the problem, they plunge down to the deep depths of Shuggazoom's water base, to find that the pillars holding everything up are terribly corroded. And the massive dents look oddly like teeth marks...</desc>
+    <desc lang="en">It's hot in Shuggazoom City. Very hot. So the monkeys decide to cool off with a swim, and everyone seems excited; except Sprx-77 and Chiro. But the water begins to rise, and soon floods the city. On a rescue mission, Chiro's fear holds him back once more, and he would have drowned if the team hadn't saved him at the last minute. Deciding to get to the source of the problem, they plunge down to the deep depths of Shuggazoom's water base, to find that the pillars holding everything up are terribly corroded. And the massive dents look oddly like teeth marks...</desc>
     <episode-num system="onscreen">S01 E02</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
@@ -15127,5 +15127,61 @@ Beep beep.</desc>
 An hour of classic cartoon shorts pulled at random: studio greats, forgotten treasures and a few strays that wandered in from faraway places.
 
 No requests.</desc>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270102010000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270103010000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270104010000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270104010000 +0000" stop="20270104130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270104130000 +0000" stop="20270105010000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270105010000 +0000" stop="20270105130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270105130000 +0000" stop="20270106010000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270106010000 +0000" stop="20270106130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270106130000 +0000" stop="20270107010000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270107010000 +0000" stop="20270107130000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270107130000 +0000" stop="20270108010000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
 </tv>
