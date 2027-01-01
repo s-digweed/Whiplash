@@ -1983,9 +1983,9 @@ Tenshirock a décidé de revenir prêcher la « Bonne Parole » sur Horizon. Il 
     <category lang="fr">News</category>
     <category lang="fr">Talk</category>
     <language>fr</language>
-    <icon src="https://znth.tv/xmltv/icon/814072c6-016b-49da-ac1b-9ed9d521d915" />
-    <episode-num system="xmltv_ns">2025.357.</episode-num>
-    <episode-num system="onscreen">S2026E358</episode-num>
+    <icon src="https://znth.tv/xmltv/icon/bcbf7c4c-4b7b-4229-a5d4-724777f6aa9b" />
+    <episode-num system="xmltv_ns">2026.0.</episode-num>
+    <episode-num system="onscreen">S2027E01</episode-num>
     <new />
     <star-rating system="Jellyfin">
       <value>6.9/10</value>
@@ -14660,6 +14660,10 @@ Monday's lurking.</desc>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
   <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
