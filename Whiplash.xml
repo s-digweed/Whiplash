@@ -8853,7 +8853,7 @@ Griff is in London. But instead of working his way up the Thames, he heads off f
   </programme>
   <programme start="20270105000000 -0500" stop="20270105010500 -0500" channel="whiplash">
     <title lang="en">Top Gear</title>
-    <sub-title lang="en">Episode 4</sub-title>
+    <sub-title lang="en">Making a Train Out of a Specially Modified Car and Caravans as Carriages</sub-title>
     <desc lang="en">Jeremy Clarkson, Richard Hammond and James May replace the conventional train's carriages and locomotive with a series of caravans attached to a specially modified car.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
@@ -12137,7 +12137,7 @@ Guest appearances: Christian Danley and Lane Grayson</desc>
   <programme start="20270103025500 -0500" stop="20270103032000 -0500" channel="eel-channel">
     <title lang="en">Trigger Happy TV</title>
     <sub-title lang="en">Ken Livingstone, Oz Clarke</sub-title>
-    <desc lang="en">It's Ken Livingstone's turn to ask some questions when his interviewer turns violent. Elsewhere, the Parkie sorts out some pensioners whom he suspects of creating merry hell with fire-extinguisers, and two enormous gentlemen cause a public inconvenience...</desc>
+    <desc lang="en">It's Ken Livingstone's turn to ask some questions when his interviewer turns violent. Elsewhere, the Parkie sorts out some pensioners whom he suspects of creating merry hell with fire-extinguisers, and two enormous gentlemen cause a public inconvenience.</desc>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
@@ -13492,7 +13492,7 @@ Short, sharp and fizzing.</desc>
   <programme start="20270103151000 -0500" stop="20270103153500 -0500" channel="fizz">
     <title lang="en">Totally Spies! (2001)</title>
     <sub-title lang="en">Attack of the 50 Foot Mandy</sub-title>
-    <desc lang="en">It's that magical time of year again — time to crown the new Miss Beverly Hills. Among this year's hopeful contestants are Mandy and Clover. In order to get that extra winning edge, both Mandy and Clover unwittingly decide to get a special full-body makeover that promises to make their hair, smiles, eyes and even their attitudes bigger. But as they are getting their treatment, a shadowy figure sneaks into the spa and puts a microchip into Mandy's machine. At first, Mandy is pleased with the results of her treatment which seems to have worked better than Clover's. She doesn't realize it at first, but as she gets larger and larger, she can't deny what's happening to her. As the spies start to investigate a rash of disappearances among Miss Beverly Hills contestants, they find out that Mandy, who has now grown nearly fifty feet tall, is behind the crimes! They also discover that along with becoming bigger physically, Mandy's meanness has also become magnified — and in an effort to win the competition, she decided to take out the other contestants. It's revealed the shadowy figure is Smalls! The spies save the contestants and Mandy attacks the spies. Smalls arrives and turns Clover into a giantess. As Clover and Mandy are fighting, Sam and Alex defeat Smalls and return Clover and Mandy to their normal size. In a b-story, Clover tries out an entire litany of ridiculous talents to find something she's good at so she can win the talent portion of the Miss Beverly Hills competition. Villain: Mandy (Diminutive Smalls).</desc>
+    <desc lang="en">Mandy and Clover both enter the Miss Beverly Hills pageant and get a spa makeover to win. Diminutive Smalls, a villain out for revenge on Clover, rigs the machines, but it's Mandy who grows nearly 50 feet tall and starts taking out the other contestants, until Smalls turns Clover into a giantess too. Meanwhile, Clover hunts for a talent for the pageant. Villain: Mandy (Diminutive Smalls).</desc>
     <episode-num system="onscreen">S04 E07</episode-num>
     <episode-num system="xmltv_ns">3.6.</episode-num>
   </programme>
@@ -14196,7 +14196,7 @@ Beep beep.</desc>
   <programme start="20270102200000 -0500" stop="20270102202500 -0500" channel="toon-diggity">
     <title lang="en">Hajime no Ippo</title>
     <sub-title lang="en">A Thing to Strive For</sub-title>
-    <desc lang="en">Dante uses his secret weapon on Ippo, the fact that Date used it on Ippo made Okita challenge Ippo to a real match.</desc>
+    <desc lang="en">Date uses his secret weapon on Ippo, which makes Okita challenge Ippo to a real match.</desc>
     <episode-num system="onscreen">S01 E37</episode-num>
     <episode-num system="xmltv_ns">0.36.</episode-num>
   </programme>
@@ -14515,7 +14515,7 @@ Beep beep.</desc>
   <programme start="20270103201000 -0500" stop="20270103203500 -0500" channel="toon-diggity">
     <title lang="en">Hajime no Ippo</title>
     <sub-title lang="en">Two Rookies of the Year</sub-title>
-    <desc lang="en">Okita uses moves that makes him unpredictable for Ippo. Okita also uses a fighting style like Dante and he uses a corkscrew.</desc>
+    <desc lang="en">Okita uses moves that make him unpredictable for Ippo. He also fights like Date and uses a corkscrew punch.</desc>
     <episode-num system="onscreen">S01 E38</episode-num>
     <episode-num system="xmltv_ns">0.37.</episode-num>
   </programme>
