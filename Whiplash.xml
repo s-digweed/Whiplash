@@ -14486,10 +14486,6 @@ Golden-age favorites and dusty curiosities, the beloved and the barely remembere
 
 Monday's lurking.</desc>
   </programme>
-  <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="whiplashwindowtv">
-    <title lang="en">Window TV is currently offline...</title>
-    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
-  </programme>
   <programme start="20270101200000 +0000" stop="20270102200000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
@@ -14515,6 +14511,10 @@ Monday's lurking.</desc>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
   <programme start="20270107200000 +0000" stop="20270108200000 +0000" channel="whiplashwindowtv">
+    <title lang="en">Window TV is currently offline...</title>
+    <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="whiplashwindowtv">
     <title lang="en">Window TV is currently offline...</title>
     <desc lang="en">Window TV returns with a relaunch on 25 January at 8pm GMT, with new branding, new programming, and more films, documentaries and special events.</desc>
   </programme>
