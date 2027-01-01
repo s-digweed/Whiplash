@@ -218,6 +218,9 @@ _FIZZ_BEFORE_MIDNIGHT_DESC = ("The last sugar rush of the evening: Looney Tunes,
 _TOON_DISNEY_DESC = "Timeless theatrical animated shorts from Disney's golden age."
 # Typos in looked-up descriptions (TMDB/IMDb text, cached in desc_cache.json), fixed when written
 DESC_TYPOS = {
+    "Dante uses his secret weapon on Ippo, the fact that Date used it on Ippo made Okita challenge Ippo to a real match.": "Date uses his secret weapon on Ippo, which makes Okita challenge Ippo to a real match.",   # Hajime no Ippo "A Thing to Strive For" (TVDB, Jan 1 2027)
+    "Okita uses moves that makes him unpredictable for Ippo. Okita also uses a fighting style like Dante and he uses a corkscrew.": "Okita uses moves that make him unpredictable for Ippo. He also fights like Date and uses a corkscrew punch.",   # Hajime no Ippo "Two Rookies of the Year" (TVDB)
+    "cause a public inconvenience...": "cause a public inconvenience.",   # Trigger Happy TV "Ken Livingstone, Oz Clarke" (source ends on ..., Jan 1 2027)
     "and no doubt would he have drowned if the team had not saved him": "and he would have drowned if the team hadn't saved him",   # SRMTHFG "Depths of Fear"
     "same estate as him.Ricky says": "same estate as him. Ricky says",   # The Ricky Gervais Show "Art"
     "has set up a booth were children": "has set up a booth where children",   # The Brak Show "Bully" (Dec 27 2026)
@@ -3758,8 +3761,8 @@ TOTALLY_SPIES = {
         "Alex is sent to Dorsal Academy in England after getting all Fs in her report card when it was inadvertently switched with Mandy's report card, only to find out that the principal plans to turns everyone into dolphins! After Sam and Clover have rescued Alex, it's revealed that Alex's grades were really As and Bs and the person who got all Fs was Mandy! In the b-story, Jerry moves to spies' house when the bugs attacked his house. Villain: Principal Sharminston."),
     (4, 6): ("Mime Your Own Business",
         "A mime plans to turn everyone into silent mimes with his accordion after a failed performance in order to get revenge, another way to stop Alex from telling Sam & Clover's secrets! In the b-story, Sam and Clover are mad because Alex tells their secrets. Villain: Jazz Hands."),
-    (4, 7): ("Attack of the 50 Foot Mandy",
-        "It's that magical time of year again - time to crown the new Miss Beverly Hills. Among this year's hopeful contestants are Mandy and Clover. In order to get that extra winning edge, both Mandy and Clover unwittingly decide to get a special full-body makeover that promises to make their hair, smiles, eyes and even their attitudes bigger. But as they are getting their treatment, a shadowy figure sneaks into the spa and puts a microchip into Mandy's machine. At first, Mandy is pleased with the results of her treatment which seems to have worked better than Clover's. She doesn't realize it at first, but as she gets larger and larger, she can't deny what's happening to her. As the spies start to investigate a rash of disappearances among Miss Beverly Hills contestants, they find out that Mandy, who has now grown nearly fifty feet tall, is behind the crimes! They also discover that along with becoming bigger physically, Mandy's meanness has also become magnified--and in an effort to win the competition, she decided to take out the other contestants. It's revealed the shadowy figure is Smalls! The spies save the contestants and Mandy attacks the spies. Smalls arrives and turns Clover into a giantess. As Clover and Mandy are fighting, Sam and Alex defeat Smalls and return Clover and Mandy to their normal size. In a b-story, Clover tries out an entire litany of ridiculous talents to find something she's good at so she can win the talent portion of the Miss Beverly Hills competition. Villain: Mandy (Diminutive Smalls)."),
+    (4, 7): ("Attack of the 50 Foot Mandy",                 # cut down from 1,535 chars (Taqi, Jan 1 2027)
+        "Mandy and Clover both enter the Miss Beverly Hills pageant and get a spa makeover to win. Diminutive Smalls, a villain out for revenge on Clover, rigs the machines, but it's Mandy who grows nearly 50 feet tall and starts taking out the other contestants, until Smalls turns Clover into a giantess too. Meanwhile, Clover hunts for a talent for the pageant. Villain: Mandy (Diminutive Smalls)."),
     (4, 8): ("Evil Jerry",
         "Tim Scam sends Jerry his favorite chocolate containing Terence's DNA to turn him evil! It's up to spies to save the day. At the end of episode Helga Von Guggen, Tim Scam, and Myrna Beesbottom were arrested. In the b-story, Mandy and her cronies create the spy club. Villain: Terence Lewis (L.A.M.O.S.)."),
     (4, 9): ("0067",
@@ -4714,7 +4717,45 @@ def episode_meta(show, season, ep, cache):
     if ENABLE_TVMAZE and take(_tvmaze_meta(show, season, ep, cache)): return ov, nm
     if ENABLE_TVDB and take(_tvdb_meta(show, season, ep, cache)):     return ov, nm
     if season == 1: take(_absolute_meta(show, ep, cache))
+    if not ov and not cut and not nm and season >= 1 and ep:
+        _warn_missing_ep(show, season, ep, cache)
     return (ov or cut or None), (nm or None)
+
+_MISSING_EP_SEEN = set()
+_MISSING_EP_PENDING = {}         # (show, season, ep) -> (channel, line); printed by _flush_missing_ep
+def _warn_missing_ep(show, season, ep, cache):
+    """Nothing found anywhere: if TMDB knows the show but it has no such episode, say so every run
+    (e.g. Charlie Brown and Snoopy Show "2x07" - S2 has 5). Stays until the episode is pinned.
+    Held back until the guide is built, so episodes fixed later (Goosebumps S03 E23 -> S04 E01) stay quiet."""
+    if (show, season, ep) in _MISSING_EP_SEEN or not TMDB_KEY:
+        return
+    _MISSING_EP_SEEN.add((show, season, ep))
+    try:
+        sid = _resolve_show_id(show, cache)
+        seasons = dict(_tmdb_seasons(sid, cache)) if sid else {}
+    except Exception:
+        return
+    if seasons and ep > seasons.get(season, 0):
+        have = f"S{season:02d} has {seasons[season]}" if season in seasons else f"no S{season:02d}"
+        _MISSING_EP_PENDING[(show, season, ep)] = (_NOTE_CTX[0],
+            f"  WARNING: episode doesn't exist on TMDB: {show} S{season:02d} E{ep:02d} ({have}) - no description")
+
+def _flush_missing_ep(tv):
+    """Print the held warnings whose programme still has no description in the finished guide."""
+    norm = lambda t: re.sub(r"^the\s+", "", (t or "").strip().lower())
+    bare = set()
+    for p in tv.findall("programme"):
+        if (p.findtext("desc") or "").strip():
+            continue
+        on = next((en.text for en in p.findall("episode-num") if en.get("system") == "onscreen"), "") or ""
+        bare.add((norm(p.findtext("title")), on.strip()[:7]))
+    keep = _NOTE_CTX[0]
+    for (show, season, ep), (ch, line) in _MISSING_EP_PENDING.items():
+        if (norm(show), f"S{season:02d} E{ep:02d}") in bare:
+            _NOTE_CTX[0] = ch
+            print(line)
+    _NOTE_CTX[0] = keep
+    _MISSING_EP_PENDING.clear()
 
 def episode_overview(show, season, ep, cache):
     return episode_meta(show, season, ep, cache)[0]
@@ -5360,6 +5401,22 @@ _WL_GUIDE_STOP = {"The", "And", "This", "That", "With", "For", "From", "Plus", "
                   "Priced", "Car", "Episode", "They", "Their", "Its", "Into", "When", "While", "After", "Four",
                   "Contains"}
 
+_WL_RARE_DF = {}
+def _wl_guide_rare(title, eps, text):
+    """Lowercase words (6+ letters) found in at most 2 of the show's IMDb plots: rare enough that 3 shared
+    ones mean the same episode (names alone can miss, e.g. Top Gear S17 E04). Tested Jan 1 2027 over every
+    wrong pairing in whiplash_guide.json (~177k): none reach 3."""
+    lw = lambda t: set(re.findall(r"\b[a-z]{6,}\b", t or ""))
+    if title not in _WL_RARE_DF:
+        df = {}
+        for v in eps.values():
+            if isinstance(v, (list, tuple)) and len(v) > 1:
+                for w in lw(v[1]):
+                    df[w] = df.get(w, 0) + 1
+        _WL_RARE_DF[title] = df
+    df = _WL_RARE_DF[title]
+    return {w for w in lw(text) if df.get(w, 0) <= 2}
+
 def _wl_guide_words(text):
     return {w for w in re.findall(r"\b[A-Z][A-Za-z0-9'-]{2,}|\b\d{2,}\b", text or "") if w not in _WL_GUIDE_STOP}
 
@@ -5464,7 +5521,8 @@ def _wl_guide(prog, title, s_el):
             _set_desc(prog, entry[1])
         return
     desc = prog.findtext("desc") or ""
-    if desc and len(_wl_guide_words(desc) & _wl_guide_words(entry[1])) < 2:
+    if (desc and len(_wl_guide_words(desc) & _wl_guide_words(entry[1])) < 2
+            and len(_wl_guide_rare(title, eps, desc) & _wl_guide_rare(title, eps, entry[1])) < 3):
         print(f"  WARNING: IMDb title not added, description doesn't match: {title} {on} -> {entry[0]!r}")
         return
     if s_el is None:
@@ -7875,6 +7933,7 @@ def _main():
     print(f"Fetching {WL_URL} ...");  wl_root  = fetch_xml_safe(WL_URL, "Whiplash")
     print(f"Fetching {EEL_URL} ..."); eel_root = fetch_xml_safe(EEL_URL, "Eel")
     tv = build_all(wl_root, eel_root, cache)
+    _flush_missing_ep(tv)
     _NOTE_CTX[0] = ""
     _wtv_fresh = any(p.get("channel") == "whiplashwindowtv" for p in tv.findall("programme"))
     carried = _carry_over_empty(tv, EPG_OUTPUT)
