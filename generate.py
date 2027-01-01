@@ -4832,23 +4832,35 @@ WINDOW_TV_OFFLINE = ("Window TV is currently offline...",
                      "programming, and more films, documentaries and special events.",
                      datetime(2027, 1, 25, 20, 0, tzinfo=timezone.utc))
 
-def _offline_filler(tv, cid, title, desc, until, days=7, block_h=12):
-    """Append 12-hour offline blocks for channel cid from the end of what it has (or now) up to
-    `until`, at most `days` ahead. Used only when the feed gave the channel nothing this run."""
+def _offline_filler(tv, cid, title, desc, until, days=7, block_h=24):
+    """Offline blocks for channel cid, used only when the feed gave it nothing this run. Rebuilt whole each
+    run on a fixed grid counted back from `until` (so the last block stops exactly at the relaunch), from
+    the first carried-over filler block (or now) to `until`, at most `days` ahead. Earlier filler blocks are
+    replaced, so hourly runs stretch the last block instead of adding 1-hour pieces."""
     now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
-    stops = [p.get("stop")[:14] for p in tv.findall("programme") if p.get("channel") == cid and p.get("stop")]
-    start = max([now] + [datetime.strptime(s, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc) for s in stops])
+    ts = lambda v: datetime.strptime(v[:14], "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+    mine = [p for p in tv.findall("programme") if p.get("channel") == cid]
+    old = [p for p in mine if (p.findtext("title") or "") == title]
+    real_stops = [ts(p.get("stop")) for p in mine if p not in old and p.get("stop")]
+    for p in old:
+        tv.remove(p)
+    start = min([ts(p.get("start")) for p in old if p.get("start")] + [now])
+    start = max([start] + real_stops)
     end = min(until, now + timedelta(days=days))
-    added = 0
+    step = timedelta(hours=block_h)
+    made = 0
     while start < end:
-        stop = min(start + timedelta(hours=block_h), end)
+        k = -((until - start) // -step) - 1                       # grid point: until - k*step, first one after start
+        stop = min(until - k * step, end)
+        if stop <= start:
+            stop = min(start + step, end)
         p = ET.SubElement(tv, "programme", {"start": start.strftime("%Y%m%d%H%M%S +0000"),
                                             "stop": stop.strftime("%Y%m%d%H%M%S +0000"), "channel": cid})
         ET.SubElement(p, "title", {"lang": "en"}).text = title
         ET.SubElement(p, "desc", {"lang": "en"}).text = desc
-        start, added = stop, added + 1
-    if added:
-        print(f"NOTE: {cid} not in the feed - added {added} offline filler block(s) up to {end:%Y-%m-%d %H:%M} UTC")
+        start, made = stop, made + 1
+    if made:
+        print(f"NOTE: {cid} not in the feed - offline filler rebuilt as {made} block(s) up to {end:%Y-%m-%d %H:%M} UTC")
 
 def _carry_over_empty(tv, old_path):
     """Any channel that came out EMPTY this run keeps its programmes from the last published
