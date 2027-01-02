@@ -3036,6 +3036,7 @@ def _drop_crossref(t):
     return t[m.end()].upper() + t[m.end() + 1:] if m and len(t) > m.end() else t
 
 EEL_DESC_OVERRIDE = {
+    ("Super Robot Monkey Team Hyperforce Go!", "Magnetic Menace"): "Sparx detects a strange force on patrol and goes off alone to investigate while Chiro stays behind to watch his favorite show, then vanishes. Searching for him, the team end up stranded in a junk wasteland ruled by Lord Scrapperton, a creepily cheerful man who has made himself fully robot. Chiro keeps him busy while the monkeys look for their friend. Guest star: Eric Idle as Scrapperton.",   # cut down from 713 chars (Jan 2 2027)
     ("The Brak Show", "We Ski in Peace"): "Brak wants to go to work with Father on \"Go to Work with Your Father Day,\" but his mom reveals that Father doesn't have a job. When he shows her the secret underground base where he keeps Earth safe for no pay, she forces him to get a real job at the local ice cream shop, just as alien ants from outer space attack.",
     ("Martin", "Baby You Can Drive My Car"): "Everybody pools together to buy a raffle ticket from Roscoe and wins a brand new SUV. They decide to share it, each driving on a different day of the week, but they all end up running the vehicle into the ground and have to get rid of it.",
     ("Jackie Chan Adventures", "Enter the Cat"): "Jackie finds a highly valued cat statue that magically transforms anyone it scratches. Forced to steal it back for a gangster while Jackie is in jail, Jade retrieves the statue but gets scratched in the process, and Uncle's research says the cure lies within.",
@@ -5487,6 +5488,10 @@ def _wl_guide_check(desc, eps, season, key):
     own = ratio(gdesc)
     return all(ratio(v[1]) <= own for k, v in eps.items() if k != key and k.split(".")[0] == str(season) and v[1])
 
+WL_GUIDE_CONFIRMED = {                  # checked by hand: same episode, though the two texts share too few words
+    ("Top Gear", "S13 E05"),            # feed: French ice race; IMDb: Calais challenges + Jaguar XF-R (Jan 2 2027)
+}
+
 def _wl_guide(prog, title, s_el):
     """Placeholder "Episode N" sub-title -> the IMDb title, but only if the feed's own (TMDB) description
     and the IMDb plot name at least two of the same things (cars, places, guests); otherwise logged and left.
@@ -5533,7 +5538,8 @@ def _wl_guide(prog, title, s_el):
             _set_desc(prog, entry[1])
         return
     desc = prog.findtext("desc") or ""
-    if (desc and len(_wl_guide_words(desc) & _wl_guide_words(entry[1])) < 2
+    if ((title, on.strip()[:7]) not in WL_GUIDE_CONFIRMED
+            and desc and len(_wl_guide_words(desc) & _wl_guide_words(entry[1])) < 2
             and len(_wl_guide_rare(title, eps, desc) & _wl_guide_rare(title, eps, entry[1])) < 3):
         print(f"  WARNING: IMDb title not added, description doesn't match: {title} {on} -> {entry[0]!r}")
         return
@@ -5691,6 +5697,8 @@ WL_DESC_TYPOS = {
     "Old school vs. New age. \nWhen a competition": "Old school vs. New age. When a competition",   # King of the Hill "Dances With Dogs" (Biwi)
     "Old school vs. New age.\nWhen a competition": "Old school vs. New age. When a competition",    # ditto, no space
     "Rottweiller": "Rottweiler",                        # ditto
+    "Will's parents have just divorced and he has had to change schools and make a new set of friends. But his new mates are neither that cool nor that credible...":
+        "When his father walks out on his mother and himself, bespectacled, nerdy Will McKenzie is forced to leave his private school and enrol at the local Rudge Park Comprehensive, where his accent and appearance make him an easy target for the school bully. Seeking to make friends with 'normal' lads, Will pals up with Jay, Neil and Simon, but none are exactly winners, as is evidenced when they try to buy alcohol in a pub.",   # The Inbetweeners "First Day" teaser -> TMDB (Jan 2 2027)
 }
 _HIM_LIST = re.compile(r"(production processes for )(.+?)( and shows how each is made)")
 
