@@ -8508,7 +8508,7 @@ Griff is in London. But instead of working his way up the Thames, he heads off f
   </programme>
   <programme start="20270106000000 -0500" stop="20270106010500 -0500" channel="whiplash">
     <title lang="en">Top Gear</title>
-    <sub-title lang="en">Episode 5</sub-title>
+    <sub-title lang="en">Proof of Three £1,500 Rear Wheel Drive Coupés Better than Front Wheel Drive / Clarkson's Inspired Greenhouse Trailer Design to Save the World</sub-title>
     <desc lang="en">Jeremy, Richard and James seek petrolhead heaven in three rear-wheel-drive coupes and find themselves entered in a terrifying French ice race.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
@@ -10738,7 +10738,7 @@ The Island of Dr. Hibbert – Dr. Hibbert invites the citizens of Springfield to
   <programme start="20270103140457 -0500" stop="20270103142657 -0500" channel="whiplashbiwi">
     <title lang="en">The Inbetweeners</title>
     <sub-title lang="en">First Day</sub-title>
-    <desc lang="en">Will's parents have just divorced and he has had to change schools and make a new set of friends. But his new mates are neither that cool nor that credible...</desc>
+    <desc lang="en">When his father walks out on his mother and himself, bespectacled, nerdy Will McKenzie is forced to leave his private school and enrol at the local Rudge Park Comprehensive, where his accent and appearance make him an easy target for the school bully. Seeking to make friends with 'normal' lads, Will pals up with Jay, Neil and Simon, but none are exactly winners, as is evidenced when they try to buy alcohol in a pub.</desc>
     <category lang="en">Series</category>
     <category lang="en">Comedy</category>
     <episode-num system="onscreen">S01 E01</episode-num>
@@ -12999,9 +12999,7 @@ Short, sharp and fizzing.</desc>
   <programme start="20270104035500 -0500" stop="20270104042000 -0500" channel="fizz">
     <title lang="en">Super Robot Monkey Team Hyperforce Go!</title>
     <sub-title lang="en">Magnetic Menace</sub-title>
-    <desc lang="en">On patrol of the city, Sparx detects a strange force nearby. Chiro is eager to watch his favorite TV show The Sun Riders, so the magnet-fisted monkey insists that he go alone. He hasn't gone far when the other monkeys realize he's disappeared, and they can't contact him in any way. They set out to find him, and after a bumpy ride in the Super Robot, they find themselves stranded in a wasteland of junk, occupied by Lord Scrapperton, a man who has "upgraded" all of his human parts to make himself fully robot. But this guy seems way too happy — creepy happy — and Chiro is suspicious. He keeps the cybernetic collector busy while the monkeys search for their friend.
-
-Guest appearance: Eric Idle as Scrapperton</desc>
+    <desc lang="en">Sparx detects a strange force on patrol and goes off alone to investigate while Chiro stays behind to watch his favorite show, then vanishes. Searching for him, the team end up stranded in a junk wasteland ruled by Lord Scrapperton, a creepily cheerful man who has made himself fully robot. Chiro keeps him busy while the monkeys look for their friend. Guest star: Eric Idle as Scrapperton.</desc>
     <episode-num system="onscreen">S01 E04</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
